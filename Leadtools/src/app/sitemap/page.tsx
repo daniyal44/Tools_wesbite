@@ -5,16 +5,17 @@ import { getAllTools, getToolsByCategory } from '@/lib/tools/registry';
 import { categoryList } from '@/lib/tools/categories';
 import { ChevronRight, FolderTree } from 'lucide-react';
 import { clampDescription } from '@/lib/seo/meta';
+import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Complete Tools Directory & HTML Sitemap | Zevylo',
+  title: `Complete Tools Directory & HTML Sitemap | ${SITE_NAME}`,
   description:
-    clampDescription(`Complete index of all ${getAllTools().length} free utilities across ${categoryList.length} categories on Zevylo.`),
+    clampDescription(`Complete index of all ${getAllTools().length} free utilities across ${categoryList.length} categories on ${SITE_NAME}.`),
   alternates: {
     canonical: '/sitemap',
   },
   openGraph: {
-    title: 'Complete Tools Directory & HTML Sitemap | Zevylo',
+    title: `Complete Tools Directory & HTML Sitemap | ${SITE_NAME}`,
     description: `Browse all ${getAllTools().length}+ free browser tools across 18 categories with one-click access.`,
     type: 'website',
   },
@@ -31,13 +32,13 @@ export default function HtmlSitemapPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://zevylo.netlify.app',
+        item: SITE_URL,
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'HTML Sitemap & Directory',
-        item: 'https://zevylo.netlify.app/sitemap',
+        item: absoluteUrl('/sitemap'),
       },
     ],
   };
@@ -67,7 +68,7 @@ export default function HtmlSitemapPage() {
             All Free Tools & Pages Directory
           </h1>
           <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-            Direct HTML index linking every one of Zevylo&apos;s {allTools.length} free browser utilities across every category. Built for quick navigation and crawlability.
+            Direct HTML index linking every one of {SITE_NAME}&apos;s {allTools.length} free browser utilities across every category. Built for quick navigation and crawlability.
           </p>
           <div className="flex flex-wrap items-center gap-3 pt-2 text-xs text-gray-500">
             <span>• Usage notes are included on each tool page: <Link href="/tools" className="text-blue-600 dark:text-blue-400 underline font-medium">Browse tools</Link></span>

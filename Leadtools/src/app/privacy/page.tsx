@@ -1,10 +1,11 @@
 import { Metadata } from 'next';
 import { ShieldCheck } from 'lucide-react';
+import { SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy — Zevylo',
+  title: `Privacy Policy — ${SITE_NAME}`,
   description:
-    'How Zevylo handles data: browser-local tool processing, local storage, contact form submissions, hosting logs, and Google AdSense advertising cookies. Updated for AdSense compliance and transparent data practices.',
+    `How ${SITE_NAME} handles data: browser-local tool processing, local storage, contact form submissions, hosting logs, and Google AdSense advertising cookies. Updated for AdSense compliance and transparent data practices.`,
   alternates: {
     canonical: '/privacy',
   },
@@ -28,9 +29,9 @@ export default function PrivacyPage() {
 
       <div className="space-y-8 text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base">
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
-          <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">1. Who operates Zevylo</h2>
+          <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">1. Who operates {SITE_NAME}</h2>
           <p>
-            Zevylo is an independent collection of browser-based utilities operated by Muhammad
+            {SITE_NAME} is an independent collection of browser-based utilities operated by Muhammad
             Daniyal, an individual developer. For any privacy question or request, contact{' '}
             <a
               href="mailto:m.daniyalkhan490@gmail.com"
@@ -42,7 +43,7 @@ export default function PrivacyPage() {
             <a href="/contact" className="text-blue-600 dark:text-blue-400 underline">
               contact form
             </a>
-            . Zevylo does not operate as a registered company and does not claim any company
+            . {SITE_NAME} does not operate as a registered company and does not claim any company
             registration, address, or certification it does not hold.
           </p>
         </section>
@@ -50,9 +51,9 @@ export default function PrivacyPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">2. How tool inputs are processed</h2>
           <p>
-            Every utility listed on Zevylo is built to run inside your browser. Text you type,
+            Every utility listed on {SITE_NAME} is built to run inside your browser. Text you type,
             files you select, and settings you change are read by JavaScript in the page and
-            processed on your device. Tool inputs are not sent to a Zevylo server, because Zevylo
+            processed on your device. Tool inputs are not sent to a {SITE_NAME} server, because {SITE_NAME}
             has no application server that receives tool content.
           </p>
           <p>
@@ -61,7 +62,7 @@ export default function PrivacyPage() {
             files may fail on low-memory devices even though no upload occurs.
           </p>
           <div className="p-4 rounded-xl bg-green-50 dark:bg-green-950/30 border border-green-200 dark:border-green-800 text-green-800 dark:text-green-300 text-sm">
-            <strong>What this does not mean:</strong> Zevylo is not offline software. Pages,
+            <strong>What this does not mean:</strong> {SITE_NAME} is not offline software. Pages,
             scripts, fonts, images, and advertising are requested over the internet, and the site
             is served by a third-party host. Your IP address and request metadata are visible to
             those providers.
@@ -86,8 +87,10 @@ export default function PrivacyPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">4. Local storage on your device</h2>
           <p>
-            Zevylo uses your browser&apos;s <code>localStorage</code> to remember preferences. It is
-            stored only in your browser profile and is not transmitted to us:
+            {SITE_NAME} uses your browser&apos;s <code>localStorage</code> to remember preferences. It is
+            stored only in your browser profile and is not transmitted to us. The storage key
+            names below are kept unchanged from earlier releases so your existing saved
+            preferences and favourites are not lost:
           </p>
           <ul className="list-disc pl-5 space-y-1">
             <li><code>zevylo-theme</code> — light or dark theme choice</li>
@@ -121,7 +124,7 @@ export default function PrivacyPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">6. Hosting and server logs</h2>
           <p>
-            Zevylo is hosted on Netlify. Like most hosting providers, Netlify processes technical
+            {SITE_NAME} is hosted on Netlify. Like most hosting providers, Netlify processes technical
             request data such as IP address, user agent, requested URL, and timestamp in order to
             deliver the site, prevent abuse, and produce aggregate traffic statistics. We do not
             combine those logs with tool inputs, which we never receive.
@@ -131,7 +134,7 @@ export default function PrivacyPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">7. Advertising and cookies</h2>
           <p>
-            Zevylo uses Google AdSense (publisher ID <code>ca-pub-5869892726772309</code>) to
+            {SITE_NAME} uses Google AdSense (publisher ID <code>ca-pub-5869892726772309</code>) to
             support the site. Google and its advertising partners may use cookies, web beacons, IP
             addresses, and device identifiers to serve ads, limit how often an ad is shown, measure
             ad performance, and — where you have consented — personalize advertising based on your

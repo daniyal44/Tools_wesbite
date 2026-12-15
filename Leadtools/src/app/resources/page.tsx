@@ -65,13 +65,13 @@ export default function ResourcesPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://zevylo.netlify.app',
+        item: SITE_URL,
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Resources Directory',
-        item: 'https://zevylo.netlify.app/resources',
+        item: absoluteUrl('/resources'),
       },
     ],
   };
@@ -101,7 +101,7 @@ export default function ResourcesPage() {
             Web Standards & Developer Resources
           </h1>
           <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-            Zevylo builds all {getAllTools().length}+ browser tools strictly adhering to open standards and authoritative specifications. Explore foundational web authorities or partner with us for link directory exchanges.
+            {SITE_NAME} builds all {getAllTools().length}+ browser tools strictly adhering to open standards and authoritative specifications. Explore foundational web authorities or partner with us for link directory exchanges.
           </p>
         </div>
       </div>
@@ -166,7 +166,7 @@ export default function ResourcesPage() {
               Partnership & Link Exchange
             </div>
             <h2 className="text-2xl font-extrabold text-gray-900 dark:text-gray-100">
-              Feature Your Tool or Exchange Backlinks with Zevylo
+              Feature Your Tool or Exchange Backlinks with {SITE_NAME}
             </h2>
             <p className="text-sm text-gray-600 dark:text-gray-300 leading-relaxed">
               Are you building an open-source software project, developer utility, or informative technology blog? We actively feature relevant, high-quality resources and welcome reciprocal backlink partnerships.
