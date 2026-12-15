@@ -21,7 +21,7 @@ export const imageCompressorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image Compressor & WebP Converter — Browser-Based | Zevylo',
+    title: 'Image Compressor & WebP Converter — Browser-Based | LEADTOOLS',
     description:
       'Compress and resize PNG, JPEG, or WebP images in your browser with an adjustable quality setting. Compare file sizes and download the result; lossy output may show artifacts at low quality.',
   },
@@ -29,7 +29,7 @@ export const imageCompressorDefinition: ToolDefinition = {
     {
       question: 'Are my photos uploaded to a server?',
       answer:
-        'No. The image is read and re-encoded by JavaScript in the page using HTML5 Canvas. Zevylo has no application server that receives the image.',
+        'No. The image is read and re-encoded by JavaScript in the page using HTML5 Canvas. LEADTOOLS has no application server that receives the image.',
     },
     {
       question: 'Which image formats are supported?',

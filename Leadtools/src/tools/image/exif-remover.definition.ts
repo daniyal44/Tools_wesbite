@@ -19,7 +19,7 @@ export const exifRemoverDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Remove EXIF Metadata Online — Clean Photo GPS & Privacy | Zevylo',
+    title: 'Remove EXIF Metadata Online — Clean Photo GPS & Privacy | LEADTOOLS',
     description: 'Strip EXIF metadata, camera info, and GPS location coordinates from photos online for free. Protect privacy with zero server uploads.',
     keywords: ['remove exif data online', 'strip photo metadata', 'ezgif exif remover', 'exif cleaner free'],
   },

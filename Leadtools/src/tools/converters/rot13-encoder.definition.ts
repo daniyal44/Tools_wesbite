@@ -19,7 +19,7 @@ export const rot13EncoderDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'ROT13 & Caesar Cipher Encoder/Decoder — Online Text Obfuscator | Zevylo',
+    title: 'ROT13 & Caesar Cipher Encoder/Decoder — Online Text Obfuscator | LEADTOOLS',
     description: 'Encode and decode ROT13 and custom Caesar ciphers online. Reciprocal letter substitution tool. 100% free and client-side.',
   },
   faq: [

@@ -19,7 +19,7 @@ export const bionicReadingConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Bionic Reading Converter Online | Zevylo',
+    title: 'Free Bionic Reading Converter Online | LEADTOOLS',
     description: 'Convert articles, books, and text into Bionic Reading format instantly. Boost reading speed and focus with custom fixation strength and reader mode.',
     keywords: ['bionic reading converter', 'free bionic reading tool', 'speed reading converter', 'adhd friendly text reader'],
   },

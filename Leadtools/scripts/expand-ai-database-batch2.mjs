@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const DB_PATH = path.resolve('zevylo/src/lib/ai-directory/database.ts');
+const DB_PATH = path.resolve('src/lib/ai-directory/database.ts');
 
 const BATCH_2 = [
   {

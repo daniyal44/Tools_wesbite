@@ -19,7 +19,7 @@ export const bmpToPngDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'BMP to PNG Converter — Convert Bitmap to PNG Online Free | Zevylo',
+    title: 'BMP to PNG Converter — Convert Bitmap to PNG Online Free | LEADTOOLS',
     description: 'Convert BMP images to PNG format online for free. Compress large bitmap files into lightweight PNGs with zero server uploads.',
     keywords: ['bmp to png online', 'convert bmp to png', 'ezgif bmp to png', 'free bitmap to png'],
   },

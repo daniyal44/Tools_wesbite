@@ -28,7 +28,7 @@ export const bulkQrGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Bulk QR Code Generator — Create Multiple QR Codes Free | Zevylo',
+    title: 'Bulk QR Code Generator — Create Multiple QR Codes Free | LEADTOOLS',
     description:
       'Generate multiple QR codes at once from a list. Customise size, colours and error correction, then download every PNG for free — 100% in your browser.',
     keywords: [

@@ -19,7 +19,7 @@ export const faviconGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Favicon Generator — Multi-Size Browser & Apple Touch Icons | Zevylo',
+    title: 'Favicon Generator — Multi-Size Browser & Apple Touch Icons | LEADTOOLS',
     description: 'Generate 16x16, 32x32, 48x48, and 180x180 website favicons online. Instant PNG downloads and HTML meta tags. 100% free and client-side.',
   },
   faq: [

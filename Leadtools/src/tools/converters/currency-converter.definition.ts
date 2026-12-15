@@ -19,7 +19,7 @@ export const currencyConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Currency Converter — Live Exchange Rates | Zevylo',
+    title: 'Free Currency Converter — Live Exchange Rates | LEADTOOLS',
     description: 'Convert 35+ world currencies instantly with live exchange rates, quick multi-currency comparison matrix, and zero server lag.',
     keywords: ['currency converter', 'live exchange rate', 'usd to eur', 'forex rate calculator', 'free money converter'],
   },
@@ -30,7 +30,7 @@ export const currencyConverterDefinition: ToolDefinition = {
     },
     {
       question: 'Does this currency converter work offline?',
-      answer: 'Yes! Zevylo includes offline baseline rates that calculate instantly in your browser without requiring an active internet connection.',
+      answer: 'Yes! LEADTOOLS includes offline baseline rates that calculate instantly in your browser without requiring an active internet connection.',
     },
   ],
   relatedTools: ['unit-converter', 'profit-loss-calculator', 'sales-tax-calculator'],

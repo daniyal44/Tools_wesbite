@@ -20,7 +20,7 @@ export const imageResizerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image Resizer — Free Resize Images by Pixel or Percent | Zevylo',
+    title: 'Image Resizer — Free Resize Images by Pixel or Percent | LEADTOOLS',
     description: 'Resize images online for free. Scale up or down by pixels or percentage with aspect-ratio lock. PNG, JPG, WebP. 100% private.',
   },
   faq: [

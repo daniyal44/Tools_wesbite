@@ -19,7 +19,7 @@ export const ageCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Age Calculator — Exact Age in Years, Months, Days & Next Birthday | Zevylo',
+    title: 'Age Calculator — Exact Age in Years, Months, Days & Next Birthday | LEADTOOLS',
     description: 'Calculate your exact age in years, months, days, and hours, plus countdown to your next birthday. 100% free and client-side.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const ageCalculatorDefinition: ToolDefinition = {
     },
     {
       question: 'Does this calculator find my birth day of the week and zodiac?',
-      answer: 'Yes! Zevylo automatically determines the exact day of the week you were born on (e.g. Tuesday) and your astrological zodiac sign.',
+      answer: 'Yes! LEADTOOLS automatically determines the exact day of the week you were born on (e.g. Tuesday) and your astrological zodiac sign.',
     },
   ],
   relatedTools: ['date-difference-calculator', 'timestamp-converter'],

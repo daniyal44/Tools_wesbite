@@ -19,7 +19,7 @@ export const stylishTextGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Stylish Text Generator — Fancy Fonts for Instagram & Bio | Zevylo',
+    title: 'Stylish Text Generator — Fancy Fonts for Instagram & Bio | LEADTOOLS',
     description: 'Transform regular text into 18+ fancy aesthetic Unicode fonts, cursive script, and bold gothic styles with instant 1-click copy for bios and social posts.',
     keywords: ['stylish text generator', 'fancy font generator', 'instagram bio fonts', 'aesthetic unicode fonts', 'free font changer'],
   },

@@ -19,7 +19,7 @@ export const imageComparatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Image Comparator — Before & After Slider Online | Zevylo',
+    title: 'Free Image Comparator — Before & After Slider Online | LEADTOOLS',
     description: 'Compare two images with an interactive draggable before-after slider or side-by-side view. 100% private, no image uploads to server.',
     keywords: ['image comparator', 'before after image slider', 'compare two photos online', 'vspic alternative online'],
   },

@@ -20,7 +20,7 @@ export const csvJsonConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSV to JSON Converter (and JSON to CSV) | Zevylo Tools',
+    title: 'CSV to JSON Converter (and JSON to CSV) | LEADTOOLS Tools',
     description: 'Free online CSV to JSON and JSON to CSV converter with correct quote/delimiter handling. 100% client-side — your data never leaves your browser.',
   },
   faq: [

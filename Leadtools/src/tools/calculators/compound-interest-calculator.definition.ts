@@ -19,7 +19,7 @@ export const compoundInterestCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Compound Interest Calculator — Investment Growth Forecast | Zevylo',
+    title: 'Compound Interest Calculator — Investment Growth Forecast | LEADTOOLS',
     description: 'Calculate future investment portfolio value with compound interest and recurring deposits. Free, instant, and private.',
   },
   faq: [

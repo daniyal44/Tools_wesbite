@@ -19,7 +19,7 @@ export const videoToFramesDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Video to Frames & JPG Extractor — Extract Images from Video | Zevylo',
+    title: 'Free Video to Frames & JPG Extractor — Extract Images from Video | LEADTOOLS',
     description: 'Extract crystal-clear JPG, PNG, and WebP frame sequences and snapshots from any video file in your browser. Batch extraction, custom time ranges, and 1-click ZIP download.',
     keywords: ['video to frames', 'video to jpg', 'extract video frames online', 'video frame snapshot', 'convert video to pictures'],
   },
@@ -34,7 +34,7 @@ export const videoToFramesDefinition: ToolDefinition = {
     },
     {
       question: 'Can I download all extracted frames at once?',
-      answer: 'Yes! Zevylo includes an integrated client-side ZIP builder that bundles all your extracted frames into a single ZIP archive (.zip) for instant download with zero server delay.',
+      answer: 'Yes! LEADTOOLS includes an integrated client-side ZIP builder that bundles all your extracted frames into a single ZIP archive (.zip) for instant download with zero server delay.',
     },
   ],
   relatedTools: ['video-to-gif', 'video-quality-checker', 'video-trimmer', 'crop-video'],

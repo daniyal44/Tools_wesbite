@@ -19,7 +19,7 @@ export const pdfPageNumbererDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Add Page Numbers to PDF Online — 100% Free & Private | Zevylo',
+    title: 'Add Page Numbers to PDF Online — 100% Free & Private | LEADTOOLS',
     description: 'Number PDF pages online in your browser. Choose placement, format (Page X of Y), font size, and start number with zero file uploads.',
     keywords: ['add page numbers to pdf', 'number pdf pages free', 'paginate pdf online', 'pdf numbering tool'],
   },

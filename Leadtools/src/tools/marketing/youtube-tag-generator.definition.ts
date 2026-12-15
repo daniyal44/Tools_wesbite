@@ -19,7 +19,7 @@ export const youtubeTagGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'YouTube Title & Tag Generator — Free SEO Studio | Zevylo',
+    title: 'YouTube Title & Tag Generator — Free SEO Studio | LEADTOOLS',
     description: 'Generate high-ranking YouTube video titles, SEO tags, viral hashtags, and video description blueprints instantly for free.',
     keywords: ['youtube tag generator', 'youtube title generator', 'free youtube seo tools', 'video tags generator online'],
   },

@@ -20,7 +20,7 @@ export const jpgToPngDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'JPG to PNG Converter — Free Batch JPEG → PNG Tool | Zevylo',
+    title: 'JPG to PNG Converter — Free Batch JPEG → PNG Tool | LEADTOOLS',
     description: 'Convert JPG to PNG online for free. Lossless output, batch conversion, 100% client-side and private. No watermark.',
   },
   faq: [

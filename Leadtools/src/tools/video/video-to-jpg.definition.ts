@@ -19,7 +19,7 @@ export const videoToJpgDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Video to JPG Converter — Convert Video to JPEG Online | Zevylo',
+    title: 'Free Video to JPG Converter — Convert Video to JPEG Online | LEADTOOLS',
     description: 'Convert MP4, WebM, and MOV videos to JPG image sequences online. Adjust JPEG quality, set custom start/end time, capture instant snapshots, and download all as ZIP. 100% free and private.',
     keywords: ['video to jpg', 'video to jpeg converter', 'convert mp4 to jpg', 'extract frames from video to jpg'],
   },

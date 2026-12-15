@@ -19,7 +19,7 @@ export const avifToJpgDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'AVIF to JPG Converter — Convert AVIF to JPEG Online Free | Zevylo',
+    title: 'AVIF to JPG Converter — Convert AVIF to JPEG Online Free | LEADTOOLS',
     description: 'Convert AVIF images to JPG online for free. Batch conversion supported with zero quality loss and 100% private in-browser processing.',
     keywords: ['avif to jpg online', 'convert avif to jpg', 'ezgif avif to jpg', 'free avif to jpeg'],
   },

@@ -19,7 +19,7 @@ export const coinFlipDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Flip a Coin — Free 3D Heads or Tails Simulator | Zevylo',
+    title: 'Flip a Coin — Free 3D Heads or Tails Simulator | LEADTOOLS',
     description: 'Flip a coin online with 3D animation, streak counters, and true 50/50 cryptographic fairness. Flip 1 to 1,000 coins instantly.',
     keywords: ['flip a coin', 'heads or tails online', 'coin flip simulator', 'random coin toss'],
   },

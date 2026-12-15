@@ -19,7 +19,7 @@ export const imageCropperDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image Cropper Online — Free Canvas Photo Cropping Tool | Zevylo',
+    title: 'Image Cropper Online — Free Canvas Photo Cropping Tool | LEADTOOLS',
     description: 'Crop images online for free. Custom aspect ratios (1:1, 16:9, 4:3) with instant canvas export. 100% private and client-side.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const imageCropperDefinition: ToolDefinition = {
     },
     {
       question: 'Does this cropper maintain image quality?',
-      answer: 'Yes! Zevylo crops directly from the original full-resolution image pixels to preserve maximum sharpness.',
+      answer: 'Yes! LEADTOOLS crops directly from the original full-resolution image pixels to preserve maximum sharpness.',
     },
   ],
   relatedTools: ['image-compressor', 'aspect-ratio-calculator', 'image-filters'],

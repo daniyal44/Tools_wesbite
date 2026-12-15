@@ -19,7 +19,7 @@ export const bmiCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'BMI Calculator — Body Mass Index & Healthy Weight Range | Zevylo',
+    title: 'BMI Calculator — Body Mass Index & Healthy Weight Range | LEADTOOLS',
     description: 'Calculate your Body Mass Index (BMI) and find your ideal healthy weight range. Fast, free, and completely client-side in your browser.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const bmiCalculatorDefinition: ToolDefinition = {
     },
     {
       question: 'What is the healthy weight range for my height?',
-      answer: 'A healthy weight corresponds to a BMI between 18.5 and 24.9. Zevylo calculates your exact minimum and maximum healthy weight in both kg and lbs.',
+      answer: 'A healthy weight corresponds to a BMI between 18.5 and 24.9. LEADTOOLS calculates your exact minimum and maximum healthy weight in both kg and lbs.',
     },
   ],
   relatedTools: ['tdee-calculator', 'unit-converter'],

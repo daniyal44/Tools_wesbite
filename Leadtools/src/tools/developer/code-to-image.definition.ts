@@ -19,13 +19,13 @@ export const codeToImageDefinition: ToolDefinition = {
   supportsShare: true,
   supportsCopy: true,
   seo: {
-    title: 'Code to Image Generator — Create Beautiful Code Screenshots | Zevylo',
+    title: 'Code to Image Generator — Create Beautiful Code Screenshots | LEADTOOLS',
     description: 'Transform source code snippets into beautiful syntax-highlighted images with themes and gradients. 100% free Ray.so alternative.',
   },
   faq: [
     {
       question: 'Is this an alternative to Ray.so and Carbon?',
-      answer: 'Yes! Zevylo Code to Image provides stunning code card exports with customizable padding, multiple IDE themes, window dots, and vibrant gradients without watermarks.',
+      answer: 'Yes! LEADTOOLS Code to Image provides stunning code card exports with customizable padding, multiple IDE themes, window dots, and vibrant gradients without watermarks.',
     },
     {
       question: 'Can I copy the generated code card directly to clipboard?',

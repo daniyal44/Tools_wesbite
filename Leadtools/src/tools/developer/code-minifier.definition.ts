@@ -19,7 +19,7 @@ export const codeMinifierDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Code Minifier — Minify HTML, CSS, JavaScript & JSON Online | Zevylo',
+    title: 'Code Minifier — Minify HTML, CSS, JavaScript & JSON Online | LEADTOOLS',
     description: 'Compress and minify HTML, CSS, JavaScript, and JSON code online. Calculate bandwidth savings instantly. 100% free and client-side.',
   },
   faq: [

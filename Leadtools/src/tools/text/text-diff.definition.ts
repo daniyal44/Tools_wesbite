@@ -19,7 +19,7 @@ export const textDiffDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Text Diff Checker | Zevylo',
+    title: 'Text Diff Checker | LEADTOOLS',
     description: 'Compare two texts side-by-side or inline to spot differences quickly.',
   },
   relatedTools: ['word-counter', 'case-converter'],

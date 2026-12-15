@@ -20,7 +20,7 @@ export const imageCombinerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image Combiner — Merge Photos Side by Side or Grid | Zevylo',
+    title: 'Image Combiner — Merge Photos Side by Side or Grid | LEADTOOLS',
     description: 'Combine multiple images into one — horizontal, vertical or grid layouts with custom spacing and background. Free and 100% private.',
   },
   faq: [

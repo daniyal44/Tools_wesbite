@@ -19,7 +19,7 @@ export const upsideDownTextGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Upside Down Text Generator (Flip Text ˙ʇxǝʇ uʍop ǝpᴉsdn) | Zevylo',
+    title: 'Upside Down Text Generator (Flip Text ˙ʇxǝʇ uʍop ǝpᴉsdn) | LEADTOOLS',
     description: 'Flip words, letters, and sentences upside down and backwards with our free Unicode text generator. Copy & paste anywhere on Instagram, TikTok, and Twitter.',
     keywords: ['upside down text generator', 'flip text generator', 'upside down letters', 'backwards text converter'],
   },

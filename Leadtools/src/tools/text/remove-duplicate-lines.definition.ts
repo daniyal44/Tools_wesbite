@@ -20,7 +20,7 @@ export const removeDuplicateLinesDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Remove Duplicate Lines Online (Free Dedupe Tool) | Zevylo Tools',
+    title: 'Remove Duplicate Lines Online (Free Dedupe Tool) | LEADTOOLS Tools',
     description: 'Free online tool to remove duplicate lines from a list — case-insensitive, trim, sort, and keep first/last options. 100% client-side and private.',
   },
   faq: [

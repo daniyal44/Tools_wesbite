@@ -19,7 +19,7 @@ export const sketchCanvasDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Canvas Sketch & Signature Pad — Draw Online Free | Zevylo',
+    title: 'Canvas Sketch & Signature Pad — Draw Online Free | LEADTOOLS',
     description: 'Freehand sketch canvas and digital signature pad with transparent PNG export. Free, private, and instant.',
   },
   faq: [

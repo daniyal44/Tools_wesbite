@@ -19,7 +19,7 @@ export const regexTesterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Regex Tester & Matcher | Zevylo',
+    title: 'Regex Tester & Matcher | LEADTOOLS',
     description: 'Test your regular expressions in real-time with syntax highlighting and match extraction.',
   },
   relatedTools: ['text-diff'],

@@ -20,7 +20,7 @@ export const romanNumeralConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Roman Numeral Converter (Number ⇄ Roman) | Zevylo Tools',
+    title: 'Roman Numeral Converter (Number ⇄ Roman) | LEADTOOLS Tools',
     description: 'Free Roman numeral converter — turn numbers into Roman numerals (1–3999) and decode Roman numerals back to numbers, with validation. 100% client-side.',
   },
   faq: [

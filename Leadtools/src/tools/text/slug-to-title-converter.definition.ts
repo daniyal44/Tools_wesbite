@@ -19,7 +19,7 @@ export const slugToTitleConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Slug to Title Converter — URL Slug to Clean Headline | Zevylo',
+    title: 'Slug to Title Converter — URL Slug to Clean Headline | LEADTOOLS',
     description: 'Convert URL slugs, kebab-case, and snake_case into professional AP and Chicago title case headings instantly. 100% free and in-browser.',
     keywords: ['slug to title converter', 'url slug to heading', 'kebab case to title case', 'batch slug to title'],
   },

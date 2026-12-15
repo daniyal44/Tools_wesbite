@@ -19,14 +19,14 @@ export const screenRecorderDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Online Screen Recorder — No Watermark & No Download | Zevylo',
+    title: 'Free Online Screen Recorder — No Watermark & No Download | LEADTOOLS',
     description: 'Record your screen, tab, or window online for free. No watermark, no software installation, and 100% private in-browser capture.',
     keywords: ['screen recorder online', 'free screen recorder no watermark', 'record browser tab', 'ezgif screen recorder'],
   },
   faq: [
     {
       question: 'Do I need to install any extension or software?',
-      answer: 'No! Modern browsers (Chrome, Edge, Firefox, Safari) have built-in screen capture capabilities. Zevylo triggers native screen capture with zero extensions required.',
+      answer: 'No! Modern browsers (Chrome, Edge, Firefox, Safari) have built-in screen capture capabilities. LEADTOOLS triggers native screen capture with zero extensions required.',
     },
     {
       question: 'Is there a recording duration limit?',

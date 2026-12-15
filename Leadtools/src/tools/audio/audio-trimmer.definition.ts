@@ -19,7 +19,7 @@ export const audioTrimmerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Audio Trimmer & MP3 Cutter Online | Zevylo',
+    title: 'Free Audio Trimmer & MP3 Cutter Online | LEADTOOLS',
     description: 'Trim audio files directly in your browser. 100% private Web Audio API processing with zero uploads. Cut MP3, WAV, and OGG with waveform preview.',
     keywords: ['audio trimmer online', 'mp3 cutter free', 'cut audio browser', 'trim wav file online'],
   },

@@ -19,7 +19,7 @@ export const aiPresentationGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Presentation & Pitch Deck Outliner — 100% Free & In-Browser | Zevylo',
+    title: 'AI Presentation & Pitch Deck Outliner — 100% Free & In-Browser | LEADTOOLS',
     description: 'Generate polished multi-slide presentation decks, visual themes, bullet points, and speaker notes in seconds with zero sign-up or server uploads.',
     keywords: ['ai presentation outliner free', 'pitch deck outline generator', 'slide creator ai', 'presentation talking points'],
   },

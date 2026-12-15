@@ -20,7 +20,7 @@ export const imageSizeCheckerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image Size Checker — Dimensions, Pixels & Megapixels | Zevylo',
+    title: 'Image Size Checker — Dimensions, Pixels & Megapixels | LEADTOOLS',
     description: 'Check image size, dimensions, total pixels, megapixels, aspect ratio and print size instantly. Free, 100% private, no upload.',
   },
   faq: [

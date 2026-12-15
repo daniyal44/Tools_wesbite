@@ -28,7 +28,7 @@ export const bulkImageCropperDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Bulk Image Cropper — Batch Crop Multiple Photos Free | Zevylo',
+    title: 'Bulk Image Cropper — Batch Crop Multiple Photos Free | LEADTOOLS',
     description:
       'Crop multiple images at once for free. Choose a square, Instagram, story or custom aspect ratio, centre-crop every photo automatically and download the batch. 100% client-side.',
     keywords: [

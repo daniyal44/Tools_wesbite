@@ -19,7 +19,7 @@ export const heicToJpgDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'HEIC to JPG Converter — Convert iPhone Photos to JPEG Free | Zevylo',
+    title: 'HEIC to JPG Converter — Convert iPhone Photos to JPEG Free | LEADTOOLS',
     description: 'Convert iPhone HEIC photos to JPG online for free. Batch convert multiple HEIF photos with zero server uploads and no watermark.',
     keywords: ['heic to jpg online', 'convert heic to jpg', 'ezgif heic to jpg', 'iphone heic converter free'],
   },

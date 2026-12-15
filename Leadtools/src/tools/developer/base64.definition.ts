@@ -19,7 +19,7 @@ export const base64Definition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Base64 Encoder & Decoder | Zevylo',
+    title: 'Base64 Encoder & Decoder | LEADTOOLS',
     description: 'Encode text to Base64 or decode Base64 to text instantly.',
   },
   relatedTools: ['hash-generator', 'jwt-decoder'],

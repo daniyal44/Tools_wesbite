@@ -20,7 +20,7 @@ export const cssClampGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSS Clamp() Generator — Fluid Responsive Typography | Zevylo Tools',
+    title: 'CSS Clamp() Generator — Fluid Responsive Typography | LEADTOOLS Tools',
     description: 'Free CSS clamp() generator for fluid, responsive font sizes that scale with the viewport — no media queries. Live preview included. 100% client-side.',
   },
   faq: [

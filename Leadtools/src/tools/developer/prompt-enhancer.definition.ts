@@ -19,7 +19,7 @@ export const promptEnhancerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Prompt Enhancer & Generator — ChatGPT & Midjourney | Zevylo',
+    title: 'AI Prompt Enhancer & Generator — ChatGPT & Midjourney | LEADTOOLS',
     description: 'Optimize prompts for ChatGPT, Claude, and Midjourney. Add expert personas, chain-of-thought logic, and photorealistic camera modifiers.',
     keywords: ['prompt enhancer', 'ai prompt generator', 'chatgpt prompt builder', 'midjourney prompt generator'],
   },

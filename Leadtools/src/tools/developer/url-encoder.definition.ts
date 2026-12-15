@@ -19,7 +19,7 @@ export const urlEncoderDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'URL Encoder & Decoder — Parse Query Parameters Online | Zevylo',
+    title: 'URL Encoder & Decoder — Parse Query Parameters Online | LEADTOOLS',
     description: 'Encode, decode URLs, and parse query parameters into structured tables online. Free, instant, and private in your browser.',
   },
   faq: [

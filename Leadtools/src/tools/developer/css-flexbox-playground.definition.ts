@@ -19,7 +19,7 @@ export const cssFlexboxPlaygroundDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSS Flexbox Playground & Code Generator | Zevylo',
+    title: 'CSS Flexbox Playground & Code Generator | LEADTOOLS',
     description: 'Visual CSS Flexbox playground to test alignment, distribution, flex wrap, and gaps. Generate copy-ready CSS for container and flex items.',
     keywords: ['css flexbox playground', 'flexbox visual generator', 'tailwind flex helper', 'interactive flexbox simulator'],
   },

@@ -19,7 +19,7 @@ export const imageFiltersDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image Filters & Photo Effects Online — Free Canvas Photo Studio | Zevylo',
+    title: 'Image Filters & Photo Effects Online — Free Canvas Photo Studio | LEADTOOLS',
     description: 'Apply image filters online. Adjust brightness, contrast, grayscale, sepia, invert, and blur. 100% free and client-side.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const imageFiltersDefinition: ToolDefinition = {
     },
     {
       question: 'Can I export the image at its original resolution?',
-      answer: 'Yes! Zevylo applies filters directly to the native pixel resolution of your image when exporting to PNG.',
+      answer: 'Yes! LEADTOOLS applies filters directly to the native pixel resolution of your image when exporting to PNG.',
     },
   ],
   relatedTools: ['image-compressor', 'image-cropper', 'meme-generator'],

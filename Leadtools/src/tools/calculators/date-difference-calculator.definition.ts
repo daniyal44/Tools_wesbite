@@ -19,7 +19,7 @@ export const dateDifferenceCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Date Difference Calculator — Calculate Days & Business Days Between Dates | Zevylo',
+    title: 'Date Difference Calculator — Calculate Days & Business Days Between Dates | LEADTOOLS',
     description: 'Calculate days, weeks, months, and business days between two dates. Instant, free, and completely client-side in your browser.',
   },
   faq: [

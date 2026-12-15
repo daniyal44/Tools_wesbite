@@ -28,7 +28,7 @@ export const bulkImageResizerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Bulk Image Resizer — Batch Resize Multiple Images Free | Zevylo',
+    title: 'Bulk Image Resizer — Batch Resize Multiple Images Free | LEADTOOLS',
     description:
       'Resize multiple images at once online for free. Set width, height and aspect lock, convert to JPG, PNG or WebP, and download all resized files. 100% browser-side.',
     keywords: [
@@ -47,7 +47,7 @@ export const bulkImageResizerDefinition: ToolDefinition = {
     {
       question: 'Do my images get uploaded anywhere?',
       answer:
-        'No. Images are decoded and resized with the HTML5 Canvas API inside your tab. Nothing is transmitted to Zevylo or any third party.',
+        'No. Images are decoded and resized with the HTML5 Canvas API inside your tab. Nothing is transmitted to LEADTOOLS or any third party.',
     },
     {
       question: 'How do I keep the aspect ratio when resizing in bulk?',

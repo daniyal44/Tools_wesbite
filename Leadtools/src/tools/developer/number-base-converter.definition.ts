@@ -20,7 +20,7 @@ export const numberBaseConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Number Base Converter (Binary, Octal, Decimal, Hex) | Zevylo Tools',
+    title: 'Number Base Converter (Binary, Octal, Decimal, Hex) | LEADTOOLS Tools',
     description: 'Free online number base converter — convert between binary, octal, decimal, hexadecimal, and any base from 2 to 36 with exact precision.',
   },
   faq: [

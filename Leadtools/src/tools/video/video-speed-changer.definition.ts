@@ -19,7 +19,7 @@ export const videoSpeedChangerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Video Speed Changer — Fast & Slow Motion Video Online | Zevylo',
+    title: 'Video Speed Changer — Fast & Slow Motion Video Online | LEADTOOLS',
     description: 'Change video speed online for free. Create slow motion or accelerated fast forward videos from 0.25x to 4x with zero watermarks.',
     keywords: ['video speed changer', 'speed up video online', 'slow motion video maker', 'ezgif video speed'],
   },

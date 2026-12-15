@@ -19,7 +19,7 @@ export const aiEmailSubjectLineGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Email Subject Line Generator & Open Rate Scorer — Free | Zevylo',
+    title: 'AI Email Subject Line Generator & Open Rate Scorer — Free | LEADTOOLS',
     description: 'Boost your email open rates with AI-crafted subject lines, spam keyword audits, and matching inbox preview texts. 100% free and in-browser.',
     keywords: ['email subject line generator', 'boost email open rate', 'cold email subject lines', 'newsletter subject lines free'],
   },

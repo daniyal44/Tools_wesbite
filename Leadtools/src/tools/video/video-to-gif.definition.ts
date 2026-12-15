@@ -19,7 +19,7 @@ export const videoToGifDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Video to GIF Converter — Free Online MP4 to GIF Maker | Zevylo',
+    title: 'Video to GIF Converter — Free Online MP4 to GIF Maker | LEADTOOLS',
     description: 'Convert MP4, WebM, and MOV video clips to animated GIFs online for free. Custom FPS and dimensions with 100% private in-browser encoding.',
     keywords: ['video to gif', 'convert mp4 to gif online', 'ezgif video to gif', 'free gif maker from video'],
   },

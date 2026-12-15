@@ -19,7 +19,7 @@ export const reverseVideoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Reverse Video Online — Rewind MP4 Video Backwards Free | Zevylo',
+    title: 'Reverse Video Online — Rewind MP4 Video Backwards Free | LEADTOOLS',
     description: 'Reverse video online for free without watermarks. Play and save videos backwards in rewind motion with zero server uploads.',
     keywords: ['reverse video online', 'rewind video', 'ezgif reverse video', 'video backwards maker'],
   },
@@ -34,7 +34,7 @@ export const reverseVideoDefinition: ToolDefinition = {
     },
     {
       question: 'Is it free with no watermark?',
-      answer: 'Yes! Zevylo adds zero watermarks, imposes no signups, and processes everything locally on your computer.',
+      answer: 'Yes! LEADTOOLS adds zero watermarks, imposes no signups, and processes everything locally on your computer.',
     },
   ],
   relatedTools: ['video-speed-changer', 'rotate-video', 'video-to-gif'],

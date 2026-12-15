@@ -19,7 +19,7 @@ export const hmacGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Online HMAC Generator — SHA-256, SHA-384, SHA-512 | Zevylo',
+    title: 'Online HMAC Generator — SHA-256, SHA-384, SHA-512 | LEADTOOLS',
     description: 'Calculate HMAC cryptographic message authentication codes in your browser using high-speed Web Crypto. Pure client-side security with zero data transmission.',
     keywords: ['hmac generator', 'hmac online', 'sha256 hmac', 'message authentication code generator'],
   },

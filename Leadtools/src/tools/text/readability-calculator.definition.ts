@@ -19,7 +19,7 @@ export const readabilityCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Readability Score Calculator — Flesch-Kincaid Grade Level | Zevylo',
+    title: 'Readability Score Calculator — Flesch-Kincaid Grade Level | LEADTOOLS',
     description: 'Calculate Flesch Reading Ease and Grade Level online for free. Improve clarity and sentence flow. 100% client-side.',
   },
   faq: [

@@ -19,7 +19,7 @@ export const asciiArtGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'ASCII Art Generator — Convert Text & Images to ASCII Art | Zevylo',
+    title: 'ASCII Art Generator — Convert Text & Images to ASCII Art | LEADTOOLS',
     description: 'Generate retro ASCII text banners and convert images to ASCII art online. Copy monospace text for GitHub READMEs. Free and client-side.',
   },
   faq: [

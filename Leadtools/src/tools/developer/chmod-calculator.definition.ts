@@ -19,7 +19,7 @@ export const chmodCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Chmod Calculator — Linux File Permissions Generator (755, 644) | Zevylo',
+    title: 'Chmod Calculator — Linux File Permissions Generator (755, 644) | LEADTOOLS',
     description: 'Calculate Linux chmod permissions visually. Convert between octal numbers and symbolic rwxr-xr-x notation. Free and client-side.',
   },
   faq: [

@@ -19,7 +19,7 @@ export const markdownTableGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Markdown Table Generator — Visual Table Editor for GitHub & Docs | Zevylo',
+    title: 'Markdown Table Generator — Visual Table Editor for GitHub & Docs | LEADTOOLS',
     description: 'Build Markdown tables visually. Set column alignments and export clean Markdown and HTML tables. 100% free and client-side.',
   },
   faq: [

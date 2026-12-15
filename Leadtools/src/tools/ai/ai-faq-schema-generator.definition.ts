@@ -19,7 +19,7 @@ export const aiFaqSchemaGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI FAQ & Schema Markup Builder — Google Rich Snippets | Zevylo',
+    title: 'AI FAQ & Schema Markup Builder — Google Rich Snippets | LEADTOOLS',
     description: 'Generate high-intent FAQs and valid Google FAQPage JSON-LD schema markup instantly. Copy formatted code for Next.js, WordPress, or HTML. 100% free.',
     keywords: ['faq schema generator', 'json ld faq generator', 'google faq rich snippets', 'faq creator ai'],
   },

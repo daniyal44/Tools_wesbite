@@ -19,7 +19,7 @@ export const cropVideoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Crop Video Online — Free MP4 Video Cropper 9:16 1:1 | Zevylo',
+    title: 'Crop Video Online — Free MP4 Video Cropper 9:16 1:1 | LEADTOOLS',
     description: 'Crop videos online for free. Adjust aspect ratios to 1:1, 9:16 for TikTok/Shorts, or custom dimensions with zero server uploads and no watermark.',
     keywords: ['crop video online', 'ezgif crop video', 'crop video 9:16', 'free mp4 cropper'],
   },

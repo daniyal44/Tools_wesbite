@@ -19,7 +19,7 @@ export const aiCodeAssistantDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Code Explainer & Multi-Language Converter — Free Dev Tool | Zevylo',
+    title: 'AI Code Explainer & Multi-Language Converter — Free Dev Tool | LEADTOOLS',
     description: 'Deconstruct complex code, find syntax and logic bugs, analyze Big-O complexity, and convert snippets between languages.',
     keywords: ['ai code converter', 'explain code online', 'code bug checker', 'python to typescript converter'],
   },

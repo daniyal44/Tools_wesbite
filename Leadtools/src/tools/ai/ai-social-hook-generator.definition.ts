@@ -19,7 +19,7 @@ export const aiSocialHookGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Viral Hook & Social Post Crafter — Free Social Tool | Zevylo',
+    title: 'AI Viral Hook & Social Post Crafter — Free Social Tool | LEADTOOLS',
     description: 'Create viral hooks for Twitter/X, LinkedIn, and TikTok. Unlock curiosity gaps, contrarian angles, and engagement-boosting structures.',
     keywords: ['viral hook generator', 'social media hook maker free', 'twitter thread generator', 'linkedin post creator'],
   },

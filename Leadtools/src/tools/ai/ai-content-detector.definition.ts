@@ -19,7 +19,7 @@ export const aiContentDetectorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Content & Perplexity Detector — Free AI Checker | Zevylo',
+    title: 'AI Content & Perplexity Detector — Free AI Checker | LEADTOOLS',
     description: 'Check if an article or essay was written by AI. Analyzes sentence burstiness, vocabulary predictability, and highlights AI-generated sentences.',
     keywords: ['ai content detector free', 'check ai text online', 'chatgpt checker', 'ai probability score'],
   },

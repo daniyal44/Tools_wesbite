@@ -19,7 +19,7 @@ export const socialVideoDownloaderHelperDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Social Video Link Inspector & Downloader Guide — Free & Safe | Zevylo',
+    title: 'Social Video Link Inspector & Downloader Guide — Free & Safe | LEADTOOLS',
     description: 'Inspect YouTube, TikTok, Instagram, and Facebook video links. Download full-res thumbnails and copy clean lossless download commands safely.',
     keywords: ['social video downloader', 'youtube video downloader helper', 'tiktok video download free', 'instagram reel thumbnail download'],
   },

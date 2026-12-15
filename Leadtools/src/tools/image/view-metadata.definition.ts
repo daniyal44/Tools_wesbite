@@ -19,7 +19,7 @@ export const viewMetadataDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Online Metadata Viewer — Inspect Image EXIF & File Info Free | Zevylo',
+    title: 'Online Metadata Viewer — Inspect Image EXIF & File Info Free | LEADTOOLS',
     description: 'Inspect image and video metadata online for free. View EXIF tags, dimensions, camera models, and binary file headers with zero server uploads.',
     keywords: ['view metadata online', 'exif viewer online', 'ezgif metadata viewer', 'photo metadata checker'],
   },

@@ -19,7 +19,7 @@ export const hashtagGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Hashtag Generator — Trending Tags for Instagram & TikTok | Zevylo',
+    title: 'Free Hashtag Generator — Trending Tags for Instagram & TikTok | LEADTOOLS',
     description: 'Find top viral hashtags for your niche or keyword. Manage your 30-tag limit and copy space- or comma-separated tags in 1 click.',
     keywords: ['hashtag generator', 'instagram hashtag generator', 'trending hashtags', 'tiktok hashtag finder', 'free hashtag tool'],
   },

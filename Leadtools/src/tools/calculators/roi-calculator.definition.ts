@@ -19,7 +19,7 @@ export const roiCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'ROI Calculator | Zevylo Tools',
+    title: 'ROI Calculator | LEADTOOLS Tools',
     description: 'Calculate Return on Investment, net profit, and annualized ROI.',
   },
   faq: [

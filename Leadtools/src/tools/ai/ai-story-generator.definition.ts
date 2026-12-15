@@ -19,7 +19,7 @@ export const aiStoryGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Story & Creative Narrative Generator — Free Fiction Tool | Zevylo',
+    title: 'AI Story & Creative Narrative Generator — Free Fiction Tool | LEADTOOLS',
     description: 'Create compelling story arcs, 3-act narrative blueprints, plot twists, and opening chapters for novels and screenplays.',
     keywords: ['ai story generator free', 'fiction plot generator', 'creative writing assistant', 'novel outline tool'],
   },

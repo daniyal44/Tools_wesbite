@@ -19,7 +19,7 @@ export const cssNeumorphismGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSS Neumorphism Generator — Soft UI Code Generator | Zevylo',
+    title: 'CSS Neumorphism Generator — Soft UI Code Generator | LEADTOOLS',
     description: 'Create modern neumorphic soft UI designs in your browser. Customize light source, distance, blur, and shape with live preview and copyable CSS.',
     keywords: ['css neumorphism generator', 'soft ui box shadow', 'neumorphic design generator', 'css soft ui online'],
   },

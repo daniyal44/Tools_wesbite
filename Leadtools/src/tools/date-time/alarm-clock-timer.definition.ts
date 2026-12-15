@@ -19,7 +19,7 @@ export const alarmClockTimerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Online Alarm Clock & Countdown Timer — Free Stopwatch | Zevylo',
+    title: 'Online Alarm Clock & Countdown Timer — Free Stopwatch | LEADTOOLS',
     description: 'Set custom alarms, run countdown focus timers, and track split stopwatch laps online for free in your browser.',
     keywords: ['online alarm clock', 'free countdown timer', 'web stopwatch online', 'browser alarm tool'],
   },

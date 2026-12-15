@@ -19,7 +19,7 @@ export const keywordDensityAnalyzerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Keyword Density Analyzer — On-Page SEO Keyword Frequency | Zevylo',
+    title: 'Keyword Density Analyzer — On-Page SEO Keyword Frequency | LEADTOOLS',
     description: 'Analyze on-page keyword density, 1-3 word n-grams, and detect keyword stuffing online. 100% free and client-side.',
   },
   faq: [

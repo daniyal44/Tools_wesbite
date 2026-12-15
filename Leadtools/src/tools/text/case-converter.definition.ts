@@ -19,7 +19,7 @@ export const caseConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Case Converter Tool | Zevylo',
+    title: 'Case Converter Tool | LEADTOOLS',
     description: 'Convert your text to UPPERCASE, lowercase, camelCase, snake_case, and more.',
   },
   relatedTools: ['word-counter'],

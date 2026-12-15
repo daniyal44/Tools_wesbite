@@ -19,7 +19,7 @@ export const dataSizeConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Data Size Converter (KB, MB, GB, TB) | Zevylo Tools',
+    title: 'Data Size Converter (KB, MB, GB, TB) | LEADTOOLS Tools',
     description: 'Convert between bits, bytes, KB, MB, GB, TB, and PB. Supports both SI (decimal) and IEC (binary) standards.',
   },
   faq: [

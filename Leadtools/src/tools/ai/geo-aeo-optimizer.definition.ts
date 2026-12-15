@@ -19,7 +19,7 @@ export const geoAeoOptimizerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free GEO & AEO Optimizer — Generative Engine SEO Audit | Zevylo',
+    title: 'Free GEO & AEO Optimizer — Generative Engine SEO Audit | LEADTOOLS',
     description: 'Score your content for ChatGPT Search, Perplexity, and Google AI Overviews. Get actionable recommendations to earn generative AI citations.',
     keywords: ['geo optimizer', 'aeo tool', 'generative engine optimization online', 'ai search optimization'],
   },

@@ -19,7 +19,7 @@ export const voiceToTextDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Voice to Text Converter — Free Real-Time Speech Transcriber | Zevylo',
+    title: 'Voice to Text Converter — Free Real-Time Speech Transcriber | LEADTOOLS',
     description: 'Convert voice and microphone speech to text in real-time for free. Multi-language dictation with instant TXT export and complete privacy.',
     keywords: ['voice to text', 'free speech to text', 'audio transcriber online', 'microphone voice typing'],
   },
@@ -30,7 +30,7 @@ export const voiceToTextDefinition: ToolDefinition = {
     },
     {
       question: 'Is my audio uploaded or saved?',
-      answer: 'No. Transcription occurs directly through your browser speech recognition engine. Zevylo never stores or records your voice audio.',
+      answer: 'No. Transcription occurs directly through your browser speech recognition engine. LEADTOOLS never stores or records your voice audio.',
     },
   ],
   relatedTools: ['text-to-speech', 'ai-article-writer', 'youtube-summarizer'],

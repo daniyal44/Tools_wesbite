@@ -19,7 +19,7 @@ export const cronGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Cron Expression Generator — Build & Explain Crontab Online | Zevylo',
+    title: 'Cron Expression Generator — Build & Explain Crontab Online | LEADTOOLS',
     description: 'Build, validate, and explain cron expressions with real-time plain English translations and presets. 100% free IT-Tools alternative.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const cronGeneratorDefinition: ToolDefinition = {
     },
     {
       question: 'Can I choose from popular schedule presets?',
-      answer: 'Yes! Zevylo includes quick presets for "Every minute", "Every 15 minutes", "Daily at midnight", "Weekdays at 9 AM", and more.',
+      answer: 'Yes! LEADTOOLS includes quick presets for "Every minute", "Every 15 minutes", "Daily at midnight", "Weekdays at 9 AM", and more.',
     },
   ],
   relatedTools: ['timestamp-converter', 'json-formatter', 'url-encoder'],

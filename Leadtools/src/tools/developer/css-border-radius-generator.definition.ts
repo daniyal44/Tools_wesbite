@@ -19,7 +19,7 @@ export const cssBorderRadiusGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSS Border Radius & 8-Point Blob Generator | Zevylo',
+    title: 'CSS Border Radius & 8-Point Blob Generator | LEADTOOLS',
     description: 'Generate organic 8-point CSS border-radius blobs and rounded shapes interactively. Copy CSS code, toggle animation, and customize aspect ratios.',
     keywords: ['css blob generator', 'fancy border radius generator', '8 point border radius', 'organic css shape generator'],
   },

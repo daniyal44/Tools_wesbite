@@ -19,7 +19,7 @@ export const scientificCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Scientific Calculator Online — Free Advanced Math & Trig Calculator | Zevylo',
+    title: 'Scientific Calculator Online — Free Advanced Math & Trig Calculator | LEADTOOLS',
     description: 'Free scientific calculator online with trigonometry, logarithms, square roots, and degree/radian mode. 100% private in your browser.',
   },
   faq: [

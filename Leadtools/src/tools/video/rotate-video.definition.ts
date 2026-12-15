@@ -19,7 +19,7 @@ export const rotateVideoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Rotate Video Online — Turn & Flip MP4 WebM 90° 180° Free | Zevylo',
+    title: 'Rotate Video Online — Turn & Flip MP4 WebM 90° 180° Free | LEADTOOLS',
     description: 'Rotate videos 90, 180, 270 degrees or flip horizontally and vertically online for free. Fast, in-browser processing with no watermark.',
     keywords: ['rotate video online', 'ezgif rotate video', 'flip video horizontally', 'rotate mp4 90 degrees'],
   },

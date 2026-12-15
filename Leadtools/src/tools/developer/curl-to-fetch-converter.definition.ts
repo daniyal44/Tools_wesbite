@@ -19,7 +19,7 @@ export const curlToFetchConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'cURL to Fetch & Axios Converter Online — Free Code Generator | Zevylo',
+    title: 'cURL to Fetch & Axios Converter Online — Free Code Generator | LEADTOOLS',
     description: 'Convert cURL commands to JavaScript Fetch, Axios, Python Requests, and Go code in real-time. Zero server uploads, instant syntax formatting.',
     keywords: ['curl to fetch', 'curl to axios', 'curl converter online', 'convert curl command to javascript'],
   },

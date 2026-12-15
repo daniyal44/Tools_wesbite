@@ -19,7 +19,7 @@ export const pdfToImageDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'PDF to Image Converter — Free Online PNG, JPG & WebP Extractor | Zevylo',
+    title: 'PDF to Image Converter — Free Online PNG, JPG & WebP Extractor | LEADTOOLS',
     description: 'Convert PDF files to high-resolution PNG, JPG, or WebP images online for free. 100% private client-side processing.',
     keywords: ['pdf to image', 'pdf to png converter', 'pdf to jpg free', 'online pdf to image extractor'],
   },

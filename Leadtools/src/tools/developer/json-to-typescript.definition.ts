@@ -19,7 +19,7 @@ export const jsonToTypeScriptDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'JSON to TypeScript Converter — Generate TS Interfaces Online | Zevylo',
+    title: 'JSON to TypeScript Converter — Generate TS Interfaces Online | LEADTOOLS',
     description: 'Convert JSON payloads into clean, strongly typed TypeScript interfaces and type definitions instantly. 100% free and client-side.',
   },
   faq: [

@@ -19,7 +19,7 @@ export const cssBoxShadowGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSS Box Shadow Generator — Create Smooth Drop Shadows Online | Zevylo',
+    title: 'CSS Box Shadow Generator — Create Smooth Drop Shadows Online | LEADTOOLS',
     description: 'Design soft and modern CSS box shadows with interactive sliders and copy CSS code. 100% free and client-side.',
   },
   faq: [

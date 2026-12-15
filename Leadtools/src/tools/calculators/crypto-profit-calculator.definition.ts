@@ -19,7 +19,7 @@ export const cryptoProfitCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Crypto Profit & Loss Calculator — Calculate ROI & Trading Fees | Zevylo',
+    title: 'Crypto Profit & Loss Calculator — Calculate ROI & Trading Fees | LEADTOOLS',
     description: 'Free crypto profit calculator. Determine your net gains, return on investment (ROI), exchange buy/sell fees, and total payout accurately.',
     keywords: ['crypto profit calculator', 'bitcoin return calculator', 'crypto roi calculator online', 'crypto trading fee profit calculator'],
   },

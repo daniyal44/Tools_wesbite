@@ -19,7 +19,7 @@ export const fuelCostCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Fuel Cost Calculator — Calculate Trip Gas Expense & Mileage | Zevylo',
+    title: 'Fuel Cost Calculator — Calculate Trip Gas Expense & Mileage | LEADTOOLS',
     description: 'Calculate trip fuel costs, MPG efficiency, and split gas expenses per passenger. Fast, free, and completely client-side in your browser.',
   },
   faq: [

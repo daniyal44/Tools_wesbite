@@ -19,7 +19,7 @@ export const tipCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Tip Calculator — Restaurant Gratuity & Bill Split | Zevylo',
+    title: 'Tip Calculator — Restaurant Gratuity & Bill Split | LEADTOOLS',
     description: 'Calculate restaurant tips and split bills per person instantly. Free, fast, and completely client-side in your browser.',
   },
   faq: [

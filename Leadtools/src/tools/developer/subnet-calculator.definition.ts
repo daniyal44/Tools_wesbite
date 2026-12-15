@@ -19,7 +19,7 @@ export const subnetCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'IPv4 CIDR Subnet Calculator — Free Network Tool | Zevylo',
+    title: 'IPv4 CIDR Subnet Calculator — Free Network Tool | LEADTOOLS',
     description: 'Calculate IP subnets, netmask, broadcast address, and usable host ranges with CIDR notation. Fast, offline-ready network calculator.',
     keywords: ['subnet calculator', 'cidr calculator free', 'ipv4 subnet tool', 'network address calculator'],
   },

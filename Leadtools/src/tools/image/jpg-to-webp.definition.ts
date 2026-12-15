@@ -20,7 +20,7 @@ export const jpgToWebpDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'JPG to WebP Converter — Free Batch JPEG → WebP Tool | Zevylo',
+    title: 'JPG to WebP Converter — Free Batch JPEG → WebP Tool | LEADTOOLS',
     description: 'Convert JPG to WebP online for free. Smaller files, batch mode, adjustable quality, 100% private in-browser conversion.',
   },
   faq: [

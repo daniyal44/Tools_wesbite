@@ -19,7 +19,7 @@ export const aiBusinessNameGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Startup & Brand Name Generator — Free Brand Studio | Zevylo',
+    title: 'AI Startup & Brand Name Generator — Free Brand Studio | LEADTOOLS',
     description: 'Generate memorable brand names, available domain concepts, and catchy company taglines for startups and modern businesses.',
     keywords: ['startup name generator', 'ai business name generator free', 'brand name creator', 'domain name ideas'],
   },

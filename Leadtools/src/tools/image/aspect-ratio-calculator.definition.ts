@@ -19,7 +19,7 @@ export const aspectRatioCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Aspect Ratio Calculator — 16:9, 4:3, 9:16 Image & Video Resizer | Zevylo',
+    title: 'Aspect Ratio Calculator — 16:9, 4:3, 9:16 Image & Video Resizer | LEADTOOLS',
     description: 'Calculate image and video aspect ratio dimensions. 16:9, 4:3, 1:1 and custom ratios with instant resolution presets. 100% free and client-side.',
   },
   faq: [

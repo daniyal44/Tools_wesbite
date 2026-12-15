@@ -19,7 +19,7 @@ export const muteVideoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Mute Video & Extract Audio Online — Free Silent Video Maker | Zevylo',
+    title: 'Mute Video & Extract Audio Online — Free Silent Video Maker | LEADTOOLS',
     description: 'Mute video and remove audio tracks online for free. Extract audio as WAV or export silent MP4/WebM videos in your browser.',
     keywords: ['mute video online', 'remove audio from video', 'silent video maker', 'ezgif mute video'],
   },

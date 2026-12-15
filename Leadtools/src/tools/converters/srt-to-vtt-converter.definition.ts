@@ -19,7 +19,7 @@ export const srtToVttConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'SRT to VTT Converter — Convert Video Subtitles to WebVTT Online | Zevylo',
+    title: 'SRT to VTT Converter — Convert Video Subtitles to WebVTT Online | LEADTOOLS',
     description: 'Convert SRT to WebVTT (.vtt) subtitle files online. Fix timestamps and format captions for HTML5 video. Free and client-side.',
   },
   faq: [

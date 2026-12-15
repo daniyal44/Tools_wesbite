@@ -19,7 +19,7 @@ export const jwtDecoderDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'JWT Decoder | Zevylo',
+    title: 'JWT Decoder | LEADTOOLS',
     description: 'Decode and inspect JSON Web Tokens locally in your browser.',
   },
   relatedTools: ['json-formatter', 'base64'],

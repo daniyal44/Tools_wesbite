@@ -20,7 +20,7 @@ export const jpgToIcoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'JPG to ICO Converter — Free Favicon .ico Generator | Zevylo',
+    title: 'JPG to ICO Converter — Free Favicon .ico Generator | LEADTOOLS',
     description: 'Convert JPG to a multi-resolution Windows .ico favicon for free. Choose sizes 16–256px. 100% private, in-browser.',
   },
   faq: [

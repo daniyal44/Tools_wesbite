@@ -19,7 +19,7 @@ export const binaryTextConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Binary to Text & Text to Binary Converter — Online Code Translator | Zevylo',
+    title: 'Binary to Text & Text to Binary Converter — Online Code Translator | LEADTOOLS',
     description: 'Convert text to binary and decode binary to text in real time. 8-bit ASCII translator. 100% free and client-side.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const binaryTextConverterDefinition: ToolDefinition = {
     },
     {
       question: 'Can this tool decode binary strings with or without spaces?',
-      answer: 'Yes! Zevylo automatically detects and decodes both space-separated binary ("01001000 01101001") and continuous binary streams.',
+      answer: 'Yes! LEADTOOLS automatically detects and decodes both space-separated binary ("01001000 01101001") and continuous binary streams.',
     },
   ],
   relatedTools: ['base64', 'url-encoder', 'hash-generator'],

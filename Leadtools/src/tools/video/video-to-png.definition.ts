@@ -19,7 +19,7 @@ export const videoToPngDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Video to PNG Converter — Extract Lossless PNG Frames | Zevylo',
+    title: 'Free Video to PNG Converter — Extract Lossless PNG Frames | LEADTOOLS',
     description: 'Convert MP4, WebM, and MOV videos to lossless PNG image sequences online. Zero compression artifacts, maximum resolution, instant clipboard copy, and batch ZIP export.',
     keywords: ['video to png', 'convert video to png online', 'lossless video frames', 'extract png from mp4', 'video snapshot png'],
   },

@@ -20,7 +20,7 @@ export const pomodoroTimerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Pomodoro Timer Online (Free Focus Timer) | Zevylo Tools',
+    title: 'Pomodoro Timer Online (Free Focus Timer) | LEADTOOLS Tools',
     description: 'Free online Pomodoro timer with customizable focus/break cycles, session tracking, and a chime. Boost productivity — runs entirely in your browser.',
   },
   faq: [

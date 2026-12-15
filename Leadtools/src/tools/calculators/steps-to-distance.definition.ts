@@ -19,7 +19,7 @@ export const stepsToDistanceDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Steps to Miles & Distance Calculator (Steps to Km) | Zevylo',
+    title: 'Steps to Miles & Distance Calculator (Steps to Km) | LEADTOOLS',
     description: 'Convert walking steps into miles, kilometers, and calories burned with custom height, stride length, and walking pace settings.',
     keywords: ['steps to miles calculator', 'steps to km', '10000 steps in miles', 'walking steps to calories'],
   },

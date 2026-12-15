@@ -20,7 +20,7 @@ export const webpToIcoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'WebP to ICO Converter — Free Favicon .ico Generator | Zevylo',
+    title: 'WebP to ICO Converter — Free Favicon .ico Generator | LEADTOOLS',
     description: 'Convert WebP to a multi-resolution Windows .ico favicon for free. Choose sizes 16–256px. 100% private, in-browser.',
   },
   faq: [

@@ -19,14 +19,14 @@ export const invoiceGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Invoice Generator — Create & Download Invoices PDF | Zevylo',
+    title: 'Free Invoice Generator — Create & Download Invoices PDF | LEADTOOLS',
     description: 'Create professional invoices online for free. Add line items, taxes, and discounts, then print or download as PDF with zero watermarks.',
     keywords: ['free invoice generator', 'invoice maker online', 'create invoice pdf', 'printable invoice template'],
   },
   faq: [
     {
       question: 'Is this invoice generator really 100% free with no watermarks?',
-      answer: 'Yes! Zevylo produces clean, unbranded, watermark-free invoices ready for immediate client billing.',
+      answer: 'Yes! LEADTOOLS produces clean, unbranded, watermark-free invoices ready for immediate client billing.',
     },
     {
       question: 'Are my clients or billing data stored on your servers?',

@@ -19,7 +19,7 @@ export const imageBackgroundRemoverDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image Background Remover — Free Transparent PNG Maker | Zevylo',
+    title: 'Image Background Remover — Free Transparent PNG Maker | LEADTOOLS',
     description: 'Remove background from photos and create transparent PNG files online for free. 100% private client-side processing.',
     keywords: ['image background remover', 'remove background free', 'transparent background maker', 'online background eraser'],
   },

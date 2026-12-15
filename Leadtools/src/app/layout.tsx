@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${SITE_NAME} — One Place. Every Useful Tool.`,
     description:
-      `${TOOL_COUNT} free browser utilities across ${CATEGORY_COUNT} categories. Tool inputs stay on your device.`,
+      `${TOOL_COUNT} free browser utilities across ${CATEGORY_COUNT} categories. Most inputs are processed in your browser.`,
     images: [SITE_LOGO],
   },
   robots: {
@@ -147,7 +147,7 @@ const globalGraphSchema = {
         name: 'Muhammad Daniyal',
         url: 'https://github.com/daniyal44',
       },
-      description: `${SITE_NAME} provides ${TOOL_COUNT} browser-based utilities. Tool inputs are processed in the page, and no account is required.`,
+      description: `${SITE_NAME} provides ${TOOL_COUNT} browser-based utilities. Most tool inputs are processed in the page, and no account is required.`,
       knowsAbout: [
         'WebAssembly Browser Utilities',
         'Client-Side PDF Processing',

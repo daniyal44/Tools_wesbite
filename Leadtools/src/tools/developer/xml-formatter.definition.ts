@@ -20,7 +20,7 @@ export const xmlFormatterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'XML Formatter & Validator — Beautify and Minify XML | Zevylo Tools',
+    title: 'XML Formatter & Validator — Beautify and Minify XML | LEADTOOLS Tools',
     description: 'Free XML formatter, beautifier, and validator. Pretty-print or minify XML with 2/4-space or tab indent and live well-formedness checks. 100% client-side.',
   },
   faq: [

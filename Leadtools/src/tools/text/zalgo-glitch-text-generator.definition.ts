@@ -19,7 +19,7 @@ export const zalgoGlitchTextGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Zalgo Glitch Text Generator (Cursed / Corrupted Text) | Zevylo',
+    title: 'Zalgo Glitch Text Generator (Cursed / Corrupted Text) | LEADTOOLS',
     description: 'Create creepy, corrupted Zalgo text with customizable glitch intensity. Adjust top, middle, and bottom marks and copy anywhere for Discord, Reddit, and bios.',
     keywords: ['zalgo text generator', 'glitch text generator', 'cursed font generator', 'creepy text generator online'],
   },

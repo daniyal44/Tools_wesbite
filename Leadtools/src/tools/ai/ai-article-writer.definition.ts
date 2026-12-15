@@ -19,7 +19,7 @@ export const aiArticleWriterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Article & Blog Outline Generator — Free Content Studio | Zevylo',
+    title: 'AI Article & Blog Outline Generator — Free Content Studio | LEADTOOLS',
     description: 'Create high-ranking blog outlines and complete structured article blueprints. Generate headlines, intro hooks, and H2/H3 subheadings instantly.',
     keywords: ['ai article writer', 'blog post generator', 'article outline generator free', 'content writer tool online'],
   },

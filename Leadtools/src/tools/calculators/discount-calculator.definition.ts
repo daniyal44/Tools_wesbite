@@ -19,7 +19,7 @@ export const discountCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Discount & Sale Price Calculator — Percentage Off & Savings | Zevylo',
+    title: 'Discount & Sale Price Calculator — Percentage Off & Savings | LEADTOOLS',
     description: 'Calculate discount price, amount saved, and double promo discounts instantly. Fast, free, and completely client-side in your browser.',
   },
   faq: [

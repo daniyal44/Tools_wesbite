@@ -19,7 +19,7 @@ export const bulkRenameDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Bulk File Renamer — Batch Rename Files Online Free | Zevylo',
+    title: 'Bulk File Renamer — Batch Rename Files Online Free | LEADTOOLS',
     description: 'Rename multiple files simultaneously online for free. Sequential numbering, find and replace, prefix and suffix rules with zero server uploads.',
     keywords: ['bulk file renamer online', 'batch rename files', 'ezgif bulk rename', 'free file renamer'],
   },

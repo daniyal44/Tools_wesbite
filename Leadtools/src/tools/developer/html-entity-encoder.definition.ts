@@ -19,7 +19,7 @@ export const htmlEntityEncoderDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'HTML Entity Encoder & Decoder — Escape HTML Entities Online | Zevylo',
+    title: 'HTML Entity Encoder & Decoder — Escape HTML Entities Online | LEADTOOLS',
     description: 'Encode and decode HTML entities and special characters instantly in your browser. 100% free and client-side.',
   },
   faq: [

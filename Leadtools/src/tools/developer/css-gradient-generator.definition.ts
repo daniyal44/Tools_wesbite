@@ -19,7 +19,7 @@ export const cssGradientGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSS Gradient Generator — Create Beautiful Linear & Radial Gradients | Zevylo',
+    title: 'CSS Gradient Generator — Create Beautiful Linear & Radial Gradients | LEADTOOLS',
     description: 'Create linear and radial CSS gradients visually with color stops and angle controls. Copy CSS code instantly. Free and client-side.',
   },
   faq: [

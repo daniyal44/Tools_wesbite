@@ -20,7 +20,7 @@ export const markdownPreviewerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Markdown Previewer — Live Markdown to HTML | Zevylo Tools',
+    title: 'Markdown Previewer — Live Markdown to HTML | LEADTOOLS Tools',
     description: 'Free live Markdown previewer. Write Markdown and see rendered HTML side by side, then copy the HTML. Safe, private, and 100% client-side.',
   },
   faq: [

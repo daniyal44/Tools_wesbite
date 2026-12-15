@@ -19,7 +19,7 @@ export const assignmentWritingHelperDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Academic Assignment & Essay Outline Planner — Free Homework Studio | Zevylo',
+    title: 'Academic Assignment & Essay Outline Planner — Free Homework Studio | LEADTOOLS',
     description: 'Structure academic essays and research papers. Generate thesis statements, PEEL arguments, and word count allocations instantly.',
     keywords: ['assignment writing helper', 'essay planner free', 'thesis generator online', 'academic essay structure'],
   },

@@ -19,7 +19,7 @@ export const barcodeGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Barcode Generator (Code 128) — Download PNG & SVG | Zevylo',
+    title: 'Free Barcode Generator (Code 128) — Download PNG & SVG | LEADTOOLS',
     description: 'Create standard Code 128 barcodes online instantly. Download sharp SVG vectors or high-res PNGs for product labels and packaging.',
     keywords: ['barcode generator', 'code 128 barcode generator', 'free barcode creator', 'barcode svg png'],
   },
@@ -30,7 +30,7 @@ export const barcodeGeneratorDefinition: ToolDefinition = {
     },
     {
       question: 'Can I download vector SVG for crisp printing?',
-      answer: 'Yes, Zevylo provides both vector SVG for unlimited scalability on packaging and high-resolution PNG for digital use.',
+      answer: 'Yes, LEADTOOLS provides both vector SVG for unlimited scalability on packaging and high-resolution PNG for digital use.',
     },
   ],
   relatedTools: ['qr-code-generator', 'uuid-generator'],

@@ -19,7 +19,7 @@ export const cropPdfDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Crop PDF Online — Trim PDF Page Margins & Borders Free | Zevylo',
+    title: 'Crop PDF Online — Trim PDF Page Margins & Borders Free | LEADTOOLS',
     description: 'Crop PDF margins and trim white borders online for free. Adjust page boundaries with zero server uploads and no watermark.',
     keywords: ['crop pdf online', 'trim pdf margins', 'ezgif crop pdf', 'free pdf cropper'],
   },

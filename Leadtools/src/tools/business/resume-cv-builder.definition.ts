@@ -19,7 +19,7 @@ export const resumeCvBuilderDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Resume & CV Builder — Create & Download PDF / Word | Zevylo',
+    title: 'Free Resume & CV Builder — Create & Download PDF / Word | LEADTOOLS',
     description: 'Build modern, ATS-friendly resumes and CVs online for free. Export to PDF and Microsoft Word instantly with zero watermarks or signup.',
     keywords: ['free resume builder', 'cv maker online', 'resume to pdf', 'ats cv creator free'],
   },

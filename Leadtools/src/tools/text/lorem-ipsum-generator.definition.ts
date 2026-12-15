@@ -19,7 +19,7 @@ export const loremIpsumGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Lorem Ipsum Generator — Custom Placeholder Dummy Text | Zevylo',
+    title: 'Lorem Ipsum Generator — Custom Placeholder Dummy Text | LEADTOOLS',
     description: 'Generate custom Lorem Ipsum placeholder text by paragraphs, sentences, or words with HTML tags. 100% free and client-side.',
   },
   faq: [

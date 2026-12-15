@@ -19,7 +19,7 @@ export const videoTrimmerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Video Trimmer — Cut & Trim Videos Online | Zevylo',
+    title: 'Free Video Trimmer — Cut & Trim Videos Online | LEADTOOLS',
     description: 'Trim MP4 and WebM videos in your browser. Choose start and end points and download the trimmed clip instantly with zero server upload.',
     keywords: ['video trimmer', 'cut video online free', 'trim video no watermark', 'client side video cutter'],
   },
@@ -30,7 +30,7 @@ export const videoTrimmerDefinition: ToolDefinition = {
     },
     {
       question: 'Does trimming add any watermark?',
-      answer: 'No. Zevylo leaves your video 100% untouched and clean with zero watermarks.',
+      answer: 'No. LEADTOOLS leaves your video 100% untouched and clean with zero watermarks.',
     },
   ],
   relatedTools: ['video-to-frames', 'video-compressor', 'video-quality-checker'],

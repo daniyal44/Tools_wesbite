@@ -19,7 +19,7 @@ export const youtubeSummarizerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'YouTube Video Summarizer — Free Transcript Notes & Key Takeaways | Zevylo',
+    title: 'YouTube Video Summarizer — Free Transcript Notes & Key Takeaways | LEADTOOLS',
     description: 'Summarize YouTube videos and transcripts into instant key bullet points, executive summaries, and action checklists. 100% free and client-side.',
     keywords: ['youtube summarizer', 'video transcript summarizer', 'youtube video notes', 'summarize youtube video free'],
   },

@@ -19,7 +19,7 @@ export const imageToDataUriDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Image to Data URI Converter — Base64 HTML & CSS Generator | Zevylo',
+    title: 'Image to Data URI Converter — Base64 HTML & CSS Generator | LEADTOOLS',
     description: 'Convert PNG, JPG, SVG, and WebP images to Base64 Data URI online. Generate instant HTML img tags and CSS background code.',
     keywords: ['image to data uri', 'image to base64 online', 'ezgif image to data uri', 'convert png to base64'],
   },

@@ -19,7 +19,7 @@ export const htmlToMarkdownDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'HTML to Markdown Converter — 100% Free & In-Browser | Zevylo',
+    title: 'HTML to Markdown Converter — 100% Free & In-Browser | LEADTOOLS',
     description: 'Convert messy HTML into clean GitHub Flavored Markdown (GFM) instantly. Supports tables, lists, code snippets, and blockquotes. 100% private and in-browser.',
     keywords: ['html to markdown converter free', 'html to md converter online', 'convert web page to markdown', 'html to gfm'],
   },

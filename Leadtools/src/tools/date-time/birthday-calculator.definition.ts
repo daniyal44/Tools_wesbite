@@ -19,7 +19,7 @@ export const birthdayCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Birthday & Anniversary Countdown Calculator — Exact Age in Days & Seconds | Zevylo',
+    title: 'Birthday & Anniversary Countdown Calculator — Exact Age in Days & Seconds | LEADTOOLS',
     description: 'Calculate live countdown to your next birthday or wedding anniversary, total seconds lived, days alive, and zodiac sign for free.',
     keywords: ['birthday countdown calculator', 'birthday to seconds', 'birthday to days calculator', 'age in seconds calculator'],
   },

@@ -19,7 +19,7 @@ export const svgToPngDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'SVG to PNG Converter — Free Vector to High-Res PNG Tool | Zevylo',
+    title: 'SVG to PNG Converter — Free Vector to High-Res PNG Tool | LEADTOOLS',
     description: 'Convert SVG files and raw code into high-resolution PNG images. 1x, 2x, 4x, 8x Retina scale. 100% free and client-side.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const svgToPngDefinition: ToolDefinition = {
     },
     {
       question: 'Can I keep transparent backgrounds?',
-      answer: 'Yes! Zevylo preserves transparent alpha channels by default, or allows you to fill the background with white or custom colors.',
+      answer: 'Yes! LEADTOOLS preserves transparent alpha channels by default, or allows you to fill the background with white or custom colors.',
     },
   ],
   relatedTools: ['image-compressor', 'favicon-generator'],

@@ -19,7 +19,7 @@ export const slugGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'URL Slug Generator — Create Clean SEO Permalinks Online | Zevylo',
+    title: 'URL Slug Generator — Create Clean SEO Permalinks Online | LEADTOOLS',
     description: 'Convert headings into clean SEO-friendly URL slugs. Remove stopwords and special characters instantly. 100% free and client-side.',
   },
   faq: [

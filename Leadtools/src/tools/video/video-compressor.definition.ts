@@ -19,14 +19,14 @@ export const videoCompressorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Video Compressor — Reduce Video Size Online | Zevylo',
+    title: 'Free Video Compressor — Reduce Video Size Online | LEADTOOLS',
     description: 'Compress video files online for Discord, email, and web without uploading to a cloud server. 100% private, fast, and free.',
     keywords: ['video compressor', 'reduce video size online', 'compress mp4 free', 'client side video compressor'],
   },
   faq: [
     {
       question: 'Will my video be sent to a remote server?',
-      answer: 'No! Unlike CloudConvert or FreeConvert, Zevylo re-encodes the video stream directly in your browser using local canvas and MediaRecorder hardware decoding.',
+      answer: 'No! Unlike CloudConvert or FreeConvert, LEADTOOLS re-encodes the video stream directly in your browser using local canvas and MediaRecorder hardware decoding.',
     },
     {
       question: 'Which resolution should I choose for email or Discord?',

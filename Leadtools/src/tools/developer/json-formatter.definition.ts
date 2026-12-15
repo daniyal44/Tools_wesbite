@@ -19,7 +19,7 @@ export const jsonFormatterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'JSON Formatter & Validator | Zevylo',
+    title: 'JSON Formatter & Validator | LEADTOOLS',
     description: 'Format, beautify, minify, and validate your JSON data instantly.',
   },
   relatedTools: ['base64', 'jwt-decoder'],

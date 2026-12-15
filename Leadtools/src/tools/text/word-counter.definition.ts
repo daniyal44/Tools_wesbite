@@ -19,7 +19,7 @@ export const wordCounterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Word Counter Tool | Zevylo',
+    title: 'Word Counter Tool | LEADTOOLS',
     description: 'Count words, characters, sentences, and paragraphs in real-time.',
   },
   relatedTools: ['case-converter', 'text-diff'],

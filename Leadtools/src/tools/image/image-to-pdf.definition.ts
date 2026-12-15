@@ -20,7 +20,7 @@ export const imageToPdfDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Image to PDF Converter — Free JPG/PNG → PDF Tool | Zevylo',
+    title: 'Image to PDF Converter — Free JPG/PNG → PDF Tool | LEADTOOLS',
     description: 'Convert images to PDF online for free. Merge multiple JPG/PNG/WebP into one PDF, reorder pages, choose A4 or Letter. 100% private.',
   },
   faq: [

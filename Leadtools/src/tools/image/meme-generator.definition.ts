@@ -19,13 +19,13 @@ export const memeGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Meme Generator Online — Free Viral Meme Creator No Watermarks | Zevylo',
+    title: 'Meme Generator Online — Free Viral Meme Creator No Watermarks | LEADTOOLS',
     description: 'Create funny memes with custom top & bottom text captions. No watermarks, instant high-quality PNG export. 100% free and client-side.',
   },
   faq: [
     {
       question: 'Does this meme generator add watermarks?',
-      answer: 'No! Zevylo produces clean, high-resolution meme images with zero watermarks or branding.',
+      answer: 'No! LEADTOOLS produces clean, high-resolution meme images with zero watermarks or branding.',
     },
     {
       question: 'Are my uploaded meme photos saved online?',

@@ -20,7 +20,7 @@ export const pngToIcoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'PNG to ICO Converter — Free Favicon .ico Generator | Zevylo',
+    title: 'PNG to ICO Converter — Free Favicon .ico Generator | LEADTOOLS',
     description: 'Convert PNG to a multi-resolution Windows .ico favicon for free. Pick sizes 16–256px. 100% client-side and private.',
   },
   faq: [

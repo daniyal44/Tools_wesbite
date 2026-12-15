@@ -20,7 +20,7 @@ export const randomNumberGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Random Number Generator (Secure, Any Range) | Zevylo Tools',
+    title: 'Random Number Generator (Secure, Any Range) | LEADTOOLS Tools',
     description: 'Free random number generator — pick any range, generate integers or decimals, require unique values, and copy results. Cryptographically secure and private.',
   },
   faq: [

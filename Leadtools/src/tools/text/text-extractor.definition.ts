@@ -19,7 +19,7 @@ export const textExtractorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Text Extractor — Extract Emails, URLs & Phones Online | Zevylo',
+    title: 'Free Text Extractor — Extract Emails, URLs & Phones Online | LEADTOOLS',
     description: 'Instantly extract email addresses, URLs, phone numbers, and IP addresses from messy text blocks. Deduplicate and export to CSV or JSON with zero server upload.',
     keywords: ['text extractor', 'email extractor from text', 'url extractor online', 'regex data extractor', 'free email scraper tool'],
   },

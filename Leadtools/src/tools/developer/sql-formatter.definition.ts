@@ -19,7 +19,7 @@ export const sqlFormatterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'SQL Formatter & Beautifier — Format SQL Queries Online | Zevylo',
+    title: 'SQL Formatter & Beautifier — Format SQL Queries Online | LEADTOOLS',
     description: 'Format, beautify, and indent SQL queries online. Uppercase keywords and clean clause indentation. 100% free and client-side.',
   },
   faq: [

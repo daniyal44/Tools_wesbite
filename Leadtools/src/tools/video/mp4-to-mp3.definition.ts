@@ -19,7 +19,7 @@ export const mp4ToMp3Definition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'MP4 to MP3 Converter — Extract Audio from Video Online Free | Zevylo',
+    title: 'MP4 to MP3 Converter — Extract Audio from Video Online Free | LEADTOOLS',
     description: 'Convert MP4 to MP3 and extract audio tracks from video files online for free. Pure client-side audio decoding with zero server uploads.',
     keywords: ['mp4 to mp3 online', 'convert mp4 to audio', 'ezgif mp4 to mp3', 'free video to mp3'],
   },

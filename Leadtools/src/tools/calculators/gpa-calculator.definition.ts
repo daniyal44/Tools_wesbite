@@ -19,7 +19,7 @@ export const gpaCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'GPA Calculator — Calculate Semester & Cumulative 4.0 GPA | Zevylo',
+    title: 'GPA Calculator — Calculate Semester & Cumulative 4.0 GPA | LEADTOOLS',
     description: 'Calculate your college or high school GPA on a 4.0 scale with credit weights. Fast, free, and completely client-side in your browser.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const gpaCalculatorDefinition: ToolDefinition = {
     },
     {
       question: 'Does this calculator support +/- grades?',
-      answer: 'Yes! Zevylo supports the standard university scale including A (4.0), A- (3.7), B+ (3.3), B (3.0), B- (2.7), C+ (2.3), C (2.0), D (1.0), and F (0.0).',
+      answer: 'Yes! LEADTOOLS supports the standard university scale including A (4.0), A- (3.7), B+ (3.3), B (3.0), B- (2.7), C+ (2.3), C (2.0), D (1.0), and F (0.0).',
     },
   ],
   relatedTools: ['percentage-calculator', 'salary-calculator'],

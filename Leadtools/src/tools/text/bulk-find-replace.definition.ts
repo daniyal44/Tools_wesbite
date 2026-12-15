@@ -28,7 +28,7 @@ export const bulkFindReplaceDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Bulk Find & Replace — Replace Multiple Words in Text Free | Zevylo',
+    title: 'Bulk Find & Replace — Replace Multiple Words in Text Free | LEADTOOLS',
     description:
       'Find and replace multiple terms across long text in one pass. Supports case sensitivity, whole-word matching and regex, then copy or download the result for free.',
     keywords: [

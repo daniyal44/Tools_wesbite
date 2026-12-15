@@ -19,7 +19,7 @@ export const loanEmiCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Loan EMI Calculator — Monthly Mortgage Amortization Schedule | Zevylo',
+    title: 'Loan EMI Calculator — Monthly Mortgage Amortization Schedule | LEADTOOLS',
     description: 'Calculate monthly loan EMI, total interest, and annual amortization schedule instantly. 100% free and private in your browser.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const loanEmiCalculatorDefinition: ToolDefinition = {
     },
     {
       question: 'Does this calculator include an amortization schedule?',
-      answer: 'Yes! Zevylo displays a complete year-by-year amortization breakdown showing opening balances, principal repaid, interest paid, and closing balances.',
+      answer: 'Yes! LEADTOOLS displays a complete year-by-year amortization breakdown showing opening balances, principal repaid, interest paid, and closing balances.',
     },
     {
       question: 'Is my financial loan data stored on your servers?',

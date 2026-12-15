@@ -28,7 +28,7 @@ export const bulkImageWatermarkerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Bulk Image Watermarker — Watermark Multiple Photos Free | Zevylo',
+    title: 'Bulk Image Watermarker — Watermark Multiple Photos Free | LEADTOOLS',
     description:
       'Add a text watermark to many images at once for free. Choose position, opacity, size, colour or a tiled pattern, then download every watermarked photo. 100% in your browser.',
     keywords: [
@@ -47,7 +47,7 @@ export const bulkImageWatermarkerDefinition: ToolDefinition = {
     {
       question: 'Are my photos uploaded anywhere?',
       answer:
-        'No. Each image is decoded, watermarked with the Canvas API and re-encoded inside your browser tab. Nothing is sent to Zevylo or any third party.',
+        'No. Each image is decoded, watermarked with the Canvas API and re-encoded inside your browser tab. Nothing is sent to LEADTOOLS or any third party.',
     },
     {
       question: 'Can I tile the watermark across the whole image?',

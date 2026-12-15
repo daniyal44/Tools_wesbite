@@ -19,7 +19,7 @@ export const priceEstimatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Project Price Estimator & Quote Generator — Free Pricing Tool | Zevylo',
+    title: 'Project Price Estimator & Quote Generator — Free Pricing Tool | LEADTOOLS',
     description: 'Calculate project pricing, freelance hourly rates, profit margins, and generate ready-to-send client proposals in seconds.',
     keywords: ['price estimator tool', 'freelance project calculator', 'pricing proposal generator free', 'client quote builder'],
   },

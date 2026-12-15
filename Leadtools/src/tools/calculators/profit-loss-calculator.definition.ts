@@ -19,7 +19,7 @@ export const profitLossCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Profit & Loss Calculator — P&L & Break-Even Analysis | Zevylo',
+    title: 'Free Profit & Loss Calculator — P&L & Break-Even Analysis | LEADTOOLS',
     description: 'Calculate net income, gross margin, operating costs, and break-even sales volume with visual revenue waterfall breakdown.',
     keywords: ['profit and loss calculator', 'break even calculator', 'net margin calculator', 'business p&l'],
   },

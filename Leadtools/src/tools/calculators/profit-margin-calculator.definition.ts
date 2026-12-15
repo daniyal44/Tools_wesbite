@@ -19,7 +19,7 @@ export const profitMarginCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Profit Margin & Markup Calculator | Zevylo Tools',
+    title: 'Profit Margin & Markup Calculator | LEADTOOLS Tools',
     description: 'Calculate gross margin, markup percentage, and profit amount based on cost and selling price.',
   },
   faq: [

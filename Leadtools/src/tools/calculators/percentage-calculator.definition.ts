@@ -19,7 +19,7 @@ export const percentageCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Percentage Calculator | Zevylo Tools',
+    title: 'Percentage Calculator | LEADTOOLS Tools',
     description: 'Calculate percentages, percentage change, and percentage of a number instantly.',
   },
   faq: [

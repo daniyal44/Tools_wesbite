@@ -19,7 +19,7 @@ export const handwritingGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Realistic Handwriting Generator — Text to Handwritten Notes | Zevylo',
+    title: 'Realistic Handwriting Generator — Text to Handwritten Notes | LEADTOOLS',
     description: 'Transform digital text into realistic handwritten notes on lined notebook paper. Download PNG or print to PDF for free.',
     keywords: ['handwriting generator', 'text to handwriting online free', 'handwritten notes maker', 'lined paper text generator'],
   },

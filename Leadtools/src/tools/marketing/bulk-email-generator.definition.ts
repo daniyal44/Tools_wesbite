@@ -19,7 +19,7 @@ export const bulkEmailGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Bulk Email Generator — Free Personalized Outreach Studio | Zevylo',
+    title: 'Bulk Email Generator — Free Personalized Outreach Studio | LEADTOOLS',
     description: 'Create customized bulk emails with merge tags, dynamic variables, and one-click batch exports. 100% free and client-side.',
     keywords: ['bulk email generator', 'cold email generator free', 'mail merge tool online', 'email outreach templates'],
   },

@@ -19,7 +19,7 @@ export const bulkImageConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Bulk Image Converter — Batch Convert WebP AVIF JPG PNG Free | Zevylo',
+    title: 'Bulk Image Converter — Batch Convert WebP AVIF JPG PNG Free | LEADTOOLS',
     description: 'Convert hundreds of images simultaneously online for free. High-speed batch image converter supporting WebP, AVIF, PNG, and JPG with zero server uploads.',
     keywords: ['bulk image converter online', 'batch convert images', 'ezgif bulk converter', 'free batch image converter'],
   },

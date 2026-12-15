@@ -19,7 +19,7 @@ export const yamlJsonConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'YAML to JSON & JSON to YAML Converter — Online Bi-Directional Tool | Zevylo',
+    title: 'YAML to JSON & JSON to YAML Converter — Online Bi-Directional Tool | LEADTOOLS',
     description: 'Convert between YAML and JSON in real time. Validate syntax and format configs cleanly. 100% free and client-side.',
   },
   faq: [

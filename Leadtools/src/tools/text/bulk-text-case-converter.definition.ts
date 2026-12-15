@@ -28,7 +28,7 @@ export const bulkTextCaseConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Bulk Text Case Converter — Change Case of Multiple Lines Free | Zevylo',
+    title: 'Bulk Text Case Converter — Change Case of Multiple Lines Free | LEADTOOLS',
     description:
       'Convert the case of multiple lines at once — UPPER, lower, Title, Sentence, camelCase, snake_case and more. Deduplicate, sort, copy or download free.',
     keywords: [

@@ -19,7 +19,7 @@ export const aiSqlRegexGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Plain English to SQL & Regex Builder — Free Developer Tool | Zevylo',
+    title: 'AI Plain English to SQL & Regex Builder — Free Developer Tool | LEADTOOLS',
     description: 'Transform plain text into production-ready SQL queries and Regex patterns with instant breakdown and explanations.',
     keywords: ['text to sql online free', 'ai regex generator', 'convert natural language to sql', 'sql query builder'],
   },

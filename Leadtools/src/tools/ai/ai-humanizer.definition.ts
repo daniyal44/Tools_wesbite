@@ -29,7 +29,7 @@ export const aiHumanizerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Writing Clarity Editor — Improve Draft Clarity & Flow | Zevylo',
+    title: 'AI Writing Clarity Editor — Improve Draft Clarity & Flow | LEADTOOLS',
     description:
       'Revise AI-assisted or first-draft text for clarity, repetition, and rhythm in your browser. No upload, no account, no detector-bypass promises.',
     keywords: [

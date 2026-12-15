@@ -19,7 +19,7 @@ export const timestampConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Unix Timestamp Converter | Zevylo Tools',
+    title: 'Unix Timestamp Converter | LEADTOOLS Tools',
     description: 'Convert Unix timestamps to dates and vice versa. Supports UTC, local time, ISO 8601 formats.',
   },
   faq: [

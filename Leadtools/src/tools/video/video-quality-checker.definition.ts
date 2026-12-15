@@ -19,14 +19,14 @@ export const videoQualityCheckerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Video Quality & Resolution Checker — Inspect Video Metadata | Zevylo',
+    title: 'Free Video Quality & Resolution Checker — Inspect Video Metadata | LEADTOOLS',
     description: 'Check video resolution, aspect ratio, bitrate, and size online. Verify if your video is ready for YouTube, TikTok, or Discord without server upload.',
     keywords: ['video quality checker', 'check video resolution online', 'video metadata viewer', 'video bitrate calculator'],
   },
   faq: [
     {
       question: 'Can I check 4K video files without buffering or lag?',
-      answer: 'Yes! Zevylo reads video metadata headers directly via your browser video engine in milliseconds without transferring large gigabyte files over the internet.',
+      answer: 'Yes! LEADTOOLS reads video metadata headers directly via your browser video engine in milliseconds without transferring large gigabyte files over the internet.',
     },
     {
       question: 'What is the recommended video resolution for TikTok and Instagram Reels?',

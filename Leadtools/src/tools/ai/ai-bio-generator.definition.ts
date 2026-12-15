@@ -19,7 +19,7 @@ export const aiBioGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Profile Bio Generator — LinkedIn, Twitter/X & GitHub | Zevylo',
+    title: 'AI Profile Bio Generator — LinkedIn, Twitter/X & GitHub | LEADTOOLS',
     description: 'Create compelling personal bios for Twitter/X, LinkedIn, GitHub, and Instagram with platform-specific character counters and tone controls. 100% free.',
     keywords: ['ai bio generator free', 'linkedin headline generator', 'twitter x bio creator', 'github bio generator'],
   },

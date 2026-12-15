@@ -20,7 +20,7 @@ export const colorContrastCheckerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Color Contrast Checker (WCAG AA / AAA) | Zevylo Tools',
+    title: 'Color Contrast Checker (WCAG AA / AAA) | LEADTOOLS Tools',
     description: 'Free WCAG color contrast checker — enter text and background colors to get the contrast ratio and AA/AAA pass-fail for normal and large text. 100% client-side.',
   },
   faq: [

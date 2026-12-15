@@ -19,7 +19,7 @@ export const tdeeCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'TDEE Calculator — Total Daily Energy Expenditure & BMR | Zevylo',
+    title: 'TDEE Calculator — Total Daily Energy Expenditure & BMR | LEADTOOLS',
     description: 'Calculate your maintenance calories, BMR, cutting, and bulking targets instantly. Fast, free, and completely client-side in your browser.',
   },
   faq: [

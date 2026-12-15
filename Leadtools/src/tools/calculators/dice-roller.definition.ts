@@ -19,13 +19,13 @@ export const diceRollerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Dice Roller & Coin Flipper — Polyhedral D&D D20 & Random Roller | Zevylo',
+    title: 'Dice Roller & Coin Flipper — Polyhedral D&D D20 & Random Roller | LEADTOOLS',
     description: 'Virtual polyhedral dice roller for D&D (d4, d6, d8, d10, d12, d20, d100) and fair coin flipper. 100% free and client-side.',
   },
   faq: [
     {
       question: 'Is this dice roller truly random?',
-      answer: 'Yes! Zevylo uses the cryptographically secure browser window.crypto.getRandomValues API, ensuring fair, unbiased rolls.',
+      answer: 'Yes! LEADTOOLS uses the cryptographically secure browser window.crypto.getRandomValues API, ensuring fair, unbiased rolls.',
     },
     {
       question: 'Can I add modifiers to my dice rolls?',

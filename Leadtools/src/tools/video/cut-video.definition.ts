@@ -19,7 +19,7 @@ export const cutVideoDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Online Video Cutter — Cut & Trim MP4 Videos Free | Zevylo',
+    title: 'Online Video Cutter — Cut & Trim MP4 Videos Free | LEADTOOLS',
     description: 'Cut video clips online with exact start and end points for free. Fast in-browser video trimmer with zero server uploads and no watermark.',
     keywords: ['cut video online', 'ezgif cut video', 'online video cutter', 'trim video free'],
   },
@@ -30,7 +30,7 @@ export const cutVideoDefinition: ToolDefinition = {
     },
     {
       question: 'Is there a watermark on the cut video?',
-      answer: 'Never! All outputs from Zevylo are 100% clean with no watermark or branding.',
+      answer: 'Never! All outputs from LEADTOOLS are 100% clean with no watermark or branding.',
     },
     {
       question: 'Are my videos uploaded to any server?',

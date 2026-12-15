@@ -20,7 +20,7 @@ export const averageCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Average Calculator — Mean, Median, Mode & Standard Deviation | Zevylo Tools',
+    title: 'Average Calculator — Mean, Median, Mode & Standard Deviation | LEADTOOLS Tools',
     description: 'Free average calculator. Get mean, median, mode, range, variance, and standard deviation from any list of numbers. 100% client-side, instant results.',
   },
   faq: [

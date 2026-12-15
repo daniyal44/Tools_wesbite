@@ -19,7 +19,7 @@ export const pdfMetadataEditorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Edit PDF Metadata Online — Free PDF Properties Editor | Zevylo',
+    title: 'Edit PDF Metadata Online — Free PDF Properties Editor | LEADTOOLS',
     description: 'Inspect and change PDF document metadata (Title, Author, Subject, Keywords) online. Remove sensitive author traces with zero server uploads.',
     keywords: ['pdf metadata editor free', 'edit pdf properties online', 'change pdf author', 'remove pdf metadata'],
   },

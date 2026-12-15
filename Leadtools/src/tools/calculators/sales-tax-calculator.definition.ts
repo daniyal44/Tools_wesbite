@@ -19,7 +19,7 @@ export const salesTaxCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Sales Tax & VAT Calculator — Calculate Gross, Net & Tax Rate | Zevylo',
+    title: 'Sales Tax & VAT Calculator — Calculate Gross, Net & Tax Rate | LEADTOOLS',
     description: 'Calculate sales tax and VAT forward and backward. Find tax amount, net price, and gross total with custom rates. 100% free and client-side.',
   },
   faq: [

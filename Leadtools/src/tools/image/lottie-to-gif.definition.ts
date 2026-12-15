@@ -19,7 +19,7 @@ export const lottieToGifDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Lottie to GIF Converter — Convert Lottie JSON to GIF Online Free | Zevylo',
+    title: 'Lottie to GIF Converter — Convert Lottie JSON to GIF Online Free | LEADTOOLS',
     description: 'Convert Lottie JSON and Telegram TGS animations into animated GIFs online for free. In-browser frame rendering with zero server uploads and no watermark.',
     keywords: ['lottie to gif online', 'convert lottie to gif', 'ezgif lottie to gif', 'free lottie gif converter'],
   },

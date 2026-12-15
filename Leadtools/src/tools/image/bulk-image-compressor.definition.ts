@@ -28,7 +28,7 @@ export const bulkImageCompressorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Bulk Image Compressor — Compress Multiple Images Free | Zevylo',
+    title: 'Bulk Image Compressor — Compress Multiple Images Free | LEADTOOLS',
     description:
       'Compress multiple images at once online for free. Reduce JPG, PNG and WebP file sizes with quality control, see savings per file, and download the whole batch privately.',
     keywords: [

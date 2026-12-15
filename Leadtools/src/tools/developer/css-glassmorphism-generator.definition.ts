@@ -19,7 +19,7 @@ export const cssGlassmorphismGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'CSS Glassmorphism Generator — Create Frosted Glass UI Online | Zevylo',
+    title: 'CSS Glassmorphism Generator — Create Frosted Glass UI Online | LEADTOOLS',
     description: 'Design modern frosted glass UI cards with backdrop-filter blur and transparency. Free, fast, and client-side.',
   },
   faq: [

@@ -51,8 +51,8 @@ if (!fs.existsSync(packagePath)) {
 }
 
 const pkg = JSON.parse(fs.readFileSync(packagePath, 'utf8'));
-if (pkg.name !== 'zevylo') {
-  console.error(`Unexpected package "${pkg.name}" — expected zevylo. Aborting.`);
+if (pkg.name !== 'leadtools') {
+  console.error(`Unexpected package "${pkg.name}" — expected leadtools. Aborting.`);
   process.exit(1);
 }
 

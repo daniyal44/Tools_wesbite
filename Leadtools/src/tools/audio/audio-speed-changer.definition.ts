@@ -19,7 +19,7 @@ export const audioSpeedChangerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Audio Speed & Tempo Changer Online | Zevylo',
+    title: 'Free Audio Speed & Tempo Changer Online | LEADTOOLS',
     description: 'Speed up or slow down songs, podcasts, and audio clips from 0.25x to 3x in your browser. Pure client-side processing with high-quality WAV export.',
     keywords: ['audio speed changer', 'speed up audio online', 'slow down song online', 'tempo changer free'],
   },

@@ -20,7 +20,7 @@ export const numberToWordsDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Number to Words Converter — Spell Out Numbers & Currency | Zevylo Tools',
+    title: 'Number to Words Converter — Spell Out Numbers & Currency | LEADTOOLS Tools',
     description: 'Free number-to-words converter. Spell out any number in English, including decimals and USD currency for cheques and invoices. 100% client-side.',
   },
   faq: [

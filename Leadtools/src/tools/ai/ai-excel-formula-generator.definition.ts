@@ -19,7 +19,7 @@ export const aiExcelFormulaGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Excel & Google Sheets Formula Copilot — 100% Free | Zevylo',
+    title: 'AI Excel & Google Sheets Formula Copilot — 100% Free | LEADTOOLS',
     description: 'Transform plain English into Excel and Google Sheets formulas instantly. Deconstruct complex nested formulas into human explanations. 100% free and in-browser.',
     keywords: ['excel formula generator free', 'google sheets formula ai', 'natural language to excel', 'excel formula solver'],
   },

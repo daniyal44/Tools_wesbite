@@ -19,7 +19,7 @@ export const timezoneConverterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Time Zone Converter & Global Meeting Planner | Zevylo',
+    title: 'Time Zone Converter & Global Meeting Planner | LEADTOOLS',
     description: 'Compare time zones across continents with an interactive 24-hour timeline scrubber. Find overlapping working hours effortlessly.',
     keywords: ['timezone converter', 'world clock converter', 'meeting planner time zone', 'est to gmt converter'],
   },

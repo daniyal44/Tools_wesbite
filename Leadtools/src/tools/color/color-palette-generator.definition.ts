@@ -19,7 +19,7 @@ export const colorPaletteGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Color Palette Generator — Harmonic Color Schemes & CSS Export | Zevylo',
+    title: 'Color Palette Generator — Harmonic Color Schemes & CSS Export | LEADTOOLS',
     description: 'Generate beautiful harmonic color palettes instantly. Explore analogous, complementary, and triadic schemes with CSS and Tailwind code exports. 100% free.',
     keywords: ['color palette generator free', 'color scheme creator', 'hex color harmony', 'tailwind palette generator'],
   },

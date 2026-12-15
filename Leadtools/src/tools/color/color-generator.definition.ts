@@ -19,7 +19,7 @@ export const colorGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Color Palette Generator — Create Harmonious Color Schemes | Zevylo',
+    title: 'Color Palette Generator — Create Harmonious Color Schemes | LEADTOOLS',
     description: 'Generate beautiful aesthetic color palettes with one click or spacebar. Lock favorite colors and copy hex codes or CSS variables instantly.',
     keywords: ['color palette generator', 'color scheme maker', 'random palette generator', 'hex color picker'],
   },

@@ -20,7 +20,7 @@ export const whitespaceCleanerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Whitespace & Line Cleaner (Remove Extra Spaces/Blank Lines) | Zevylo Tools',
+    title: 'Whitespace & Line Cleaner (Remove Extra Spaces/Blank Lines) | LEADTOOLS Tools',
     description: 'Free online text cleaner — remove extra spaces, blank lines, tabs, and line breaks, or join text into one line. 100% client-side and private.',
   },
   faq: [

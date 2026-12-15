@@ -20,7 +20,7 @@ export const findReplaceDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Find and Replace Text Online (Regex Supported) | Zevylo Tools',
+    title: 'Find and Replace Text Online (Regex Supported) | LEADTOOLS Tools',
     description: 'Free online find and replace tool with case-sensitive, whole-word, and regex modes plus live match counts. 100% client-side and private.',
   },
   faq: [

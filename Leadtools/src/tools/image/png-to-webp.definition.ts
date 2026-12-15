@@ -20,7 +20,7 @@ export const pngToWebpDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'PNG to WebP Converter — Free Batch PNG → WebP Tool | Zevylo',
+    title: 'PNG to WebP Converter — Free Batch PNG → WebP Tool | LEADTOOLS',
     description: 'Convert PNG to WebP online for free with transparency support. Batch mode, adjustable quality, 100% private in-browser conversion.',
   },
   faq: [

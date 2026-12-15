@@ -19,7 +19,7 @@ export const pdfMergeSplitDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'PDF Merge & Combine Tool — 100% Private in Browser | Zevylo',
+    title: 'PDF Merge & Combine Tool — 100% Private in Browser | LEADTOOLS',
     description: 'Merge and combine multiple PDF documents directly in your browser without uploading to external servers. Fast, secure, and free.',
   },
   faq: [
@@ -29,7 +29,7 @@ export const pdfMergeSplitDefinition: ToolDefinition = {
     },
     {
       question: 'Is there a file size limit or daily usage cap?',
-      answer: 'No! Because processing happens on your local device, Zevylo enforces zero file caps, zero wait times, and zero subscriptions.',
+      answer: 'No! Because processing happens on your local device, LEADTOOLS enforces zero file caps, zero wait times, and zero subscriptions.',
     },
   ],
   relatedTools: ['image-compressor', 'sketch-canvas', 'base64'],

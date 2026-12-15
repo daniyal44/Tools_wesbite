@@ -19,7 +19,7 @@ export const keycodeInspectorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'JavaScript KeyCode Inspector — Event.key & Event.code Tester | Zevylo',
+    title: 'JavaScript KeyCode Inspector — Event.key & Event.code Tester | LEADTOOLS',
     description: 'Press any key to inspect JavaScript keycodes, event.key, and event.code in real time. 100% free and client-side.',
   },
   faq: [

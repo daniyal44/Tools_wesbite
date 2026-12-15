@@ -19,7 +19,7 @@ export const signaturePadDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Free Digital Signature Pad — Draw & Download Signature PNG | Zevylo',
+    title: 'Free Digital Signature Pad — Draw & Download Signature PNG | LEADTOOLS',
     description: 'Draw your signature online and download high-res transparent PNGs for signing contracts, letters, and PDF documents. Free and secure.',
     keywords: ['digital signature pad', 'draw signature online', 'create e-signature', 'signature png transparent'],
   },

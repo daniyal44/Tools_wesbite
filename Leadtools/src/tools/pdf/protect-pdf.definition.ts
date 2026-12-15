@@ -19,7 +19,7 @@ export const protectPdfDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Password Protect PDF Online — 100% Free & Secure | Zevylo',
+    title: 'Password Protect PDF Online — 100% Free & Secure | LEADTOOLS',
     description: 'Protect your PDF with a password. Encrypt sensitive documents in your browser with zero server uploads and 100% private processing.',
     keywords: ['password protect pdf free', 'encrypt pdf online', 'lock pdf password', 'secure pdf'],
   },

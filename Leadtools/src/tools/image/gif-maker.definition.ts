@@ -19,7 +19,7 @@ export const gifMakerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Animated GIF Maker — Convert Images to GIF Online Free | Zevylo',
+    title: 'Animated GIF Maker — Convert Images to GIF Online Free | LEADTOOLS',
     description: 'Create animated GIFs from multiple PNG, JPG, or WebP images online for free. Set custom frame delays and dimensions in your browser.',
     keywords: ['gif maker online', 'images to gif', 'ezgif gif maker', 'create animated gif free'],
   },

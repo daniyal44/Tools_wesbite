@@ -20,7 +20,7 @@ export const textSorterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Sort Text Lines Online (Alphabetical, Numeric, Shuffle) | Zevylo Tools',
+    title: 'Sort Text Lines Online (Alphabetical, Numeric, Shuffle) | LEADTOOLS Tools',
     description: 'Free online tool to sort lines alphabetically, numerically, by length, in reverse, or shuffle them — with trim, dedupe, and case options. 100% private.',
   },
   faq: [

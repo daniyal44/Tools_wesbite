@@ -20,7 +20,7 @@ export const textRepeaterDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Text Repeater — Repeat Any Text Multiple Times | Zevylo Tools',
+    title: 'Text Repeater — Repeat Any Text Multiple Times | LEADTOOLS Tools',
     description: 'Free online text repeater. Repeat words or sentences N times with custom separators and optional line numbering. 100% client-side, no limits.',
   },
   faq: [

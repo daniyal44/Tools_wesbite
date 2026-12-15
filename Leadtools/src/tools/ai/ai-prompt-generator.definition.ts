@@ -19,7 +19,7 @@ export const aiPromptGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'AI Prompt Crafter & Midjourney Styler — Free Tool | Zevylo',
+    title: 'AI Prompt Crafter & Midjourney Styler — Free Tool | LEADTOOLS',
     description: 'Build high-converting prompts for Midjourney v6, Flux.1, and DALL-E 3. Choose camera angles, lighting conditions, artistic styles, and aspect ratios.',
     keywords: ['ai prompt generator', 'midjourney prompt crafter', 'flux prompt generator', 'prompt builder online'],
   },

@@ -19,7 +19,7 @@ export const jpgToPdfDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'JPG to PDF Converter — Free Online JPEG to PDF | Zevylo',
+    title: 'JPG to PDF Converter — Free Online JPEG to PDF | LEADTOOLS',
     description: 'Convert JPG and JPEG images to PDF online for free. Combine multiple photos into a single PDF document with custom margins and page sizes.',
     keywords: ['jpg to pdf online', 'convert jpg to pdf', 'ezgif jpg to pdf', 'free jpeg to pdf'],
   },

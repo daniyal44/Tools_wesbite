@@ -20,7 +20,7 @@ export const countdownTimerDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Countdown Timer Online (Days Until Any Event) | Zevylo Tools',
+    title: 'Countdown Timer Online (Days Until Any Event) | LEADTOOLS Tools',
     description: 'Free online countdown timer — count down the days, hours, minutes, and seconds to any date and time. New Year, launches, deadlines. 100% client-side.',
   },
   faq: [

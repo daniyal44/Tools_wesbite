@@ -19,7 +19,7 @@ export const inflationCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Inflation & Purchasing Power Calculator | Zevylo',
+    title: 'Inflation & Purchasing Power Calculator | LEADTOOLS',
     description: 'Calculate future price impact and loss of purchasing power with our free inflation calculator. See year-by-year breakdowns and cumulative inflation rates.',
     keywords: ['inflation calculator online', 'purchasing power loss calculator', 'future dollar value calculator', 'calculate inflation impact'],
   },

@@ -19,7 +19,7 @@ export const textToSpeechDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'Free Text to Speech Online — Natural TTS Voice Reader | Zevylo',
+    title: 'Free Text to Speech Online — Natural TTS Voice Reader | LEADTOOLS',
     description: 'Listen to any text read aloud with realistic voices, custom playback speed, and pitch modulation. Free, private, and unlimited client-side speech.',
     keywords: ['text to speech online', 'free tts reader', 'read text aloud online', 'speech synthesis tool'],
   },

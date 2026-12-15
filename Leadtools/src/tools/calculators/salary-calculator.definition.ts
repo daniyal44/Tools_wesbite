@@ -19,7 +19,7 @@ export const salaryCalculatorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'Salary & Hourly Wage Calculator — Convert Hourly to Annual Pay | Zevylo',
+    title: 'Salary & Hourly Wage Calculator — Convert Hourly to Annual Pay | LEADTOOLS',
     description: 'Convert hourly pay to salary, weekly, and monthly income with tax deductions. Fast, free, and completely client-side.',
   },
   faq: [

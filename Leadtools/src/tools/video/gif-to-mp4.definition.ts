@@ -19,7 +19,7 @@ export const gifToMp4Definition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: false,
   seo: {
-    title: 'GIF to MP4 Converter — Free Online GIF to Video Tool | Zevylo',
+    title: 'GIF to MP4 Converter — Free Online GIF to Video Tool | LEADTOOLS',
     description: 'Convert animated GIFs to fast, lightweight MP4 videos online for free. Cut file size by up to 90% with 100% private in-browser encoding.',
     keywords: ['gif to mp4', 'convert gif to mp4 online', 'ezgif gif to mp4 converter', 'free gif to video maker'],
   },

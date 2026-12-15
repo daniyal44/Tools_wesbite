@@ -19,7 +19,7 @@ export const hashGeneratorDefinition: ToolDefinition = {
   supportsShare: false,
   supportsCopy: true,
   seo: {
-    title: 'MD5 & SHA Hash Generator | Zevylo',
+    title: 'MD5 & SHA Hash Generator | LEADTOOLS',
     description: 'Generate MD5, SHA-256, and other common hashes instantly in your browser.',
   },
   relatedTools: ['base64', 'jwt-decoder'],
