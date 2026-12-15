@@ -13,6 +13,7 @@ import { getAIToolsByCategory } from '@/lib/ai-directory/database';
 import { AIPricing } from '@/lib/ai-directory/types';
 import { AIToolLogo } from '@/components/ai/ai-tool-logo';
 import { clampDescription } from '@/lib/seo/meta';
+import { SITE_NAME } from '@/lib/site';
 
 interface PageProps {
   params: Promise<{ category: string }>;
@@ -30,18 +31,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!category) {
     return {
-      title: 'Category Not Found | Zevylo',
+      title: `Category Not Found | ${SITE_NAME}`,
     };
   }
 
   return {
-    title: `${category.name} — AI Tools & Pricing | Zevylo`,
+    title: `${category.name} — AI Tools & Pricing | ${SITE_NAME}`,
     description: clampDescription(`Browse ${category.name.toLowerCase()} tools with pricing models, key features, limitations, and official website links. Confirm current details with each vendor.`),
     alternates: {
       canonical: `/ai-tools/${category.slug}`,
     },
     openGraph: {
-      title: `${category.name} — AI Tools & Pricing | Zevylo`,
+      title: `${category.name} — AI Tools & Pricing | ${SITE_NAME}`,
       description: category.description,
       url: `/ai-tools/${category.slug}`,
       type: 'website',

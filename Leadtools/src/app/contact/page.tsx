@@ -1,11 +1,12 @@
 import { Metadata } from 'next';
 import { ContactFormClient } from './contact-client';
 import { MessageSquare, Lightbulb, Bug } from 'lucide-react';
+import { SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Contact & Tool Request — Zevylo',
+  title: `Contact & Tool Request — ${SITE_NAME}`,
   description:
-    'Send feedback, report a bug, or request a new online tool to be added to the Zevylo platform.',
+    `Send feedback, report a bug, or request a new online tool to be added to the ${SITE_NAME} platform.`,
   alternates: {
     canonical: '/contact',
   },

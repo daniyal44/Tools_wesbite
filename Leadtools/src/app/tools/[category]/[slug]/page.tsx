@@ -5,7 +5,7 @@ import { getAllTools, getToolBySlug } from '@/lib/tools/registry';
 import { ToolPage } from '@/components/tools/tool-page';
 import { ToolRenderer } from '@/components/tools/tool-renderer';
 import { clampDescription, clampTitle } from '@/lib/seo/meta';
-import { SITE_NAME, SITE_LOGO, SITE_URL, absoluteUrl, withBrand } from '@/lib/site';
+import { SITE_NAME, SITE_LOGO, absoluteUrl, withBrand } from '@/lib/site';
 
 interface PageProps {
   params: Promise<{
@@ -32,7 +32,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const baseUrl = SITE_URL;
   const canonicalUrl = `/tools/${tool.category}/${tool.slug}`;
   const fullCanonicalUrl = absoluteUrl(canonicalUrl);
   const toolTitle = clampTitle(

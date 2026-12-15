@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
-import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
+import { SITE_NAME, SITE_URL } from '@/lib/site';
 
 export async function GET() {
   const tools = AI_TOOLS_DATABASE;

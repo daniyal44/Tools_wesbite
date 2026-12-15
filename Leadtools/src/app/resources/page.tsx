@@ -4,16 +4,17 @@ import { ChevronRight, ExternalLink, Globe, BookOpen, Shield, Code, Sparkles, Ma
 import '@/tools';
 import { getAllTools } from '@/lib/tools/registry';
 import { clampDescription } from '@/lib/seo/meta';
+import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Web Standards & Developer Resources Directory | Zevylo',
+  title: `Web Standards & Developer Resources Directory | ${SITE_NAME}`,
   description:
     clampDescription('Curated directory of authoritative web standards, developer documentation, security guidelines, and open-source utilities.'),
   alternates: {
     canonical: '/resources',
   },
   openGraph: {
-    title: 'Developer Resources & Backlink Directory | Zevylo',
+    title: `Developer Resources & Backlink Directory | ${SITE_NAME}`,
     description: 'Authoritative web specifications, developer references, and partner link directory.',
     type: 'website',
   },
