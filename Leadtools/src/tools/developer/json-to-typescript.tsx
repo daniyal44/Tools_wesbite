@@ -86,7 +86,7 @@ function generateTypeScript(
 
 const DEFAULT_JSON = `{
   "id": 101,
-  "name": "Zevylo Platform",
+  "name": "LEADTOOLS Platform",
   "isLive": true,
   "stats": {
     "totalTools": 32,

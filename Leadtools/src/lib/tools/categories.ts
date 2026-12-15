@@ -165,7 +165,8 @@ export const categories: Record<ToolCategory, CategoryDefinition> = {
     color: 'slate',
   },
 
-  // PHASE 3 EXPANSION: Additional categories required by Zevylo 2.0 prompt (50+ total)
+  // Reserved expansion slots: these activate automatically when their first
+  // tool is registered. Empty slots are excluded from navigation and sitemaps.
   website: {
     id: 'website',
     name: 'Website Tools',

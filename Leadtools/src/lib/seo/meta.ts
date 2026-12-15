@@ -15,7 +15,7 @@ export function clampDescription(input: string, max = 150): string {
  * Clauses are dropped from the end, so the leading phrase — which names the tool
  * and carries the query — survives intact:
  *
- *   "Free Video to PNG Converter — Extract Lossless PNG Frames | Zevylo"
+ *   "Free Video to PNG Converter — Extract Lossless PNG Frames | LEADTOOLS"
  *     -> "Free Video to PNG Converter — Extract Lossless PNG Frames"
  *
  * The brand suffix goes first, then qualifiers, then a trailing parenthetical.

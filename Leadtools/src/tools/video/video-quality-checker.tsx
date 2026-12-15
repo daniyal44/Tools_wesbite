@@ -212,7 +212,7 @@ export default function VideoQualityChecker() {
                     </span>
                   ) : (
                     <span className="text-amber-600 flex items-center gap-1">
-                      <Info className="h-3.5 w-3.5" /> Over 25MB (Compress with Zevylo)
+                      <Info className="h-3.5 w-3.5" /> Over 25MB (use the video compressor)
                     </span>
                   )}
                 </div>

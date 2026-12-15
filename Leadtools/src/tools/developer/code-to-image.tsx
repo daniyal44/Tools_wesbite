@@ -95,7 +95,7 @@ const GRADIENTS = [
   { id: 'transparent', label: 'Transparent', css: 'transparent' },
 ];
 
-const DEFAULT_CODE = `// Zevylo Code to Image Generator
+const DEFAULT_CODE = `// LEADTOOLS Code to Image Generator
 async function fetchTools() {
   const response = await fetch('/api/tools');
   const data = await response.json();
@@ -286,7 +286,7 @@ export default function CodeToImage() {
       if (!canvas) return;
 
       const link = document.createElement('a');
-      link.download = `${title.replace(/\.[^/.]+$/, '') || 'code'}-zevylo.png`;
+      link.download = `${title.replace(/\.[^/.]+$/, '') || 'code'}-leadtools.png`;
       link.href = canvas.toDataURL('image/png');
       link.click();
     } finally {

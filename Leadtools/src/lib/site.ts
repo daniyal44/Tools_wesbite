@@ -46,10 +46,10 @@ const RETIRED_BRANDS = /Zevylo/gi;
  * Normalises a stored string (tool SEO title, description, FAQ answer …) so it
  * carries the current brand and host.
  *
- * ~200 tool definitions still spell the old brand inside their `seo.title` and
- * `seo.description`. Rewriting each one by hand is a large, error-prone diff
- * that future additions would repeat; normalising once at render time keeps a
- * single source of truth and fixes every existing tool in one place.
+ * The source strings were rewritten by `scripts/rebrand-leadtools.mjs` and the
+ * registry normalises definitions as they register. This function remains as
+ * the final guard for copy that predates the migration or is restored from
+ * history, so a single legacy string cannot leak the old brand to a page.
  */
 export function withBrand(input: string): string {
   return input

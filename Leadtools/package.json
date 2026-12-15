@@ -18,7 +18,6 @@
     "rebrand": "node scripts/rebrand-leadtools.mjs",
     "audit:titles": "node scripts/audit-tool-titles.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
-    "blog": "node scripts/generate-blog.mjs",
     "verify:deploy": "node scripts/verify-deploy.mjs",
     "verify:sitemap": "node scripts/validate-sitemap.mjs",
     "docs:catalog": "node scripts/generate-tools-catalog.mjs"

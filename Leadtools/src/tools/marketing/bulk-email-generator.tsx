@@ -27,7 +27,7 @@ We recently developed a new toolsuite that cuts manual repetitive workflows by o
 Would you be open to checking out a 3-minute demo link later this week?
 
 Best regards,
-The Zevylo Team`
+The LEADTOOLS Team`
   );
 
   const [currentIndex, setCurrentIndex] = useState<number>(0);

@@ -182,7 +182,7 @@ const TRANSFORMERS: FontTransformer[] = [
 ];
 
 export default function StylishTextGenerator() {
-  const [input, setInput] = useState<string>('Zevylo Aesthetic Studio');
+  const [input, setInput] = useState<string>('LEADTOOLS Aesthetic Studio');
   const [copiedIndex, setCopiedIndex] = useState<number | null>(null);
   const [filterCategory, setFilterCategory] = useState<string>('All');
   const [search, setSearch] = useState<string>('');
@@ -313,7 +313,7 @@ export default function StylishTextGenerator() {
             </div>
           </div>
           <div className="text-sm text-gray-800 dark:text-gray-200 whitespace-pre-wrap font-medium">
-            {TRANSFORMERS[1].transform(input || 'Zevylo Studio')}
+            {TRANSFORMERS[1].transform(input || 'LEADTOOLS Studio')}
             {'\n'}
             {TRANSFORMERS[5].transform('Creative Engineer & Digital Maker')}
             {'\n'}

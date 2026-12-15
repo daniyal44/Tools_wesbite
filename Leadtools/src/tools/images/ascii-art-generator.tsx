@@ -24,7 +24,7 @@ const DENSITY_PALETTE = '@%#*+=-:. ';
 
 export default function AsciiArtGenerator() {
   const [mode, setMode] = useState<'text' | 'image'>('text');
-  const [textInput, setTextInput] = useState('ZEVYLO');
+  const [textInput, setTextInput] = useState('TOOLS');
   const [charWidth, setCharWidth] = useState(60);
   const [invert, setInvert] = useState(false);
   const [imageAscii, setImageAscii] = useState('');
@@ -188,7 +188,7 @@ export default function AsciiArtGenerator() {
               value={textInput}
               onChange={(e) => setTextInput(e.target.value)}
               className="w-full h-11 px-4 rounded-xl border border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 font-mono text-sm uppercase font-bold"
-              placeholder="ZEVYLO"
+              placeholder="TOOLS"
             />
           </div>
         ) : (

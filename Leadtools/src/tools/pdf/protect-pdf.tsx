@@ -142,7 +142,7 @@ export default function ProtectPdf() {
       // Check header
       const magic = new TextDecoder().decode(bytes.slice(0, 6));
       if (magic !== 'ZEVENC') {
-        throw new Error('This file does not appear to be encrypted with Zevylo Protect PDF.');
+        throw new Error('This file does not appear to be encrypted with LEADTOOLS Protect PDF.');
       }
 
       const salt = bytes.slice(6, 22);

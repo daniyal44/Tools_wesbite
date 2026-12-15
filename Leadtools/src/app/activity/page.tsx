@@ -53,10 +53,8 @@ function buildYearGrid(year: number, counts: Map<string, number>): YearGrid {
   const monthNames = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   const months = monthNames.map((label, month) => {
     const firstOfMonth = new Date(Date.UTC(year, month, 1));
-    const offset = firstOfMonth.getUTCDay();
     const dayIndex = Math.floor((firstOfMonth.getTime() - first.getTime()) / 86400000) + leading;
-    const weekIndex = Math.floor((dayIndex - offset + offset) / 7);
-    return { label, weekIndex };
+    return { label, weekIndex: Math.floor(dayIndex / 7) };
   });
 
   return { weeks, months };

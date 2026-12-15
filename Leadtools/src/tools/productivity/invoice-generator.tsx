@@ -21,7 +21,7 @@ export default function InvoiceGenerator() {
   const [currencySymbol, setCurrencySymbol] = useState('$');
 
   // Sender info
-  const [senderName, setSenderName] = useState('Zevylo Creative Agency');
+  const [senderName, setSenderName] = useState('LEADTOOLS Creative Agency');
   const [senderEmail, setSenderEmail] = useState('billing@leadtools.netlify.app');
   const [senderAddress, setSenderAddress] = useState('100 Innovation Way\nSan Francisco, CA 94107');
 
@@ -98,7 +98,7 @@ export default function InvoiceGenerator() {
           <div>
             <span className="text-3xl font-black text-blue-600 tracking-tight">INVOICE</span>
             <div className="mt-2 text-xs font-semibold text-gray-500 uppercase tracking-wider">
-              Zevylo Invoice Engine
+              LEADTOOLS Invoice Engine
             </div>
           </div>
 

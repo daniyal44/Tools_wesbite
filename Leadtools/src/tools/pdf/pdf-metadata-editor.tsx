@@ -192,7 +192,7 @@ export default function PdfMetadataEditor() {
                 type="text"
                 value={creator}
                 onChange={(e) => setCreator(e.target.value)}
-                placeholder="e.g. Microsoft Word, LaTeX, Zevylo"
+                placeholder="e.g. Microsoft Word, LaTeX, LEADTOOLS"
                 className="w-full rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-950 px-4 py-2.5 font-medium text-gray-900 dark:text-gray-100 focus:outline-none focus:ring-2 focus:ring-blue-500"
               />
             </div>

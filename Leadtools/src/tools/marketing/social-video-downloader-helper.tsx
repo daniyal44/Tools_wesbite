@@ -172,8 +172,8 @@ export default function SocialVideoDownloaderHelper() {
           <div className="p-4 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-start gap-3 text-xs text-amber-200">
             <ShieldAlert className="w-5 h-5 shrink-0 text-amber-400 mt-0.5" />
             <div>
-              <strong className="block font-semibold mb-1 text-amber-300">Client-Side Privacy Guarantee</strong>
-              Zevylo parses links directly in your browser. We never track your URLs, store your video history, or proxy your IP address. Always respect copyright and content creators terms of service when saving public educational media.
+              <strong className="block font-semibold mb-1 text-amber-300">How the helper works</strong>
+              It extracts the video identifier from a link you paste and writes a short note for the official download service. The link is processed in the page and is not submitted to a LEADTOOLS server. Normal page requests and hosting logs still occur. Always respect copyright and the platform&apos;s terms when saving media.
             </div>
           </div>
         </div>

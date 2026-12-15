@@ -9,7 +9,10 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/'],
+        // API routes are private. The tools directory exposes client-side
+        // search only via a query string, which should not be crawled as
+        // separate pages.
+        disallow: ['/api/', '/*?q='],
       },
       {
         userAgent: 'Googlebot-Image',

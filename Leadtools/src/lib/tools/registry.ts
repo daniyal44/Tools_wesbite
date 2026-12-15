@@ -1,13 +1,37 @@
 import { ToolDefinition, ToolCategory } from './types';
+import { withBrand } from '../site';
 
 // Central tool registry - all tools register here
 const toolRegistry: Map<string, ToolDefinition> = new Map();
+
+/**
+ * Normalises stored copy once, at registration, so a definition that still
+ * carries retired branding cannot reach a title, description, card or FAQ.
+ * The source strings should be clean (scripts/rebrand-leadtools.mjs); this is
+ * the second line of defence for copy added later or restored from history.
+ */
+function normaliseCopy(tool: ToolDefinition): ToolDefinition {
+  return {
+    ...tool,
+    shortDescription: withBrand(tool.shortDescription),
+    longDescription: withBrand(tool.longDescription),
+    seo: {
+      ...tool.seo,
+      title: withBrand(tool.seo.title),
+      description: withBrand(tool.seo.description),
+    },
+    faq: tool.faq?.map((entry) => ({
+      question: withBrand(entry.question),
+      answer: withBrand(entry.answer),
+    })),
+  };
+}
 
 export function registerTool(tool: ToolDefinition): void {
   if (toolRegistry.has(tool.id)) {
     console.warn(`Tool "${tool.id}" is already registered. Overwriting.`);
   }
-  toolRegistry.set(tool.id, tool);
+  toolRegistry.set(tool.id, normaliseCopy(tool));
 }
 
 export function registerTools(tools: ToolDefinition[]): void {

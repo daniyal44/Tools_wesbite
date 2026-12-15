@@ -454,8 +454,8 @@ export function ToolPage({ tool, children }: ToolPageProps) {
       </section>
 
       {/* Per-tool data-handling panel, generated from the tool's own flags.
-          This replaces a hardcoded "Zevylo vs legacy tools" comparison table
-          that made the same comparative claims on all 213 tool pages. */}
+          This replaces a hardcoded comparison table that made the same claims
+          on all tool pages. */}
       <section
         aria-labelledby="data-handling"
         className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-5 shadow-xs"

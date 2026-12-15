@@ -52,7 +52,7 @@ function validateXml(xml: string): { ok: boolean; error?: string } {
 }
 
 export default function XmlFormatter() {
-  const [input, setInput] = useState('<note><to>User</to><from>Zevylo</from><body>Hello world</body></note>');
+  const [input, setInput] = useState('<note><to>User</to><from>LEADTOOLS</from><body>Hello world</body></note>');
   const [indentSize, setIndentSize] = useState(2);
   const [copied, setCopied] = useState(false);
 

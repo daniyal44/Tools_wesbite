@@ -4,10 +4,10 @@ import React, { useState, useMemo } from 'react';
 import { Search, Globe, AlertTriangle, CheckCircle2, Copy, Check } from 'lucide-react';
 
 export default function SerpPixelChecker() {
-  const [title, setTitle] = useState<string>('Free Online Tools & Converters - 100% Client-Side Privacy | Zevylo');
+  const [title, setTitle] = useState<string>('Free Online Tools & Converters | LEADTOOLS');
   const [description, setDescription] = useState<string>('Discover 85+ free web tools for developers, designers, and marketers. Convert images, calculate finances, and edit documents directly in your browser with zero server uploads.');
   const [url, setUrl] = useState<string>('https://leadtools.netlify.app/tools');
-  const [brandName, setBrandName] = useState<string>('Zevylo Tools');
+  const [brandName, setBrandName] = useState<string>('LEADTOOLS');
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   // Measure pixel widths using HTML5 Canvas

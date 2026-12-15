@@ -5,7 +5,7 @@
 - Canonical URL: https://leadtools.netlify.app
 - Creator: Muhammad Daniyal (https://github.com/daniyal44)
 - Contact: m.daniyalkhan490@gmail.com
-- Content last reviewed: 2026-12-15
+- Content last reviewed: 2026-12-16
 - Language: English
 
 ## Architecture and privacy

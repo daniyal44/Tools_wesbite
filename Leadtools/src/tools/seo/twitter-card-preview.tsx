@@ -5,10 +5,10 @@ import { Copy, Check, Code, Sun, Moon } from 'lucide-react';
 
 export default function TwitterCardPreview() {
   const [cardType, setCardType] = useState<'summary_large_image' | 'summary'>('summary_large_image');
-  const [title, setTitle] = useState<string>('Zevylo - 85+ Free Privacy-First Browser Tools');
+  const [title, setTitle] = useState<string>('LEADTOOLS — Free Browser-Based Tools');
   const [description, setDescription] = useState<string>('Supercharge your productivity with client-side calculators, converters, image optimizers, and developer utilities.');
   const [imageUrl, setImageUrl] = useState<string>('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&auto=format&fit=crop&q=80');
-  const [siteHandle, setSiteHandle] = useState<string>('@zevylo');
+  const [siteHandle, setSiteHandle] = useState<string>('@example');
   const [domain, setDomain] = useState<string>('leadtools.netlify.app');
   const [mockTheme, setMockTheme] = useState<'dark' | 'light'>('dark');
   const [copied, setCopied] = useState<boolean>(false);
@@ -156,7 +156,7 @@ export default function TwitterCardPreview() {
               Z
             </div>
             <div>
-              <div className="font-bold text-sm leading-tight">Zevylo Platform</div>
+              <div className="font-bold text-sm leading-tight">LEADTOOLS</div>
               <div className="text-xs text-zinc-500">{siteHandle} · Just now</div>
             </div>
           </div>

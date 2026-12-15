@@ -1392,50 +1392,25 @@ export default function VideoFrameExtractor({
           </p>
         </div>
 
-        {/* Comparison Matrix: Ezgif vs Zevylo */}
+        {/* How this page handles your video */}
         <div className="space-y-4">
           <h3 className="text-base font-bold text-gray-900 dark:text-white flex items-center gap-2">
             <CheckCircle2 className="w-5 h-5 text-emerald-400" />
-            Why Zevylo Outperforms Ezgif Video Converter
+            How this page handles your video
           </h3>
-          <div className="overflow-x-auto rounded-xl border border-gray-200 dark:border-gray-800">
-            <table className="w-full text-xs text-left">
-              <thead className="bg-gray-100 dark:bg-white/10 text-gray-900 dark:text-white font-bold">
-                <tr>
-                  <th className="p-3">Feature</th>
-                  <th className="p-3">Ezgif.com</th>
-                  <th className="p-3 text-cyan-400">Zevylo (Modern Standard)</th>
-                </tr>
-              </thead>
-              <tbody className="divide-y divide-white/5">
-                <tr className="bg-white dark:bg-gray-900">
-                  <td className="p-3 font-semibold text-gray-900 dark:text-white">Data Privacy & Security</td>
-                  <td className="p-3 text-red-400">Uploaded to third-party EU servers</td>
-                  <td className="p-3 text-emerald-400 font-bold">100% In-Browser Local (0 Uploads)</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-semibold text-gray-900 dark:text-white">Max Video File Size</td>
-                  <td className="p-3 text-red-400">Capped at 100MB</td>
-                  <td className="p-3 text-emerald-400 font-bold">Unlimited (Any file size your device supports)</td>
-                </tr>
-                <tr className="bg-white dark:bg-gray-900">
-                  <td className="p-3 font-semibold text-gray-900 dark:text-white">Advertisements & Popups</td>
-                  <td className="p-3 text-red-400">5-8 banners, video ads, sticky popups</td>
-                  <td className="p-3 text-emerald-400 font-bold">0 Ads (Clean, uninterrupted workspace)</td>
-                </tr>
-                <tr>
-                  <td className="p-3 font-semibold text-gray-900 dark:text-white">ZIP Archive Creation</td>
-                  <td className="p-3 text-amber-400">Generated on server with queue delay</td>
-                  <td className="p-3 text-emerald-400 font-bold">Instant client-side zero-dep ZIP builder</td>
-                </tr>
-                <tr className="bg-white dark:bg-gray-900">
-                  <td className="p-3 font-semibold text-gray-900 dark:text-white">Interactive Frame Inspection</td>
-                  <td className="p-3 text-gray-500 dark:text-zinc-400">Basic static list</td>
-                  <td className="p-3 text-emerald-400 font-bold">Full Lightbox modal + Clipboard Copy</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <dl className="grid gap-3 sm:grid-cols-2 text-xs">
+            {[
+              ['Where frames are extracted', 'In this browser tab, using the video decoder built into your browser. The file is not uploaded to a LEADTOOLS application server.'],
+              ['File size', 'Bounded by your device memory and the browser decoder, not by a fixed upload cap. Very large files can fail on low-memory devices.'],
+              ['Output', 'Individual JPEG, PNG or WebP frames, or a ZIP archive built in the page when you choose several frames.'],
+              ['Network activity', 'Normal page requests, hosting logs and advertising still occur as described in the privacy policy.'],
+            ].map(([term, description]) => (
+              <div key={term} className="rounded-xl border border-gray-200 dark:border-gray-800 p-4 space-y-1">
+                <dt className="font-bold text-gray-900 dark:text-white">{term}</dt>
+                <dd className="text-gray-500 dark:text-zinc-400 leading-relaxed">{description}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
 
         {/* How to use Step-by-Step */}
@@ -1479,7 +1454,7 @@ export default function VideoFrameExtractor({
         {/* Complete Ezgif Converter Directory Grid */}
         <div className="space-y-4 pt-4 border-t border-gray-200 dark:border-gray-800">
           <h3 className="text-sm font-bold text-gray-900 dark:text-white">
-            Explore All Free Converters & Multimedia Tools on Zevylo
+            Explore All Free Converters & Multimedia Tools on LEADTOOLS
           </h3>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2 text-xs">
             <Link href="/tools/video/video-to-gif" className="p-2 rounded-lg bg-white dark:bg-gray-900 hover:bg-white/10 text-gray-600 dark:text-zinc-300 hover:text-cyan-400 transition-colors">

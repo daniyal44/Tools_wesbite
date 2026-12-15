@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Play, Pause, Square, Volume2, Sparkles, Mic, Sliders } from 'lucide-react';
 
 const SAMPLES = [
-  'Welcome to Zevylo! The modern, private, client-side web utility platform designed for creators, developers, and makers.',
+  'Welcome to LEADTOOLS! A free, browser-based utility platform for creators, developers, and makers.',
   'Success is not final, failure is not fatal: it is the courage to continue that counts. Keep building and innovating every day.',
   'Attention all passengers, flight 404 to Silicon Valley is now boarding at Gate 12. Please have your boarding pass and identification ready.',
 ];
