@@ -4,24 +4,37 @@ import { categoryList } from '@/lib/tools/categories';
 import { AI_CATEGORIES } from '@/lib/ai-directory/categories';
 import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
 
+/**
+ * Canonical-only sitemap.
+ *
+ * `lastModified` is intentionally omitted. It used to be set to `new Date()`
+ * on every request, which stamped all 566 URLs with the current date on every
+ * render. Google only honours <lastmod> when it is verifiably accurate, so a
+ * build-time timestamp on every entry is noise rather than a crawl hint.
+ * Re-add real per-URL modification dates if and when content changes are
+ * tracked.
+ *
+ * Retired /articles/*, /blog/* and /ai-tools/article/* URLs must never be
+ * listed here: they redirect. /blog is retired (it only listed generated
+ * review stubs); individual retired /blog/:slug URLs 308 to the AI profile.
+ */
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://zevylo.netlify.app';
-  const now = new Date();
 
   // ── 1️⃣ Static platform pages ─────────────────────────────
   const staticPages: MetadataRoute.Sitemap = [
-    { url: baseUrl, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
-    { url: `${baseUrl}/tools`, lastModified: now, changeFrequency: 'weekly', priority: 0.95 },
-    { url: `${baseUrl}/categories`, lastModified: now, changeFrequency: 'weekly', priority: 0.85 },
-    { url: `${baseUrl}/ai-tools`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
-    { url: `${baseUrl}/ai-tools/categories`, lastModified: now, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${baseUrl}/sitemap`, lastModified: now, changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${baseUrl}/resources`, lastModified: now, changeFrequency: 'monthly', priority: 0.5 },
-    { url: `${baseUrl}/blog`, lastModified: now, changeFrequency: 'weekly', priority: 0.6 },
-    { url: `${baseUrl}/about`, lastModified: now, changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${baseUrl}/contact`, lastModified: now, changeFrequency: 'yearly', priority: 0.6 },
-    { url: `${baseUrl}/privacy`, lastModified: now, changeFrequency: 'yearly', priority: 0.4 },
-    { url: `${baseUrl}/terms`, lastModified: now, changeFrequency: 'yearly', priority: 0.4 },
+    { url: baseUrl, changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${baseUrl}/tools`, changeFrequency: 'weekly', priority: 0.95 },
+    { url: `${baseUrl}/categories`, changeFrequency: 'weekly', priority: 0.85 },
+    { url: `${baseUrl}/ai-tools`, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${baseUrl}/ai-tools/categories`, changeFrequency: 'monthly', priority: 0.7 },
+    { url: `${baseUrl}/sitemap`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/resources`, changeFrequency: 'monthly', priority: 0.5 },
+    { url: `${baseUrl}/about`, changeFrequency: 'monthly', priority: 0.6 },
+    { url: `${baseUrl}/contact`, changeFrequency: 'yearly', priority: 0.6 },
+    { url: `${baseUrl}/privacy`, changeFrequency: 'yearly', priority: 0.4 },
+    { url: `${baseUrl}/terms`, changeFrequency: 'yearly', priority: 0.4 },
+    { url: `${baseUrl}/badges`, changeFrequency: 'monthly', priority: 0.4 },
   ];
 
   // ── 2️⃣ Tools category hub pages ───────────────────────────
@@ -30,7 +43,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .sort((a, b) => a.slug.localeCompare(b.slug))
     .map((cat) => ({
       url: `${baseUrl}/tools/${cat.slug}`,
-      lastModified: now,
       changeFrequency: 'weekly',
       priority: 0.8,
     }));
@@ -41,7 +53,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .sort((a, b) => a.slug.localeCompare(b.slug))
     .map((cat) => ({
       url: `${baseUrl}/ai-tools/${cat.slug}`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.7,
     }));
@@ -55,7 +66,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })
     .map((tool) => ({
       url: `${baseUrl}/tools/${tool.category}/${tool.slug}`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.75,
     }));
@@ -66,7 +76,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .sort((a, b) => a.slug.localeCompare(b.slug))
     .map((tool) => ({
       url: `${baseUrl}/ai-tools/tool/${tool.slug}`,
-      lastModified: now,
       changeFrequency: 'monthly',
       priority: 0.6,
     }));
@@ -80,4 +89,3 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...aiToolPages,
   ];
 }
-

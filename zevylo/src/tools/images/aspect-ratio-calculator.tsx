@@ -6,18 +6,64 @@ import { copyToClipboard } from '@/lib/utils';
 
 interface RatioPreset {
   label: string;
+  /** URL-safe anchor id, e.g. #16-9 */
+  slug: string;
   w: number;
   h: number;
   name: string;
+  /** Common resolutions for this ratio (documented reference values) */
+  resolutions: string;
 }
 
 const PRESETS: RatioPreset[] = [
-  { label: '16:9', w: 16, h: 9, name: 'Widescreen / YouTube / 1080p' },
-  { label: '4:3', w: 4, h: 3, name: 'Standard TV / iPad / Classic' },
-  { label: '1:1', w: 1, h: 1, name: 'Square / Instagram Post' },
-  { label: '9:16', w: 9, h: 16, name: 'Vertical / TikTok / Shorts / Story' },
-  { label: '21:9', w: 21, h: 9, name: 'Cinematic / Ultrawide Monitor' },
-  { label: '3:2', w: 3, h: 2, name: 'Classic 35mm Photography' },
+  {
+    label: '16:9',
+    slug: '16-9',
+    w: 16,
+    h: 9,
+    name: 'Widescreen / YouTube / 1080p',
+    resolutions: '1280 × 720 (HD), 1920 × 1080 (Full HD), 2560 × 1440 (QHD), 3840 × 2160 (4K UHD)',
+  },
+  {
+    label: '4:3',
+    slug: '4-3',
+    w: 4,
+    h: 3,
+    name: 'Standard TV / iPad / Classic',
+    resolutions: '1024 × 768 (XGA), 1600 × 1200 (UXGA), 2048 × 1536 (iPad)',
+  },
+  {
+    label: '1:1',
+    slug: '1-1',
+    w: 1,
+    h: 1,
+    name: 'Square / Instagram Post',
+    resolutions: '1080 × 1080 (Instagram post), 2048 × 2048',
+  },
+  {
+    label: '9:16',
+    slug: '9-16',
+    w: 9,
+    h: 16,
+    name: 'Vertical / TikTok / Shorts / Story',
+    resolutions: '720 × 1280 (HD), 1080 × 1920 (Full HD)',
+  },
+  {
+    label: '21:9',
+    slug: '21-9',
+    w: 21,
+    h: 9,
+    name: 'Cinematic / Ultrawide Monitor',
+    resolutions: '2560 × 1080, 3440 × 1440 (UWQHD)',
+  },
+  {
+    label: '3:2',
+    slug: '3-2',
+    w: 3,
+    h: 2,
+    name: 'Classic 35mm Photography',
+    resolutions: '3000 × 2000 (6 MP), 6000 × 4000 (24 MP)',
+  },
 ];
 
 export default function AspectRatioCalculator() {
@@ -207,6 +253,51 @@ export default function AspectRatioCalculator() {
           </button>
         </div>
       </div>
+
+      {/*
+        Ratio reference. Each standard ratio is a linkable section
+        (/tools/image/aspect-ratio-calculator#16-9, #4-3, #1-1, #9-16, #21-9,
+        #3-2) so the specific-ratio queries — "16 9 calculator", "4 3 ratio" —
+        have a matching, crawlable heading on this one page instead of needing
+        separate per-ratio URLs. scroll-mt keeps the heading clear of the sticky
+        header when jumped to.
+      */}
+      <section aria-labelledby="ratio-reference" className="space-y-3">
+        <h2
+          id="ratio-reference"
+          className="text-base font-bold text-gray-900 dark:text-gray-100 scroll-mt-24"
+        >
+          Standard aspect ratio reference
+        </h2>
+        <p className="text-sm text-gray-600 dark:text-gray-400">
+          Common ratios with their typical resolutions. Use a preset to load it
+          into the calculator above; the width stays fixed unless you have locked
+          the height instead.
+        </p>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {PRESETS.map((p) => (
+            <section
+              key={p.slug}
+              id={p.slug}
+              className="scroll-mt-24 rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-4 space-y-1.5"
+            >
+              <h3 className="text-sm font-bold text-gray-900 dark:text-gray-100">
+                {p.label} — {p.name}
+              </h3>
+              <p className="text-xs text-gray-600 dark:text-gray-400">
+                Common sizes: {p.resolutions}
+              </p>
+              <button
+                onClick={() => applyPreset(p)}
+                className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                Use {p.label} in the calculator
+              </button>
+            </section>
+          ))}
+        </div>
+      </section>
     </div>
   );
 }

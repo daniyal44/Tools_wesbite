@@ -7,6 +7,11 @@ export const metadata: Metadata = {
   title: 'Zevylo Badges & Backlink Widgets — Embed on Your Site',
   description:
     'Add official Zevylo badges, markdown shields, and embeddable widgets to your website, blog, or GitHub repository. High-authority vector badges.',
+  // Without this the page inherits the root layout canonical and declares
+  // itself a duplicate of the homepage, which prevents it from being indexed.
+  alternates: {
+    canonical: '/badges',
+  },
   openGraph: {
     title: 'Zevylo Badges & Backlink Widgets',
     description: 'Add official Zevylo badges, markdown shields, and widgets to your website or GitHub repo.',

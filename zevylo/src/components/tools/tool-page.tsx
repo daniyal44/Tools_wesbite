@@ -14,7 +14,7 @@ import {
   Lock,
   Zap,
 } from "lucide-react";
-import { ToolDefinition } from "@/lib/tools/types";
+import { ToolDefinition, ToolFAQ } from "@/lib/tools/types";
 import { getToolById, getToolBySlug, getToolsByCategory } from "@/lib/tools/registry";
 import { Card, CardContent } from "@/components/ui";
 import { ToolInteractiveBar } from "./tool-interactive-bar";
@@ -57,21 +57,23 @@ export function ToolPage({ tool, children }: ToolPageProps) {
     "image": {
       "@type": "ImageObject",
       "url": "https://zevylo.netlify.app/images/Zevylo_logo.png",
-      "caption": `${tool.name} — 100% Free In-Browser Tool by Zevylo`,
-      "width": 1200,
-      "height": 630,
-    },
-    "screenshot": {
-      "@type": "ImageObject",
-      "url": "https://zevylo.netlify.app/images/Zevylo_logo.png",
-      "caption": `${tool.name} client-side web application interface`,
+      "caption": `${tool.name} — free online tool by Zevylo`,
       "width": 1200,
       "height": 630,
     },
     "featureList": [
-      "Client-side browser processing",
-      "No tool-input upload to a Zevylo server",
-      "No account or subscription required",
+      ...(tool.executionMode === 'client'
+        ? [
+            "Client-side browser processing",
+            "Tool input is not uploaded to a Zevylo server",
+          ]
+        : [
+            tool.executionMode === 'ai'
+              ? "AI processing via a model provider"
+              : "Server-side or third-party processing",
+          ]),
+      tool.requiresAuth ? "Sign-in required" : "No account or subscription required",
+      tool.requiresUpload ? "File input supported" : "No file upload required",
       "Works in modern desktop and mobile browsers",
     ],
   };
@@ -101,27 +103,141 @@ export function ToolPage({ tool, children }: ToolPageProps) {
     ],
   };
 
-  // Guaranteed Rich FAQs for 100% of tools (AEO & Featured Snippets engine)
-  const effectiveFaqs = (tool.faq && tool.faq.length > 0)
-    ? tool.faq
-    : [
-        {
-          question: `Is ${tool.name} free to use?`,
-          answer: `Yes. ${tool.name} is free to use with no account and no subscription. Advertising supports the site.`,
-        },
-        {
-          question: `Are my files or inputs uploaded to a Zevylo server?`,
-          answer: `No. ${tool.name} processes its input in the page. Zevylo has no application server that receives your tool input. Normal page requests still reach the hosting provider.`,
-        },
-        {
-          question: `Does ${tool.name} work on mobile browsers?`,
-          answer: `Yes, ${tool.name} is fully responsive and compatible with Chrome, Safari, Edge, Firefox, and all modern mobile and desktop operating systems.`,
-        },
-        {
-          question: `What affects how long ${tool.name} takes?`,
-          answer: `There is no upload queue. Processing time depends on the size and format of your input and on your device's CPU and memory. Very large inputs may fail on low-memory devices.`,
-        },
-      ];
+  // ── Per-tool copy ────────────────────────────────────────────
+  // Everything below is derived from this tool's own definition, so the visible
+  // how-to box and the FAQPage/HowTo schema differ between tools and stay
+  // truthful for the one non-browser tool. The previous copy asserted
+  // client-side processing and "files are read from local memory" on every page.
+  const inputNoun: string =
+    ({
+      image: 'image',
+      video: 'video',
+      audio: 'audio clip',
+      pdf: 'PDF',
+      text: 'text',
+      developer: 'code or data',
+      converters: 'file or value',
+      calculators: 'values',
+      'date-time': 'date or time',
+      generators: 'settings',
+      color: 'colour value',
+      seo: 'URL or text',
+      security: 'value',
+      business: 'figures',
+      education: 'text',
+      productivity: 'input',
+      marketing: 'text',
+      ai: 'text',
+    } as Partial<Record<ToolDefinition['category'], string>>)[tool.category] ?? 'input';
+
+  const runsInBrowser = tool.executionMode === 'client';
+
+  const processingTarget =
+    tool.executionMode === 'ai'
+      ? 'an AI model provider'
+      : tool.executionMode === 'external-api'
+        ? 'a third-party service'
+        : 'a Zevylo server';
+
+  const outputOptions: string[] = [];
+  if (tool.supportsDownload) outputOptions.push('download the result');
+  if (tool.supportsCopy) outputOptions.push('copy it to the clipboard');
+  if (tool.supportsShare) outputOptions.push('share a link to it');
+  const outputFact =
+    outputOptions.length === 0
+      ? 'The result stays on the page.'
+      : `You can ${
+          outputOptions.length === 1
+            ? outputOptions[0]
+            : `${outputOptions.slice(0, -1).join(', ')} or ${outputOptions[outputOptions.length - 1]}`
+        }.`;
+
+  const batchFact = tool.supportsBatch
+    ? 'Several items can be processed in one run.'
+    : 'It processes one item per run.';
+
+  const introLine = `${tool.name} ${
+    runsInBrowser
+      ? 'processes its input in your browser tab'
+      : `sends its input to ${processingTarget}`
+  }.`;
+
+  const timingLine = runsInBrowser
+    ? `How long it takes depends on the size of your ${inputNoun} and on your device.`
+    : `How long it takes depends on the size of your ${inputNoun} and on how quickly ${processingTarget} responds.`;
+
+  const quickAnswer = runsInBrowser
+    ? `To use ${tool.name}, ${
+        tool.requiresUpload
+          ? `choose the ${inputNoun} you want to process`
+          : `enter the ${inputNoun} in the interface`
+      } above and run it. The work happens in this browser tab and your tool input is not sent to a Zevylo server; very large inputs may be limited by your device's memory.`
+    : `To use ${tool.name}, ${
+        tool.requiresUpload ? `choose the ${inputNoun}` : `enter the ${inputNoun}`
+      } above and run it. Your input is sent to ${processingTarget} to produce the result.`;
+
+  const howToSteps = [
+    {
+      name: tool.requiresUpload ? 'Add your file' : 'Enter your input',
+      text: tool.requiresUpload
+        ? `Choose the ${inputNoun} you want to process. ${
+            runsInBrowser
+              ? 'It is read inside the browser tab, not uploaded.'
+              : `It is sent to ${processingTarget} for processing.`
+          }`
+        : `Type or paste the ${inputNoun} ${tool.name} needs into the page. ${
+            runsInBrowser
+              ? 'Nothing is sent to a Zevylo server.'
+              : `It is sent to ${processingTarget} for processing.`
+          }`,
+    },
+    {
+      name: runsInBrowser ? 'Run it in the browser' : 'Run it',
+      text: runsInBrowser
+        ? `Processing happens in the page with no upload queue. ${batchFact}`
+        : `The tool returns the result after ${processingTarget} responds. ${batchFact}`,
+    },
+    {
+      name: 'Take the result',
+      text: tool.requiresAuth
+        ? `${outputFact} This tool asks you to sign in first.`
+        : `${outputFact} No account is needed.`,
+    },
+  ];
+
+  // Guaranteed Rich FAQs for 100% of tools (AEO & Featured Snippets engine).
+  // The fallbacks are generated per tool so the FAQPage schema is accurate and
+  // no two tools emit the identical four answers.
+  const generatedFaqs: ToolFAQ[] = [
+    {
+      question: `Is ${tool.name} free to use?`,
+      answer: tool.requiresAuth
+        ? `Yes. ${tool.name} is free, but it asks you to sign in before you use it. There is no subscription.`
+        : `Yes. ${tool.name} is free, with no account and no subscription.`,
+    },
+    {
+      question: `What happens to the ${inputNoun} I ${tool.requiresUpload ? 'choose' : 'enter'}?`,
+      answer: tool.requiresUpload
+        ? runsInBrowser
+          ? `No. The ${inputNoun} is read inside the browser tab and is not uploaded. Normal page requests still reach the hosting provider.`
+          : `It is sent to ${processingTarget} for processing, and the result comes back to the page.`
+        : runsInBrowser
+          ? `Nothing is uploaded. ${tool.name} works from the ${inputNoun} you type or paste in the page and does not send it to a Zevylo server.`
+          : `What you enter is sent to ${processingTarget} for processing, and the result comes back to the page.`,
+    },
+    {
+      question: `Does ${tool.name} work on mobile browsers?`,
+      answer: `Yes. ${tool.name} works in Chrome, Safari, Edge and Firefox on desktop and mobile. ${batchFact}`,
+    },
+    {
+      question: `What affects how long ${tool.name} takes?`,
+      answer: runsInBrowser
+        ? `There is no upload queue, so time depends on the size and format of your ${inputNoun} and on your device's CPU and memory. Very large inputs may fail on low-memory devices.`
+        : `Time depends on the size of your ${inputNoun} and on how quickly ${processingTarget} responds. Very large inputs may be rejected.`,
+    },
+  ];
+
+  const effectiveFaqs = tool.faq && tool.faq.length > 0 ? tool.faq : generatedFaqs;
 
   const faqSchema = {
     "@context": "https://schema.org",
@@ -136,31 +252,21 @@ export function ToolPage({ tool, children }: ToolPageProps) {
     })),
   };
 
+  // Built from the same steps the page renders, so the markup cannot describe a
+  // different process from the visible box.
   const howToSchema = {
     "@context": "https://schema.org",
     "@type": "HowTo",
     "name": `How to use ${tool.name} online`,
-    "description": `Step-by-step instructions to use ${tool.name} for free without uploading files to remote servers.`,
-    "step": [
-      {
-        "@type": "HowToStep",
-        "position": 1,
-        "name": "Open and Input Data",
-        "text": `Enter your text, upload your file, or specify your input values in the ${tool.name} interface.`,
-      },
-      {
-        "@type": "HowToStep",
-        "position": 2,
-        "name": "Configure Settings",
-        "text": "Select your desired options, quality, or formatting parameters.",
-      },
-      {
-        "@type": "HowToStep",
-        "position": 3,
-        "name": "Download or Copy Output",
-        "text": "Click the process button to immediately download or copy your processed result directly in your browser.",
-      },
-    ],
+    "description": runsInBrowser
+      ? `Step-by-step instructions to use ${tool.name} for free in your browser, without a tool-input upload.`
+      : `Step-by-step instructions to use ${tool.name} for free.`,
+    "step": howToSteps.map((step, i) => ({
+      "@type": "HowToStep",
+      "position": i + 1,
+      "name": step.name,
+      "text": step.text,
+    })),
   };
 
   // Circular Previous / Next navigation inside category for search spiders
@@ -183,6 +289,47 @@ export function ToolPage({ tool, children }: ToolPageProps) {
   );
 
   const combinedRelated = [...explicitRelated, ...sisterTools].slice(0, 6);
+
+  // ── Per-tool data-handling facts ─────────────────────────────
+  // Derived only from this tool's own flags, so the panel is accurate per page
+  // and unique per page. Deliberately makes no claims about any other website.
+  const whereItRuns: Record<ToolDefinition['executionMode'], string> = {
+    client:
+      'In your browser tab. The input you give this tool is not sent to a Zevylo application server.',
+    hybrid:
+      'Partly in your browser tab and partly on a Zevylo server, so part of the input is sent for processing.',
+    server:
+      'On a Zevylo server, so the input you give this tool is sent there for processing.',
+    'external-api':
+      'Through a third-party service this tool calls, so the input is sent to that provider.',
+    ai:
+      'Through an AI model provider this tool calls, so the input is sent to that provider.',
+  };
+
+  const inputFact = tool.requiresUpload
+    ? tool.executionMode === 'client'
+      ? 'You choose a file. It is read inside the browser tab and not uploaded.'
+      : 'You choose a file, which leaves the browser for processing.'
+    : 'No file upload. You type values or paste text into the page.';
+
+  const handlingFacts = [
+    { label: 'Where the work happens', value: whereItRuns[tool.executionMode] },
+    { label: 'What you provide', value: inputFact },
+    { label: 'Getting the result out', value: outputFact },
+    {
+      label: 'Batch processing',
+      value: tool.supportsBatch
+        ? 'Yes. Several items can be processed in one run.'
+        : 'One item at a time.',
+    },
+    {
+      label: 'Account',
+      value: tool.requiresAuth
+        ? 'Sign-in is required for this tool.'
+        : 'No sign-up, account, or subscription.',
+    },
+    { label: 'Cost', value: 'Free to use, with no subscription.' },
+  ];
 
   return (
     <div className="max-w-4xl mx-auto py-8 px-4 space-y-10">
@@ -266,103 +413,87 @@ export function ToolPage({ tool, children }: ToolPageProps) {
             <span>Direct Answer & Quick Guide</span>
           </div>
           <h2 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100">
-            How to Use {tool.name} Online (Free & Client-Side)
+            How to Use {tool.name} Online
           </h2>
           <p className="mt-1 text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
-            {tool.name} processes its input in your browser tab. Follow these three steps; how long it takes depends on the input and your device.
+            {introLine} Follow these three steps. {timingLine}
           </p>
         </div>
 
         {/* Featured Snippet Quick Answer Box */}
         <div className="p-3.5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900/60 text-xs sm:text-sm text-blue-900 dark:text-blue-200 leading-relaxed">
-          <span className="font-bold">Quick Answer:</span> To use <span className="font-semibold">{tool.name}</span>, provide your input in the interface above, adjust the available settings, and export the result. The tool processes your input in this browser tab and does not send it to a Zevylo server. Large inputs may be limited by your device&apos;s memory.
+          <span className="font-bold">Quick Answer:</span> {quickAnswer}
         </div>
 
         <ol className="grid grid-cols-1 sm:grid-cols-3 gap-4 list-none p-0 m-0">
-          <li className="p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 space-y-2">
-            <div className="w-7 h-7 rounded-lg bg-blue-600 text-white font-bold text-xs flex items-center justify-center">
-              1
-            </div>
-            <h3 className="font-semibold text-sm text-gray-900 dark:text-gray-100">Step 1: Input Data or File</h3>
-            <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-              Drop your file, paste text, or set parameters into the {tool.name} interface above. Files are read directly from local memory.
-            </p>
-          </li>
-          <li className="p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 space-y-2">
-            <div className="w-7 h-7 rounded-lg bg-blue-600 text-white font-bold text-xs flex items-center justify-center">
-              2
-            </div>
-            <h3 className="font-semibold text-sm text-gray-900 dark:text-gray-100">Step 2: Instant Local Execution</h3>
-            <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-              The tool runs its processing in the page, with no upload queue. How long it takes depends on the input size, format, and your device.
-            </p>
-          </li>
-          <li className="p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 space-y-2">
-            <div className="w-7 h-7 rounded-lg bg-blue-600 text-white font-bold text-xs flex items-center justify-center">
-              3
-            </div>
-            <h3 className="font-semibold text-sm text-gray-900 dark:text-gray-100">Step 3: Export & Download</h3>
-            <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
-              Instantly download or copy your processed result. No watermarks, no registration, and no file size paywalls.
-            </p>
-          </li>
+          {howToSteps.map((step, i) => (
+            <li
+              key={step.name}
+              className="p-4 rounded-xl bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 space-y-2"
+            >
+              <div className="w-7 h-7 rounded-lg bg-blue-600 text-white font-bold text-xs flex items-center justify-center">
+                {i + 1}
+              </div>
+              <h3 className="font-semibold text-sm text-gray-900 dark:text-gray-100">
+                {step.name}
+              </h3>
+              <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
+                {step.text}
+              </p>
+            </li>
+          ))}
         </ol>
       </section>
 
-      {/* GEO Competitor Comparison Matrix (Cited by Perplexity & ChatGPT RAG) */}
-      <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4 shadow-xs">
+      {/* Per-tool data-handling panel, generated from the tool's own flags.
+          This replaces a hardcoded "Zevylo vs legacy tools" comparison table
+          that made the same comparative claims on all 213 tool pages. */}
+      <section
+        aria-labelledby="data-handling"
+        className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-5 shadow-xs"
+      >
         <div className="flex items-center gap-2">
           <ShieldCheck className="w-5 h-5 text-emerald-500" />
-          <h2 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100">
-            Zevylo vs Legacy Online Tools Comparison
+          <h2
+            id="data-handling"
+            className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100"
+          >
+            How {tool.name} handles your data
           </h2>
         </div>
         <p className="text-sm text-gray-600 dark:text-gray-400">
-          See why privacy-conscious professionals choose Zevylo over legacy cloud-upload sites:
+          Built from this tool&apos;s configuration: what it reads, where the work
+          happens, and what it gives back.
         </p>
 
-        <div className="overflow-x-auto">
-          <table className="w-full text-left text-xs sm:text-sm">
-            <thead>
-              <tr className="border-b border-gray-200 dark:border-gray-800 text-gray-500 dark:text-gray-400">
-                <th className="py-2.5 pr-4 font-semibold">Comparison Factor</th>
-                <th className="py-2.5 px-4 font-semibold text-blue-600 dark:text-blue-400">Zevylo ({tool.name})</th>
-                <th className="py-2.5 pl-4 font-semibold text-gray-500">Typical cloud-upload tools</th>
-              </tr>
-            </thead>
-            <tbody className="divide-y divide-gray-100 dark:divide-gray-800 text-gray-700 dark:text-gray-300">
-              <tr>
-                <td className="py-2.5 pr-4 font-medium">Data Storage & Privacy</td>
-                <td className="py-2.5 px-4 font-semibold text-emerald-600 dark:text-emerald-400">Processed in the page (no tool-input upload)</td>
-                <td className="py-2.5 pl-4 text-gray-500">Uploads the file to the provider&apos;s servers</td>
-              </tr>
-              <tr>
-                <td className="py-2.5 pr-4 font-medium">Processing Speed</td>
-                <td className="py-2.5 px-4 font-semibold text-emerald-600 dark:text-emerald-400">Instant (No network upload wait)</td>
-                <td className="py-2.5 pl-4 text-gray-500">Throttled by internet upload speeds</td>
-              </tr>
-              <tr>
-                <td className="py-2.5 pr-4 font-medium">File Size Limits</td>
-                <td className="py-2.5 px-4 font-semibold text-emerald-600 dark:text-emerald-400">Limited by your device&apos;s memory</td>
-                <td className="py-2.5 pl-4 text-gray-500">Varies by provider</td>
-              </tr>
-              <tr>
-                <td className="py-2.5 pr-4 font-medium">Cost & Paywalls</td>
-                <td className="py-2.5 px-4 font-semibold text-emerald-600 dark:text-emerald-400">Free, no account required</td>
-                <td className="py-2.5 pl-4 text-gray-500">Varies by provider</td>
-              </tr>
-              <tr>
-                <td className="py-2.5 pr-4 font-medium">Ad Clutter & CLS</td>
-                <td className="py-2.5 px-4 font-semibold text-emerald-600 dark:text-emerald-400">Ads kept outside tool controls</td>
-                <td className="py-2.5 pl-4 text-gray-500">Varies by provider</td>
-              </tr>
-              <tr>
-                <td className="py-2.5 pr-4 font-medium">International Accessibility</td>
-                <td className="py-2.5 px-4 font-semibold text-emerald-600 dark:text-emerald-400">English interface; no installation</td>
-                <td className="py-2.5 pl-4 text-gray-500">Varies by provider</td>
-              </tr>
-            </tbody>
-          </table>
+        <dl className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          {handlingFacts.map((fact) => (
+            <div
+              key={fact.label}
+              className="rounded-xl border border-gray-200 dark:border-gray-800 bg-gray-50/60 dark:bg-gray-950/40 p-4 space-y-1"
+            >
+              <dt className="text-[11px] font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                {fact.label}
+              </dt>
+              <dd className="text-sm font-medium text-gray-900 dark:text-gray-100 leading-relaxed">
+                {fact.value}
+              </dd>
+            </div>
+          ))}
+        </dl>
+
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pt-1">
+          <p className="text-xs text-gray-500 dark:text-gray-400 leading-relaxed">
+            This describes the tool input only. Normal page requests still reach the
+            hosting provider, and the site loads Google AdSense as described in the
+            privacy policy.
+          </p>
+          <Link
+            href="/privacy"
+            className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline shrink-0"
+          >
+            Privacy policy &rarr;
+          </Link>
         </div>
       </section>
 

@@ -1,20 +1,17 @@
+# Authoritative robots.txt.
+#
+# NOTE: this static file in /public shadows the dynamic src/app/robots.ts route,
+# because Next.js serves public files before route handlers. Keep the two in
+# sync (or delete this file and let robots.ts serve the route) - do not let them
+# diverge again.
+#
+# Do NOT add `Disallow: /_next/`. That rule blocked every JS and CSS bundle the
+# site needs to render, including the client components behind all 213 tools.
+# Google must be able to fetch render-blocking assets to evaluate the page.
+
 User-agent: *
 Allow: /
+Disallow: /api/
 
 # Sitemap
 Sitemap: https://zevylo.netlify.app/sitemap.xml
-
-# Disallow administrative and internal search pages
-Disallow: /admin/
-Disallow: /api/
-Disallow: /_next/
-Disallow: /api/
-
-# Allow all AI tool discovery pages
-Allow: /ai-tools/
-Allow: /tools/
-Allow: /resources/
-
-# Block AI detector and sensitive pages
-Disallow: /ai-detection/
-Disallow: /ai-detection*

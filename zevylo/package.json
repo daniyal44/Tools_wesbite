@@ -9,8 +9,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "audit:titles": "node scripts/audit-tool-titles.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
-    "blog": "node scripts/generate-blog.mjs"
+    "blog": "node scripts/generate-blog.mjs",
+    "verify:deploy": "node scripts/verify-deploy.mjs"
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.12.15",

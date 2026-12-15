@@ -4,7 +4,7 @@ import '@/tools';
 import { getAllTools, getToolBySlug } from '@/lib/tools/registry';
 import { ToolPage } from '@/components/tools/tool-page';
 import { ToolRenderer } from '@/components/tools/tool-renderer';
-import { clampDescription } from '@/lib/seo/meta';
+import { clampDescription, clampTitle } from '@/lib/seo/meta';
 
 interface PageProps {
   params: Promise<{
@@ -31,10 +31,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
   }
 
-  const baseUrl = 'https://zevylo.netlify.app';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://zevylo.netlify.app';
   const canonicalUrl = `/tools/${tool.category}/${tool.slug}`;
   const fullCanonicalUrl = `${baseUrl}${canonicalUrl}`;
-  const toolTitle = tool.seo?.title || `${tool.name} — Free Browser Tool | Zevylo`;
+  const toolTitle = clampTitle(
+    tool.seo?.title || `${tool.name} — Free Browser Tool | Zevylo`
+  );
   const toolDesc = clampDescription(
     tool.seo?.description || `${tool.shortDescription} Runs in your browser with no account required.`
   );

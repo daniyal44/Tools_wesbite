@@ -65,7 +65,7 @@ const BATCH_3 = [
     subcategory: 'API Generators',
     url: 'https://www.trychroma.com',
     pricing: 'open-source',
-    startingPrice: 'Free / Open Source',
+    startingPrice: 'Free / Open Source (Chroma Cloud from $0 + usage)'
     monthlyVisits: '5.1M',
     rating: 4.8,
     reviewCount: 4600,
