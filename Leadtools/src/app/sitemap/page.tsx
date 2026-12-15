@@ -2,7 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import '@/tools';
 import { getAllTools, getToolsByCategory } from '@/lib/tools/registry';
-import { categoryList } from '@/lib/tools/categories';
+import { getActiveCategories } from '@/lib/tools/categories';
 import { ChevronRight, FolderTree } from 'lucide-react';
 import { clampDescription } from '@/lib/seo/meta';
 import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
@@ -10,13 +10,13 @@ import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
 export const metadata: Metadata = {
   title: `Complete Tools Directory & HTML Sitemap | ${SITE_NAME}`,
   description:
-    clampDescription(`Complete index of all ${getAllTools().length} free utilities across ${categoryList.length} categories on ${SITE_NAME}.`),
+    clampDescription(`Complete index of all ${getAllTools().length} free utilities across ${getActiveCategories().length} categories on ${SITE_NAME}.`),
   alternates: {
     canonical: '/sitemap',
   },
   openGraph: {
     title: `Complete Tools Directory & HTML Sitemap | ${SITE_NAME}`,
-    description: `Browse all ${getAllTools().length}+ free browser tools across 18 categories with one-click access.`,
+    description: `Browse all ${getAllTools().length}+ free browser tools across ${getActiveCategories().length} categories with one-click access.`,
     type: 'website',
   },
 };
@@ -85,7 +85,7 @@ export default function HtmlSitemapPage() {
           Jump to category:
         </span>
         <div className="flex flex-wrap gap-2">
-          {categoryList.map((cat) => (
+          {getActiveCategories().map((cat) => (
             <a
               key={cat.slug}
               href={`#cat-${cat.slug}`}
@@ -99,7 +99,7 @@ export default function HtmlSitemapPage() {
 
       {/* Category-by-Category Comprehensive Tool Links */}
       <div className="space-y-12">
-        {categoryList.map((cat) => {
+        {getActiveCategories().map((cat) => {
           const catTools = getToolsByCategory(cat.id);
           return (
             <section

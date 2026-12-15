@@ -1,6 +1,7 @@
 'use client';
 
 import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
+import { STORAGE_KEYS, readStorage, writeStorage } from '@/lib/storage';
 
 type Theme = 'light' | 'dark' | 'system';
 
@@ -17,7 +18,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
   const [resolvedTheme, setResolvedTheme] = useState<'light' | 'dark'>('light');
 
   useEffect(() => {
-    const stored = localStorage.getItem('zevylo-theme') as Theme | null;
+    const stored = readStorage(STORAGE_KEYS.theme) as Theme | null;
     if (stored) {
       const timer = setTimeout(() => setThemeState(stored), 0);
       return () => clearTimeout(timer);
@@ -51,7 +52,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
 
   const setTheme = (t: Theme) => {
     setThemeState(t);
-    localStorage.setItem('zevylo-theme', t);
+    writeStorage(STORAGE_KEYS.theme, t);
   };
 
   return (

@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { Metadata } from 'next';
 import '@/tools';
-import { categoryList } from '@/lib/tools/categories';
+import { getActiveCategories } from '@/lib/tools/categories';
 import { getToolsByCategory, getAllTools } from '@/lib/tools/registry';
 import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
 import { AI_CATEGORIES } from '@/lib/ai-directory/categories';
@@ -13,10 +13,10 @@ import { SITE_NAME, SITE_URL, SITE_LOGO } from '@/lib/site';
 export const metadata: Metadata = {
   title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
   description:
-    `${getAllTools().length} free online tools across ${categoryList.length} categories. Convert, calculate, generate, and analyze in your browser, with no account required.`,
+    `${getAllTools().length} free online tools across ${getActiveCategories().length} categories. Convert, calculate, generate, and analyze in your browser, with no account required.`,
   openGraph: {
     title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
-    description: `${getAllTools().length} free browser tools across ${categoryList.length} categories. Most processing happens on your device, with no account and no queue.`,
+    description: `${getAllTools().length} free browser tools across ${getActiveCategories().length} categories. Most processing happens on your device, with no account and no queue.`,
     url: SITE_URL,
     type: 'website',
     siteName: SITE_NAME,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
-    description: `${getAllTools().length} free browser tools across ${categoryList.length} categories. No account required.`,
+    description: `${getAllTools().length} free browser tools across ${getActiveCategories().length} categories. No account required.`,
     images: [SITE_LOGO],
   },
   verification: {
@@ -48,24 +48,28 @@ export const metadata: Metadata = {
   },
 };
 
-const popularTools = [
-  { name: 'AI Prompt Crafter & Styler', slug: 'ai-prompt-generator', category: 'ai', badge: 'Trending', description: 'Engineer photorealistic prompts for Midjourney v6, Flux, and DALL-E 3' },
-  { name: 'AI Writing Clarity Editor', slug: 'ai-humanizer', category: 'ai', badge: 'Popular', description: 'Revise repetitive AI-assisted drafts for clearer, more varied prose' },
-  { name: 'Draft Pattern & Readability Inspector', slug: 'ai-content-detector', category: 'ai', badge: 'New', description: 'Surface repetition, sentence variance, and readability signals in a draft' },
-  { name: 'AI Code Explainer & Converter', slug: 'ai-code-assistant', category: 'ai', badge: 'New', description: 'Deconstruct algorithms, audit edge-cases, and translate code' },
-  { name: 'AI Plain English to SQL & Regex', slug: 'ai-sql-regex-generator', category: 'ai', badge: 'Popular', description: 'Generate PostgreSQL, MySQL, and SQLite queries from natural language' },
-  { name: 'AI Article & Blog Outline Generator', slug: 'ai-article-writer', category: 'ai', badge: 'Trending', description: 'Generate high-ranking article outlines, headlines, and hooks' },
-  { name: 'Video to High-Res Frames', slug: 'video-to-frames', category: 'video', badge: 'New', description: 'Extract individual image frames from MP4, WebM, and MOV' },
-  { name: 'Free Resume & CV Builder', slug: 'resume-cv-builder', category: 'business', badge: 'Popular', description: 'Build ATS-friendly resumes with 1-click Print to PDF & Word DOC' },
-  { name: 'Image Background Remover', slug: 'image-background-remover', category: 'image', badge: 'Popular', description: 'Key out solid backdrops and create transparent PNG photos' },
-  { name: 'PDF to Image Converter', slug: 'pdf-to-image', category: 'pdf', badge: 'New', description: 'Convert PDF pages into high-resolution PNG, JPG, or WebP' },
-  { name: 'Real-Time Voice to Text', slug: 'voice-to-text', category: 'audio', badge: 'New', description: 'Microphone dictation transcriber with instant TXT export' },
-  { name: 'Code 128 Barcode Generator', slug: 'barcode-generator', category: 'generators', badge: 'Popular', description: 'Create retail barcodes with vector SVG and high-res PNG export' },
+// Curated entry points into the catalogue. Labels describe the tool, not
+// popularity: the site has no first-party usage analytics, so claims such as
+// "Trending" or "Most used" would be invented.
+const featuredTools = [
+  { name: 'AI Prompt Crafter & Styler', slug: 'ai-prompt-generator', category: 'ai', description: 'Engineer photorealistic prompts for Midjourney v6, Flux, and DALL-E 3' },
+  { name: 'AI Writing Clarity Editor', slug: 'ai-humanizer', category: 'ai', description: 'Revise repetitive AI-assisted drafts for clearer, more varied prose' },
+  { name: 'Draft Pattern & Readability Inspector', slug: 'ai-content-detector', category: 'ai', description: 'Surface repetition, sentence variance, and readability signals in a draft' },
+  { name: 'AI Code Explainer & Converter', slug: 'ai-code-assistant', category: 'ai', description: 'Deconstruct algorithms, audit edge-cases, and translate code' },
+  { name: 'AI Plain English to SQL & Regex', slug: 'ai-sql-regex-generator', category: 'ai', description: 'Generate PostgreSQL, MySQL, and SQLite queries from natural language' },
+  { name: 'AI Article & Blog Outline Generator', slug: 'ai-article-writer', category: 'ai', description: 'Generate high-ranking article outlines, headlines, and hooks' },
+  { name: 'Video to High-Res Frames', slug: 'video-to-frames', category: 'video', description: 'Extract individual image frames from MP4, WebM, and MOV' },
+  { name: 'Free Resume & CV Builder', slug: 'resume-cv-builder', category: 'business', description: 'Build ATS-friendly resumes with 1-click Print to PDF & Word DOC' },
+  { name: 'Image Background Remover', slug: 'image-background-remover', category: 'image', description: 'Key out solid backdrops and create transparent PNG photos' },
+  { name: 'PDF to Image Converter', slug: 'pdf-to-image', category: 'pdf', description: 'Convert PDF pages into high-resolution PNG, JPG, or WebP' },
+  { name: 'Real-Time Voice to Text', slug: 'voice-to-text', category: 'audio', description: 'Microphone dictation transcriber with instant TXT export' },
+  { name: 'Code 128 Barcode Generator', slug: 'barcode-generator', category: 'generators', description: 'Create retail barcodes with vector SVG and high-res PNG export' },
 ];
 
 export default function HomePage() {
   const totalTools = getAllTools().length;
-
+  const activeCategories = getActiveCategories();
+  const categoryCount = activeCategories.length;
   return (
     <div className="min-h-screen">
       {/* Hero Section */}
@@ -73,7 +77,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 border border-blue-200 dark:border-blue-900 mb-6">
             <Sparkles className="w-3.5 h-3.5 text-blue-500" />
-            <span>{totalTools} free tools across {categoryList.length} categories • No signup required</span>
+            <span>{totalTools} free tools across {categoryCount} categories • No signup required</span>
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100 max-w-4xl mx-auto leading-tight">
@@ -95,7 +99,7 @@ export default function HomePage() {
               href="/categories"
               className="inline-flex items-center justify-center rounded-xl border border-gray-300 dark:border-gray-700 bg-white dark:bg-gray-900 px-6 py-3.5 text-sm font-bold text-gray-900 dark:text-gray-100 hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors w-full sm:w-auto"
             >
-              Explore {categoryList.length} Categories
+              Explore {categoryCount} Categories
             </Link>
           </div>
 
@@ -126,10 +130,10 @@ export default function HomePage() {
           <div className="flex items-center justify-between mb-10 flex-wrap gap-4">
             <div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-gray-100">
-                Popular & Trending Utilities
+                Featured Tools
               </h2>
               <p className="mt-1 text-sm text-gray-600 dark:text-gray-400">
-                Frequently used utilities from across the directory
+                A hand-picked selection from across the directory
               </p>
             </div>
             <Link
@@ -142,7 +146,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-            {popularTools.map((tool) => (
+            {featuredTools.map((tool) => (
               <Link
                 key={tool.slug}
                 href={`/tools/${tool.category}/${tool.slug}`}
@@ -156,14 +160,9 @@ export default function HomePage() {
                       name={tool.name}
                       size="md"
                     />
-                    <div className="flex flex-col items-end gap-1">
-                      <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 uppercase tracking-wider text-[10px]">
-                        {tool.badge}
-                      </span>
-                      <span className="text-[10px] text-gray-400 dark:text-gray-500 capitalize">
-                        {tool.category}
-                      </span>
-                    </div>
+                    <span className="text-[10px] font-semibold text-gray-500 dark:text-gray-400 bg-gray-100 dark:bg-gray-800 px-2 py-0.5 rounded-full capitalize">
+                      {tool.category}
+                    </span>
                   </div>
                   <h3 className="font-bold text-gray-900 dark:text-gray-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors text-sm">
                     {tool.name}
@@ -188,7 +187,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-gray-100">
-              Browse All {categoryList.length} Categories
+              Browse All {categoryCount} Categories
             </h2>
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
               Find exactly what you need in seconds with zero clutter
@@ -196,7 +195,7 @@ export default function HomePage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
-            {categoryList.map((cat) => {
+            {activeCategories.map((cat) => {
               const count = getToolsByCategory(cat.id).length;
               return (
                 <Link

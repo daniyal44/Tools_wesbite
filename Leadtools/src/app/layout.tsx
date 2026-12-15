@@ -5,6 +5,7 @@ import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import '@/tools';
 import { getAllTools } from '@/lib/tools/registry';
+import { getActiveCategories } from '@/lib/tools/categories';
 import { SITE_URL, SITE_NAME, SITE_LOGO, SITE_ICON, absoluteUrl } from '@/lib/site';
 import './globals.css';
 
@@ -21,6 +22,7 @@ const geistMono = Geist_Mono({
 const baseUrl = SITE_URL;
 
 const TOOL_COUNT = getAllTools().length;
+const CATEGORY_COUNT = getActiveCategories().length;
 
 export const metadata: Metadata = {
   // Plain string (no template) — child pages already include "| LEADTOOLS" in their own titles.
@@ -57,7 +59,7 @@ export const metadata: Metadata = {
     siteName: SITE_NAME,
     title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
     description:
-      `${TOOL_COUNT} free browser tools across 18 categories. Convert files, calculate finances, extract video frames, and build resumes with no account required.`,
+      `${TOOL_COUNT} free browser tools across ${CATEGORY_COUNT} categories. Convert files, calculate finances, extract video frames, and build resumes with no account required.`,
     images: [
       {
         url: SITE_LOGO,
@@ -71,7 +73,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: `${SITE_NAME} — One Place. Every Useful Tool.`,
     description:
-      `${TOOL_COUNT} free browser utilities across 18 categories. Tool inputs stay on your device.`,
+      `${TOOL_COUNT} free browser utilities across ${CATEGORY_COUNT} categories. Tool inputs stay on your device.`,
     images: [SITE_LOGO],
   },
   robots: {

@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import '@/tools';
 import { getToolsByCategory } from '@/lib/tools/registry';
-import { categories, categoryList } from '@/lib/tools/categories';
+import { categories, getActiveCategories } from '@/lib/tools/categories';
 import { ToolCategory } from '@/lib/tools/types';
 import { SITE_NAME, SITE_LOGO, SITE_URL, absoluteUrl } from '@/lib/site';
 import { ChevronRight, ArrowRight, ShieldCheck, Sparkles } from 'lucide-react';
@@ -17,7 +17,7 @@ interface PageProps {
 }
 
 export async function generateStaticParams() {
-  return categoryList.map((cat) => ({
+  return getActiveCategories().map((cat) => ({
     category: cat.slug,
   }));
 }
@@ -29,6 +29,15 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!cat) {
     return {
       title: `Category Not Found | ${SITE_NAME}`,
+    };
+  }
+
+  // Reserved categories with no tools are 404s, so they must not advertise a
+  // canonical or an indexable title.
+  if (getToolsByCategory(category as ToolCategory).length === 0) {
+    return {
+      title: `Category Not Found | ${SITE_NAME}`,
+      robots: { index: false, follow: false },
     };
   }
 
@@ -78,6 +87,13 @@ export default async function CategoryPageRoute({ params }: PageProps) {
   }
 
   const tools = getToolsByCategory(category as ToolCategory);
+
+  // Reserved categories without tools are not public pages. Serving them would
+  // publish empty, duplicate-intent hubs, so they resolve to a 404 until the
+  // first tool is registered.
+  if (tools.length === 0) {
+    notFound();
+  }
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -243,7 +259,7 @@ export default async function CategoryPageRoute({ params }: PageProps) {
           Other Categories
         </h3>
         <div className="flex flex-wrap gap-2">
-          {categoryList
+          {getActiveCategories()
             .filter((c) => c.slug !== cat.slug)
             .map((c) => (
               <Link

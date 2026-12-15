@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
 import '@/tools';
-import { categoryList } from '@/lib/tools/categories';
+import { getActiveCategories } from '@/lib/tools/categories';
 import { getToolsByCategory } from '@/lib/tools/registry';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui';
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: `Tool Categories — Browse Utilities by Category | ${SITE_NAME}`,
-    description: `Explore ${categoryList.length} free online tool categories on ${SITE_NAME}.`,
+    description: `Explore ${getActiveCategories().length} free online tool categories on ${SITE_NAME}.`,
     url: '/categories',
     type: 'website',
   },
@@ -62,7 +62,7 @@ export default function CategoriesPage() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {categoryList.map((cat) => {
+        {getActiveCategories().map((cat) => {
           const tools = getToolsByCategory(cat.id);
           const count = tools.length;
 

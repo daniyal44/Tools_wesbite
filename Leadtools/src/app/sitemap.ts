@@ -1,6 +1,6 @@
 import { MetadataRoute } from 'next';
 import { getAllTools } from '@/lib/tools/registry';
-import { categoryList } from '@/lib/tools/categories';
+import { getActiveCategories } from '@/lib/tools/categories';
 import { AI_CATEGORIES } from '@/lib/ai-directory/categories';
 import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
 import { SITE_URL } from '@/lib/site';
@@ -39,8 +39,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ];
 
   // ── 2️⃣ Tools category hub pages ───────────────────────────
-  // One entry per tool-category pair (18 categories → 18 URLs)
-  const categoryPages: MetadataRoute.Sitemap = [...categoryList]
+  // Only categories that actually contain tools. Reserved category slots with
+  // zero tools return 404 and must never be listed.
+  const categoryPages: MetadataRoute.Sitemap = getActiveCategories()
     .sort((a, b) => a.slug.localeCompare(b.slug))
     .map((cat) => ({
       url: `${baseUrl}/tools/${cat.slug}`,

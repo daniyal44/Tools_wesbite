@@ -1,4 +1,5 @@
 import { CategoryDefinition, ToolCategory } from './types';
+import { getToolsByCategory } from './registry';
 
 export const categories: Record<ToolCategory, CategoryDefinition> = {
   text: {
@@ -578,4 +579,24 @@ export const categoryList = Object.values(categories).sort(
 
 export function getCategoryBySlug(slug: string): CategoryDefinition | undefined {
   return categoryList.find((c) => c.slug === slug);
+}
+
+/**
+ * Categories that currently contain at least one public, non-disabled tool.
+ *
+ * The category map also contains reserved slots (website, seo_tools,
+ * translation …) that have no tools yet. Listing those in navigation and in
+ * the sitemap produced dozens of empty pages, so every public surface — home,
+ * /categories, the HTML sitemap, the XML sitemap and the tool category route —
+ * reads from this list instead of the raw `categoryList`.
+ *
+ * A reserved category becomes visible automatically as soon as a definition is
+ * registered in its `src/tools/<category>/index.ts`.
+ */
+export function getActiveCategories(): CategoryDefinition[] {
+  return categoryList.filter((category) => getToolsByCategory(category.id).length > 0);
+}
+
+export function getActiveCategoryCount(): number {
+  return getActiveCategories().length;
 }
