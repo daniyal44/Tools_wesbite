@@ -10,12 +10,12 @@
 
 | Fact | Value | Evidence |
 |---|---|---|
-| Current origin | `https://zevylo.netlify.app` | `src/app/layout.tsx:20` |
+| Current origin | `https://leadtools.netlify.app` | `src/app/layout.tsx:20` |
 | Canonical source | `process.env.NEXT_PUBLIC_BASE_URL` with a hardcoded fallback to the Netlify URL | `layout.tsx:20`, `sitemap.ts:22`, `robots.ts:4`, `feed.xml/route.ts:6`, `api/indexnow/route.ts:10` |
-| Config drift | `src/app/tools/[category]/[slug]/page.tsx:34` hardcodes `'https://zevylo.netlify.app'` and ignores the env var | source inspection |
+| Config drift | `src/app/tools/[category]/[slug]/page.tsx:34` hardcodes `'https://leadtools.netlify.app'` and ignores the env var | source inspection |
 | `metadataBase` | derived from the same `baseUrl` | `layout.tsx:51` |
 | Custom domain owned | **UNKNOWN** — no evidence in the repo, no DNS access | — |
-| GSC property | `https://zevylo.netlify.app/` (URL-prefix property) | supplied Search Console link |
+| GSC property | `https://leadtools.netlify.app/` (URL-prefix property) | supplied Search Console link |
 | Verification token | Google site verification is a DNS/meta token tied to the current property | `layout.tsx:86-92` |
 | AdSense | loader `ca-pub-5869892726772309`, **zero ad units rendered** | `layout.tsx:191`; ad-unit search returns nothing |
 | Backlinks | **UNKNOWN** — no referring-domain data available | — |
@@ -73,7 +73,7 @@ manageable.
 | `src/app/tools/[category]/[slug]/page.tsx:34` | replace hardcoded origin with `process.env.NEXT_PUBLIC_BASE_URL \|\| '<origin>'` — **fix this regardless of migration** |
 | Netlify env | set `NEXT_PUBLIC_BASE_URL=https://<domain>` |
 | `netlify.toml` | domain handled at the DNS/CDN layer; keep the `/robots.txt` cache header |
-| `public/robots.txt` | sitemap line points at the origin (currently `https://zevylo.netlify.app/sitemap.xml`) — must be updated or generated |
+| `public/robots.txt` | sitemap line points at the origin (currently `https://leadtools.netlify.app/sitemap.xml`) — must be updated or generated |
 
 Note: `robots.txt` in `public/` is static, so it will not follow the env var. Either
 generate it from the route handler at migration time or edit the static file in the
@@ -85,7 +85,7 @@ Path structure is unchanged, so **every old URL maps by hostname substitution
 only**:
 
 ```
-https://zevylo.netlify.app/<path>  ->  301  https://<domain>/<path>
+https://leadtools.netlify.app/<path>  ->  301  https://<domain>/<path>
 ```
 
 Implement at the CDN/DNS layer (Netlify domain alias with a redirect rule), not with

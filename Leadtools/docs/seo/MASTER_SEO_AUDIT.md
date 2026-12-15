@@ -1,12 +1,12 @@
 # Zevylo — Master SEO / AEO / GEO Audit
 
 **Audit date:** 25 November 2026
-**Property:** https://zevylo.netlify.app/
+**Property:** https://leadtools.netlify.app/
 **Data sources actually used**
 
 | Source | Status |
 |---|---|
-| GSC export `https://zevylo.netlify.app-Performance-on-Search-2026-11-24` | **Available and analysed** (7 CSVs) |
+| GSC export `https://leadtools.netlify.app-Performance-on-Search-2026-11-24` | **Available and analysed** (7 CSVs) |
 | GSC Performance API / UI | **Not available** to this session |
 | GSC Page Indexing report / URL Inspection | **Not available** — no coverage export in the supplied directory |
 | Ahrefs / OpenSEO / Semrush MCP | **Not connected** |

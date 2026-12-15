@@ -11,8 +11,8 @@ interface GeneratedQr {
 }
 
 const SAMPLE = `https://leadtools.netlify.app
-https://leadtools.netlify.app/ai-tools
-https://leadtools.netlify.app/tools`;
+https://leadtools.netlify.appai-tools
+https://leadtools.netlify.apptools`;
 
 export default function BulkQrGenerator() {
   const [input, setInput] = useState('');

@@ -1,6 +1,6 @@
 # 🔘 Zevylo — Buttons, Controls & Interactive UI Catalog
 
-> **Live Production Website**: [https://zevylo.netlify.app/](https://zevylo.netlify.app/)  
+> **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
 This document details every button, interactive control, modal trigger, and input widget implemented across the **Zevylo** application.
@@ -66,7 +66,7 @@ Located at the top of every tool container (`zevylo/src/components/tools/tool-in
 - **Close Button (`X`)**: Dismisses the modal.
 
 ### 3. Citation Modal
-- **Markdown Link Copy**: Copies `[Tool Name — Free Online Tool](https://zevylo.netlify.app/...)`.
+- **Markdown Link Copy**: Copies `[Tool Name — Free Online Tool](https://leadtools.netlify.app/...)`.
 - **HTML Link Copy**: Copies `<a href="..." title="...">Tool Name</a>`.
 - **APA Citation Copy**: Copies `Zevylo. (2026). Tool Name [Web Application]...`.
 - **Close Button (`X`)**: Dismisses the modal.

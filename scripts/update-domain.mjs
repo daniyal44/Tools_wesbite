@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const ROOT_DIR = process.cwd();
 const OLD_DOMAIN_HTTPS = 'https://zevylo.com';
-const NEW_DOMAIN_HTTPS = 'https://zevylo.netlify.app';
+const NEW_DOMAIN_HTTPS = 'https://leadtools.netlify.app';
 const OLD_DOMAIN_RAW = 'zevylo.com';
 const NEW_DOMAIN_RAW = 'zevylo.netlify.app';
 

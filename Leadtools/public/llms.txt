@@ -23,58 +23,58 @@ The site is hosted on Netlify. The contact form is delivered through Netlify For
 
 ## Main pages
 
-- Home: https://leadtools.netlify.app/
-- All tools: https://leadtools.netlify.app/tools
-- Categories: https://leadtools.netlify.app/categories
-- AI directory: https://leadtools.netlify.app/ai-tools
-- AI categories: https://leadtools.netlify.app/ai-tools/categories
-- HTML sitemap: https://leadtools.netlify.app/sitemap
-- Resources: https://leadtools.netlify.app/resources
-- Badges: https://leadtools.netlify.app/badges
-- About: https://leadtools.netlify.app/about
-- Contact: https://leadtools.netlify.app/contact
-- Privacy: https://leadtools.netlify.app/privacy
-- Terms: https://leadtools.netlify.app/terms
+- Home: https://leadtools.netlify.app
+- All tools: https://leadtools.netlify.apptools
+- Categories: https://leadtools.netlify.appcategories
+- AI directory: https://leadtools.netlify.appai-tools
+- AI categories: https://leadtools.netlify.appai-tools/categories
+- HTML sitemap: https://leadtools.netlify.appsitemap
+- Resources: https://leadtools.netlify.appresources
+- Badges: https://leadtools.netlify.appbadges
+- About: https://leadtools.netlify.appabout
+- Contact: https://leadtools.netlify.appcontact
+- Privacy: https://leadtools.netlify.appprivacy
+- Terms: https://leadtools.netlify.appterms
 
 ## Tool categories (224 tools)
 
 | Category | Tools | URL |
 |---|---|---|
-| Image | 38 | https://leadtools.netlify.app/tools/image |
-| Developer | 31 | https://leadtools.netlify.app/tools/developer |
-| Calculators | 22 | https://leadtools.netlify.app/tools/calculators |
-| Text | 22 | https://leadtools.netlify.app/tools/text |
-| Video | 17 | https://leadtools.netlify.app/tools/video |
-| AI utilities | 16 | https://leadtools.netlify.app/tools/ai |
-| SEO | 14 | https://leadtools.netlify.app/tools/seo |
-| Converters | 12 | https://leadtools.netlify.app/tools/converters |
-| PDF | 9 | https://leadtools.netlify.app/tools/pdf |
-| Audio | 8 | https://leadtools.netlify.app/tools/audio |
-| Productivity | 7 | https://leadtools.netlify.app/tools/productivity |
-| Generators | 7 | https://leadtools.netlify.app/tools/generators |
-| Color | 5 | https://leadtools.netlify.app/tools/color |
-| Language | 4 | https://leadtools.netlify.app/tools/translation |
-| Marketing | 3 | https://leadtools.netlify.app/tools/marketing |
-| Date & time | 3 | https://leadtools.netlify.app/tools/date-time |
-| Security | 2 | https://leadtools.netlify.app/tools/security |
-| Education | 2 | https://leadtools.netlify.app/tools/education |
-| Business | 2 | https://leadtools.netlify.app/tools/business |
+| Image | 38 | https://leadtools.netlify.apptools/image |
+| Developer | 31 | https://leadtools.netlify.apptools/developer |
+| Calculators | 22 | https://leadtools.netlify.apptools/calculators |
+| Text | 22 | https://leadtools.netlify.apptools/text |
+| Video | 17 | https://leadtools.netlify.apptools/video |
+| AI utilities | 16 | https://leadtools.netlify.apptools/ai |
+| SEO | 14 | https://leadtools.netlify.apptools/seo |
+| Converters | 12 | https://leadtools.netlify.apptools/converters |
+| PDF | 9 | https://leadtools.netlify.apptools/pdf |
+| Audio | 8 | https://leadtools.netlify.apptools/audio |
+| Productivity | 7 | https://leadtools.netlify.apptools/productivity |
+| Generators | 7 | https://leadtools.netlify.apptools/generators |
+| Color | 5 | https://leadtools.netlify.apptools/color |
+| Language | 4 | https://leadtools.netlify.apptools/translation |
+| Marketing | 3 | https://leadtools.netlify.apptools/marketing |
+| Date & time | 3 | https://leadtools.netlify.apptools/date-time |
+| Security | 2 | https://leadtools.netlify.apptools/security |
+| Education | 2 | https://leadtools.netlify.apptools/education |
+| Business | 2 | https://leadtools.netlify.apptools/business |
 
 Each tool has its own page at `/tools/<category>/<slug>` with instructions, limits, and FAQs. Language tools (script detection, right-to-left formatting, Unicode inspection, Arabic/Urdu diacritics) run offline. No machine-translation engine is connected, so the site does not offer text translation.
 
 ## AI directory (305 listings, 23 categories)
 
-https://leadtools.netlify.app/ai-tools
+https://leadtools.netlify.appai-tools
 
 Listings include a short description, pricing model, features, limitations, and a link to the vendor's official site. Pricing and features change; confirm them with the vendor. The directory does not publish traffic figures, star ratings, review counts, or benchmark scores.
 
 ## Machine-readable endpoints
 
-- Repository activity: https://leadtools.netlify.app/activity
-- XML sitemap: https://leadtools.netlify.app/sitemap.xml
-- RSS feed: https://leadtools.netlify.app/feed.xml
-- robots.txt: https://leadtools.netlify.app/robots.txt
-- ads.txt: https://leadtools.netlify.app/ads.txt
+- Repository activity: https://leadtools.netlify.appactivity
+- XML sitemap: https://leadtools.netlify.appsitemap.xml
+- RSS feed: https://leadtools.netlify.appfeed.xml
+- robots.txt: https://leadtools.netlify.approbots.txt
+- ads.txt: https://leadtools.netlify.appads.txt
 
 ## Citation
 

@@ -14,10 +14,10 @@ interface SitemapEntry {
 const TODAY = new Date().toISOString().slice(0, 10);
 
 const INITIAL_ENTRIES: SitemapEntry[] = [
-  { id: '1', loc: 'https://leadtools.netlify.app/', changefreq: 'daily', priority: '1.0', lastmod: TODAY },
-  { id: '2', loc: 'https://leadtools.netlify.app/tools', changefreq: 'daily', priority: '0.9', lastmod: TODAY },
-  { id: '3', loc: 'https://leadtools.netlify.app/categories', changefreq: 'weekly', priority: '0.8', lastmod: TODAY },
-  { id: '4', loc: 'https://leadtools.netlify.app/privacy', changefreq: 'monthly', priority: '0.3', lastmod: TODAY },
+  { id: '1', loc: 'https://leadtools.netlify.app', changefreq: 'daily', priority: '1.0', lastmod: TODAY },
+  { id: '2', loc: 'https://leadtools.netlify.apptools', changefreq: 'daily', priority: '0.9', lastmod: TODAY },
+  { id: '3', loc: 'https://leadtools.netlify.appcategories', changefreq: 'weekly', priority: '0.8', lastmod: TODAY },
+  { id: '4', loc: 'https://leadtools.netlify.appprivacy', changefreq: 'monthly', priority: '0.3', lastmod: TODAY },
 ];
 
 export default function SitemapGenerator() {

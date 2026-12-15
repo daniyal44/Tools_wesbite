@@ -154,7 +154,7 @@ function buildMenu(mainWindow) {
         {
           label: 'Official Website (zevylo.netlify.app)',
           click: async () => {
-            await shell.openExternal('https://zevylo.netlify.app');
+            await shell.openExternal('https://leadtools.netlify.app');
           }
         },
         {

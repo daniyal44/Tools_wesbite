@@ -6,7 +6,7 @@
 
 All changes below are **in the repository only**. They are **not deployed** — no
 push or deploy was performed or authorised. Nothing is live at
-https://zevylo.netlify.app until the build ships.
+https://leadtools.netlify.app until the build ships.
 
 Branch state: no git metadata was available to this session, so a rollback branch
 could not be created. **Before deploying, create one** (`git checkout -b
@@ -128,7 +128,7 @@ root URL is counted. Treat the build output as authoritative.
 
 **Problem.** `src/app/layout.tsx` sets `alternates.canonical` to the site root and
 `/badges` did not override it, so `/badges` published
-`rel=canonical: https://zevylo.netlify.app/`. A page that canonicals to another URL
+`rel=canonical: https://leadtools.netlify.app/`. A page that canonicals to another URL
 cannot be indexed — Search Console reports it as "Alternate page with proper
 canonical tag". `/sitemap` and `/resources` had the same bug and were fixed earlier.
 

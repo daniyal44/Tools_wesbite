@@ -12,7 +12,7 @@
 - **React 19.2.8** + **React DOM 19.2.8**
 - **Tailwind CSS v4**
 - **30+ video tools** using @ffmpeg/ffmpeg and @ffmpeg/util
-- **Deployment**: Netlify (https://zevylo.netlify.app)
+- **Deployment**: Netlify (https://leadtools.netlify.app)
 
 **Author**: Muhammad Daniyal (m.daniyalkhan490@gmail.com)  
 **GitHub**: daniyal44
@@ -215,7 +215,7 @@ Created comprehensive performance analysis and optimization report covering:
 ## 📞 Contact & Support
 
 **Project**: Zeviylo  
-**URL**: https://zevylo.netlify.app  
+**URL**: https://leadtools.netlify.app  
 **Author**: Muhammad Daniyal  
 **Email**: m.daniyalkhan490@gmail.com  
 **GitHub**: https://github.com/daniyal44

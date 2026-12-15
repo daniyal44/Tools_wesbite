@@ -1,7 +1,7 @@
 # AdSense Readiness Report — Zevylo
 
 **Date:** 20 November 2026
-**Scope:** Source repository audit and remediation of the public site (`https://zevylo.netlify.app`)
+**Scope:** Source repository audit and remediation of the public site (`https://leadtools.netlify.app`)
 **Rollback point:** local branch `pre-adsense-remediation` (created before edits)
 
 Google decides whether to approve a publisher account. Nothing in this report is a guarantee of approval, and the site was **not deployed** as part of this work.

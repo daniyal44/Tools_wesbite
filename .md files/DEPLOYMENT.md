@@ -1,9 +1,9 @@
 # 🚀 Production Deployment Guide
 
-> **Live Production Website**: [https://zevylo.netlify.app/](https://zevylo.netlify.app/)  
+> **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Official Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-Zevylo is built with **Next.js 16** and is live on Netlify at [https://zevylo.netlify.app/](https://zevylo.netlify.app/).
+Zevylo is built with **Next.js 16** and is live on Netlify at [https://leadtools.netlify.app/](https://leadtools.netlify.app/).
 
 ---
 
@@ -52,7 +52,7 @@ If you linked the repository before `netlify.toml` was added:
    - **Build command**: `npm run build`
    - **Publish directory**: `.next`
 2. Go to the **Deploys** tab -> Click **Trigger deploy** -> **Clear cache and deploy site**.
-3. Netlify will detect `netlify.toml` and `@netlify/plugin-nextjs`, build all 586 pages, and serve the site live at `https://zevylo.netlify.app/`.
+3. Netlify will detect `netlify.toml` and `@netlify/plugin-nextjs`, build all 586 pages, and serve the site live at `https://leadtools.netlify.app/`.
 
 ---
 

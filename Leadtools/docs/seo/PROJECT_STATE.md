@@ -32,7 +32,7 @@ build has been run against them in this session.
 
 ## 2. Data sources actually used
 
-1. **GSC export** `https://zevylo.netlify.app-Performance-on-Search-2026-11-24` —
+1. **GSC export** `https://leadtools.netlify.app-Performance-on-Search-2026-11-24` —
    7 CSVs, Web search, 13 Oct – 22 Nov 2026. Baseline: **8 clicks / 11,707
    impressions / 0.07 % CTR / avg position ≈ 50.6**.
 2. **Tail slice** (query rows 501–1000): 1,130 impressions, 3 clicks, 499

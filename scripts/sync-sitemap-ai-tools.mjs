@@ -43,17 +43,17 @@ function escapeXml(str) {
 const aiProfilesXml = dbTools.map(tool => {
   const cleanName = escapeXml(tool.name);
   let block = `  <url>\n`;
-  block += `    <loc>https://zevylo.netlify.app/ai-tools/tool/${tool.slug}</loc>\n`;
+  block += `    <loc>https://leadtools.netlify.app/ai-tools/tool/${tool.slug}</loc>\n`;
   block += `    <lastmod>2026-10-15</lastmod>\n`;
   block += `    <changefreq>weekly</changefreq>\n`;
   block += `    <priority>0.8</priority>\n`;
   block += `    <image:image>\n`;
-  block += `      <image:loc>https://zevylo.netlify.app/images/Zevylo_logo.png</image:loc>\n`;
+  block += `      <image:loc>https://leadtools.netlify.app/images/Zevylo_logo.png</image:loc>\n`;
   block += `      <image:title>${cleanName} Review, Pricing &amp; Features — Zevylo AI Directory</image:title>\n`;
   block += `      <image:caption>Complete verified review, pricing, user rating, and alternatives for ${cleanName}.</image:caption>\n`;
   block += `    </image:image>\n`;
   for (const lang of LANGUAGES) {
-    block += `    <xhtml:link rel="alternate" hreflang="${lang}" href="https://zevylo.netlify.app/ai-tools/tool/${tool.slug}" />\n`;
+    block += `    <xhtml:link rel="alternate" hreflang="${lang}" href="https://leadtools.netlify.app/ai-tools/tool/${tool.slug}" />\n`;
   }
   block += `  </url>`;
   return block;
@@ -66,17 +66,17 @@ const fullSection5 = `${section5Header}${aiProfilesXml}\n\n`;
 const aiArticlesXml = dbTools.map(tool => {
   const cleanName = escapeXml(tool.name);
   let block = `  <url>\n`;
-  block += `    <loc>https://zevylo.netlify.app/ai-tools/article/${tool.slug}</loc>\n`;
+  block += `    <loc>https://leadtools.netlify.app/ai-tools/article/${tool.slug}</loc>\n`;
   block += `    <lastmod>2026-10-15</lastmod>\n`;
   block += `    <changefreq>weekly</changefreq>\n`;
   block += `    <priority>0.85</priority>\n`;
   block += `    <image:image>\n`;
-  block += `      <image:loc>https://zevylo.netlify.app/images/Zevylo_logo.png</image:loc>\n`;
+  block += `      <image:loc>https://leadtools.netlify.app/images/Zevylo_logo.png</image:loc>\n`;
   block += `      <image:title>${cleanName} In-Depth Technical Review, Benchmark &amp; Architecture Guide | Zevylo AI</image:title>\n`;
   block += `      <image:caption>Complete engineering review, benchmarks, API pricing, workflow guide, and release roadmap for ${cleanName}.</image:caption>\n`;
   block += `    </image:image>\n`;
   for (const lang of LANGUAGES) {
-    block += `    <xhtml:link rel="alternate" hreflang="${lang}" href="https://zevylo.netlify.app/ai-tools/article/${tool.slug}" />\n`;
+    block += `    <xhtml:link rel="alternate" hreflang="${lang}" href="https://leadtools.netlify.app/ai-tools/article/${tool.slug}" />\n`;
   }
   block += `  </url>`;
   return block;

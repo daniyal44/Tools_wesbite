@@ -32,6 +32,10 @@ export function LocaleProvider({ children }: { children: React.ReactNode }) {
 
   React.useEffect(() => {
     const stored = readStorage(STORAGE_KEYS.locale);
+    // The stored preference is only readable on the client, and applying it
+    // during render would desynchronise hydration. This effect is the intended
+    // boundary, so the synchronous update is intentional.
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     if (isLocale(stored)) setLocaleState(stored);
     setReady(true);
   }, []);

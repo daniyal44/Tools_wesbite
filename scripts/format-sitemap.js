@@ -28,23 +28,23 @@ while ((match = urlRegex.exec(xml)) !== null) {
 
 // Groupings
 const coreUrls = [
-  'https://zevylo.netlify.app',
-  'https://zevylo.netlify.app/tools',
-  'https://zevylo.netlify.app/ai-tools',
-  'https://zevylo.netlify.app/ai-tools/categories',
-  'https://zevylo.netlify.app/categories',
-  'https://zevylo.netlify.app/articles',
-  'https://zevylo.netlify.app/sitemap',
+  'https://leadtools.netlify.app',
+  'https://leadtools.netlify.app/tools',
+  'https://leadtools.netlify.app/ai-tools',
+  'https://leadtools.netlify.app/ai-tools/categories',
+  'https://leadtools.netlify.app/categories',
+  'https://leadtools.netlify.app/articles',
+  'https://leadtools.netlify.app/sitemap',
 ];
 
 const legalUrls = [
-  'https://zevylo.netlify.app/resources',
-  'https://zevylo.netlify.app/llms.txt',
-  'https://zevylo.netlify.app/badges',
-  'https://zevylo.netlify.app/about',
-  'https://zevylo.netlify.app/contact',
-  'https://zevylo.netlify.app/privacy',
-  'https://zevylo.netlify.app/terms',
+  'https://leadtools.netlify.app/resources',
+  'https://leadtools.netlify.app/llms.txt',
+  'https://leadtools.netlify.app/badges',
+  'https://leadtools.netlify.app/about',
+  'https://leadtools.netlify.app/contact',
+  'https://leadtools.netlify.app/privacy',
+  'https://leadtools.netlify.app/terms',
 ];
 
 const core = [];
@@ -56,7 +56,7 @@ const articles = [];
 const legal = [];
 
 for (const u of urls) {
-  const urlPath = u.loc.replace('https://zevylo.netlify.app', '');
+  const urlPath = u.loc.replace('https://leadtools.netlify.app', '');
   if (coreUrls.includes(u.loc)) {
     core.push(u);
   } else if (legalUrls.includes(u.loc)) {
@@ -91,7 +91,7 @@ for (const cat of Object.keys(toolsMap)) {
 }
 
 function getImageForUrl(loc) {
-  const urlPath = loc.replace('https://zevylo.netlify.app', '');
+  const urlPath = loc.replace('https://leadtools.netlify.app', '');
   let title = 'Zevylo — One Place. Every Useful Tool.';
   let caption = 'Free online client-side browser utilities with 100% in-browser privacy and zero cloud uploads.';
 
@@ -132,7 +132,7 @@ function getImageForUrl(loc) {
   caption = caption.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
   return {
-    loc: 'https://zevylo.netlify.app/images/Zevylo_logo.png',
+    loc: 'https://leadtools.netlify.app/images/Zevylo_logo.png',
     title,
     caption,
   };

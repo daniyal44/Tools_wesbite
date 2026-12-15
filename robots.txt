@@ -1,5 +1,5 @@
 # ==============================================================================
-# ROBOTS.TXT - ZEVYLO (https://zevylo.netlify.app)
+# ROBOTS.TXT - ZEVYLO (https://leadtools.netlify.app)
 # Standards: RFC 9309 Compliant | Optimized for Search Engines & AI Crawlers
 # ==============================================================================
 
@@ -41,5 +41,5 @@ Allow: /icon.png
 # ------------------------------------------------------------------------------
 # 4. SITEMAPS & FEEDS
 # ------------------------------------------------------------------------------
-Sitemap: https://zevylo.netlify.app/sitemap.xml
-Sitemap: https://zevylo.netlify.app/feed.xml
+Sitemap: https://leadtools.netlify.app/sitemap.xml
+Sitemap: https://leadtools.netlify.app/feed.xml
