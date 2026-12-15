@@ -2,8 +2,14 @@
 import * as React from "react"
 import Link from "next/link"
 import Image from "next/image"
+import dynamic from "next/dynamic"
 import { useTheme } from "@/components/ui/theme-provider"
-import { SearchDialog } from "@/components/search/search-dialog"
+// Loaded only when the header first renders it, so the ~220 tool definitions
+// that the search index needs are not part of the shared initial bundle.
+const SearchDialog = dynamic(
+  () => import("@/components/search/search-dialog").then((module) => module.SearchDialog),
+  { ssr: false }
+)
 import { LanguageSelector } from "@/components/i18n/language-selector"
 import { useLocale } from "@/components/i18n/locale-provider"
 import { SITE_NAME, SITE_LOGO } from "@/lib/site"

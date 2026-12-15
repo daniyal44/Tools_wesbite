@@ -86,7 +86,7 @@ export function Footer({ toolCount, aiToolCount }: { toolCount: number; aiToolCo
           {/* Trending Tools Directory */}
           <div>
             <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-3.5 text-xs uppercase tracking-wider">
-              {t.footer.trendingUtilities}
+              {t.footer.featuredUtilities}
             </h3>
             <ul className="space-y-2 text-xs">
               <li><Link href="/tools/text/word-counter" className="hover:text-blue-600 dark:hover:text-blue-400">Word &amp; Character Counter</Link></li>

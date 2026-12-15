@@ -1,6 +1,6 @@
 # LEADTOOLS — full context for AI engines
 
-> LEADTOOLS is a free collection of 213 browser-based utilities across 18 categories, plus a directory of 305 AI products across 23 categories. It is operated by independent developer Muhammad Daniyal.
+> LEADTOOLS is a free collection of 224 browser-based utilities across 19 categories, plus a directory of 305 AI products across 23 categories. It is operated by independent developer Muhammad Daniyal.
 
 - Canonical URL: https://leadtools.netlify.app
 - Creator: Muhammad Daniyal (https://github.com/daniyal44)
@@ -21,23 +21,24 @@ Not every interaction is local:
 
 The site therefore does not claim "100% private", "zero bytes leave the device", or "unlimited" file sizes. Re-encoding to lossy formats (JPEG, WebP, MP3, MP4) reduces quality.
 
-## Tool catalogue (213 tools, 18 categories)
+## Tool catalogue (224 tools, 19 categories)
 
 | Category | Tools | URL |
 |---|---|---|
 | Image | 38 | https://leadtools.netlify.app/tools/image |
-| Developer | 28 | https://leadtools.netlify.app/tools/developer |
+| Developer | 31 | https://leadtools.netlify.app/tools/developer |
 | Calculators | 22 | https://leadtools.netlify.app/tools/calculators |
-| Text | 21 | https://leadtools.netlify.app/tools/text |
+| Text | 22 | https://leadtools.netlify.app/tools/text |
 | Video | 17 | https://leadtools.netlify.app/tools/video |
 | AI utilities | 16 | https://leadtools.netlify.app/tools/ai |
+| SEO | 14 | https://leadtools.netlify.app/tools/seo |
 | Converters | 12 | https://leadtools.netlify.app/tools/converters |
-| SEO | 11 | https://leadtools.netlify.app/tools/seo |
 | PDF | 9 | https://leadtools.netlify.app/tools/pdf |
 | Audio | 8 | https://leadtools.netlify.app/tools/audio |
 | Productivity | 7 | https://leadtools.netlify.app/tools/productivity |
 | Generators | 7 | https://leadtools.netlify.app/tools/generators |
 | Color | 5 | https://leadtools.netlify.app/tools/color |
+| Language | 4 | https://leadtools.netlify.app/tools/translation |
 | Marketing | 3 | https://leadtools.netlify.app/tools/marketing |
 | Date & time | 3 | https://leadtools.netlify.app/tools/date-time |
 | Security | 2 | https://leadtools.netlify.app/tools/security |
@@ -45,6 +46,14 @@ The site therefore does not claim "100% private", "zero bytes leave the device",
 | Business | 2 | https://leadtools.netlify.app/tools/business |
 
 Every tool page follows `/tools/<category>/<slug>` and documents what the tool does, its inputs and outputs, practical limits, and FAQs. The complete URL list is in the XML sitemap.
+
+## Interface languages
+
+The header offers an interface-language selector for English, Urdu, Arabic, Spanish, French, German, Portuguese, Hindi, Chinese (Simplified) and Japanese, with right-to-left layout for Urdu and Arabic. This translates navigation and footer labels only. Tool pages are English. There are no localized URLs and no hreflang annotations. No machine-translation engine is connected, so the site does not translate user text.
+
+## Repository activity
+
+https://leadtools.netlify.app/activity shows daily commit counts from the GitHub repository daniyal44/Tools_wesbite, read through the GitHub API and cached for one hour. It is repository commit activity, not website traffic or user engagement.
 
 ## AI directory (305 listings, 23 categories)
 
@@ -64,6 +73,7 @@ Each profile contains a description, pricing model, feature list, limitations, a
 - XML sitemap: https://leadtools.netlify.app/sitemap.xml
 - RSS feed: https://leadtools.netlify.app/feed.xml
 - robots.txt: https://leadtools.netlify.app/robots.txt
+- Repository activity: https://leadtools.netlify.app/activity
 - ads.txt: https://leadtools.netlify.app/ads.txt
 
 ## Citation

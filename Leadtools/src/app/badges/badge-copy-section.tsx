@@ -43,8 +43,8 @@ const badges: BadgeItem[] = [
     title: 'Shields.io "Browser-Local Processing" Badge',
     description: 'Signals that tool inputs are processed in the browser rather than uploaded to a tool server.',
     previewType: 'shield',
-    markdownSnippet: `[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Browser--Based-emerald?style=flat-square&logo=shield)](${SITE_URL})`,
-    htmlSnippet: `<a href="${SITE_URL}" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Privacy-100%25%20Browser--Based-emerald?style=flat-square&logo=shield" alt="${SITE_NAME} Privacy" /></a>`,
+    markdownSnippet: `[![Privacy](https://img.shields.io/badge/Privacy-Browser--Based-emerald?style=flat-square&logo=shield)](${SITE_URL})`,
+    htmlSnippet: `<a href="${SITE_URL}" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Privacy-Browser--Based-emerald?style=flat-square&logo=shield" alt="${SITE_NAME} Privacy" /></a>`,
   },
   {
     id: 'text-citation',
@@ -124,12 +124,12 @@ export function BadgeCopySection() {
                   ) : badge.id === 'shield-tools' ? (
                     <div className="inline-flex text-[11px] font-semibold rounded overflow-hidden shadow-sm">
                       <span className="bg-gray-700 text-white px-2.5 py-1">Tools</span>
-                      <span className="bg-blue-600 text-white px-2.5 py-1">{SITE_NAME} (213+)</span>
+                      <span className="bg-blue-600 text-white px-2.5 py-1">{SITE_NAME} Free Tools</span>
                     </div>
                   ) : badge.id === 'shield-privacy' ? (
                     <div className="inline-flex text-[11px] font-semibold rounded overflow-hidden shadow-sm">
                       <span className="bg-gray-700 text-white px-2.5 py-1">Privacy</span>
-                      <span className="bg-emerald-600 text-white px-2.5 py-1">100% Browser-Based</span>
+                      <span className="bg-emerald-600 text-white px-2.5 py-1">Browser-Based</span>
                     </div>
                   ) : (
                     <span className="text-xs font-semibold text-blue-600 dark:text-blue-400 underline underline-offset-4">

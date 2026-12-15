@@ -309,10 +309,11 @@ export function AIToolsClient({ initialTools, categories }: AIToolsClientProps) 
           <div className="flex items-center justify-between">
             <div>
               <h2 className="text-xl sm:text-2xl font-extrabold text-gray-900 dark:text-gray-100">
-                {builtInUtilities.length} Free Built-In AI Utilities (100% In-Browser Privacy)
+                {builtInUtilities.length} Free Built-In AI Utilities
               </h2>
               <p className="text-xs sm:text-sm text-gray-500 mt-1">
-                Zero cloud uploads, no API keys needed, zero subscriptions. Run right in your browser.
+                Prompt and text utilities that run in your browser. No API key required. These are
+                not live model calls; each tool page explains what it does.
               </p>
             </div>
           </div>

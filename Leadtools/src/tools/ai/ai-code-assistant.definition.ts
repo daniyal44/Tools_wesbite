@@ -30,7 +30,7 @@ export const aiCodeAssistantDefinition: ToolDefinition = {
     },
     {
       question: 'Is my proprietary code kept private?',
-      answer: 'Yes. 100% client-side privacy ensures your algorithms, tokens, and proprietary code never leave your browser.',
+      answer: 'The analysis runs in the browser tab and your code is not sent to a LEADTOOLS application server. Normal page requests, hosting logs and advertising still occur, as described in the privacy policy.',
     },
   ],
   relatedTools: ['ai-prompt-generator', 'ai-sql-regex-generator', 'json-formatter'],

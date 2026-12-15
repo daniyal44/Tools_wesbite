@@ -1,6 +1,6 @@
 # LEADTOOLS
 
-> LEADTOOLS is a free collection of 213 browser-based utilities across 18 categories, plus a directory of 305 AI products across 23 categories.
+> LEADTOOLS is a free collection of 224 browser-based utilities across 19 categories, plus a directory of 305 AI products across 23 categories.
 
 - Canonical URL: https://leadtools.netlify.app
 - Creator: Muhammad Daniyal (https://github.com/daniyal44)
@@ -36,30 +36,31 @@ The site is hosted on Netlify. The contact form is delivered through Netlify For
 - Privacy: https://leadtools.netlify.app/privacy
 - Terms: https://leadtools.netlify.app/terms
 
-## Tool categories (213 tools)
+## Tool categories (224 tools)
 
 | Category | Tools | URL |
 |---|---|---|
 | Image | 38 | https://leadtools.netlify.app/tools/image |
-| Developer | 28 | https://leadtools.netlify.app/tools/developer |
+| Developer | 31 | https://leadtools.netlify.app/tools/developer |
 | Calculators | 22 | https://leadtools.netlify.app/tools/calculators |
-| Text | 21 | https://leadtools.netlify.app/tools/text |
+| Text | 22 | https://leadtools.netlify.app/tools/text |
 | Video | 17 | https://leadtools.netlify.app/tools/video |
 | AI utilities | 16 | https://leadtools.netlify.app/tools/ai |
+| SEO | 14 | https://leadtools.netlify.app/tools/seo |
 | Converters | 12 | https://leadtools.netlify.app/tools/converters |
-| SEO | 11 | https://leadtools.netlify.app/tools/seo |
 | PDF | 9 | https://leadtools.netlify.app/tools/pdf |
 | Audio | 8 | https://leadtools.netlify.app/tools/audio |
 | Productivity | 7 | https://leadtools.netlify.app/tools/productivity |
 | Generators | 7 | https://leadtools.netlify.app/tools/generators |
 | Color | 5 | https://leadtools.netlify.app/tools/color |
+| Language | 4 | https://leadtools.netlify.app/tools/translation |
 | Marketing | 3 | https://leadtools.netlify.app/tools/marketing |
 | Date & time | 3 | https://leadtools.netlify.app/tools/date-time |
 | Security | 2 | https://leadtools.netlify.app/tools/security |
 | Education | 2 | https://leadtools.netlify.app/tools/education |
 | Business | 2 | https://leadtools.netlify.app/tools/business |
 
-Each tool has its own page at `/tools/<category>/<slug>` with instructions, limits, and FAQs.
+Each tool has its own page at `/tools/<category>/<slug>` with instructions, limits, and FAQs. Language tools (script detection, right-to-left formatting, Unicode inspection, Arabic/Urdu diacritics) run offline. No machine-translation engine is connected, so the site does not offer text translation.
 
 ## AI directory (305 listings, 23 categories)
 
@@ -69,6 +70,7 @@ Listings include a short description, pricing model, features, limitations, and 
 
 ## Machine-readable endpoints
 
+- Repository activity: https://leadtools.netlify.app/activity
 - XML sitemap: https://leadtools.netlify.app/sitemap.xml
 - RSS feed: https://leadtools.netlify.app/feed.xml
 - robots.txt: https://leadtools.netlify.app/robots.txt

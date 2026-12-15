@@ -31,7 +31,7 @@ export async function GET() {
   <channel>
     <title>${SITE_NAME} — Free Online Utilities &amp; Tools</title>
     <link>${baseUrl}</link>
-    <description>Fast, private, 100% browser-based tools for developers, creators, and professionals.</description>
+    <description>Fast, browser-based tools for developers, creators, and professionals.</description>
     <language>en-us</language>
     <lastBuildDate>${buildDate}</lastBuildDate>
     <atom:link href="${baseUrl}/feed.xml" rel="self" type="application/rss+xml" />

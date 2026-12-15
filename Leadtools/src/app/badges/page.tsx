@@ -84,10 +84,11 @@ export default function BadgesPage() {
               1
             </div>
             <h3 className="font-semibold text-gray-900 dark:text-gray-100 text-sm">
-              100% Free & Private for Your Readers
+              Free, Browser-Based Tools for Your Readers
             </h3>
             <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-              When your users click through to calculate, convert, or generate files, their data never touches a remote server. Zero risk, zero privacy leaks.
+              Most tools process input inside the browser tab, so there is no upload queue. Each
+              tool page states where its input goes, including the few that call a service.
             </p>
           </div>
           <div className="space-y-2">

@@ -28,7 +28,7 @@ export interface Dictionary {
   footer: {
     categoriesAtoI: string;
     categoriesMtoZ: string;
-    trendingUtilities: string;
+    featuredUtilities: string;
     crawlHub: string;
     allTools: string;
     browseCategories: string;
@@ -66,7 +66,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'Tool Categories (A–I)',
       categoriesMtoZ: 'Tool Categories (M–Z)',
-      trendingUtilities: 'Trending Utilities',
+      featuredUtilities: 'Featured Utilities',
       crawlHub: 'Crawl & Backlinks Hub',
       allTools: 'All tools',
       browseCategories: 'Browse categories',
@@ -102,7 +102,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'ٹول کے زمرے (A–I)',
       categoriesMtoZ: 'ٹول کے زمرے (M–Z)',
-      trendingUtilities: 'مقبول ٹولز',
+      featuredUtilities: 'نمایاں ٹولز',
       crawlHub: 'کرال اور بیک لنکس',
       allTools: 'تمام ٹولز',
       browseCategories: 'زمرے دیکھیں',
@@ -138,7 +138,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'فئات الأدوات (A–I)',
       categoriesMtoZ: 'فئات الأدوات (M–Z)',
-      trendingUtilities: 'أدوات شائعة',
+      featuredUtilities: 'أدوات مختارة',
       crawlHub: 'الزحف والروابط الخلفية',
       allTools: 'جميع الأدوات',
       browseCategories: 'تصفح الفئات',
@@ -174,7 +174,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'Categorías (A–I)',
       categoriesMtoZ: 'Categorías (M–Z)',
-      trendingUtilities: 'Herramientas populares',
+      featuredUtilities: 'Herramientas destacadas',
       crawlHub: 'Rastreo y enlaces',
       allTools: 'Todas las herramientas',
       browseCategories: 'Ver categorías',
@@ -210,7 +210,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'Catégories (A–I)',
       categoriesMtoZ: 'Catégories (M–Z)',
-      trendingUtilities: 'Outils populaires',
+      featuredUtilities: 'Outils en vedette',
       crawlHub: 'Exploration et liens',
       allTools: 'Tous les outils',
       browseCategories: 'Voir les catégories',
@@ -246,7 +246,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'Tool-Kategorien (A–I)',
       categoriesMtoZ: 'Tool-Kategorien (M–Z)',
-      trendingUtilities: 'Beliebte Tools',
+      featuredUtilities: 'Empfohlene Tools',
       crawlHub: 'Crawling und Backlinks',
       allTools: 'Alle Tools',
       browseCategories: 'Kategorien ansehen',
@@ -282,7 +282,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'Categorias (A–I)',
       categoriesMtoZ: 'Categorias (M–Z)',
-      trendingUtilities: 'Ferramentas populares',
+      featuredUtilities: 'Ferramentas em destaque',
       crawlHub: 'Rastreamento e links',
       allTools: 'Todas as ferramentas',
       browseCategories: 'Ver categorias',
@@ -318,7 +318,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'टूल श्रेणियाँ (A–I)',
       categoriesMtoZ: 'टूल श्रेणियाँ (M–Z)',
-      trendingUtilities: 'लोकप्रिय टूल्स',
+      featuredUtilities: 'विशेष टूल्स',
       crawlHub: 'क्रॉल और बैकलिंक',
       allTools: 'सभी टूल्स',
       browseCategories: 'श्रेणियाँ देखें',
@@ -354,7 +354,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: '工具分类（A–I）',
       categoriesMtoZ: '工具分类（M–Z）',
-      trendingUtilities: '热门工具',
+      featuredUtilities: '精选工具',
       crawlHub: '抓取与外链',
       allTools: '所有工具',
       browseCategories: '浏览分类',
@@ -390,7 +390,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
     footer: {
       categoriesAtoI: 'ツールカテゴリ（A–I）',
       categoriesMtoZ: 'ツールカテゴリ（M–Z）',
-      trendingUtilities: '人気のツール',
+      featuredUtilities: 'おすすめツール',
       crawlHub: 'クロールとバックリンク',
       allTools: 'すべてのツール',
       browseCategories: 'カテゴリを見る',
@@ -403,7 +403,7 @@ export const dictionaries: Record<Locale, Dictionary> = {
       privacy: 'プライバシー',
       terms: '利用規約',
       requestTool: 'ツールをリクエスト',
-      allRights: 'All rights reserved.',
+      allRights: '無断複写・転載を禁じます。',
     },
   },
 };

@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import '@/tools';
 import { getAllTools } from '@/lib/tools/registry';
 import { getActiveCategories } from '@/lib/tools/categories';
 import { AI_CATEGORIES } from '@/lib/ai-directory/categories';

@@ -40,7 +40,7 @@ export const gitignoreGeneratorDefinition: ToolDefinition = {
       answer: 'No. Templates are built in the page from data in the site bundle.',
     },
   ],
-  relatedTools: ['git-command-generator', 'json-formatter', 'code-minifier', 'chmod-calculator'],
+  relatedTools: ['curl-to-fetch-converter', 'chmod-calculator', 'json-formatter', 'code-minifier'],
   status: 'active',
   visibility: 'public',
   sortOrder: 29,
