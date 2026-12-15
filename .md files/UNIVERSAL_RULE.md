@@ -21,14 +21,14 @@
 ## 📜 Section 1: Strict Prohibition of Deletions
 
 1. **Zero Project Deletion**:
-   - Never delete or move the root folder `Tools_wesbite` or the application folder `zevylo`.
+   - Never delete or move the root folder `Tools_wesbite` or the application folder `Leadtools`.
    - Never run destructive folder deletion commands such as:
      - `rm -rf` / `rmdir /s /q` / `Remove-Item -Recurse -Force` targeting the project or source directories.
      - `git clean -fdx` (which wipes uncommitted files).
      - Git hard resets that destroy unpushed work (`git reset --hard` on unknown commits).
 2. **Zero Code Erasure**:
-   - Never delete tool components in `zevylo/src/tools/`.
-   - Never delete definitions in `zevylo/src/tools/**/*.definition.ts`.
+   - Never delete tool components in `Leadtools/src/tools/`.
+   - Never delete definitions in `Leadtools/src/tools/**/*.definition.ts`.
    - Never delete documentation files (`*.md`), scripts, assets, or configuration files (`package.json`, `tsconfig.json`, `next.config.ts`).
 3. **No Branch Destruction**:
    - Never delete the `main` branch or force-push destructive rewrites (`git push --force` or `--delete`).

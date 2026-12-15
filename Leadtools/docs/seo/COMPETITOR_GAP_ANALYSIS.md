@@ -12,7 +12,7 @@
   No competitor organic position, traffic estimate, keyword volume or backlink
   count is asserted anywhere in this document. Inventing them would be worse than
   omitting them.
-- What *is* evidence: (a) the supplied GSC export, which gives Zevylo's own
+- What *is* evidence: (a) the supplied GSC export, which gives Leadtools's own
   positions and query demand; (b) live competitor pages fetched on 25 Nov 2026,
   quoted below; (c) live SERP *composition* for the largest query cluster, which
   is observable from search results but is not a position measurement.
@@ -20,11 +20,11 @@
 
 ---
 
-## 1. Who Zevylo actually competes with
+## 1. Who Leadtools actually competes with
 
 Two different SERPs. They should not be confused.
 
-| SERP type | Queries in the export | Real competitors | Zevylo asset |
+| SERP type | Queries in the export | Real competitors | Leadtools asset |
 |---|---|---|---|
 | Utility / file tool | "generate robot.txt" (54), "ascii art generator" (61), "barcode generator 128" (30), "online alarm clock" (35), "csv to json" (25) | TinyWow, 10015.io, PDF24, SmallPDF, online-convert, and single-purpose sites | 213 browser tools |
 | AI directory / product research | "casetext cocounsel" (79), "hugging face review" (45), "se ranking review 2023" (38), "janitor ai" (20), "nomi ai" (20) | Toolify, Futurepedia, There's An AI For That, FutureTools, Product Hunt | 301 AI profiles |
@@ -44,13 +44,13 @@ Two different SERPs. They should not be confused.
   deleted after 1 hour" — the file is uploaded and stored for an hour.
 - Monetisation: free tier **with CAPTCHA**, premium to remove ads and skip CAPTCHAs.
   Two different premium prices surfaced in the same crawl ($5.99/$4.17 and
-  $15/$10.42 monthly/yearly) — a trust signal Zevylo should not imitate.
+  $15/$10.42 monthly/yearly) — a trust signal Leadtools should not imitate.
 
 ### 2.2 10015.io (live page, 25 Nov 2026)
 
 - Self-reported: **"290+ online tools"**, "298 tools, sorted into 9 drawers",
   plus a **Product Finder with 430+ listed products** — i.e. it runs *both* a
-  toolbox and a product directory, which is exactly Zevylo's two-directory
+  toolbox and a product directory, which is exactly Leadtools's two-directory
   strategy, executed with more depth.
 - Distribution: Chrome and Firefox extensions; featured on Product Hunt, YC,
   Indie Hackers, Reddit, SitePoint.
@@ -59,7 +59,7 @@ Two different SERPs. They should not be confused.
   descriptive one-liner.
 - Single-developer story since 2020, no sign-up, donation-funded.
 
-### 2.3 Speech-to-text SERP (the largest Zevylo cluster)
+### 2.3 Speech-to-text SERP (the largest Leadtools cluster)
 
 Observed result composition for the transcription intent: **dedicated
 transcription products and "best free transcription tools" listicles**, including
@@ -69,7 +69,7 @@ recognition, no account, since 2015), Otter.ai, Notta, Descript, MirrorCaption a
 similar.
 
 **This is the decisive gap.** Every result on that SERP does one of two jobs:
-transcribe an uploaded recording, or dictate live. Zevylo's page does the second,
+transcribe an uploaded recording, or dictate live. Leadtools's page does the second,
 sells it as "Free Voice to Text & Audio Speech Transcriber", and the queries are
 mostly the first. At position 68–81 with the wrong job-to-be-done, it cannot win.
 
@@ -77,11 +77,11 @@ mostly the first. At position 68–81 with the wrong job-to-be-done, it cannot w
 
 ## 3. Gap table
 
-| Area | Competitor standard (verified) | Zevylo today | Gap | Verdict |
+| Area | Competitor standard (verified) | Leadtools today | Gap | Verdict |
 |---|---|---|---|---|
 | Tool count | TinyWow 200–250+, 10015.io ~298 | 213 | Parity, not a gap | No action |
 | Category navigation | Job-based ("Solve Your PDF Problems") | File-type-based (`/tools/pdf`, `/tools/image`) | Slightly worse for intent matching | Low priority |
-| Processing model | Server-side upload, delete-after-1h | In-browser for all 213 tools | **Zevylo is genuinely stronger** and it is unclaimed in the SERP | **Under-marketed** |
+| Processing model | Server-side upload, delete-after-1h | In-browser for all 213 tools | **Leadtools is genuinely stronger** and it is unclaimed in the SERP | **Under-marketed** |
 | File-size ceiling | Server-side (large files fine) | Device memory | Real weakness for video/PDF-heavy queries | Already documented honestly |
 | Speech-to-text | File upload + AI transcription | Live mic only | **Product gap on the biggest cluster** | **Build** |
 | Directory breadth | 430+ products (10015), TAAFT-scale | 301 AI profiles | Breadth gap | Not fixable by content alone |
@@ -91,22 +91,22 @@ mostly the first. At position 68–81 with the wrong job-to-be-done, it cannot w
 
 ---
 
-## 4. What Zevylo should copy — and what it must not
+## 4. What Leadtools should copy — and what it must not
 
 **Worth adopting (pattern, not text):**
 
 1. **Job-based category intros.** 10015's category pages open with a plain
-   sentence stating the problem the drawer solves. Zevylo's open with a one-line
+   sentence stating the problem the drawer solves. Leadtools's open with a one-line
    description and a grid.
 2. **A dated tool feed / changelog.** 10015's `/tool-feed` is a cheap, genuinely
    useful freshness signal that also gives aggregators something to link to.
-3. **Privacy as the headline claim, with the caveat stated.** Zevylo does the hard
+3. **Privacy as the headline claim, with the caveat stated.** Leadtools does the hard
    part (real client-side processing) and does not lead with it on the pages that
    rank.
 
 **Must not adopt:**
 
-- Upload-and-delete-after-an-hour framing, which is weaker privacy than Zevylo
+- Upload-and-delete-after-an-hour framing, which is weaker privacy than Leadtools
   actually offers.
 - Inconsistent pricing displays.
 - Any competitor's descriptive copy, taxonomy wording, or badge assets.
@@ -117,7 +117,7 @@ mostly the first. At position 68–81 with the wrong job-to-be-done, it cannot w
 
 - Actual competitor rankings and traffic: **not measured**. Needs Ahrefs/Semrush
   or manual per-country SERP sampling.
-- Whether Zevylo's 301 AI profiles contain pricing/feature errors: **not
+- Whether Leadtools's 301 AI profiles contain pricing/feature errors: **not
   re-verified vendor-by-vendor**. Verify the top 25 profiles by impressions first:
   `janitor-ai`, `casetext-cocounsel`, `hugging-face`, `nomi-ai`, `chai-ai`,
   `vectorizer-ai`, `se-ranking-ai`, `blackbox-ai`, `deepl`, `ironclad-ai`,

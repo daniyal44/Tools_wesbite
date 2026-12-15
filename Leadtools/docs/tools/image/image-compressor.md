@@ -33,7 +33,7 @@ Re-encode images in your browser with HTML5 Canvas and download the result as We
 
 **Are my photos uploaded to a server?**
 
-No. The image is read and re-encoded by JavaScript in the page using HTML5 Canvas. Zevylo has no application server that receives the image.
+No. The image is read and re-encoded by JavaScript in the page using HTML5 Canvas. Leadtools has no application server that receives the image.
 
 **Which image formats are supported?**
 

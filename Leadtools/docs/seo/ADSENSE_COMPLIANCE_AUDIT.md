@@ -1,4 +1,4 @@
-# AdSense Compliance Audit — Zevylo
+# AdSense Compliance Audit — Leadtools
 
 **Date:** 25 November 2026
 **Publisher ID in code:** `ca-pub-5869892726772309`
@@ -33,7 +33,7 @@ units before the CMP question in §4 is resolved.**
 | `/blog` hub listed in the XML sitemap while consisting only of stub titles | **High** | Removed from sitemap; hub retired |
 | 214 retired `/articles/*` guides (templated, unsupported claims — previously documented) | **High** | 308 to the matching live tool (previously a blanket redirect to `/tools`) |
 | Retired `/ai-tools/article/*` reviews | **High** | 308 to the matching AI profile |
-| Duplicate boilerplate on all 213 tool pages: "Zevylo vs Legacy Online Tools Comparison" table | **Medium** | **Fixed.** Replaced by a per-tool "How {tool} handles your data" panel generated from the tool's own flags (`executionMode`, `requiresUpload`, `supports*`, `requiresAuth`). It names no competitor, makes no claim about another site, and differs per page. Detail in `SEO_CHANGELOG.md` §6. |
+| Duplicate boilerplate on all 213 tool pages: "Leadtools vs Legacy Online Tools Comparison" table | **Medium** | **Fixed.** Replaced by a per-tool "How {tool} handles your data" panel generated from the tool's own flags (`executionMode`, `requiresUpload`, `supports*`, `requiresAuth`). It names no competitor, makes no claim about another site, and differs per page. Detail in `SEO_CHANGELOG.md` §6. |
 | `FAQPage` schema emitted on all 213 tool pages, including four templated fallback answers | **Medium** | **Not changed.** Not a policy violation, but Google restricts FAQ rich results and repeated template answers dilute page uniqueness. |
 | `WebApplication` schema `image`/`screenshot` point at the site logo, not a screenshot | **Low** | **Not changed.** Inaccurate structured data; should be removed or replaced with a real capture. |
 | AI directory pricing/features not vendor-verified per entry | **Medium** | Disclosure already present on each profile ("compiled from public information… verify with the vendor"). **Owner action:** verify the top 25 profiles by impressions. |

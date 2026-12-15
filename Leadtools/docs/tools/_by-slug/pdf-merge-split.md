@@ -37,7 +37,7 @@ No. All processing and byte merging happens completely inside your browser memor
 
 **Is there a file size limit or daily usage cap?**
 
-No! Because processing happens on your local device, Zevylo enforces zero file caps, zero wait times, and zero subscriptions.
+No! Because processing happens on your local device, Leadtools enforces zero file caps, zero wait times, and zero subscriptions.
 
 ## Related tools
 

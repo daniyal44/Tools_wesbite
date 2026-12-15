@@ -1,4 +1,4 @@
-# AdSense Readiness Report — Zevylo
+# AdSense Readiness Report — Leadtools
 
 **Date:** 20 November 2026
 **Scope:** Source repository audit and remediation of the public site (`https://leadtools.netlify.app`)
@@ -10,7 +10,7 @@ Google decides whether to approve a publisher account. Nothing in this report is
 
 ## 1. Initial condition
 
-The project is a Next.js 16 / React 19 site (`zevylo/`), deployed to Netlify, with:
+The project is a Next.js 16 / React 19 site (`Leadtools/`), deployed to Netlify, with:
 
 - 213 registered browser tools across 18 categories (all `executionMode: 'client'`).
 - 301 AI directory listings across 23 AI categories (305 before removing four duplicate product entries).
@@ -161,7 +161,7 @@ Source: Google Search Console coverage export dated 2026-11-16 (`Chart.csv`, `Cr
 - The deployed sitemap still listed **1,093 URLs**, including 214 `/articles/*` guides and 305 `/ai-tools/article/*` reviews that are retired in the codebase but not yet deployed.
 - `/ads.txt` returned **404**; the AdSense seller record existed only locally.
 - Sampled 230 pages: **198 titles over 60 characters**, **149 over 70**, and 148 descriptions over 160 characters. AI review titles reached 115 characters.
-- Organization schema declared `sameAs` profiles at `github.com/zevylo` (**404**) and `twitter.com/zevylo` (ownership unverified).
+- Organization schema declared `sameAs` profiles at `github.com/Leadtools` (**404**) and `twitter.com/Leadtools` (ownership unverified).
 - `llms.txt` (1,327 lines) claimed **22 categories**, **12 UI languages**, "zero bytes leave the device", "GDPR/HIPAA safe", "lossless exports", and linked to **158 retired `/articles/` URLs**.
 - All 23 AI category pages were titled "… — Verified Tools & Reviews".
 - Four products were listed twice (FinChat, Ollama, SlidesAI, Vidyo.ai), producing duplicate titles.
@@ -169,7 +169,7 @@ Source: Google Search Console coverage export dated 2026-11-16 (`Chart.csv`, `Cr
 
 ### Fixes applied
 
-- Removed fake/unverified `sameAs` and `@zevylo` Twitter attribution; the Organization now points only to the real GitHub profile.
+- Removed fake/unverified `sameAs` and `@Leadtools` Twitter attribution; the Organization now points only to the real GitHub profile.
 - Added `src/lib/seo/meta.ts` (`clampDescription`, 150 chars) and applied it to tool pages, AI profiles, hubs, categories, resources and the HTML sitemap.
 - Shortened homepage, AI hub, AI profile and AI category titles; removed "Verified Tools & Reviews".
 - Added self-canonicals to `/sitemap` and `/resources`.

@@ -1,15 +1,15 @@
-# 🎨 Zevylo — Design System & Visual Architecture
+# 🎨 Leadtools — Design System & Visual Architecture
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-This document specifies the design philosophy, visual design tokens, typography, color system, and layout principles implemented across the **Zevylo** web application.
+This document specifies the design philosophy, visual design tokens, typography, color system, and layout principles implemented across the **Leadtools** web application.
 
 ---
 
 ## 💎 Design Philosophy
 
-Zevylo follows a modern, developer-centric aesthetic inspired by Vercel and Linear:
+Leadtools follows a modern, developer-centric aesthetic inspired by Vercel and Linear:
 1. **Utility-First**: The UI gets out of the user's way. Tools take center stage.
 2. **High-Contrast Clarity**: Text and controls maintain WCAG AAA contrast ratios in both light and dark themes.
 3. **Micro-Interactions**: Subtle, fluid transitions (`duration-200`) on hover, focus, and state updates.
@@ -19,7 +19,7 @@ Zevylo follows a modern, developer-centric aesthetic inspired by Vercel and Line
 
 ## 🌓 Theme Engine & Color Tokens
 
-Zevylo utilizes **Tailwind CSS v4** paired with `next-themes` for seamless dark/light mode execution.
+Leadtools utilizes **Tailwind CSS v4** paired with `next-themes` for seamless dark/light mode execution.
 
 ### Semantic Color Matrix
 
@@ -42,7 +42,7 @@ Zevylo utilizes **Tailwind CSS v4** paired with `next-themes` for seamless dark/
 
 ## 🔤 Typography & Font Hierarchy
 
-Zevylo implements Google's next-generation font family: **Geist** and **Geist Mono**.
+Leadtools implements Google's next-generation font family: **Geist** and **Geist Mono**.
 
 ```
 Geist Sans    ──► UI Headlines, Card Titles, Navigation, Body Prose

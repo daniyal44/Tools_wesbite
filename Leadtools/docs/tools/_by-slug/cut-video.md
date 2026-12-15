@@ -37,7 +37,7 @@ Upload your video, specify your desired start and end times in seconds, and clic
 
 **Is there a watermark on the cut video?**
 
-Never! All outputs from Zevylo are 100% clean with no watermark or branding.
+Never! All outputs from Leadtools are 100% clean with no watermark or branding.
 
 **Are my videos uploaded to any server?**
 

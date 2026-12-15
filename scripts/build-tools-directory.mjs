@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 
-const toolsDir = join(process.cwd(), 'zevylo', 'src', 'tools');
+const toolsDir = join(process.cwd(), 'Leadtools', 'src', 'tools');
 
 function findDefinitions(dir) {
   let out = [];
@@ -47,7 +47,7 @@ for (const c of sortedCats) {
   md += '| Tool Name | Route Slug | Description |\n';
   md += '|:---|:---|:---|\n';
   cats[c].sort((a, b) => a.name.localeCompare(b.name)).forEach(t => {
-    md += `| **${t.name}** | [\`/tool/${t.slug}\`](zevylo/src/tools/${c}/${t.slug}.tsx) | ${t.shortDesc} |\n`;
+    md += `| **${t.name}** | [\`/tool/${t.slug}\`](Leadtools/src/tools/${c}/${t.slug}.tsx) | ${t.shortDesc} |\n`;
   });
   md += '\n---\n\n';
 }

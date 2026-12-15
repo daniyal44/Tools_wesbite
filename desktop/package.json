@@ -1,7 +1,7 @@
 {
-  "name": "zevylo-desktop",
+  "name": "Leadtools-desktop",
   "version": "1.0.0",
-  "description": "Zevylo Desktop — 206+ In-Browser Privacy-First Utilities Native App",
+  "description": "Leadtools Desktop — 206+ In-Browser Privacy-First Utilities Native App",
   "main": "src/main.js",
   "author": "Muhammad Daniyal <m.daniyalkhan490@gmail.com> (https://github.com/daniyal44)",
   "license": "MIT",

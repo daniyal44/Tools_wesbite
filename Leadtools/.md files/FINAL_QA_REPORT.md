@@ -89,7 +89,7 @@ Each has a definition, a component, a registry entry and a component-map entry:
 ### Brand and domain
 
 ```
-git grep -il zevylo -- src
+git grep -il Leadtools -- src
   src/lib/site.ts
   src/lib/storage.ts
 ```

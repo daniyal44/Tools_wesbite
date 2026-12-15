@@ -37,7 +37,7 @@ Underweight: BMI under 18.5; Normal weight: 18.5 to 24.9; Overweight: 25.0 to 29
 
 **What is the healthy weight range for my height?**
 
-A healthy weight corresponds to a BMI between 18.5 and 24.9. Zevylo calculates your exact minimum and maximum healthy weight in both kg and lbs.
+A healthy weight corresponds to a BMI between 18.5 and 24.9. Leadtools calculates your exact minimum and maximum healthy weight in both kg and lbs.
 
 ## Related tools
 

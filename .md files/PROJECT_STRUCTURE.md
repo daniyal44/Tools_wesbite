@@ -3,7 +3,7 @@
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-This document provides a comprehensive guide to the folder hierarchy, architectural conventions, and file organization of the **Zevylo** repository.
+This document provides a comprehensive guide to the folder hierarchy, architectural conventions, and file organization of the **Leadtools** repository.
 
 ---
 
@@ -28,7 +28,7 @@ Tools_wesbite/                     # Root Workspace Directory
 ├── scripts/                       # Root orchestration & automation scripts
 │   ├── generate-codebase-graph.mjs# Codebase graph & category statistics parser
 │   └── build-tools-directory.mjs  # Master tools directory generator
-├── zevylo/                        # Next.js 16 Web Application Root
+├── Leadtools/                        # Next.js 16 Web Application Root
 │   ├── docs/                      # Technical roadmaps, benchmarks & tool guides
 │   ├── public/                    # Static assets (favicons, SVG logos, llms.txt)
 │   ├── scripts/                   # Next.js specific build/doc generation scripts
@@ -68,8 +68,8 @@ Tools_wesbite/                     # Root Workspace Directory
 
 ## 🏛️ Deep Dive into Core Directories
 
-### 1. `zevylo/src/tools/` — Modular Tool Ecosystem
-Every single tool in Zevylo lives under its dedicated category folder inside `zevylo/src/tools/`.
+### 1. `Leadtools/src/tools/` — Modular Tool Ecosystem
+Every single tool in Leadtools lives under its dedicated category folder inside `Leadtools/src/tools/`.
 Each category contains:
 - `index.ts`: Category aggregator exporting all definitions and components.
 - `[tool-slug].definition.ts`: The **Single Source of Truth** for the tool.
@@ -105,7 +105,7 @@ export const myToolDefinition: ToolDefinition = {
 
 ---
 
-### 2. `zevylo/src/app/` — Next.js 16 App Router
+### 2. `Leadtools/src/app/` — Next.js 16 App Router
 - `layout.tsx`: Root layout configuring Geist font, ThemeProvider (Dark/Light mode), Header, Footer, and global OpenGraph metadata.
 - `page.tsx`: Main homepage featuring live tool search, category filters, trending utilities, and quick launcher cards.
 - `tool/[slug]/page.tsx`: **Universal Tool Shell**. Dynamically resolves metadata from `*.definition.ts`, generates SEO tags + FAQ JSON-LD, and renders the tool component with full-screen, reset, and export options.
@@ -115,7 +115,7 @@ export const myToolDefinition: ToolDefinition = {
 
 ---
 
-### 3. `zevylo/src/components/` — UI & Design System
+### 3. `Leadtools/src/components/` — UI & Design System
 - `components/layout/`: Global Header, Navigation bar, Mobile drawer, and Footer.
 - `components/tools/`:
   - `tool-wrapper.tsx`: Standard container providing title, description, badge tags, action buttons, and FAQ accordions.
@@ -124,7 +124,7 @@ export const myToolDefinition: ToolDefinition = {
 
 ---
 
-### 4. `zevylo/src/lib/` — Business Logic & Loaders
+### 4. `Leadtools/src/lib/` — Business Logic & Loaders
 - `lib/tools/component-map.tsx`: Dynamic registry importing each tool component with `next/dynamic({ ssr: false })` to keep initial bundle sizes ultra-lean.
 - `lib/ai-directory/`: Database and categories for the frontier AI tools directory.
 - `lib/utils.ts`: Standard class merger (`clsx` + `tailwind-merge`) and formatting helpers.
@@ -133,4 +133,4 @@ export const myToolDefinition: ToolDefinition = {
 
 ### 5. `scripts/` — Project Automation
 - `scripts/generate-codebase-graph.mjs`: Scans all tools, generates Mermaid diagrams, counts category metrics, and updates `ARCHITECTURE.md` and `README.md`.
-- `zevylo/scripts/generate-tool-docs.mjs`: Parses definition files and generates 206 individual markdown documentation files in `zevylo/docs/tools/`.
+- `Leadtools/scripts/generate-tool-docs.mjs`: Parses definition files and generates 206 individual markdown documentation files in `Leadtools/docs/tools/`.

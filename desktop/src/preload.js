@@ -1,7 +1,7 @@
 /**
  * desktop/src/preload.js
  * -------------------------------------------------------------
- * Secure Preload Script for Zevylo Desktop.
+ * Secure Preload Script for Leadtools Desktop.
  * Exposes a sandboxed, whitelisted API to the renderer process
  * via Electron contextBridge.
  *
@@ -14,8 +14,8 @@
 
 const { contextBridge, ipcRenderer } = require('electron');
 
-// Expose safe desktop capabilities to window.zevyloDesktop
-contextBridge.exposeInMainWorld('zevyloDesktop', {
+// Expose safe desktop capabilities to window.LeadtoolsDesktop
+contextBridge.exposeInMainWorld('LeadtoolsDesktop', {
   isDesktop: true,
   platform: process.platform,
 

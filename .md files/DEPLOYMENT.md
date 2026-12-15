@@ -3,7 +3,7 @@
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Official Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-Zevylo is built with **Next.js 16** and is live on Netlify at [https://leadtools.netlify.app/](https://leadtools.netlify.app/).
+Leadtools is built with **Next.js 16** and is live on Netlify at [https://leadtools.netlify.app/](https://leadtools.netlify.app/).
 
 ---
 
@@ -16,7 +16,7 @@ Cross-Origin-Opener-Policy: same-origin
 Cross-Origin-Embedder-Policy: require-corp
 ```
 
-This is already pre-configured in `zevylo/next.config.ts`. Ensure your reverse proxy or CDN does not strip these headers.
+This is already pre-configured in `Leadtools/next.config.ts`. Ensure your reverse proxy or CDN does not strip these headers.
 
 ---
 
@@ -25,7 +25,7 @@ This is already pre-configured in `zevylo/next.config.ts`. Ensure your reverse p
 1. Import your GitHub repository into the [Vercel Dashboard](https://vercel.com/new).
 2. Set the **Root Directory** to:
    ```
-   zevylo
+   Leadtools
    ```
 3. Set Framework Preset: **Next.js**
 4. Build Command: `npm run build`
@@ -36,10 +36,10 @@ This is already pre-configured in `zevylo/next.config.ts`. Ensure your reverse p
 
 ## ⚡ Deploy to Netlify
 
-Netlify configuration is fully pre-configured via [`netlify.toml`](netlify.toml) and [`zevylo/netlify.toml`](zevylo/netlify.toml) using the official `@netlify/plugin-nextjs`:
+Netlify configuration is fully pre-configured via [`netlify.toml`](netlify.toml) and [`Leadtools/netlify.toml`](Leadtools/netlify.toml) using the official `@netlify/plugin-nextjs`:
 
 ### Configuration Overview
-- **Base directory**: `zevylo` (Handled automatically by root `netlify.toml`)
+- **Base directory**: `Leadtools` (Handled automatically by root `netlify.toml`)
 - **Build command**: `npm run build`
 - **Publish directory**: `.next`
 - **Plugin**: `@netlify/plugin-nextjs`
@@ -48,7 +48,7 @@ Netlify configuration is fully pre-configured via [`netlify.toml`](netlify.toml)
 ### Troubleshooting Netlify 404 ("Page Not Found"):
 If you linked the repository before `netlify.toml` was added:
 1. Go to your **Netlify Site Dashboard** -> **Site configuration** -> **Build & deploy** -> **Build settings**:
-   - **Base directory**: `zevylo` (or leave empty if using root `netlify.toml`)
+   - **Base directory**: `Leadtools` (or leave empty if using root `netlify.toml`)
    - **Build command**: `npm run build`
    - **Publish directory**: `.next`
 2. Go to the **Deploys** tab -> Click **Trigger deploy** -> **Clear cache and deploy site**.
@@ -58,9 +58,9 @@ If you linked the repository before `netlify.toml` was added:
 
 ## 🐳 Docker Deployment
 
-You can containerize and run Zevylo on any VPS, Kubernetes cluster, or cloud VM using Docker:
+You can containerize and run Leadtools on any VPS, Kubernetes cluster, or cloud VM using Docker:
 
-### `Dockerfile` (Save in `zevylo/Dockerfile`):
+### `Dockerfile` (Save in `Leadtools/Dockerfile`):
 ```dockerfile
 FROM node:20-alpine AS builder
 WORKDIR /app
@@ -84,9 +84,9 @@ CMD ["node", "server.js"]
 
 ### Build & Run:
 ```bash
-cd zevylo
-docker build -t zevylo-tools .
-docker run -p 3000:3000 zevylo-tools
+cd Leadtools
+docker build -t Leadtools-tools .
+docker run -p 3000:3000 Leadtools-tools
 ```
 
 ---
@@ -96,7 +96,7 @@ docker run -p 3000:3000 zevylo-tools
 ### 1. Install Dependencies & Build
 ```bash
 git clone https://github.com/daniyal44/Tools_wesbite.git
-cd Tools_wesbite/zevylo
+cd Tools_wesbite/Leadtools
 npm install
 npm run build
 ```
@@ -104,7 +104,7 @@ npm run build
 ### 2. Run with PM2
 ```bash
 npm install -g pm2
-pm2 start npm --name "zevylo" -- run start -- -p 3000
+pm2 start npm --name "Leadtools" -- run start -- -p 3000
 pm2 save
 pm2 startup
 ```

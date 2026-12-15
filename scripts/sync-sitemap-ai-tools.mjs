@@ -1,7 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 
-const DB_PATH = path.resolve('zevylo/src/lib/ai-directory/database.ts');
+const DB_PATH = path.resolve('Leadtools/src/lib/ai-directory/database.ts');
 const SITEMAP_PATH = path.resolve('sitemap.xml');
 
 // Read database.ts and extract all tools
@@ -48,8 +48,8 @@ const aiProfilesXml = dbTools.map(tool => {
   block += `    <changefreq>weekly</changefreq>\n`;
   block += `    <priority>0.8</priority>\n`;
   block += `    <image:image>\n`;
-  block += `      <image:loc>https://leadtools.netlify.app/images/Zevylo_logo.png</image:loc>\n`;
-  block += `      <image:title>${cleanName} Review, Pricing &amp; Features — Zevylo AI Directory</image:title>\n`;
+  block += `      <image:loc>https://leadtools.netlify.app/images/Leadtools_logo.png</image:loc>\n`;
+  block += `      <image:title>${cleanName} Review, Pricing &amp; Features — Leadtools AI Directory</image:title>\n`;
   block += `      <image:caption>Complete verified review, pricing, user rating, and alternatives for ${cleanName}.</image:caption>\n`;
   block += `    </image:image>\n`;
   for (const lang of LANGUAGES) {
@@ -71,8 +71,8 @@ const aiArticlesXml = dbTools.map(tool => {
   block += `    <changefreq>weekly</changefreq>\n`;
   block += `    <priority>0.85</priority>\n`;
   block += `    <image:image>\n`;
-  block += `      <image:loc>https://leadtools.netlify.app/images/Zevylo_logo.png</image:loc>\n`;
-  block += `      <image:title>${cleanName} In-Depth Technical Review, Benchmark &amp; Architecture Guide | Zevylo AI</image:title>\n`;
+  block += `      <image:loc>https://leadtools.netlify.app/images/Leadtools_logo.png</image:loc>\n`;
+  block += `      <image:title>${cleanName} In-Depth Technical Review, Benchmark &amp; Architecture Guide | Leadtools AI</image:title>\n`;
   block += `      <image:caption>Complete engineering review, benchmarks, API pricing, workflow guide, and release roadmap for ${cleanName}.</image:caption>\n`;
   block += `    </image:image>\n`;
   for (const lang of LANGUAGES) {

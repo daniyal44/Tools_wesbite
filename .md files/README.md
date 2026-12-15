@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ ZEVYLO (Tools Website)
+# ⚡ Leadtools (Tools Website)
 ### *One Place. Every Useful Tool. (100% Free & In-Browser)*
 
 [![Next.js 16](https://img.shields.io/badge/Next.js-16.3.8-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
@@ -9,7 +9,7 @@
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![WebAssembly](https://img.shields.io/badge/WebAssembly-FFmpeg_WASM-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)](https://webassembly.org/)
 [![Desktop App](https://img.shields.io/badge/Desktop_App-Windows%20%7C%20macOS%20%7C%20Linux-9333EA?style=for-the-badge&logo=electron&logoColor=white)](DESKTOP.md)
-[![Live Web App](https://img.shields.io/badge/Live_Website-zevylo.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://leadtools.netlify.app/)
+[![Live Web App](https://img.shields.io/badge/Live_Website-Leadtools.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://leadtools.netlify.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Privacy: 100% Client-Side](https://img.shields.io/badge/Privacy-100%25_Client--Side-10B981?style=for-the-badge)](SECURITY_AND_PRIVACY.md)
 
@@ -29,11 +29,11 @@
 
 </div>
 
-## 🌟 Why Zevylo?
+## 🌟 Why Leadtools?
 
 Most popular online converters and utilities (such as SmallSEOTools, iLovePDF, Ezgif, TinyPNG) force you to upload private photos, confidential PDFs, and personal videos to their remote cloud servers.
 
-**Zevylo operates on an entirely different paradigm:**
+**Leadtools operates on an entirely different paradigm:**
 - 🛡️ **100% Client-Side Privacy**: All file conversions, video rendering, PDF manipulations, and calculations run inside your browser. No files are ever uploaded anywhere.
 - ⚡ **Zero Cloud Latency**: Instant processing powered by **WebAssembly (FFmpeg)**, **HTML5 Canvas**, **PDF-Lib**, and **Web Crypto APIs**.
 - 🚫 **Zero Paywalls & Zero Artificial Limits**: No file size caps, no hourly limits, no subscription popups.
@@ -53,21 +53,21 @@ flowchart TB
         UserBrowser["🌐 User Web Browser"]
     end
 
-    subgraph AppRouter["Next.js 16 App Router (zevylo/src/app)"]
+    subgraph AppRouter["Next.js 16 App Router (Leadtools/src/app)"]
         Landing["/ — Main Catalog & Hub"]
         CategoryPage["/[category] — Category Portals"]
         ToolDynamicRoute["/tool/[slug] — Universal Dynamic Tool Engine"]
         AIPage["/ai-tools — AI Frontier Directory (A-to-Z)"]
     end
 
-    subgraph CoreComponents["Core UI & Layout Architecture (zevylo/src/components)"]
+    subgraph CoreComponents["Core UI & Layout Architecture (Leadtools/src/components)"]
         Header["Header & Theme Provider"]
         SearchFilter["Global Live Search & Filter Bar"]
         CategoryGrid["Categorized Tool Grid & Badges"]
         ToolWrapper["Tool Playground Shell (Fullscreen, Reset, Export)"]
     end
 
-    subgraph ToolRegistry["Tool Registry & Dynamic Loader (zevylo/src/lib/tools)"]
+    subgraph ToolRegistry["Tool Registry & Dynamic Loader (Leadtools/src/lib/tools)"]
         ComponentMap["component-map.tsx (Lazy Dynamic Imports)"]
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
@@ -120,24 +120,24 @@ flowchart TB
 <!-- BEGIN_CATEGORY_TABLE -->
 | Category | Tool Count | Sample Tools | Directory |
 |:---|:---:|:---|:---|
-| **IMAGE** | 38 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`zevylo/src/tools/image`](zevylo/src/tools/image) |
-| **DEVELOPER** | 27 | `base64`, `chmod-calculator`, `code-minifier`... | [`zevylo/src/tools/developer`](zevylo/src/tools/developer) |
-| **TEXT** | 21 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`zevylo/src/tools/text`](zevylo/src/tools/text) |
-| **CALCULATORS** | 19 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`zevylo/src/tools/calculators`](zevylo/src/tools/calculators) |
-| **AI** | 17 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`zevylo/src/tools/ai`](zevylo/src/tools/ai) |
-| **VIDEO** | 17 | `crop-video`, `cut-video`, `gif-to-mp4`... | [`zevylo/src/tools/video`](zevylo/src/tools/video) |
-| **SEO** | 11 | `hashtag-generator`, `hreflang-generator`, `keyword-density-analyzer`... | [`zevylo/src/tools/seo`](zevylo/src/tools/seo) |
-| **CONVERTERS** | 10 | `binary-text-converter`, `currency-converter`, `data-size-converter`... | [`zevylo/src/tools/converters`](zevylo/src/tools/converters) |
-| **PDF** | 9 | `crop-pdf`, `pdf-merge-split`, `pdf-metadata-editor`... | [`zevylo/src/tools/pdf`](zevylo/src/tools/pdf) |
-| **AUDIO** | 8 | `audio-speed-changer`, `audio-trimmer`, `metronome`... | [`zevylo/src/tools/audio`](zevylo/src/tools/audio) |
-| **DATE-TIME** | 6 | `date-difference-calculator`, `timestamp-converter`, `timezone-converter`... | [`zevylo/src/tools/date-time`](zevylo/src/tools/date-time) |
-| **GENERATORS** | 6 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`zevylo/src/tools/generators`](zevylo/src/tools/generators) |
-| **PRODUCTIVITY** | 6 | `bulk-rename`, `coin-flip`, `pomodoro-timer`... | [`zevylo/src/tools/productivity`](zevylo/src/tools/productivity) |
-| **COLOR** | 5 | `color-contrast-checker`, `color-converter`, `color-generator`... | [`zevylo/src/tools/color`](zevylo/src/tools/color) |
-| **BUSINESS** | 4 | `price-estimator`, `resume-cv-builder`, `profit-loss-calculator`... | [`zevylo/src/tools/business`](zevylo/src/tools/business) |
-| **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`zevylo/src/tools/marketing`](zevylo/src/tools/marketing) |
-| **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`zevylo/src/tools/education`](zevylo/src/tools/education) |
-| **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`zevylo/src/tools/security`](zevylo/src/tools/security) |
+| **IMAGE** | 38 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`Leadtools/src/tools/image`](Leadtools/src/tools/image) |
+| **DEVELOPER** | 27 | `base64`, `chmod-calculator`, `code-minifier`... | [`Leadtools/src/tools/developer`](Leadtools/src/tools/developer) |
+| **TEXT** | 21 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`Leadtools/src/tools/text`](Leadtools/src/tools/text) |
+| **CALCULATORS** | 19 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
+| **AI** | 17 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`Leadtools/src/tools/ai`](Leadtools/src/tools/ai) |
+| **VIDEO** | 17 | `crop-video`, `cut-video`, `gif-to-mp4`... | [`Leadtools/src/tools/video`](Leadtools/src/tools/video) |
+| **SEO** | 11 | `hashtag-generator`, `hreflang-generator`, `keyword-density-analyzer`... | [`Leadtools/src/tools/seo`](Leadtools/src/tools/seo) |
+| **CONVERTERS** | 10 | `binary-text-converter`, `currency-converter`, `data-size-converter`... | [`Leadtools/src/tools/converters`](Leadtools/src/tools/converters) |
+| **PDF** | 9 | `crop-pdf`, `pdf-merge-split`, `pdf-metadata-editor`... | [`Leadtools/src/tools/pdf`](Leadtools/src/tools/pdf) |
+| **AUDIO** | 8 | `audio-speed-changer`, `audio-trimmer`, `metronome`... | [`Leadtools/src/tools/audio`](Leadtools/src/tools/audio) |
+| **DATE-TIME** | 6 | `date-difference-calculator`, `timestamp-converter`, `timezone-converter`... | [`Leadtools/src/tools/date-time`](Leadtools/src/tools/date-time) |
+| **GENERATORS** | 6 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`Leadtools/src/tools/generators`](Leadtools/src/tools/generators) |
+| **PRODUCTIVITY** | 6 | `bulk-rename`, `coin-flip`, `pomodoro-timer`... | [`Leadtools/src/tools/productivity`](Leadtools/src/tools/productivity) |
+| **COLOR** | 5 | `color-contrast-checker`, `color-converter`, `color-generator`... | [`Leadtools/src/tools/color`](Leadtools/src/tools/color) |
+| **BUSINESS** | 4 | `price-estimator`, `resume-cv-builder`, `profit-loss-calculator`... | [`Leadtools/src/tools/business`](Leadtools/src/tools/business) |
+| **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`Leadtools/src/tools/marketing`](Leadtools/src/tools/marketing) |
+| **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`Leadtools/src/tools/education`](Leadtools/src/tools/education) |
+| **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
 | **TOTAL** | **213** | *Fully client-side & in-browser* | 18 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
@@ -156,7 +156,7 @@ Tools_wesbite/
 ├── docs/                          # Architecture & design documentation
 ├── scripts/
 │   └── generate-codebase-graph.mjs# Live codebase graph & metrics generator
-├── zevylo/                        # Next.js 16 core web application
+├── Leadtools/                        # Next.js 16 core web application
 │   ├── public/                    # Static assets, icons, fonts, llms.txt
 │   ├── scripts/
 │   │   └── generate-tool-docs.mjs # Tool definition parser & markdown doc generator
@@ -209,7 +209,7 @@ cd Tools_wesbite
 ### 2. Install Dependencies
 You can install dependencies for the Next.js app:
 ```bash
-cd zevylo
+cd Leadtools
 npm install
 ```
 
@@ -217,7 +217,7 @@ npm install
 From the root directory:
 ```bash
 npm run dev
-# or from inside /zevylo:
+# or from inside /Leadtools:
 npm run dev
 ```
 
@@ -232,14 +232,14 @@ npm run build
 
 ## 🛠️ Adding a New Tool (3 Simple Steps)
 
-Zevylo is designed to make contributing new tools effortless:
+Leadtools is designed to make contributing new tools effortless:
 
-1. **Create the Tool Definition** (`zevylo/src/tools/<category>/my-tool.definition.ts`):
+1. **Create the Tool Definition** (`Leadtools/src/tools/<category>/my-tool.definition.ts`):
    Define tool metadata, SEO descriptions, keywords, and FAQs.
-2. **Create the Tool Component** (`zevylo/src/tools/<category>/my-tool.tsx`):
+2. **Create the Tool Component** (`Leadtools/src/tools/<category>/my-tool.tsx`):
    Build your interactive React component using Tailwind CSS and local state.
 3. **Register the Tool**:
-   Export it in `zevylo/src/tools/<category>/index.ts` and register dynamic import in `zevylo/src/lib/tools/component-map.tsx`.
+   Export it in `Leadtools/src/tools/<category>/index.ts` and register dynamic import in `Leadtools/src/lib/tools/component-map.tsx`.
 
 Run doc generator:
 ```bash

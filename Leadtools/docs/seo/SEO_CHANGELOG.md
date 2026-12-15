@@ -141,7 +141,7 @@ canonical tag". `/sitemap` and `/resources` had the same bug and were fixed earl
 **File:** `src/components/tools/tool-page.tsx`
 
 **Problem.** Every one of the 213 tool pages rendered the same six-row table,
-"Zevylo vs Legacy Online Tools Comparison", including a column describing
+"Leadtools vs Legacy Online Tools Comparison", including a column describing
 "Typical cloud-upload tools" ("Uploads the file to the provider's servers",
 "Throttled by internet upload speeds"). Two separate problems:
 
@@ -229,7 +229,7 @@ account or subscription required" for every tool.
 |---|---|
 | `inputNoun` | `tool.category` — image, video, audio clip, PDF, values, code or data… |
 | `runsInBrowser` | `executionMode === 'client'` |
-| `processingTarget` | "an AI model provider" / "a third-party service" / "a Zevylo server" |
+| `processingTarget` | "an AI model provider" / "a third-party service" / "a Leadtools server" |
 | output sentence | `supportsDownload`, `supportsCopy`, `supportsShare` |
 | `batchFact` | `supportsBatch` |
 | account, timing | `requiresAuth`, `requiresUpload` |

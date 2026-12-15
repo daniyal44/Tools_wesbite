@@ -1,6 +1,6 @@
 import fs from 'fs';
 
-const content = fs.readFileSync('zevylo/src/lib/ai-directory/database.ts', 'utf-8');
+const content = fs.readFileSync('Leadtools/src/lib/ai-directory/database.ts', 'utf-8');
 const blocks = content.split(/\{\s*id:\s*['"]/);
 console.log('Total tools in database.ts:', blocks.length - 1);
 

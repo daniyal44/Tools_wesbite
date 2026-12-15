@@ -33,7 +33,7 @@ Roll virtual polyhedral RPG dice for tabletop gaming (D&D, Pathfinder), board ga
 
 **Is this dice roller truly random?**
 
-Yes! Zevylo uses the cryptographically secure browser window.crypto.getRandomValues API, ensuring fair, unbiased rolls.
+Yes! Leadtools uses the cryptographically secure browser window.crypto.getRandomValues API, ensuring fair, unbiased rolls.
 
 **Can I add modifiers to my dice rolls?**
 

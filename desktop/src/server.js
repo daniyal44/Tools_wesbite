@@ -1,7 +1,7 @@
 /**
  * desktop/src/server.js
  * -------------------------------------------------------------
- * Local Server Lifecycle Manager for Zevylo Desktop.
+ * Local Server Lifecycle Manager for Leadtools Desktop.
  * -------------------------------------------------------------
  */
 
@@ -48,13 +48,13 @@ async function getAppUrl(isDev = false) {
   }
 
   // If not running, spawn the next server
-  const zevyloDir = path.join(__dirname, '..', '..', 'zevylo');
+  const LeadtoolsDir = path.join(__dirname, '..', '..', 'Leadtools');
   const npmCmd = process.platform === 'win32' ? 'npm.cmd' : 'npm';
   const scriptName = isDev ? 'dev' : 'start';
 
-  console.log(`[Desktop] Starting Next.js (${scriptName}) in ${zevyloDir}...`);
+  console.log(`[Desktop] Starting Next.js (${scriptName}) in ${LeadtoolsDir}...`);
   nextProcess = spawn(npmCmd, ['run', scriptName], {
-    cwd: zevyloDir,
+    cwd: LeadtoolsDir,
     stdio: 'inherit',
     shell: true
   });

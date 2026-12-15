@@ -37,7 +37,7 @@ Each character has an ASCII/Unicode code number (e.g. "A" is 65). This number is
 
 **Can this tool decode binary strings with or without spaces?**
 
-Yes! Zevylo automatically detects and decodes both space-separated binary ("01001000 01101001") and continuous binary streams.
+Yes! Leadtools automatically detects and decodes both space-separated binary ("01001000 01101001") and continuous binary streams.
 
 ## Related tools
 

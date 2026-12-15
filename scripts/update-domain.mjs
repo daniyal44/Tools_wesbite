@@ -2,10 +2,10 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT_DIR = process.cwd();
-const OLD_DOMAIN_HTTPS = 'https://zevylo.com';
+const OLD_DOMAIN_HTTPS = 'https://Leadtools.com';
 const NEW_DOMAIN_HTTPS = 'https://leadtools.netlify.app';
-const OLD_DOMAIN_RAW = 'zevylo.com';
-const NEW_DOMAIN_RAW = 'zevylo.netlify.app';
+const OLD_DOMAIN_RAW = 'Leadtools.com';
+const NEW_DOMAIN_RAW = 'Leadtools.netlify.app';
 
 const EXCLUDE_DIRS = new Set([
   '.git',

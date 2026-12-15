@@ -1,6 +1,6 @@
 {
-  "appId": "com.zevylo.desktop",
-  "productName": "Zevylo",
+  "appId": "com.Leadtools.desktop",
+  "productName": "Leadtools",
   "copyright": "Copyright © 2026 Muhammad Daniyal",
   "directories": {
     "output": "dist",
@@ -29,7 +29,7 @@
     "allowToChangeInstallationDirectory": true,
     "createDesktopShortcut": true,
     "createStartMenuShortcut": true,
-    "shortcutName": "Zevylo"
+    "shortcutName": "Leadtools"
   },
   "mac": {
     "target": ["dmg", "zip"],

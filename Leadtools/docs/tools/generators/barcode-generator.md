@@ -37,7 +37,7 @@ Code 128 is a high-density linear barcode symbology capable of encoding all 128 
 
 **Can I download vector SVG for crisp printing?**
 
-Yes, Zevylo provides both vector SVG for unlimited scalability on packaging and high-resolution PNG for digital use.
+Yes, Leadtools provides both vector SVG for unlimited scalability on packaging and high-resolution PNG for digital use.
 
 ## Related tools
 

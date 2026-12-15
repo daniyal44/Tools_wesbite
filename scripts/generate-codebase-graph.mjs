@@ -2,9 +2,9 @@
 /**
  * scripts/generate-codebase-graph.mjs
  * -------------------------------------------------------------
- * Automated Codebase Graph & Statistics Generator for Zevylo (Tools Website).
+ * Automated Codebase Graph & Statistics Generator for Leadtools (Tools Website).
  *
- * Scans `zevylo/src/tools` for all tool definitions, tallies category counts,
+ * Scans `Leadtools/src/tools` for all tool definitions, tallies category counts,
  * constructs an updated Mermaid architecture graph, and updates:
  *   - ARCHITECTURE.md (at root)
  *   - README.md (at root)
@@ -22,8 +22,8 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(__dirname, '..');
-const ZEVYLO_ROOT = join(ROOT, 'zevylo');
-const TOOLS_DIR = join(ZEVYLO_ROOT, 'src', 'tools');
+const Leadtools_ROOT = join(ROOT, 'Leadtools');
+const TOOLS_DIR = join(Leadtools_ROOT, 'src', 'tools');
 const ARCHITECTURE_PATH = join(ROOT, 'ARCHITECTURE.md');
 const README_PATH = join(ROOT, 'README.md');
 
@@ -85,21 +85,21 @@ flowchart TB
         UserBrowser["🌐 User Web Browser"]
     end
 
-    subgraph AppRouter["Next.js 16 App Router (zevylo/src/app)"]
+    subgraph AppRouter["Next.js 16 App Router (Leadtools/src/app)"]
         Landing["/ — Main Catalog & Hub"]
         CategoryPage["/[category] — Category Portals"]
         ToolDynamicRoute["/tool/[slug] — Universal Dynamic Tool Engine"]
         AIPage["/ai-tools — AI Frontier Directory (A-to-Z)"]
     end
 
-    subgraph CoreComponents["Core UI & Layout Architecture (zevylo/src/components)"]
+    subgraph CoreComponents["Core UI & Layout Architecture (Leadtools/src/components)"]
         Header["Header & Theme Provider"]
         SearchFilter["Global Live Search & Filter Bar"]
         CategoryGrid["Categorized Tool Grid & Badges"]
         ToolWrapper["Tool Playground Shell (Fullscreen, Reset, Export)"]
     end
 
-    subgraph ToolRegistry["Tool Registry & Dynamic Loader (zevylo/src/lib/tools)"]
+    subgraph ToolRegistry["Tool Registry & Dynamic Loader (Leadtools/src/lib/tools)"]
         ComponentMap["component-map.tsx (Lazy Dynamic Imports)"]
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
@@ -150,7 +150,7 @@ flowchart TB
   for (const cat of sortedCategories) {
     const list = categories[cat];
     const samples = list.slice(0, 3).map(t => `\`${t.slug}\``).join(', ');
-    categoryTable += `| **${cat.toUpperCase()}** | ${list.length} | ${samples}... | [\`zevylo/src/tools/${cat}\`](zevylo/src/tools/${cat}) |\n`;
+    categoryTable += `| **${cat.toUpperCase()}** | ${list.length} | ${samples}... | [\`Leadtools/src/tools/${cat}\`](Leadtools/src/tools/${cat}) |\n`;
   }
   categoryTable += `| **TOTAL** | **${totalTools}** | *Fully client-side & in-browser* | 18 Active Suites |\n`;
 

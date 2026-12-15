@@ -1,6 +1,6 @@
-# Zevylo Tool Expansion Roadmap & Complete Tool Inventory (157 Tools)
+# Leadtools Tool Expansion Roadmap & Complete Tool Inventory (157 Tools)
 
-This roadmap documents the full 157-tool production catalog of Zevylo, tracking our foundational tools, newly launched high-impact competitor rivals, and complete 1:1 parity with Ezgif and other industry giants.
+This roadmap documents the full 157-tool production catalog of Leadtools, tracking our foundational tools, newly launched high-impact competitor rivals, and complete 1:1 parity with Ezgif and other industry giants.
 
 ---
 

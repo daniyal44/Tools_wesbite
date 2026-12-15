@@ -11,7 +11,7 @@ into what was actually verified and what remains unverified.
 
 ## 1. Why nothing could be executed
 
-Attempted: `cd "D:/Games/httpszevylo.netlify.app-Performance-on-Search-2026-11-24" && wc -l *.csv && …`
+Attempted: `cd "D:/Games/httpsLeadtools.netlify.app-Performance-on-Search-2026-11-24" && wc -l *.csv && …`
 
 Result:
 

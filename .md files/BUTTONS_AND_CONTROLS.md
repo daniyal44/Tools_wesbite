@@ -1,15 +1,15 @@
-# 🔘 Zevylo — Buttons, Controls & Interactive UI Catalog
+# 🔘 Leadtools — Buttons, Controls & Interactive UI Catalog
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-This document details every button, interactive control, modal trigger, and input widget implemented across the **Zevylo** application.
+This document details every button, interactive control, modal trigger, and input widget implemented across the **Leadtools** application.
 
 ---
 
 ## 🧭 Navigation & Global Header Controls
 
-Located in `zevylo/src/components/layout/header.tsx` and available on every page:
+Located in `Leadtools/src/components/layout/header.tsx` and available on every page:
 
 | Control | Type | Location | Behavior & Action |
 |:---|:---:|:---:|:---|
@@ -24,12 +24,12 @@ Located in `zevylo/src/components/layout/header.tsx` and available on every page
 
 ## 🛠️ Tool Action Bar (`ToolInteractiveBar`)
 
-Located at the top of every tool container (`zevylo/src/components/tools/tool-interactive-bar.tsx`):
+Located at the top of every tool container (`Leadtools/src/components/tools/tool-interactive-bar.tsx`):
 
 ### 1. ⭐ Favorite Pin Button
 - **Default State**: Gray pill with star icon (`Favorite`).
 - **Active / Pinned State**: Amber highlight with filled star icon (`Pinned`).
-- **Functionality**: Saves the tool slug to `localStorage.getItem('zevylo_favorite_tools')`. Dispatches a global `zevylo_favorites_updated` event to refresh the user workspace strip.
+- **Functionality**: Saves the tool slug to `localStorage.getItem('Leadtools_favorite_tools')`. Dispatches a global `Leadtools_favorites_updated` event to refresh the user workspace strip.
 
 ### 2. 🔗 Share Button
 - **Icon**: `Share2` (Blue)
@@ -45,7 +45,7 @@ Located at the top of every tool container (`zevylo/src/components/tools/tool-in
 
 ### 5. 👍 / 👎 Helpful Feedback Widget
 - **Controls**: Thumbs Up (`ThumbsUp`) and Thumbs Down (`ThumbsDown`) buttons.
-- **Action**: Records user satisfaction in local browser storage (`zevylo_tool_feedback`) and displays an ephemeral *"Thanks!"* acknowledgment.
+- **Action**: Records user satisfaction in local browser storage (`Leadtools_tool_feedback`) and displays an ephemeral *"Thanks!"* acknowledgment.
 
 ---
 
@@ -68,14 +68,14 @@ Located at the top of every tool container (`zevylo/src/components/tools/tool-in
 ### 3. Citation Modal
 - **Markdown Link Copy**: Copies `[Tool Name — Free Online Tool](https://leadtools.netlify.app/...)`.
 - **HTML Link Copy**: Copies `<a href="..." title="...">Tool Name</a>`.
-- **APA Citation Copy**: Copies `Zevylo. (2026). Tool Name [Web Application]...`.
+- **APA Citation Copy**: Copies `Leadtools. (2026). Tool Name [Web Application]...`.
 - **Close Button (`X`)**: Dismisses the modal.
 
 ---
 
 ## 🎛️ Tool Playground Controls
 
-Located inside individual tool interfaces (`zevylo/src/tools/`):
+Located inside individual tool interfaces (`Leadtools/src/tools/`):
 
 ### 1. File Upload Dropzone (`FileUpload`)
 - **Drag & Drop Area**: Accepts drag-and-drop files with hover ring highlight (`border-blue-500/50`).
@@ -101,7 +101,7 @@ Located inside individual tool interfaces (`zevylo/src/tools/`):
 
 ---
 
-## 🧱 Primitive UI Button Variants (`zevylo/src/components/ui/button.tsx`)
+## 🧱 Primitive UI Button Variants (`Leadtools/src/components/ui/button.tsx`)
 
 The shared `Button` component supports standard variant styling:
 

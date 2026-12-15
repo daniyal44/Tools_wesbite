@@ -1,6 +1,6 @@
-# 🖥️ Zevylo Desktop — Open Source Native Application
+# 🖥️ Leadtools Desktop — Open Source Native Application
 
-> **Official Cross-Platform Desktop Application for Zevylo**  
+> **Official Cross-Platform Desktop Application for Leadtools**  
 > Run 206+ in-browser privacy-first utilities as a standalone native desktop app on Windows, macOS, and Linux.
 
 ---
@@ -10,7 +10,7 @@
 - 🚀 **Offline Native Window**: Launches in an isolated, hardware-accelerated Chromium window with dark mode native frame.
 - 🗂️ **System Tray Integration**: Stays docked in your taskbar system tray with quick-launch menus to Image, PDF, Developer, and Video tools.
 - ⌨️ **Global Hotkeys**:
-  - `Ctrl+Shift+T` / `Cmd+Shift+T`: Toggle / bring Zevylo window to front.
+  - `Ctrl+Shift+T` / `Cmd+Shift+T`: Toggle / bring Leadtools window to front.
   - `Ctrl+K`: Global instant tool search.
 - 📁 **Native OS File Dialogs**: Seamless integration with OS file selection and save dialogs.
 - 🔔 **Native Desktop Notifications**: Alerts when long-running conversions (FFmpeg video trims, bulk image conversions) complete.
@@ -65,7 +65,7 @@ The desktop application enforces strict Electron security best practices:
 - `nodeIntegration: false`
 - `sandbox: true`
 - WebAssembly multi-threading headers (`Cross-Origin-Opener-Policy: same-origin`, `Cross-Origin-Embedder-Policy: require-corp`)
-- Whitelisted IPC channels via `window.zevyloDesktop`
+- Whitelisted IPC channels via `window.LeadtoolsDesktop`
 
 ---
 

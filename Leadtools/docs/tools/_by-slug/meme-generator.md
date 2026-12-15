@@ -33,7 +33,7 @@ Design viral memes in seconds. Upload any photo or start with preset blank meme 
 
 **Does this meme generator add watermarks?**
 
-No! Zevylo produces clean, high-resolution meme images with zero watermarks or branding.
+No! Leadtools produces clean, high-resolution meme images with zero watermarks or branding.
 
 **Are my uploaded meme photos saved online?**
 

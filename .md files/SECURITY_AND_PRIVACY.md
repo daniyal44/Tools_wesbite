@@ -1,6 +1,6 @@
 # 🔒 Security & Privacy Architecture
 
-> **The Privacy Guarantee**: When you use Zevylo, **your files never leave your device**.  
+> **The Privacy Guarantee**: When you use Leadtools, **your files never leave your device**.  
 > All computation happens locally in your web browser. No cloud storage, no temporary server uploads, no data harvesting.
 
 ---
@@ -14,7 +14,7 @@ Traditional utility websites operate on a **Server-Side Upload Model**:
 ```
 *Risks*: Data retention, cloud breaches, third-party logging, IP logging, and compliance violations (GDPR, HIPAA).
 
-**Zevylo operates on a 100% Client-Side Sandbox Model**:
+**Leadtools operates on a 100% Client-Side Sandbox Model**:
 ```
 ┌─────────────────────────────────────────────────────────────┐
 │                      User's Web Browser                     │
@@ -37,9 +37,9 @@ Traditional utility websites operate on a **Server-Side Upload Model**:
 
 ---
 
-## 📊 Comparison: Zevylo vs Traditional Cloud Tools
+## 📊 Comparison: Leadtools vs Traditional Cloud Tools
 
-| Feature | Traditional Tools (iLovePDF, Ezgif, etc.) | **Zevylo** |
+| Feature | Traditional Tools (iLovePDF, Ezgif, etc.) | **Leadtools** |
 |:---|:---:|:---:|
 | **File Upload Location** | Remote Cloud Servers (AWS / GCP / Cloudflare) | **Local Device RAM only** |
 | **Server Access to Files** | Yes (stored on server disks temporarily) | **Zero (Server never sees bytes)** |
@@ -71,7 +71,7 @@ Traditional utility websites operate on a **Server-Side Upload Model**:
 
 ## 🔐 Content Security Policy (CSP) & Isolation
 
-Zevylo configures strict HTTP response headers:
+Leadtools configures strict HTTP response headers:
 ```http
 Cross-Origin-Opener-Policy: same-origin
 Cross-Origin-Embedder-Policy: require-corp
@@ -82,8 +82,8 @@ These headers enable `SharedArrayBuffer` for multi-threaded WebAssembly while en
 
 ## ❓ Frequently Asked Questions
 
-#### Q: Can Zevylo see what I type or upload into tools?
-**A:** No. Zevylo contains no backend upload endpoints. Open your browser Developer Tools (F12) -> Network tab while using any tool: you will observe zero upload requests.
+#### Q: Can Leadtools see what I type or upload into tools?
+**A:** No. Leadtools contains no backend upload endpoints. Open your browser Developer Tools (F12) -> Network tab while using any tool: you will observe zero upload requests.
 
 #### Q: Where are my files saved when I close the tab?
 **A:** Nowhere. Everything resides in ephemeral browser memory (`ArrayBuffer`). The moment you close the browser tab or navigate away, memory is automatically reclaimed by the browser garbage collector.

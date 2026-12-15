@@ -1,4 +1,4 @@
-# Zevylo — Master SEO / AEO / GEO Audit
+# Leadtools — Master SEO / AEO / GEO Audit
 
 **Audit date:** 25 November 2026
 **Property:** https://leadtools.netlify.app/
@@ -345,7 +345,7 @@ dated, sourced price, because that is what its one converting query asks for.
 
 The speech-to-text cluster is the largest relevant demand in the export (~360
 impressions) and it is being answered by products that do a different job.
-Zevylo's `/tools/audio/voice-to-text` is **live microphone dictation via the WebSpeech
+Leadtools's `/tools/audio/voice-to-text` is **live microphone dictation via the WebSpeech
 API**; it cannot transcribe an uploaded recording. The head queries are "speech to
 text", "voice to text transcription services", "speech to text software online".
 

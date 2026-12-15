@@ -92,38 +92,38 @@ for (const cat of Object.keys(toolsMap)) {
 
 function getImageForUrl(loc) {
   const urlPath = loc.replace('https://leadtools.netlify.app', '');
-  let title = 'Zevylo — One Place. Every Useful Tool.';
+  let title = 'Leadtools — One Place. Every Useful Tool.';
   let caption = 'Free online client-side browser utilities with 100% in-browser privacy and zero cloud uploads.';
 
   if (urlPath === '' || urlPath === '/') {
-    title = 'Zevylo Online Tools Suite';
+    title = 'Leadtools Online Tools Suite';
     caption = '206+ free online utilities across 18 categories running 100% client-side in your browser.';
   } else if (urlPath === '/tools') {
-    title = 'Zevylo Tools Directory';
+    title = 'Leadtools Tools Directory';
     caption = 'Catalog of 206+ free online client-side web tools and utilities.';
   } else if (urlPath === '/ai-tools') {
-    title = 'Zevylo AI Tools Directory';
+    title = 'Leadtools AI Tools Directory';
     caption = 'Explore 250+ best artificial intelligence tools and free in-browser AI utilities.';
   } else if (urlPath.startsWith('/tools/')) {
     const parts = urlPath.split('/').filter(Boolean);
     if (parts.length === 2) {
       const catName = parts[1].charAt(0).toUpperCase() + parts[1].slice(1);
-      title = `${catName} Tools — Free In-Browser Suite | Zevylo`;
+      title = `${catName} Tools — Free In-Browser Suite | Leadtools`;
       caption = `Free online ${parts[1]} tools running locally with WebAssembly and zero server uploads.`;
     } else if (parts.length === 3) {
       const toolName = parts[2].split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-      title = `${toolName} — 100% Free Online Browser Tool | Zevylo`;
+      title = `${toolName} — 100% Free Online Browser Tool | Leadtools`;
       caption = `Use ${toolName} for free without uploading files to remote servers. Runs 100% locally in your browser with zero data leakage.`;
     }
   } else if (urlPath.startsWith('/articles/')) {
     const slug = urlPath.replace('/articles/', '');
     const titleWords = slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-    title = `How to Use ${titleWords} Online — Complete Guide | Zevylo`;
+    title = `How to Use ${titleWords} Online — Complete Guide | Leadtools`;
     caption = `Step-by-step engineering and user guide for ${titleWords} with zero server file uploads.`;
   } else if (urlPath.startsWith('/ai-tools/tool/')) {
     const slug = urlPath.replace('/ai-tools/tool/', '');
     const name = slug.split('-').map((w) => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
-    title = `${name} Review, Pricing & Features — Zevylo AI Directory`;
+    title = `${name} Review, Pricing & Features — Leadtools AI Directory`;
     caption = `Complete verified review, pricing, user rating, and alternatives for ${name}.`;
   }
 
@@ -132,7 +132,7 @@ function getImageForUrl(loc) {
   caption = caption.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
   return {
-    loc: 'https://leadtools.netlify.app/images/Zevylo_logo.png',
+    loc: 'https://leadtools.netlify.app/images/Leadtools_logo.png',
     title,
     caption,
   };

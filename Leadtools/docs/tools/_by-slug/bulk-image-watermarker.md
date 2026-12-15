@@ -37,7 +37,7 @@ There is no server limit because everything runs locally. Most laptops handle 50
 
 **Are my photos uploaded anywhere?**
 
-No. Each image is decoded, watermarked with the Canvas API and re-encoded inside your browser tab. Nothing is sent to Zevylo or any third party.
+No. Each image is decoded, watermarked with the Canvas API and re-encoded inside your browser tab. Nothing is sent to Leadtools or any third party.
 
 **Can I tile the watermark across the whole image?**
 

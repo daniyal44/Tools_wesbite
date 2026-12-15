@@ -1,4 +1,4 @@
-# 🏛️ Zevylo — System Architecture & Codebase Graph
+# 🏛️ Leadtools — System Architecture & Codebase Graph
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)  
@@ -19,21 +19,21 @@ flowchart TB
         UserBrowser["🌐 User Web Browser"]
     end
 
-    subgraph AppRouter["Next.js 16 App Router (zevylo/src/app)"]
+    subgraph AppRouter["Next.js 16 App Router (Leadtools/src/app)"]
         Landing["/ — Main Catalog & Hub"]
         CategoryPage["/[category] — Category Portals"]
         ToolDynamicRoute["/tool/[slug] — Universal Dynamic Tool Engine"]
         AIPage["/ai-tools — AI Frontier Directory (A-to-Z)"]
     end
 
-    subgraph CoreComponents["Core UI & Layout Architecture (zevylo/src/components)"]
+    subgraph CoreComponents["Core UI & Layout Architecture (Leadtools/src/components)"]
         Header["Header & Theme Provider"]
         SearchFilter["Global Live Search & Filter Bar"]
         CategoryGrid["Categorized Tool Grid & Badges"]
         ToolWrapper["Tool Playground Shell (Fullscreen, Reset, Export)"]
     end
 
-    subgraph ToolRegistry["Tool Registry & Dynamic Loader (zevylo/src/lib/tools)"]
+    subgraph ToolRegistry["Tool Registry & Dynamic Loader (Leadtools/src/lib/tools)"]
         ComponentMap["component-map.tsx (Lazy Dynamic Imports)"]
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
@@ -86,24 +86,24 @@ flowchart TB
 <!-- BEGIN_CATEGORY_TABLE -->
 | Category | Tool Count | Sample Tools | Directory |
 |:---|:---:|:---|:---|
-| **IMAGE** | 38 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`zevylo/src/tools/image`](zevylo/src/tools/image) |
-| **DEVELOPER** | 27 | `base64`, `chmod-calculator`, `code-minifier`... | [`zevylo/src/tools/developer`](zevylo/src/tools/developer) |
-| **TEXT** | 21 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`zevylo/src/tools/text`](zevylo/src/tools/text) |
-| **CALCULATORS** | 19 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`zevylo/src/tools/calculators`](zevylo/src/tools/calculators) |
-| **AI** | 17 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`zevylo/src/tools/ai`](zevylo/src/tools/ai) |
-| **VIDEO** | 17 | `crop-video`, `cut-video`, `gif-to-mp4`... | [`zevylo/src/tools/video`](zevylo/src/tools/video) |
-| **SEO** | 11 | `hashtag-generator`, `hreflang-generator`, `keyword-density-analyzer`... | [`zevylo/src/tools/seo`](zevylo/src/tools/seo) |
-| **CONVERTERS** | 10 | `binary-text-converter`, `currency-converter`, `data-size-converter`... | [`zevylo/src/tools/converters`](zevylo/src/tools/converters) |
-| **PDF** | 9 | `crop-pdf`, `pdf-merge-split`, `pdf-metadata-editor`... | [`zevylo/src/tools/pdf`](zevylo/src/tools/pdf) |
-| **AUDIO** | 8 | `audio-speed-changer`, `audio-trimmer`, `metronome`... | [`zevylo/src/tools/audio`](zevylo/src/tools/audio) |
-| **DATE-TIME** | 6 | `date-difference-calculator`, `timestamp-converter`, `timezone-converter`... | [`zevylo/src/tools/date-time`](zevylo/src/tools/date-time) |
-| **GENERATORS** | 6 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`zevylo/src/tools/generators`](zevylo/src/tools/generators) |
-| **PRODUCTIVITY** | 6 | `bulk-rename`, `coin-flip`, `pomodoro-timer`... | [`zevylo/src/tools/productivity`](zevylo/src/tools/productivity) |
-| **COLOR** | 5 | `color-contrast-checker`, `color-converter`, `color-generator`... | [`zevylo/src/tools/color`](zevylo/src/tools/color) |
-| **BUSINESS** | 4 | `price-estimator`, `resume-cv-builder`, `profit-loss-calculator`... | [`zevylo/src/tools/business`](zevylo/src/tools/business) |
-| **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`zevylo/src/tools/marketing`](zevylo/src/tools/marketing) |
-| **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`zevylo/src/tools/education`](zevylo/src/tools/education) |
-| **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`zevylo/src/tools/security`](zevylo/src/tools/security) |
+| **IMAGE** | 38 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`Leadtools/src/tools/image`](Leadtools/src/tools/image) |
+| **DEVELOPER** | 27 | `base64`, `chmod-calculator`, `code-minifier`... | [`Leadtools/src/tools/developer`](Leadtools/src/tools/developer) |
+| **TEXT** | 21 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`Leadtools/src/tools/text`](Leadtools/src/tools/text) |
+| **CALCULATORS** | 19 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
+| **AI** | 17 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`Leadtools/src/tools/ai`](Leadtools/src/tools/ai) |
+| **VIDEO** | 17 | `crop-video`, `cut-video`, `gif-to-mp4`... | [`Leadtools/src/tools/video`](Leadtools/src/tools/video) |
+| **SEO** | 11 | `hashtag-generator`, `hreflang-generator`, `keyword-density-analyzer`... | [`Leadtools/src/tools/seo`](Leadtools/src/tools/seo) |
+| **CONVERTERS** | 10 | `binary-text-converter`, `currency-converter`, `data-size-converter`... | [`Leadtools/src/tools/converters`](Leadtools/src/tools/converters) |
+| **PDF** | 9 | `crop-pdf`, `pdf-merge-split`, `pdf-metadata-editor`... | [`Leadtools/src/tools/pdf`](Leadtools/src/tools/pdf) |
+| **AUDIO** | 8 | `audio-speed-changer`, `audio-trimmer`, `metronome`... | [`Leadtools/src/tools/audio`](Leadtools/src/tools/audio) |
+| **DATE-TIME** | 6 | `date-difference-calculator`, `timestamp-converter`, `timezone-converter`... | [`Leadtools/src/tools/date-time`](Leadtools/src/tools/date-time) |
+| **GENERATORS** | 6 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`Leadtools/src/tools/generators`](Leadtools/src/tools/generators) |
+| **PRODUCTIVITY** | 6 | `bulk-rename`, `coin-flip`, `pomodoro-timer`... | [`Leadtools/src/tools/productivity`](Leadtools/src/tools/productivity) |
+| **COLOR** | 5 | `color-contrast-checker`, `color-converter`, `color-generator`... | [`Leadtools/src/tools/color`](Leadtools/src/tools/color) |
+| **BUSINESS** | 4 | `price-estimator`, `resume-cv-builder`, `profit-loss-calculator`... | [`Leadtools/src/tools/business`](Leadtools/src/tools/business) |
+| **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`Leadtools/src/tools/marketing`](Leadtools/src/tools/marketing) |
+| **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`Leadtools/src/tools/education`](Leadtools/src/tools/education) |
+| **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
 | **TOTAL** | **213** | *Fully client-side & in-browser* | 18 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
@@ -112,7 +112,7 @@ flowchart TB
 
 ## 🧩 Architectural Layers
 
-The Zevylo platform is structured into four distinct, decoupled layers:
+The Leadtools platform is structured into four distinct, decoupled layers:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -134,12 +134,12 @@ The Zevylo platform is structured into four distinct, decoupled layers:
 └─────────────────────────────────────────────────────────────────┘
 ```
 
-### 1. Presentation & Routing Layer (`zevylo/src/app`)
+### 1. Presentation & Routing Layer (`Leadtools/src/app`)
 - **Universal Route (`/tool/[slug]/page.tsx`)**: Every tool shares a standardized, high-performance container with dedicated SEO metadata, OpenGraph tags, Breadcrumb JSON-LD, and FAQ schema.
 - **Category Portals (`/[category]/page.tsx`)**: Curated hubs aggregating tools by discipline with live filtering, tag search, and quick launch.
 - **AI Frontier Directory (`/ai-tools`)**: Dynamic alphabetical index (A through Z) cataloging frontier AI tools and services.
 
-### 2. Tool Definition & Registry Layer (`zevylo/src/tools`)
+### 2. Tool Definition & Registry Layer (`Leadtools/src/tools`)
 Every tool adheres to a strict contract defined by its `*.definition.ts` file:
 ```typescript
 export interface ToolDefinition {
@@ -157,7 +157,7 @@ export interface ToolDefinition {
 }
 ```
 
-### 3. Dynamic Component Loader (`zevylo/src/lib/tools/component-map.tsx`)
+### 3. Dynamic Component Loader (`Leadtools/src/lib/tools/component-map.tsx`)
 - Heavy processing libraries (e.g., `@ffmpeg/ffmpeg`, `pdf-lib`) are **never bundled in the main bundle**.
 - Each tool component is loaded on-demand via `next/dynamic` with `ssr: false`, ensuring instant initial page loads (<100ms FCP) and minimal JavaScript payload.
 

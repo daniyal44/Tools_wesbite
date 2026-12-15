@@ -1,6 +1,6 @@
-# Zevylo SEO Keyword Strategy & Search Dominance Blueprint (157 Tools)
+# Leadtools SEO Keyword Strategy & Search Dominance Blueprint (157 Tools)
 
-This document defines the organic search engine optimization strategy designed to outrank legacy tool aggregators (`TinyWow`, `Ezgif`, `IT-Tools`, `Ray.so`, `Squoosh`, `CalcProTool`, `transform.tools`, `ViewSTL`, `Reetro`, `ChordChord`, `Stirling-PDF`, `Screaming Frog`, `Ahrefs Free`, `VsPic`, `Big Speak`) and establish **Zevylo** as the premier authority for online web utility searches.
+This document defines the organic search engine optimization strategy designed to outrank legacy tool aggregators (`TinyWow`, `Ezgif`, `IT-Tools`, `Ray.so`, `Squoosh`, `CalcProTool`, `transform.tools`, `ViewSTL`, `Reetro`, `ChordChord`, `Stirling-PDF`, `Screaming Frog`, `Ahrefs Free`, `VsPic`, `Big Speak`) and establish **Leadtools** as the premier authority for online web utility searches.
 
 ---
 
@@ -62,15 +62,15 @@ This document defines the organic search engine optimization strategy designed t
 
 ### Title Tag Standard Formula
 ```
-[Tool Name] — [Primary Benefit / Search Intent] | Zevylo
+[Tool Name] — [Primary Benefit / Search Intent] | Leadtools
 ```
 *Examples:*
-* `Free Currency Converter — Live Exchange Rates | Zevylo`
-* `Steps to Miles & Distance Calculator (Steps to Km) | Zevylo`
-* `Free Barcode Generator (Code 128) — Download PNG & SVG | Zevylo`
-* `Stylish Text Generator — Fancy Fonts for Instagram & Bio | Zevylo`
-* `Free Digital Signature Pad — Draw & Download Signature PNG | Zevylo`
-* `AI Prompt Enhancer & Generator — ChatGPT & Midjourney | Zevylo`
+* `Free Currency Converter — Live Exchange Rates | Leadtools`
+* `Steps to Miles & Distance Calculator (Steps to Km) | Leadtools`
+* `Free Barcode Generator (Code 128) — Download PNG & SVG | Leadtools`
+* `Stylish Text Generator — Fancy Fonts for Instagram & Bio | Leadtools`
+* `Free Digital Signature Pad — Draw & Download Signature PNG | Leadtools`
+* `AI Prompt Enhancer & Generator — ChatGPT & Midjourney | Leadtools`
 
 ### Meta Description Formula
 ```

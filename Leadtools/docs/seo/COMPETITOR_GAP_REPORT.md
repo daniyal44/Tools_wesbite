@@ -1,7 +1,7 @@
 # Competitor Gap Report
 
 **Date:** 25 November 2026 · **Geography:** global English · **Method:** pages fetched
-live on 25 Nov 2026; SERP composition observed; Zevylo data from its own GSC export.
+live on 25 Nov 2026; SERP composition observed; Leadtools data from its own GSC export.
 
 **This file is the canonical report.** `COMPETITOR_GAP_ANALYSIS.md` is retained as
 the detailed appendix (line-by-line quotations of the fetched pages).
@@ -10,7 +10,7 @@ the detailed appendix (line-by-line quotations of the fetched pages).
 
 ## 1. What is evidence, and what is not
 
-**Evidence used:** (a) Zevylo's GSC export — its own impressions, positions and
+**Evidence used:** (a) Leadtools's GSC export — its own impressions, positions and
 clicks; (b) competitor pages fetched and read on 25 Nov 2026, quoted below; (c) SERP
 *composition* for the transcription cluster (which kinds of result occupy the page).
 
@@ -23,9 +23,9 @@ inferred to a broader class; **LOW** = hypothesis requiring measurement.
 
 ---
 
-## 2. The two SERPs Zevylo actually competes on
+## 2. The two SERPs Leadtools actually competes on
 
-| SERP | Zevylo queries (from export) | Who wins it | Zevylo asset |
+| SERP | Leadtools queries (from export) | Who wins it | Leadtools asset |
 |---|---|---|---|
 | Utility / file-tool | `generate robot.txt` (54), `ascii art generator` (61), `barcode generator 128` (30), `online alarm clock` (35), `csv to json` (25) | TinyWow, 10015.io, PDF24, SmallPDF, online-convert, plus single-purpose sites | 213 browser tools |
 | AI product research | `casetext cocounsel` (79), `hugging face review` (45), `se ranking review 2023` (38), `janitor ai` (20), `nomi ai` (20) | Toolify, Futurepedia, There's An AI For That, FutureTools | 301 AI profiles |
@@ -47,7 +47,7 @@ inferred to a broader class; **LOW** = hypothesis requiring measurement.
 - Two different premium prices appeared on the same crawl ($5.99/$4.17 vs
   $15/$10.42 monthly/yearly).
 
-**Read-through:** Zevylo matches TinyWow on tool count (213 vs 200–250) and beats it
+**Read-through:** Leadtools matches TinyWow on tool count (213 vs 200–250) and beats it
 on privacy (client-side vs upload-and-store). It loses on file-size headroom,
 because server-side tools accept large video/PDF files that a browser tab cannot.
 
@@ -56,7 +56,7 @@ because server-side tools accept large video/PDF files that a browser tab cannot
 - Self-reported **"290+ online tools"**, "298 tools, sorted into 9 drawers", plus a
   **Product Finder listing 430+ products**.
 - Runs **both** a toolbox and a product directory — the same two-directory strategy
-  as Zevylo, with more depth on the directory side.
+  as Leadtools, with more depth on the directory side.
 - Distribution: Chrome and Firefox extensions; featured on Product Hunt, YC, Indie
   Hackers, Reddit, SitePoint.
 - Deliberately long-tail tool surface (string-art generator, paint-by-numbers,
@@ -65,17 +65,17 @@ because server-side tools accept large video/PDF files that a browser tab cannot
 - Single-developer project since 2020, no sign-up, donation-funded.
 
 **Read-through:** 10015.io is the closest structural analogue. Its advantages are
-distribution and a public freshness feed; both are non-content levers Zevylo
+distribution and a public freshness feed; both are non-content levers Leadtools
 currently does not use.
 
-### 3.3 The transcription SERP (largest Zevylo cluster)
+### 3.3 The transcription SERP (largest Leadtools cluster)
 
 Observed composition: dedicated products and listicles — oTranscribe (open-source,
 desktop-oriented, on-device), Speechnotes (browser dictation), Otter.ai, Notta,
 Descript, MirrorCaption.
 
 Every result does one of two jobs: **transcribe an uploaded recording**, or **dictate
-live**. Zevylo's `/tools/audio/voice-to-text` does only the second, yet its title
+live**. Leadtools's `/tools/audio/voice-to-text` does only the second, yet its title
 targets both ("Free Voice to Text & Audio Speech Transcriber"), and the query mix is
 mostly the first.
 
@@ -83,11 +83,11 @@ mostly the first.
 
 ## 4. Gap table
 
-| Area | Competitor standard (verified) | Zevylo today | Verdict | Confidence |
+| Area | Competitor standard (verified) | Leadtools today | Verdict | Confidence |
 |---|---|---|---|---|
 | Tool count | TinyWow 200–250+, 10015.io ~298 | **213** | Parity — not a gap | HIGH |
 | Category navigation | Job-based drawers ("Solve Your PDF problems") | File-type paths (`/tools/pdf`, `/tools/image`) | Slightly worse intent match | MEDIUM |
-| Processing privacy | Upload, delete after 1 h | **In-browser for 213 tools** | **Zevylo is genuinely stronger and does not lead with it** | HIGH |
+| Processing privacy | Upload, delete after 1 h | **In-browser for 213 tools** | **Leadtools is genuinely stronger and does not lead with it** | HIGH |
 | File-size ceiling | Server-side, large files fine | Device memory | Real weakness on video/PDF queries | HIGH |
 | Speech-to-text | Upload + transcription | Live mic only | **Product gap on the biggest cluster** | HIGH |
 | Directory breadth | 430+ products (10015) | 301 profiles | Breadth gap — not fixable by copy | HIGH |
@@ -133,7 +133,7 @@ Rule: if a claim cannot be confirmed on the vendor's official page, label it
 ## 7. Not measured — stated plainly
 
 - Any competitor's ranking position or traffic: **not measured**.
-- Whether Zevylo loses those SERPs because of content, authority, or both:
+- Whether Leadtools loses those SERPs because of content, authority, or both:
   **unknown**. At average position ~50 with 8 clicks, authority and content depth
   are both plausible; the export cannot separate them.
 - Core Web Vitals of competitor pages: **not measured**.

@@ -1,6 +1,6 @@
 import fs from 'fs';
 
-const content = fs.readFileSync('zevylo/src/lib/ai-directory/database.ts', 'utf-8');
+const content = fs.readFileSync('Leadtools/src/lib/ai-directory/database.ts', 'utf-8');
 const candidateSlugs = [
   'bolt-new', 'v0-dev', 'windsurf-ai', 'trae-ai', 'devin-ai',
   'swe-agent', 'aider-ai', 'roo-code', 'lovable-dev', 'manus-ai',

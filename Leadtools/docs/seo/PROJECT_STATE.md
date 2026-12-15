@@ -1,4 +1,4 @@
-# Zevylo SEO Project — State
+# Leadtools SEO Project — State
 
 **Last updated:** 25 November 2026
 **Scope:** SEO + AEO + GEO + indexing + CTR + AdSense + competitor intelligence + product

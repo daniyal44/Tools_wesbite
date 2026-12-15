@@ -1,4 +1,4 @@
-# Zevylo AI Tools - Rules & Policies
+# Leadtools AI Tools - Rules & Policies
 
 ## Indexing Rules
 

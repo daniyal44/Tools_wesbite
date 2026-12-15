@@ -1,7 +1,7 @@
 # Task Plan: Toolify.ai Full Integration & Search Engine Benchmark Completion
 
 ## Goal
-Conduct an exhaustive A-to-Z scan of Toolify.ai and top search engine utility sites, identify all missing categories, directory features, and interactive tools, and integrate them into Zevylo with 100% client-side privacy, zero breaking changes, and zero errors ("galti sa be koi be galti nai hone chaye").
+Conduct an exhaustive A-to-Z scan of Toolify.ai and top search engine utility sites, identify all missing categories, directory features, and interactive tools, and integrate them into Leadtools with 100% client-side privacy, zero breaking changes, and zero errors ("galti sa be koi be galti nai hone chaye").
 
 ## Proposed Phases
 - [x] Phase 1: Toolify.ai & Search Engine Audit (Completed - documented in `findings.md`)

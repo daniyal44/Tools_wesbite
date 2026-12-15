@@ -1,7 +1,7 @@
 /**
  * desktop/src/menu.js
  * -------------------------------------------------------------
- * Native Application Menu for Zevylo Desktop.
+ * Native Application Menu for Leadtools Desktop.
  * -------------------------------------------------------------
  */
 
@@ -152,7 +152,7 @@ function buildMenu(mainWindow) {
       label: '&Help',
       submenu: [
         {
-          label: 'Official Website (zevylo.netlify.app)',
+          label: 'Official Website (Leadtools.netlify.app)',
           click: async () => {
             await shell.openExternal('https://leadtools.netlify.app');
           }
@@ -171,13 +171,13 @@ function buildMenu(mainWindow) {
         },
         { type: 'separator' },
         {
-          label: 'About Zevylo Desktop',
+          label: 'About Leadtools Desktop',
           click: () => {
             const { dialog } = require('electron');
             dialog.showMessageBox(mainWindow, {
               type: 'info',
-              title: 'About Zevylo Desktop',
-              message: 'Zevylo Desktop v1.0.0',
+              title: 'About Leadtools Desktop',
+              message: 'Leadtools Desktop v1.0.0',
               detail: 'A privacy-first, 100% in-browser utility suite featuring 206+ tools.\n\nAuthor: Muhammad Daniyal (@daniyal44)\nLicense: MIT Open Source',
               buttons: ['OK']
             });

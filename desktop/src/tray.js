@@ -1,7 +1,7 @@
 /**
  * desktop/src/tray.js
  * -------------------------------------------------------------
- * System Tray Integration for Zevylo Desktop.
+ * System Tray Integration for Leadtools Desktop.
  * Provides quick-launch access from the taskbar notification area.
  * -------------------------------------------------------------
  */
@@ -15,11 +15,11 @@ function createTray(mainWindow, iconPath) {
   if (tray) return tray;
 
   tray = new Tray(iconPath);
-  tray.setToolTip('Zevylo — 206+ In-Browser Privacy Tools');
+  tray.setToolTip('Leadtools — 206+ In-Browser Privacy Tools');
 
   const contextMenu = Menu.buildFromTemplate([
     {
-      label: 'Open Zevylo',
+      label: 'Open Leadtools',
       click: () => {
         mainWindow.show();
         mainWindow.focus();
@@ -56,7 +56,7 @@ function createTray(mainWindow, iconPath) {
     },
     { type: 'separator' },
     {
-      label: 'Quit Zevylo',
+      label: 'Quit Leadtools',
       click: () => {
         app.isQuitting = true;
         app.quit();

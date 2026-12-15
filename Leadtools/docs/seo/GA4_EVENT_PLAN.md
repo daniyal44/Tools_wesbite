@@ -12,7 +12,7 @@
 | GA4 / gtag installed | **No** — no `gtag`, `dataLayer`, `G-` measurement ID or `googletagmanager` anywhere in `src/` | full-source search |
 | Other analytics (Plausible, Umami, PostHog) | **No** | full-source search |
 | Third-party scripts | AdSense loader only (`pagead2.googlesyndication.com`, client `ca-pub-5869892726772309`) | `src/app/layout.tsx:191` |
-| Privacy policy position | "Zevylo does not currently run a separate analytics product, session recorder, or …" | `src/app/privacy/page.tsx:203` |
+| Privacy policy position | "Leadtools does not currently run a separate analytics product, session recorder, or …" | `src/app/privacy/page.tsx:203` |
 
 Consequence: **Search Console is currently the only measurement source**, and it
 measures impressions and clicks only. Nothing measures whether a visitor actually

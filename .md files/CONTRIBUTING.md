@@ -1,9 +1,9 @@
-# 🤝 Contributing to Zevylo
+# 🤝 Contributing to Leadtools
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-Thank you for your interest in contributing to **Zevylo**! We are building the internet's most comprehensive, privacy-first, zero-upload tool suite.
+Thank you for your interest in contributing to **Leadtools**! We are building the internet's most comprehensive, privacy-first, zero-upload tool suite.
 
 ---
 
@@ -35,7 +35,7 @@ Thank you for your interest in contributing to **Zevylo**! We are building the i
 Adding a new tool takes **less than 10 minutes** by following this 3-step convention:
 
 ### Step 1: Create the Definition File
-Create `zevylo/src/tools/<category>/<my-tool>.definition.ts`:
+Create `Leadtools/src/tools/<category>/<my-tool>.definition.ts`:
 ```typescript
 import { ToolDefinition } from '@/types/tool';
 
@@ -65,7 +65,7 @@ export const myToolDefinition: ToolDefinition = {
 ```
 
 ### Step 2: Create the Tool Component
-Create `zevylo/src/tools/<category>/<my-tool>.tsx`:
+Create `Leadtools/src/tools/<category>/<my-tool>.tsx`:
 ```tsx
 'use client';
 
@@ -104,12 +104,12 @@ export default function MyCustomTool() {
 ```
 
 ### Step 3: Register the Tool
-1. In `zevylo/src/tools/<category>/index.ts`, export both your definition and component:
+1. In `Leadtools/src/tools/<category>/index.ts`, export both your definition and component:
    ```typescript
    export { myToolDefinition } from './my-tool.definition';
    export { default as MyCustomTool } from './my-tool';
    ```
-2. In `zevylo/src/lib/tools/component-map.tsx`, add the dynamic import:
+2. In `Leadtools/src/lib/tools/component-map.tsx`, add the dynamic import:
    ```typescript
    'my-custom-tool': dynamic(() => import('@/tools/text/my-tool'), { ssr: false }),
    ```
@@ -119,7 +119,7 @@ From the project root:
 ```bash
 npm run docs:all
 ```
-This automatically updates `zevylo/docs/tools/`, generates the Mermaid codebase graph, and updates `README.md` and `ARCHITECTURE.md`.
+This automatically updates `Leadtools/docs/tools/`, generates the Mermaid codebase graph, and updates `README.md` and `ARCHITECTURE.md`.
 
 ---
 
@@ -129,7 +129,7 @@ Before submitting a Pull Request, please ensure all checks pass:
 
 ```bash
 # 1. Check TypeScript compilation
-cd zevylo
+cd Leadtools
 npx tsc --noEmit
 
 # 2. Check Next.js build

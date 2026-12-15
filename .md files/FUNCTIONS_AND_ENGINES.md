@@ -1,15 +1,15 @@
-# ⚙️ Zevylo — Client-Side Functions & Processing Engines
+# ⚙️ Leadtools — Client-Side Functions & Processing Engines
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-This document provides a technical reference for the core client-side algorithms, WebAssembly pipelines, Canvas math, and utility functions powering **Zevylo**.
+This document provides a technical reference for the core client-side algorithms, WebAssembly pipelines, Canvas math, and utility functions powering **Leadtools**.
 
 ---
 
 ## 🎞️ 1. WebAssembly FFmpeg Processing Engine
 
-For all heavy video and audio manipulations, Zevylo utilizes `@ffmpeg/ffmpeg` compiled to multi-threaded WebAssembly.
+For all heavy video and audio manipulations, Leadtools utilizes `@ffmpeg/ffmpeg` compiled to multi-threaded WebAssembly.
 
 ### Architecture & Initialization
 ```typescript
@@ -174,7 +174,7 @@ export function generateSecurePassword(length: number = 16): string {
 
 ---
 
-## 🛠️ 5. General Utility Functions (`zevylo/src/lib/utils.ts`)
+## 🛠️ 5. General Utility Functions (`Leadtools/src/lib/utils.ts`)
 
 ### Safe File Downloader
 ```typescript

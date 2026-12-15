@@ -1,10 +1,10 @@
-# 🖥️ Zevylo Desktop Application Guide
+# 🖥️ Leadtools Desktop Application Guide
 
-> **Open-Source Cross-Platform Desktop Client for Zevylo**  
+> **Open-Source Cross-Platform Desktop Client for Leadtools**  
 > Run all 206+ in-browser privacy-first utilities as a standalone desktop application on **Windows**, **macOS**, and **Linux**.
 
 [![Platform: Windows | macOS | Linux](https://img.shields.io/badge/Platform-Windows%20%7C%20macOS%20%7C%20Linux-blue?style=for-the-badge&logo=electron)](desktop)
-[![Live Web Version](https://img.shields.io/badge/Live_Web_App-zevylo.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://leadtools.netlify.app/)
+[![Live Web Version](https://img.shields.io/badge/Live_Web_App-Leadtools.netlify.app-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://leadtools.netlify.app/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Author: Muhammad Daniyal](https://img.shields.io/badge/Author-Muhammad_Daniyal-10B981?style=for-the-badge&logo=github)](https://github.com/daniyal44)
 
@@ -12,7 +12,7 @@
 
 ## 🌟 Desktop Advantages
 
-While Zevylo runs inside modern web browsers, the native desktop application provides distinct advantages:
+While Leadtools runs inside modern web browsers, the native desktop application provides distinct advantages:
 
 1. ⚡ **Dedicated Isolated Workspace**: No browser tab clutter. Operates as an independent app window with window memory and position restore.
 2. 🗂️ **System Tray Quick Launcher**: Lives in your Windows Taskbar / macOS Menu Bar with 1-click shortcuts directly into Image, PDF, Developer, and Video tool categories.
@@ -82,8 +82,8 @@ npm run dist:mac
 npm run dist:linux
 ```
 Output files will be generated in `desktop/dist/`:
-- `Zevylo Setup 1.0.0.exe` (Windows Installer)
-- `Zevylo 1.0.0.exe` (Windows Portable Binary)
+- `Leadtools Setup 1.0.0.exe` (Windows Installer)
+- `Leadtools 1.0.0.exe` (Windows Portable Binary)
 
 ---
 
@@ -93,7 +93,7 @@ Output files will be generated in `desktop/dist/`:
 |:---|:---|:---:|
 | `Ctrl+H` / `Cmd+H` | Return to Home / All Tools | In-App |
 | `Ctrl+K` / `Cmd+K` | Open Instant Search Modal | In-App |
-| `Ctrl+Shift+T` | Focus / Bring Zevylo to Front | Global |
+| `Ctrl+Shift+T` | Focus / Bring Leadtools to Front | Global |
 | `F11` | Toggle Fullscreen | In-App |
 | `Ctrl+R` / `Cmd+R` | Reload Page | In-App |
 | `Ctrl+Shift+I` | Toggle Developer Tools | In-App (Dev) |

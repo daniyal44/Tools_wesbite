@@ -1,5 +1,5 @@
 # ==============================================================================
-# ROBOTS.TXT - ZEVYLO (https://leadtools.netlify.app)
+# ROBOTS.TXT - Leadtools (https://leadtools.netlify.app)
 # Standards: RFC 9309 Compliant | Optimized for Search Engines & AI Crawlers
 # ==============================================================================
 

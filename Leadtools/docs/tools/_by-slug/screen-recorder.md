@@ -33,7 +33,7 @@ Record your entire desktop, specific application window, or browser tab with opt
 
 **Do I need to install any extension or software?**
 
-No! Modern browsers (Chrome, Edge, Firefox, Safari) have built-in screen capture capabilities. Zevylo triggers native screen capture with zero extensions required.
+No! Modern browsers (Chrome, Edge, Firefox, Safari) have built-in screen capture capabilities. Leadtools triggers native screen capture with zero extensions required.
 
 **Is there a recording duration limit?**
 

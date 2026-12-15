@@ -1,21 +1,21 @@
-# 🌟 Zevylo — Complete Features & Capabilities Guide
+# 🌟 Leadtools — Complete Features & Capabilities Guide
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
 
-This document provides an exhaustive, feature-by-feature breakdown of the **Zevylo** web application.
+This document provides an exhaustive, feature-by-feature breakdown of the **Leadtools** web application.
 
 ---
 
 ## 🧭 Executive Summary of Features
 
-Zevylo is an all-in-one, privacy-first web utility platform offering **206+ in-browser tools** across 18 specialized suites. It replaces fragmented, ad-heavy cloud converters with a modern, zero-upload local tool operating system.
+Leadtools is an all-in-one, privacy-first web utility platform offering **206+ in-browser tools** across 18 specialized suites. It replaces fragmented, ad-heavy cloud converters with a modern, zero-upload local tool operating system.
 
 ---
 
 ## 🧰 1. Universal Tool Shell Engine (`/tool/[slug]`)
 
-Every utility on Zevylo is powered by a standardized, battle-tested container architecture:
+Every utility on Leadtools is powered by a standardized, battle-tested container architecture:
 - **Dynamic Routing**: Single universal dynamic route (`/tool/[slug]`) mapping cleanly to 206+ unique tool components.
 - **Dynamic Lazy Loading**: Code-split via `next/dynamic` (`ssr: false`) so heavy libraries (`@ffmpeg/ffmpeg`, `pdf-lib`) are only fetched when the user opens that specific tool.
 - **Breadcrumb Navigation**: Clear hierarchical trail (`Home` > `Category` > `Tool Name`) with microdata schema markup.
@@ -39,7 +39,7 @@ Every utility on Zevylo is powered by a standardized, battle-tested container ar
 - **Pinned Favorites**: Users can click the ⭐ **Favorite** button on any tool to pin it to their quick-access bar.
 - **Recently Used Tools**: Automatically logs the last 8 tools opened by the user in chronological order.
 - **100% LocalStorage Persistence**: Personalization data stays strictly inside the user's browser; no accounts or cookies required.
-- **Cross-Tab Synchronization**: Custom window events (`zevylo_favorites_updated`) synchronize pinned favorites instantly across open browser tabs.
+- **Cross-Tab Synchronization**: Custom window events (`Leadtools_favorites_updated`) synchronize pinned favorites instantly across open browser tabs.
 
 ---
 
@@ -64,7 +64,7 @@ Every utility on Zevylo is powered by a standardized, battle-tested container ar
 ## 📤 6. Social Sharing, Embeds & Citation Widgets
 
 - **1-Click Social Sharing**: Pre-formatted share buttons for Twitter / X, LinkedIn, Reddit, WhatsApp, and Facebook.
-- **Interactive Embed Widget**: Generates an isolated, responsive HTML `<iframe>` snippet so bloggers, educators, and developers can embed any Zevylo tool on their own website.
+- **Interactive Embed Widget**: Generates an isolated, responsive HTML `<iframe>` snippet so bloggers, educators, and developers can embed any Leadtools tool on their own website.
 - **Multi-Format Academic & Blog Citation**:
   - **Markdown Link**: Formatted for GitHub READMEs and technical blogs.
   - **HTML Link**: Standard semantic anchor tag.

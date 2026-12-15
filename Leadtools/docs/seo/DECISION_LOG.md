@@ -94,7 +94,7 @@ eligibility risk).
 
 **D-10 — Provide a Node pruner instead of a shell script.**
 This host has no bash; a `.mjs` file needs no shell and is auditable before it
-runs. It refuses to run outside a `zevylo` package root and deletes itself on
+runs. It refuses to run outside a `Leadtools` package root and deletes itself on
 success.
 *Rejected:* leaving the deletion as instructions only (second session where the
 files survive), and editing files to a no-op (still leaves 314 public `.md` files

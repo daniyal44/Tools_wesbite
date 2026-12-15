@@ -1,7 +1,7 @@
 /**
  * desktop/src/main.js
  * -------------------------------------------------------------
- * Main Process for Zevylo Desktop.
+ * Main Process for Leadtools Desktop.
  * -------------------------------------------------------------
  */
 
@@ -29,7 +29,7 @@ async function createWindow() {
     height: 840,
     minWidth: 960,
     minHeight: 640,
-    title: 'Zevylo — 206+ In-Browser Privacy Tools',
+    title: 'Leadtools — 206+ In-Browser Privacy Tools',
     icon: iconPath,
     backgroundColor: '#030712', // Matches Dark Theme Gray 950
     show: false, // Prevents white flash before first paint
@@ -154,7 +154,7 @@ function setupIpcHandlers() {
   ipcMain.handle('app:notify', (_event, { title, body }) => {
     if (Notification.isSupported()) {
       new Notification({
-        title: title || 'Zevylo',
+        title: title || 'Leadtools',
         body: body || '',
         icon: path.join(__dirname, '..', 'assets', 'icon.ico')
       }).show();
