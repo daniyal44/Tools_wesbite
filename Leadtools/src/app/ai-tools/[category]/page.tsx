@@ -13,7 +13,7 @@ import { getAIToolsByCategory } from '@/lib/ai-directory/database';
 import { AIPricing } from '@/lib/ai-directory/types';
 import { AIToolLogo } from '@/components/ai/ai-tool-logo';
 import { clampDescription } from '@/lib/seo/meta';
-import { SITE_NAME } from '@/lib/site';
+import { SITE_NAME, absoluteUrl } from '@/lib/site';
 
 interface PageProps {
   params: Promise<{ category: string }>;
@@ -74,12 +74,12 @@ export default async function AICategoryPage({ params }: PageProps) {
     '@type': 'CollectionPage',
     name: `${category.name} Directory`,
     description: category.description,
-    url: `https://zevylo.netlify.app/ai-tools/${category.slug}`,
+    url: absoluteUrl(`/ai-tools/${category.slug}`),
     itemListElement: tools.map((tool, idx) => ({
       '@type': 'ListItem',
       position: idx + 1,
       name: tool.name,
-      url: `https://zevylo.netlify.app/ai-tools/tool/${tool.slug}`,
+      url: absoluteUrl(`/ai-tools/tool/${tool.slug}`),
     })),
   };
 

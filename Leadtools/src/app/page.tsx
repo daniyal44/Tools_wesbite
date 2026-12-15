@@ -8,42 +8,43 @@ import { AI_CATEGORIES } from '@/lib/ai-directory/categories';
 import { UserToolsStrip } from '@/components/tools/user-tools-strip';
 import { ShieldCheck, Zap, Sparkles, ArrowRight, Lock, CheckCircle2 } from 'lucide-react';
 import { ToolIcon } from '@/components/tools/tool-icon';
+import { SITE_NAME, SITE_URL, SITE_LOGO } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Zevylo — Free Online Tools That Run in Your Browser',
+  title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
   description:
     `${getAllTools().length} free online tools across ${categoryList.length} categories. Convert, calculate, generate, and analyze in your browser, with no account required.`,
   openGraph: {
-    title: 'Zevylo — Free Online Tools That Run in Your Browser',
+    title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
     description: `${getAllTools().length} free browser tools across ${categoryList.length} categories. Most processing happens on your device, with no account and no queue.`,
-    url: 'https://zevylo.netlify.app',
+    url: SITE_URL,
     type: 'website',
-    siteName: 'Zevylo',
+    siteName: SITE_NAME,
     images: [
       {
-        url: 'https://zevylo.netlify.app/images/Zevylo_logo.png',
+        url: SITE_LOGO,
         width: 1200,
         height: 630,
-        alt: `Zevylo — ${getAllTools().length} Free In-Browser Online Tools`,
+        alt: `${SITE_NAME} — ${getAllTools().length} Free In-Browser Online Tools`,
         type: 'image/png',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Zevylo — Free Online Tools That Run in Your Browser',
+    title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
     description: `${getAllTools().length} free browser tools across ${categoryList.length} categories. No account required.`,
-    images: ['https://zevylo.netlify.app/images/Zevylo_logo.png'],
+    images: [SITE_LOGO],
   },
   verification: {
     google: 'Q-Zq3sa2VtEBVvj8sRF0IafUtF7MqAUbl8JoG_q_H3Q',
   },
   alternates: {
-    canonical: 'https://zevylo.netlify.app',
+    canonical: SITE_URL,
   },
   other: {
     'google-site-verification': 'Q-Zq3sa2VtEBVvj8sRF0IafUtF7MqAUbl8JoG_q_H3Q',
-    'image': 'https://zevylo.netlify.app/images/Zevylo_logo.png',
+    'image': SITE_LOGO,
   },
 };
 
@@ -237,7 +238,7 @@ export default function HomePage() {
               <div className="max-w-2xl space-y-3">
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-white/10 text-indigo-200 backdrop-blur-sm border border-white/10">
                   <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-                  <span>The AI Revolution Directory • Powered by Zevylo</span>
+                  <span>The AI Revolution Directory • Powered by {SITE_NAME}</span>
                 </div>
                 <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
                   Explore {AI_TOOLS_DATABASE.length}+ Global AI Tools from A to Z
@@ -287,12 +288,12 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Why Zevylo — Competitive Superiority */}
+      {/* How the site is different */}
       <section className="py-16 sm:py-20 bg-gray-50 dark:bg-gray-950/40 border-t border-gray-200 dark:border-gray-800">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-14">
             <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 dark:text-gray-100">
-              How Zevylo Is Different
+              How {SITE_NAME} Is Different
             </h2>
             <p className="mt-2 text-sm text-gray-600 dark:text-gray-400">
               What the tools do, and what they do not claim
@@ -308,7 +309,7 @@ export default function HomePage() {
                 Browser-Local Tools
               </h3>
               <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-                Your tool inputs are read and processed in the page. Zevylo has no application server that receives your files or pasted text.
+                Your tool inputs are read and processed in the page. {SITE_NAME} has no application server that receives your files or pasted text.
               </p>
               <div className="pt-2 flex items-center gap-1.5 text-xs text-emerald-600 dark:text-emerald-400 font-semibold">
                 <CheckCircle2 className="w-3.5 h-3.5" /> No tool-input uploads

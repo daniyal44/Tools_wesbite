@@ -96,7 +96,7 @@ const DEFAULT_JSON = `{
   "maintainers": [
     {
       "name": "Deepmind Engineer",
-      "email": "dev@zevylo.netlify.app"
+      "email": "dev@leadtools.netlify.app"
     }
   ]
 }`;

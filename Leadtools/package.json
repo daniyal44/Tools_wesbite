@@ -1,8 +1,8 @@
 {
-  "name": "zevylo",
+  "name": "leadtools",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://zevylo.netlify.app",
+  "homepage": "https://leadtools.netlify.app",
   "author": "Muhammad Daniyal <m.daniyalkhan490@gmail.com> (https://github.com/daniyal44)",
   "scripts": {
     "dev": "next dev",

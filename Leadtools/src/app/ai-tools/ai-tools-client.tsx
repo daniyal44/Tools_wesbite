@@ -18,6 +18,7 @@ import {
 import { AITool, AICategory, AIPricing } from '@/lib/ai-directory/types';
 import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
 import { AIToolLogo } from '@/components/ai/ai-tool-logo';
+import { SITE_NAME } from '@/lib/site';
 
 const SAVED_TOOLS_KEY = 'zevylo_saved_ai_tools';
 const EMPTY_SAVED_TOOLS: string[] = [];
@@ -880,7 +881,7 @@ export function AIToolsClient({ initialTools, categories }: AIToolsClientProps) 
                     Submit an AI Tool
                   </h3>
                   <p className="text-xs text-gray-500">
-                    Get discovered by thousands of creators and developers on Zevylo.
+                    Get discovered by creators and developers browsing {SITE_NAME}.
                   </p>
                 </div>
 

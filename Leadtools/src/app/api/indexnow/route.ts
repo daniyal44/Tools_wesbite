@@ -5,9 +5,10 @@ import { categoryList } from '@/lib/tools/categories';
 import { AI_CATEGORIES } from '@/lib/ai-directory/categories';
 import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
 import { INDEXNOW_KEY } from '@/app/indexnow.txt/route';
+import { SITE_URL } from '@/lib/site';
 
 export async function POST() {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://zevylo.netlify.app';
+  const baseUrl = SITE_URL;
   const tools = getAllTools();
 
   const urlList = [
@@ -26,7 +27,7 @@ export async function POST() {
   ];
 
   const payload = {
-    host: 'zevylo.netlify.app',
+    host: new URL(SITE_URL).host,
     key: INDEXNOW_KEY,
     keyLocation: `${baseUrl}/indexnow.txt`,
     urlList: urlList.slice(0, 10000),

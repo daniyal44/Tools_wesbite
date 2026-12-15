@@ -2,6 +2,7 @@
 
 import React, { useState } from 'react';
 import { Copy, Check } from 'lucide-react';
+import { SITE_NAME, SITE_URL } from '@/lib/site';
 
 interface BadgeItem {
   id: string;
@@ -15,43 +16,43 @@ interface BadgeItem {
 const badges: BadgeItem[] = [
   {
     id: 'svg-featured',
-    title: 'Official "Featured on Zevylo" Vector Badge',
+    title: `Official "Featured on ${SITE_NAME}" Vector Badge`,
     description: 'Crisp SVG badge ideal for GitHub READMEs, project landing pages, and documentation headers.',
     previewType: 'svg',
-    markdownSnippet: '[![Featured on Zevylo](https://zevylo.netlify.app/badge.svg)](https://zevylo.netlify.app)',
-    htmlSnippet: '<a href="https://zevylo.netlify.app" target="_blank" rel="noopener"><img src="https://zevylo.netlify.app/badge.svg" alt="Featured on Zevylo" width="180" height="34" /></a>',
+    markdownSnippet: `[![Featured on ${SITE_NAME}](${SITE_URL}/badge.svg)](${SITE_URL})`,
+    htmlSnippet: `<a href="${SITE_URL}" target="_blank" rel="noopener"><img src="${SITE_URL}/badge.svg" alt="Featured on ${SITE_NAME}" width="180" height="34" /></a>`,
   },
   {
     id: 'shield-tools',
-    title: 'Shields.io "Free Tools: Zevylo" Badge',
+    title: `Shields.io "Free Tools: ${SITE_NAME}" Badge`,
     description: 'Standard flat badge compatible with all open-source developer repositories.',
     previewType: 'shield',
-    markdownSnippet: '[![Zevylo Tools](https://img.shields.io/badge/Tools-Zevylo-blue?style=flat-square&logo=speedtest)](https://zevylo.netlify.app)',
-    htmlSnippet: '<a href="https://zevylo.netlify.app" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Tools-Zevylo-blue?style=flat-square&logo=speedtest" alt="Zevylo Tools" /></a>',
+    markdownSnippet: `[![${SITE_NAME} Tools](https://img.shields.io/badge/Tools-${SITE_NAME}-blue?style=flat-square&logo=speedtest)](${SITE_URL})`,
+    htmlSnippet: `<a href="${SITE_URL}" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Tools-${SITE_NAME}-blue?style=flat-square&logo=speedtest" alt="${SITE_NAME} Tools" /></a>`,
   },
   {
     id: 'shield-ai',
-    title: 'Shields.io "Zevylo Global AI Directory" Badge',
+    title: `Shields.io "${SITE_NAME} Global AI Directory" Badge`,
     description: 'Badges linking to the AI directory.',
     previewType: 'shield',
-    markdownSnippet: '[![Zevylo AI](https://img.shields.io/badge/AI_Directory-Zevylo-indigo?style=flat-square&logo=sparkles)](https://zevylo.netlify.app/ai-tools)',
-    htmlSnippet: '<a href="https://zevylo.netlify.app/ai-tools" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/AI_Directory-Zevylo-indigo?style=flat-square&logo=sparkles" alt="Zevylo AI Directory" /></a>',
+    markdownSnippet: `[![${SITE_NAME} AI](https://img.shields.io/badge/AI_Directory-${SITE_NAME}-indigo?style=flat-square&logo=sparkles)](${SITE_URL}/ai-tools)`,
+    htmlSnippet: `<a href="${SITE_URL}/ai-tools" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/AI_Directory-${SITE_NAME}-indigo?style=flat-square&logo=sparkles" alt="${SITE_NAME} AI Directory" /></a>`,
   },
   {
     id: 'shield-privacy',
     title: 'Shields.io "Browser-Local Processing" Badge',
     description: 'Signals that tool inputs are processed in the browser rather than uploaded to a tool server.',
     previewType: 'shield',
-    markdownSnippet: '[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Browser--Based-emerald?style=flat-square&logo=shield)](https://zevylo.netlify.app)',
-    htmlSnippet: '<a href="https://zevylo.netlify.app" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Privacy-100%25%20Browser--Based-emerald?style=flat-square&logo=shield" alt="Zevylo Privacy" /></a>',
+    markdownSnippet: `[![Privacy](https://img.shields.io/badge/Privacy-100%25%20Browser--Based-emerald?style=flat-square&logo=shield)](${SITE_URL})`,
+    htmlSnippet: `<a href="${SITE_URL}" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Privacy-100%25%20Browser--Based-emerald?style=flat-square&logo=shield" alt="${SITE_NAME} Privacy" /></a>`,
   },
   {
     id: 'text-citation',
     title: 'Standard Editorial & Blog Backlink',
     description: 'Clean HTML anchor with optimized anchor text for articles, tutorials, and partner resources.',
     previewType: 'html',
-    markdownSnippet: '[Zevylo — Free Browser Tools & AI Directory](https://zevylo.netlify.app)',
-    htmlSnippet: '<a href="https://zevylo.netlify.app" title="Zevylo — Free Browser Tools & AI Directory">Zevylo Free Online Tools &amp; AI Directory</a>',
+    markdownSnippet: `[${SITE_NAME} — Free Browser Tools & AI Directory](${SITE_URL})`,
+    htmlSnippet: `<a href="${SITE_URL}" title="${SITE_NAME} — Free Browser Tools & AI Directory">${SITE_NAME} Free Online Tools &amp; AI Directory</a>`,
   },
 ];
 
@@ -118,12 +119,12 @@ export function BadgeCopySection() {
                         <Check className="w-2.5 h-2.5 text-white" />
                       </div>
                       <span className="text-[#94A3B8] text-[10px] tracking-wider uppercase">FEATURED ON</span>
-                      <span className="text-[#38BDF8] font-extrabold text-[11px]">ZEVYLO</span>
+                      <span className="text-[#38BDF8] font-extrabold text-[11px]">{SITE_NAME}</span>
                     </div>
                   ) : badge.id === 'shield-tools' ? (
                     <div className="inline-flex text-[11px] font-semibold rounded overflow-hidden shadow-sm">
                       <span className="bg-gray-700 text-white px-2.5 py-1">Tools</span>
-                      <span className="bg-blue-600 text-white px-2.5 py-1">Zevylo (213+)</span>
+                      <span className="bg-blue-600 text-white px-2.5 py-1">{SITE_NAME} (213+)</span>
                     </div>
                   ) : badge.id === 'shield-privacy' ? (
                     <div className="inline-flex text-[11px] font-semibold rounded overflow-hidden shadow-sm">
@@ -132,7 +133,7 @@ export function BadgeCopySection() {
                     </div>
                   ) : (
                     <span className="text-xs font-semibold text-blue-600 dark:text-blue-400 underline underline-offset-4">
-                      Zevylo Free Online Tools
+                      {SITE_NAME} Free Online Tools
                     </span>
                   )}
                 </div>

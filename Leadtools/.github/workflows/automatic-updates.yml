@@ -1,4 +1,4 @@
-name: Zevylo Automatic Update Engine
+name: LEADTOOLS Automatic Update Engine
 
 on:
   schedule:
@@ -114,7 +114,7 @@ jobs:
         run: |
           DATE=$(date -u +\"%Y-%m-%d\")
           echo "Run date: $DATE"
-          echo "Zevylo Automatic Update Engine Run: $DATE" > update-log-$DATE.md
+          echo "LEADTOOLS Automatic Update Engine Run: $DATE" > update-log-$DATE.md
           echo "## Daily Checks" >> update-log-$DATE.md
           echo "- AI launches checked" >> update-log-$DATE.md
           echo "- New general tools evaluated" >> update-log-$DATE.md

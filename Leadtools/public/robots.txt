@@ -1,9 +1,9 @@
-# Authoritative robots.txt.
+# Static robots.txt.
 #
-# NOTE: this static file in /public shadows the dynamic src/app/robots.ts route,
-# because Next.js serves public files before route handlers. Keep the two in
-# sync (or delete this file and let robots.ts serve the route) - do not let them
-# diverge again.
+# IMPORTANT: Next.js serves files in /public BEFORE route handlers, so this file
+# shadows src/app/robots.ts. The dynamic route is therefore the source of truth
+# only when this file is absent. Keep the two in sync, or delete this file to let
+# src/app/robots.ts serve the response.
 #
 # Do NOT add `Disallow: /_next/`. That rule blocked every JS and CSS bundle the
 # site needs to render, including the client components behind all 213 tools.
@@ -14,4 +14,5 @@ Allow: /
 Disallow: /api/
 
 # Sitemap
-Sitemap: https://zevylo.netlify.app/sitemap.xml
+Sitemap: https://leadtools.netlify.app/sitemap.xml
+Sitemap: https://leadtools.netlify.app/feed.xml

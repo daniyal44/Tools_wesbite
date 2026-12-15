@@ -2,19 +2,20 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import { ChevronRight, Code2 } from 'lucide-react';
 import { BadgeCopySection } from './badge-copy-section';
+import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Zevylo Badges & Backlink Widgets — Embed on Your Site',
+  title: `${SITE_NAME} Badges & Backlink Widgets — Embed on Your Site`,
   description:
-    'Add official Zevylo badges, markdown shields, and embeddable widgets to your website, blog, or GitHub repository. High-authority vector badges.',
+    `Add official ${SITE_NAME} badges, markdown shields, and embeddable widgets to your website, blog, or GitHub repository. High-authority vector badges.`,
   // Without this the page inherits the root layout canonical and declares
   // itself a duplicate of the homepage, which prevents it from being indexed.
   alternates: {
     canonical: '/badges',
   },
   openGraph: {
-    title: 'Zevylo Badges & Backlink Widgets',
-    description: 'Add official Zevylo badges, markdown shields, and widgets to your website or GitHub repo.',
+    title: `${SITE_NAME} Badges & Backlink Widgets`,
+    description: `Add official ${SITE_NAME} badges, markdown shields, and widgets to your website or GitHub repo.`,
     type: 'website',
   },
 };
@@ -28,13 +29,13 @@ export default function BadgesPage() {
         '@type': 'ListItem',
         position: 1,
         name: 'Home',
-        item: 'https://zevylo.netlify.app',
+        item: SITE_URL,
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'Badges & Embed Widgets',
-        item: 'https://zevylo.netlify.app/badges',
+        item: absoluteUrl('/badges'),
       },
     ],
   };
@@ -61,7 +62,7 @@ export default function BadgesPage() {
             Webmaster & Developer Hub
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100">
-            Zevylo Badges & Embed Widgets
+            {SITE_NAME} Badges & Embed Widgets
           </h1>
           <p className="text-base sm:text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
             Showcase your favorite tools on your blog, GitHub repository, documentation, or website. Copy official markdown badges, vector SVG shields, or embed codes with single-click ease.
@@ -72,10 +73,10 @@ export default function BadgesPage() {
       {/* Client Interactive Copy Section */}
       <BadgeCopySection />
 
-      {/* Why Link to Zevylo Section */}
+      {/* Why Link to the Site Section */}
       <div className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-6">
         <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">
-          Why add a Zevylo badge or link on your site?
+          Why add a {SITE_NAME} badge or link on your site?
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="space-y-2">
@@ -94,10 +95,10 @@ export default function BadgesPage() {
               2
             </div>
             <h3 className="font-semibold text-gray-900 dark:text-gray-100 text-sm">
-              Zero Ads or Paywalls
+              No Paywalls or Sign-ups
             </h3>
             <p className="text-xs text-gray-600 dark:text-gray-400 leading-relaxed">
-              Unlike legacy tool websites with deceptive download ads and captcha walls, Zevylo offers a clean, instantaneous experience for your audience.
+              No account, subscription, or captcha stands between your reader and the tool. The site is funded by advertising, which is disclosed in the privacy policy.
             </p>
           </div>
           <div className="space-y-2">

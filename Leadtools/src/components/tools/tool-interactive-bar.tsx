@@ -12,6 +12,7 @@ import {
   Copy,
   X,
 } from 'lucide-react';
+import { SITE_NAME, absoluteUrl } from '@/lib/site';
 
 interface ToolInteractiveBarProps {
   slug: string;
@@ -100,14 +101,14 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
 
   const toolUrl = typeof window !== 'undefined'
     ? `${window.location.origin}/tools/${category}/${slug}`
-    : `https://zevylo.netlify.app/tools/${category}/${slug}`;
+    : absoluteUrl(`/tools/${category}/${slug}`);
 
   // Backlink & Embed Snippets
-  const iframeSnippet = `<iframe src="${toolUrl}" width="100%" height="650" frameborder="0" style="border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);" title="${name}"></iframe>\n<p style="font-size: 12px; color: #64748b; margin-top: 6px;">Free online tool provided by <a href="${toolUrl}" target="_blank" rel="noopener">Zevylo</a></p>`;
+  const iframeSnippet = `<iframe src="${toolUrl}" width="100%" height="650" frameborder="0" style="border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);" title="${name}"></iframe>\n<p style="font-size: 12px; color: #64748b; margin-top: 6px;">Free online tool provided by <a href="${toolUrl}" target="_blank" rel="noopener">${SITE_NAME}</a></p>`;
 
   const markdownSnippet = `[${name} — Free Online Tool](${toolUrl})`;
-  const htmlSnippet = `<a href="${toolUrl}" title="${name}">${name} — Free Online Tool by Zevylo</a>`;
-  const apaCitation = `Zevylo. (2026). ${name} [Web Application]. Retrieved from ${toolUrl}`;
+  const htmlSnippet = `<a href="${toolUrl}" title="${name}">${name} — Free Online Tool by ${SITE_NAME}</a>`;
+  const apaCitation = `${SITE_NAME}. (${new Date().getFullYear()}). ${name} [Web Application]. Retrieved from ${toolUrl}`;
 
   // Social URLs
   const encodedUrl = encodeURIComponent(toolUrl);
@@ -236,7 +237,7 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
 
             <div className="flex items-center justify-between pt-2">
               <span className="text-[11px] text-gray-500">
-                Includes verified backlink attribution to Zevylo
+                Includes backlink attribution to {SITE_NAME}
               </span>
               <button
                 onClick={() => copyToClipboard('iframe', iframeSnippet)}

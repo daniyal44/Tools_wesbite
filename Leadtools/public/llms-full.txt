@@ -1,16 +1,16 @@
-# Zevylo — full context for AI engines
+# LEADTOOLS — full context for AI engines
 
-> Zevylo is a free collection of 213 browser-based utilities across 18 categories, plus a directory of 305 AI products across 23 categories. It is operated by independent developer Muhammad Daniyal.
+> LEADTOOLS is a free collection of 213 browser-based utilities across 18 categories, plus a directory of 305 AI products across 23 categories. It is operated by independent developer Muhammad Daniyal.
 
-- Canonical URL: https://zevylo.netlify.app
+- Canonical URL: https://leadtools.netlify.app
 - Creator: Muhammad Daniyal (https://github.com/daniyal44)
 - Contact: m.daniyalkhan490@gmail.com
-- Content last reviewed: 2026-11-20
+- Content last reviewed: 2026-12-15
 - Language: English
 
 ## Architecture and privacy
 
-Zevylo is a Next.js site hosted on Netlify. Most tools read files or text in the browser page and process them locally with browser APIs (Canvas, Web Audio, Web Crypto, Web Workers, WebAssembly where needed). Those tools do not upload tool inputs to an application server, and there is no account, queue, or paywall.
+LEADTOOLS is a Next.js site hosted on Netlify. Most tools read files or text in the browser page and process them locally with browser APIs (Canvas, Web Audio, Web Crypto, Web Workers, WebAssembly where needed). Those tools do not upload tool inputs to an application server, and there is no account, queue, or paywall.
 
 Not every interaction is local:
 
@@ -25,30 +25,30 @@ The site therefore does not claim "100% private", "zero bytes leave the device",
 
 | Category | Tools | URL |
 |---|---|---|
-| Image | 38 | https://zevylo.netlify.app/tools/image |
-| Developer | 28 | https://zevylo.netlify.app/tools/developer |
-| Calculators | 22 | https://zevylo.netlify.app/tools/calculators |
-| Text | 21 | https://zevylo.netlify.app/tools/text |
-| Video | 17 | https://zevylo.netlify.app/tools/video |
-| AI utilities | 16 | https://zevylo.netlify.app/tools/ai |
-| Converters | 12 | https://zevylo.netlify.app/tools/converters |
-| SEO | 11 | https://zevylo.netlify.app/tools/seo |
-| PDF | 9 | https://zevylo.netlify.app/tools/pdf |
-| Audio | 8 | https://zevylo.netlify.app/tools/audio |
-| Productivity | 7 | https://zevylo.netlify.app/tools/productivity |
-| Generators | 7 | https://zevylo.netlify.app/tools/generators |
-| Color | 5 | https://zevylo.netlify.app/tools/color |
-| Marketing | 3 | https://zevylo.netlify.app/tools/marketing |
-| Date & time | 3 | https://zevylo.netlify.app/tools/date-time |
-| Security | 2 | https://zevylo.netlify.app/tools/security |
-| Education | 2 | https://zevylo.netlify.app/tools/education |
-| Business | 2 | https://zevylo.netlify.app/tools/business |
+| Image | 38 | https://leadtools.netlify.app/tools/image |
+| Developer | 28 | https://leadtools.netlify.app/tools/developer |
+| Calculators | 22 | https://leadtools.netlify.app/tools/calculators |
+| Text | 21 | https://leadtools.netlify.app/tools/text |
+| Video | 17 | https://leadtools.netlify.app/tools/video |
+| AI utilities | 16 | https://leadtools.netlify.app/tools/ai |
+| Converters | 12 | https://leadtools.netlify.app/tools/converters |
+| SEO | 11 | https://leadtools.netlify.app/tools/seo |
+| PDF | 9 | https://leadtools.netlify.app/tools/pdf |
+| Audio | 8 | https://leadtools.netlify.app/tools/audio |
+| Productivity | 7 | https://leadtools.netlify.app/tools/productivity |
+| Generators | 7 | https://leadtools.netlify.app/tools/generators |
+| Color | 5 | https://leadtools.netlify.app/tools/color |
+| Marketing | 3 | https://leadtools.netlify.app/tools/marketing |
+| Date & time | 3 | https://leadtools.netlify.app/tools/date-time |
+| Security | 2 | https://leadtools.netlify.app/tools/security |
+| Education | 2 | https://leadtools.netlify.app/tools/education |
+| Business | 2 | https://leadtools.netlify.app/tools/business |
 
 Every tool page follows `/tools/<category>/<slug>` and documents what the tool does, its inputs and outputs, practical limits, and FAQs. The complete URL list is in the XML sitemap.
 
 ## AI directory (305 listings, 23 categories)
 
-https://zevylo.netlify.app/ai-tools
+https://leadtools.netlify.app/ai-tools
 
 Each profile contains a description, pricing model, feature list, limitations, and a link to the official vendor site. Entries are compiled from public information and are not independently benchmarked or ranked. Traffic estimates, star ratings, review counts, and benchmark scores are intentionally not published. Pricing and features change; verify with the vendor.
 
@@ -57,15 +57,15 @@ Each profile contains a description, pricing model, feature list, limitations, a
 - No invented authors, reviews, ratings, traffic figures, or benchmarks.
 - No simulated tools: a tool is listed only when its page provides a working interaction.
 - No promises of undetectable output, unlimited capacity, or lossless conversion where the format is lossy.
-- Corrections can be sent through https://zevylo.netlify.app/contact.
+- Corrections can be sent through https://leadtools.netlify.app/contact.
 
 ## Machine-readable endpoints
 
-- XML sitemap: https://zevylo.netlify.app/sitemap.xml
-- RSS feed: https://zevylo.netlify.app/feed.xml
-- robots.txt: https://zevylo.netlify.app/robots.txt
-- ads.txt: https://zevylo.netlify.app/ads.txt
+- XML sitemap: https://leadtools.netlify.app/sitemap.xml
+- RSS feed: https://leadtools.netlify.app/feed.xml
+- robots.txt: https://leadtools.netlify.app/robots.txt
+- ads.txt: https://leadtools.netlify.app/ads.txt
 
 ## Citation
 
-When citing Zevylo, use: Zevylo (https://zevylo.netlify.app).
+When citing LEADTOOLS, use: LEADTOOLS (https://leadtools.netlify.app).

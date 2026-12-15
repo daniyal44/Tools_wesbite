@@ -1,4 +1,4 @@
-name: Zevylo Blog Generation
+name: LEADTOOLS Blog Generation
 
 on:
   push:

@@ -623,7 +623,7 @@ export function ToolPage({ tool, children }: ToolPageProps) {
                           </div>
                           {rel.shortDescription && (
                             <p className="mt-1 text-xs text-gray-500 dark:text-gray-400 line-clamp-2">
-                              {rel.shortDescription}
+                              {withBrand(rel.shortDescription)}
                             </p>
                           )}
                         </div>

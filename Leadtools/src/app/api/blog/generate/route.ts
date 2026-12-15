@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import type { AITool, AIPricing } from '@/lib/ai-directory/types';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { SITE_NAME } from '@/lib/site';
 
 const ROOT = process.cwd();
 const DB_PATH = join(ROOT, 'src', 'lib', 'ai-directory', 'database.ts');
@@ -229,7 +230,7 @@ export async function POST() {
     const indexMd = [
       `# AI Tools Blog`,
       ``,
-      `Latest additions and updates to the Zevylo AI tools directory. Total tools: ${sortedTools.length}`,
+      `Latest additions and updates to the ${SITE_NAME} AI tools directory. Total tools: ${sortedTools.length}`,
       ``,
       '## Recent Additions',
       ``,

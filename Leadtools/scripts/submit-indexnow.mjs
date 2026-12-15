@@ -2,14 +2,14 @@
 /**
  * submit-indexnow.mjs
  * -------------------------------------------------------------
- * Automatically extracts all URLs from Zevylo sitemap and submits
+ * Automatically extracts all URLs from the LEADTOOLS sitemap and submits
  * them to the IndexNow API (Bing, Yandex, Seznam, Naver) and search engine pings.
  *
  * Run: node scripts/submit-indexnow.mjs
  * -------------------------------------------------------------
  */
 
-const HOST = 'zevylo.netlify.app';
+const HOST = 'leadtools.netlify.app';
 const BASE_URL = `https://${HOST}`;
 const KEY = 'a8f4c2e6b10d48729548b29c01f65492';
 const KEY_LOCATION = `${BASE_URL}/a8f4c2e6b10d48729548b29c01f65492.txt`;
@@ -108,7 +108,7 @@ async function pingSearchEngines() {
 }
 
 async function main() {
-  console.log(`=== Zevylo IndexNow & Search Engine Automation ===`);
+  console.log(`=== LEADTOOLS IndexNow & Search Engine Automation ===`);
   const urls = await fetchSitemapUrls();
   if (urls.length > 0) {
     await submitToIndexNow(urls);

@@ -2,7 +2,7 @@
 /**
  * verify-deploy.mjs
  * -------------------------------------------------------------------------
- * Post-deploy checks for Zevylo. Run against the deployed site after the
+ * Post-deploy checks for LEADTOOLS. Run against the deployed site after the
  * build ships and before touching Search Console.
  *
  *   1. /sitemap.xml       — URL count, host, no retired families, /badges present
@@ -18,7 +18,7 @@
  *
  * Usage:
  *   node scripts/verify-deploy.mjs
- *   node scripts/verify-deploy.mjs --base=https://deploy-preview-12--zevylo.netlify.app
+ *   node scripts/verify-deploy.mjs --base=https://deploy-preview-12--leadtools.netlify.app
  *   node scripts/verify-deploy.mjs --expect=567
  *   node scripts/verify-deploy.mjs --limit=40 --concurrency=4
  *
@@ -36,7 +36,7 @@ if (args.includes('--help') || args.includes('-h')) {
   console.log(`
 Usage: node scripts/verify-deploy.mjs [options]
 
-  --base=<url>          Site to check (default: https://zevylo.netlify.app)
+  --base=<url>          Site to check (default: https://leadtools.netlify.app)
   --expect=<n>          Expected sitemap URL count (default: 567)
   --limit=<n>           Check only the first n legacy redirects (smoke test)
   --concurrency=<n>     Parallel requests (default: 8)
@@ -45,14 +45,14 @@ Usage: node scripts/verify-deploy.mjs [options]
   process.exit(0);
 }
 
-const BASE = flag('base', process.env.VERIFY_BASE_URL || 'https://zevylo.netlify.app').replace(/\/+$/, '');
+const BASE = flag('base', process.env.VERIFY_BASE_URL || 'https://leadtools.netlify.app').replace(/\/+$/, '');
 
 // 12 static + 18 tool categories + 23 AI categories + 213 tools + 301 profiles.
 // Update this number (or pass --expect) when a tool or profile is added.
 const EXPECTED = Number(flag('expect', process.env.SITEMAP_EXPECTED_URLS || 567));
 const LIMIT = Number(flag('limit', 0)) || 0;
 const CONCURRENCY = Math.max(1, Number(flag('concurrency', 8)) || 8);
-const UA = { 'user-agent': 'zevylo-verify-deploy' };
+const UA = { 'user-agent': 'leadtools-verify-deploy' };
 
 const failures = [];
 const notes = [];

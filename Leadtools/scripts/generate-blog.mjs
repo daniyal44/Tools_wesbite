@@ -205,7 +205,7 @@ function generateBlogIndex(tools) {
   return [
     `# AI Tools Blog`,
     ``,
-    `Latest additions and updates to the Zevylo AI tools directory. Total tools: ${sortedTools.length}`,
+    `Latest additions and updates to the LEADTOOLS AI tools directory. Total tools: ${sortedTools.length}`,
     ``,
     '## Recent Additions',
     ``,
@@ -252,7 +252,7 @@ async function submitIndexNow() {
   try {
     const blogFiles = readdirSync(BLOG_DIR).filter(f => f.endsWith('.md'));
     blogFiles.forEach(f => {
-      blogUrls.add(`https://zevylo.netlify.app/blog/${f.replace('.md', '')}`);
+      blogUrls.add(`https://leadtools.netlify.app/blog/${f.replace('.md', '')}`);
     });
   } catch {
     console.warn('⚠️  Could not read blog directory');
@@ -269,9 +269,9 @@ async function submitIndexNow() {
   console.log(`[1/3] Found ${allUrls.size} URLs to submit to IndexNow`);
   
   // IndexNow API configuration
-  const HOST = 'zevylo.netlify.app';
+  const HOST = 'leadtools.netlify.app';
   const KEY = 'a8f4c2e6b10d48729548b29c01f65492';
-  const KEY_LOCATION = `https://zevylo.netlify.app/a8f4c2e6b10d48729548b29c01f65492.txt`;
+  const KEY_LOCATION = `https://leadtools.netlify.app/a8f4c2e6b10d48729548b29c01f65492.txt`;
   const ENDPOINTS = [
     'https://api.indexnow.org/indexnow',
     'https://www.bing.com/indexnow',
@@ -320,8 +320,8 @@ async function submitIndexNow() {
   console.log('[3/3] Pinging search engines...');
   
   const pingUrls = [
-    `https://www.google.com/ping?sitemap=https://zevylo.netlify.app/sitemap.xml`,
-    `https://www.bing.com/ping?sitemap=https://zevylo.netlify.app/sitemap.xml`,
+    `https://www.google.com/ping?sitemap=https://leadtools.netlify.app/sitemap.xml`,
+    `https://www.bing.com/ping?sitemap=https://leadtools.netlify.app/sitemap.xml`,
   ];
   
   for (const url of pingUrls) {
@@ -338,7 +338,7 @@ async function submitIndexNow() {
 
 /** Main function */
 async function main() {
-  console.log('=== Zevylo Blog Generator ===');
+  console.log('=== LEADTOOLS Blog Generator ===');
   
   // Parse tools from database
   const tools = parseDatabase();

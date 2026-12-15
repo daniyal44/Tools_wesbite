@@ -1,5 +1,5 @@
 async function checkLiveSchemas() {
-  const url = 'https://zevylo.netlify.app/tools';
+  const url = 'https://leadtools.netlify.app/tools';
   const res = await fetch(url);
   const html = await res.text();
   const regex = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/g;

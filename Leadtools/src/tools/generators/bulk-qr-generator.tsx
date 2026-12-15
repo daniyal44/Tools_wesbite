@@ -10,9 +10,9 @@ interface GeneratedQr {
   dataUrl: string;
 }
 
-const SAMPLE = `https://zevylo.netlify.app
-https://zevylo.netlify.app/ai-tools
-https://zevylo.netlify.app/tools`;
+const SAMPLE = `https://leadtools.netlify.app
+https://leadtools.netlify.app/ai-tools
+https://leadtools.netlify.app/tools`;
 
 export default function BulkQrGenerator() {
   const [input, setInput] = useState('');
