@@ -4,9 +4,10 @@ import { Sparkles, ArrowRight, Layers } from 'lucide-react';
 import { AI_CATEGORIES } from '@/lib/ai-directory/categories';
 import { getAIToolsByCategory } from '@/lib/ai-directory/database';
 import { clampDescription } from '@/lib/seo/meta';
+import { SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: `AI Tool Categories — ${AI_CATEGORIES.length} AI Niches | Zevylo`,
+  title: `AI Tool Categories — ${AI_CATEGORIES.length} AI Niches | ${SITE_NAME}`,
   description:
     clampDescription(`Browse all ${AI_CATEGORIES.length} AI categories: writing, image generation, video, coding, SEO, spreadsheets, presentations and more.`),
   alternates: {

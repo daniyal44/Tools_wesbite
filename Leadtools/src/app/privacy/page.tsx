@@ -189,9 +189,9 @@ export default function PrivacyPage() {
             Where regional law requires consent for advertising cookies (for example in the EEA,
             the UK, and Switzerland), personalized advertising must not be requested until consent
             is obtained through a Google-certified consent message. As of the date above, no ad
-            units are displayed on Zevylo; the AdSense script is installed for account review.
+            units are displayed on {SITE_NAME}; the AdSense script is installed for account review.
             This section describes the practices that apply when advertising is enabled. Blocking
-            advertising cookies does not prevent you from using any Zevylo tool.
+            advertising cookies does not prevent you from using any {SITE_NAME} tool.
           </p>
           <p>
             We do not control third-party cookies, and this policy does not describe every data
@@ -203,7 +203,7 @@ export default function PrivacyPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">8. Analytics and other third parties</h2>
           <p>
-            Zevylo does not currently run a separate analytics product, session recorder, or
+            {SITE_NAME} does not currently run a separate analytics product, session recorder, or
             marketing pixel. The third parties that may receive technical data through normal use
             of the site are Netlify (hosting and form processing) and Google (advertising). Fonts
             and icons used by the interface are bundled with the site rather than loaded from a
@@ -211,7 +211,7 @@ export default function PrivacyPage() {
           </p>
           <p>
             The AI directory links to external products. Opening those links takes you to a site
-            with its own privacy policy, which we do not control. Zevylo does not currently use
+            with its own privacy policy, which we do not control. {SITE_NAME} does not currently use
             affiliate links in the AI directory.
           </p>
         </section>
@@ -219,7 +219,7 @@ export default function PrivacyPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">9. Children</h2>
           <p>
-            Zevylo is a general-audience utility site and is not directed at children under 13. We
+            {SITE_NAME} is a general-audience utility site and is not directed at children under 13. We
             do not knowingly collect personal information from children. If you believe a child
             submitted personal information through the contact form, contact us and we will delete
             it.
@@ -229,10 +229,10 @@ export default function PrivacyPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">9. Children and Families</h2>
           <p>
-            Zevylo is a general-audience utility site and is not directed at children under 13. We
+            {SITE_NAME} is a general-audience utility site and is not directed at children under 13. We
             do not knowingly collect personal information from children. If you believe a child
             submitted personal information through the contact form, contact us and we will delete
-            it immediately. For families: Zevylo does not offer any paid subscription or
+            it immediately. For families: {SITE_NAME} does not offer any paid subscription or
             membership, and all tools remain free forever with no account required.
           </p>
         </section>
@@ -253,10 +253,10 @@ export default function PrivacyPage() {
             and we will respond within a reasonable period.
           </p>
           <p>
-            <strong>AdSense disclosure:</strong> Zevylo participates in the Google AdSense program
+            <strong>AdSense disclosure:</strong> {SITE_NAME} participates in the Google AdSense program
             (publisher ID: ca-pub-5869892726772309) to support the project as an independent developer.
             Google may display ads based on your interests and visit history. Ads are clearly labeled
-            as &quot;Sponsored&quot; or &quot;Ad&quot; and are kept separate from tool interfaces and results. Zevylo does
+            as &quot;Sponsored&quot; or &quot;Ad&quot; and are kept separate from tool interfaces and results. {SITE_NAME} does
             not participate in affiliate marketing, sponsored reviews, or paid placements. This
             disclosure is provided to meet AdSense program requirements for transparent advertising
             relationships.

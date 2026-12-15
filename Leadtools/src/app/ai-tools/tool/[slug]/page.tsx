@@ -14,6 +14,7 @@ import { AI_TOOLS_DATABASE, getAIToolBySlug, getRelatedAITools } from '@/lib/ai-
 import { AIPricing } from '@/lib/ai-directory/types';
 import { AIToolLogo } from '@/components/ai/ai-tool-logo';
 import { clampDescription } from '@/lib/seo/meta';
+import { SITE_NAME, SITE_LOGO, absoluteUrl } from '@/lib/site';
 
 interface PageProps {
   params: Promise<{ slug: string }>;
@@ -31,12 +32,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
   if (!tool) {
     return {
-      title: 'AI Tool Not Found | Zevylo',
+      title: `AI Tool Not Found | ${SITE_NAME}`,
     };
   }
 
   return {
-    title: `${tool.name} — Pricing & Official Site | Zevylo`,
+    title: `${tool.name} — Pricing & Official Site | ${SITE_NAME}`,
     description: clampDescription(`
       ${tool.tagline}. Directory profile for ${tool.name} with pricing model, features, limitations, and a link to the official site. Confirm current pricing and features with the vendor.
     `),
@@ -44,29 +45,29 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       canonical: `/ai-tools/tool/${tool.slug}`,
     },
     openGraph: {
-      title: `${tool.name} — Profile & Pricing | Zevylo`,
+      title: `${tool.name} — Profile & Pricing | ${SITE_NAME}`,
       description: tool.description,
       url: `/ai-tools/tool/${tool.slug}`,
       type: 'article',
-      siteName: 'Zevylo',
+      siteName: SITE_NAME,
       images: [
         {
-          url: 'https://zevylo.netlify.app/images/Zevylo_logo.png',
+          url: SITE_LOGO,
           width: 1200,
           height: 630,
-          alt: `${tool.name} on Zevylo AI Directory`,
+          alt: `${tool.name} on ${SITE_NAME} AI Directory`,
           type: 'image/png',
         },
       ],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${tool.name} — Pricing | Zevylo`,
+      title: `${tool.name} — Pricing | ${SITE_NAME}`,
       description: tool.tagline,
-      images: ['https://zevylo.netlify.app/images/Zevylo_logo.png'],
+      images: [SITE_LOGO],
     },
     other: {
-      'image': 'https://zevylo.netlify.app/images/Zevylo_logo.png',
+      'image': SITE_LOGO,
     },
   };
 }
@@ -105,7 +106,7 @@ export default async function AIToolDetailPage({ params }: PageProps) {
     },
     image: {
       '@type': 'ImageObject',
-      url: 'https://zevylo.netlify.app/images/Zevylo_logo.png',
+      url: absoluteUrl(SITE_LOGO),
       caption: `${tool.name} AI Application`,
       width: 1200,
       height: 630,
@@ -261,7 +262,7 @@ export default async function AIToolDetailPage({ params }: PageProps) {
             </p>
             <p className="text-xs text-gray-500 dark:text-gray-400 border-t border-gray-100 dark:border-gray-800 pt-3 leading-relaxed">
               Listing details are compiled from public product information and may be out of date.
-              Zevylo does not rank, score, or independently benchmark third-party AI products, and
+              {SITE_NAME} does not rank, score, or independently benchmark third-party AI products, and
               this page is not a paid endorsement. Confirm current pricing, availability, and
               capabilities on the official website before relying on them.
             </p>

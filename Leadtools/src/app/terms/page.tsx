@@ -1,10 +1,11 @@
 import { Metadata } from 'next';
 import Link from 'next/link';
+import { SITE_NAME } from '@/lib/site';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service — Zevylo',
+  title: `Terms of Service — ${SITE_NAME}`,
   description:
-    'Terms of Service for Zevylo: acceptable use, tool limitations, accuracy disclaimers, intellectual property, third-party links, availability, and contact.',
+    `Terms of Service for ${SITE_NAME}: acceptable use, tool limitations, accuracy disclaimers, intellectual property, third-party links, availability, and contact.`,
   alternates: {
     canonical: '/terms',
   },
@@ -26,7 +27,7 @@ export default function TermsPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">1. Acceptance</h2>
           <p>
-            Zevylo is operated by Muhammad Daniyal as an independent project. By using the site,
+            {SITE_NAME} is operated by Muhammad Daniyal as an independent project. By using the site,
             you agree to these terms. If you do not agree, do not use the site. These terms apply
             to the website and its browser utilities, not to third-party products linked from the
             AI directory.
@@ -35,7 +36,7 @@ export default function TermsPage() {
 
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">2. Acceptable use</h2>
-          <p>You may use Zevylo for personal, educational, and commercial work. You may not:</p>
+          <p>You may use {SITE_NAME} for personal, educational, and commercial work. You may not:</p>
           <ul className="list-disc pl-5 space-y-1.5">
             <li>Use a tool to break the law, infringe another person&apos;s rights, or process material you have no right to process.</li>
             <li>Attempt to disrupt the site, bypass rate limits, scrape it at volume, or probe it for vulnerabilities without permission.</li>
@@ -77,7 +78,7 @@ export default function TermsPage() {
         <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">5. Intellectual property</h2>
           <p>
-            The Zevylo name, interface, original text, and site code are protected by applicable
+            The {SITE_NAME} name, interface, original text, and site code are protected by applicable
             intellectual property law. You keep all rights to content you bring to a tool. We claim
             no ownership of your inputs or outputs. Open-source libraries used by the site remain
             under their own licences.
@@ -119,7 +120,7 @@ export default function TermsPage() {
           </p>
           <ul className="list-disc pl-5 space-y-2">
             <li>
-              Zevylo does not participate in any affiliate marketing programs, sponsored tool
+              {SITE_NAME} does not participate in any affiliate marketing programs, sponsored tool
                 reviews, or paid placements in the AI directory. Listings are based on public
                 information only.
             </li>

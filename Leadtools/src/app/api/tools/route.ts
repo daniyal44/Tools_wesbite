@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import '@/tools';
 import { getAllTools, getCategoriesWithToolCount } from '@/lib/tools/registry';
 import { categoryList } from '@/lib/tools/categories';
+import { SITE_NAME } from '@/lib/site';
 
 export async function GET() {
   const tools = getAllTools();
@@ -28,7 +29,7 @@ export async function GET() {
     },
     meta: {
       timestamp: new Date().toISOString(),
-      platform: 'Zevylo',
+      platform: SITE_NAME,
     },
   });
 }
