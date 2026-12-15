@@ -96,7 +96,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       'tool-category': tool.category,
       'author': 'Muhammad Daniyal',
       'creator': 'Muhammad Daniyal',
-      'privacy-model': 'Tool inputs processed in the browser (no tool-input upload)',
+      'privacy-model':
+        tool.executionMode === 'client'
+          ? 'Input processed in the browser; not sent to an application server'
+          : tool.executionMode === 'hybrid'
+            ? 'Input partly processed in the browser and partly on a server'
+            : tool.executionMode === 'server'
+              ? 'Input sent to a server for processing'
+              : tool.executionMode === 'ai'
+                ? 'Input sent to an AI model provider'
+                : 'Input sent to a third-party service',
       'distribution': 'Global',
       'rating': 'General',
       'revisit-after': '1 days',

@@ -30,7 +30,7 @@ export const metadata: Metadata = {
   // Plain string (no template) — child pages already include "| LEADTOOLS" in their own titles.
   title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
   description:
-    `Convert, calculate, generate, and analyze with ${TOOL_COUNT} free browser utilities. Tool inputs are processed locally, with no account required.`,
+    `Convert, calculate, generate, and analyze with ${TOOL_COUNT} free browser utilities. Most inputs are processed in your browser, with no account required.`,
   keywords: [
     'online tools',
     'free tools',
@@ -105,7 +105,7 @@ export const metadata: Metadata = {
     'distribution': 'Global',
     'revisit-after': '1 days',
     'target-audience': 'Global Web Users, Developers, Creators, Students, Businesses',
-    'privacy-architecture': 'Tool inputs processed in the browser (no tool-input upload)',
+    'privacy-architecture': 'Most tools process input in the browser; each tool page states where its input goes',
   },
   icons: {
     icon: [

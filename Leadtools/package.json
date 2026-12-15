@@ -20,7 +20,8 @@
     "indexnow": "node scripts/submit-indexnow.mjs",
     "blog": "node scripts/generate-blog.mjs",
     "verify:deploy": "node scripts/verify-deploy.mjs",
-    "verify:sitemap": "node scripts/validate-sitemap.mjs"
+    "verify:sitemap": "node scripts/validate-sitemap.mjs",
+    "docs:catalog": "node scripts/generate-tools-catalog.mjs"
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.12.15",
