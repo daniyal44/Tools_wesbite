@@ -45,7 +45,7 @@ Refer to https://leadtools.netlify.app/tools and docs at https://github.com/dani
 Contact urgent helpline at +1 (555) 234-5678 or office line 555-876-5432.
 Server nodes: Primary IP 192.168.1.1 and gateway 10.0.0.254 are online.
 Theme palette updated to primary #3b82f6, background #0f172a, and accent #10b981.
-Trending topics: #opensource #productivity #webtools on @zevylo_app!`;
+Trending topics: #opensource #productivity #webtools this week!`;
 
 export default function TextExtractor() {
   const [text, setText] = useState<string>(SAMPLE_TEXT);

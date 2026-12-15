@@ -1,11 +1,13 @@
 import type { Metadata, Viewport } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import { ThemeProvider } from '@/components/ui/theme-provider';
+import { LocaleProvider } from '@/components/i18n/locale-provider';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import '@/tools';
 import { getAllTools } from '@/lib/tools/registry';
 import { getActiveCategories } from '@/lib/tools/categories';
+import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
 import { SITE_URL, SITE_NAME, SITE_LOGO, SITE_ICON, absoluteUrl } from '@/lib/site';
 import './globals.css';
 
@@ -201,13 +203,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body className="min-h-full flex flex-col bg-[var(--color-bg)] text-[var(--color-text)]">
         <ThemeProvider>
-          <div className="flex min-h-screen flex-col">
-            <Header toolCount={TOOL_COUNT} />
-            <main className="flex-1">
-              {children}
-            </main>
-            <Footer />
-          </div>
+          <LocaleProvider>
+            <div className="flex min-h-screen flex-col">
+              <Header toolCount={TOOL_COUNT} />
+              <main className="flex-1">
+                {children}
+              </main>
+              <Footer toolCount={TOOL_COUNT} aiToolCount={AI_TOOLS_DATABASE.length} />
+            </div>
+          </LocaleProvider>
         </ThemeProvider>
       </body>
     </html>

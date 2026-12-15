@@ -36,6 +36,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/privacy`, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${baseUrl}/terms`, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${baseUrl}/badges`, changeFrequency: 'monthly', priority: 0.4 },
+    { url: `${baseUrl}/activity`, changeFrequency: 'daily', priority: 0.4 },
   ];
 
   // ── 2️⃣ Tools category hub pages ───────────────────────────

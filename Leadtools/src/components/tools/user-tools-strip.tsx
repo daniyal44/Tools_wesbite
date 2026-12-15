@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Star, Clock, ArrowRight } from 'lucide-react';
 import { getToolBySlug } from '@/lib/tools/registry';
+import { STORAGE_KEYS, FAVORITES_EVENT, LEGACY_FAVORITES_EVENT, readStorage, removeStorage } from '@/lib/storage';
 import { ToolIcon } from './tool-icon';
 
 interface RecentItem {
@@ -20,8 +21,8 @@ export function UserToolsStrip() {
 
   const loadData = () => {
     try {
-      const favs: string[] = JSON.parse(localStorage.getItem('zevylo_favorite_tools') || '[]');
-      const recents: RecentItem[] = JSON.parse(localStorage.getItem('zevylo_recent_tools') || '[]');
+      const favs: string[] = JSON.parse(readStorage(STORAGE_KEYS.favorites) || '[]');
+      const recents: RecentItem[] = JSON.parse(readStorage(STORAGE_KEYS.recent) || '[]');
       setFavoriteSlugs(favs);
       setRecentItems(recents.slice(0, 6));
     } catch {
@@ -36,11 +37,15 @@ export function UserToolsStrip() {
     }, 0);
 
     const handleUpdate = () => loadData();
-    window.addEventListener('zevylo_favorites_updated', handleUpdate);
+    window.addEventListener(FAVORITES_EVENT, handleUpdate);
+    // Keeps the strip in sync with an older cached tab that still emits the
+    // previous event name after the storage migration.
+    window.addEventListener(LEGACY_FAVORITES_EVENT, handleUpdate);
 
     return () => {
       clearTimeout(timeout);
-      window.removeEventListener('zevylo_favorites_updated', handleUpdate);
+      window.removeEventListener(FAVORITES_EVENT, handleUpdate);
+      window.removeEventListener(LEGACY_FAVORITES_EVENT, handleUpdate);
     };
   }, []);
 
@@ -105,7 +110,7 @@ export function UserToolsStrip() {
               </div>
               <button
                 onClick={() => {
-                  localStorage.removeItem('zevylo_recent_tools');
+                  removeStorage(STORAGE_KEYS.recent);
                   setRecentItems([]);
                 }}
                 className="text-[11px] text-gray-400 hover:text-gray-600 dark:hover:text-gray-200"

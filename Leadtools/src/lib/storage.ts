@@ -29,6 +29,8 @@ export const STORAGE_KEYS = {
   retroCards: `${PREFIX}_retro_cards`,
   /** JSON object with video frame extractor settings. */
   videoFrames: `${PREFIX}_video_frames_settings`,
+  /** Interface language code, e.g. "en" or "ur". */
+  locale: `${PREFIX}_locale`,
 } as const;
 
 type StorageKey = (typeof STORAGE_KEYS)[keyof typeof STORAGE_KEYS];

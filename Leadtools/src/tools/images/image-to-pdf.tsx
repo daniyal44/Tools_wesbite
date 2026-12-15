@@ -91,7 +91,7 @@ export default function ImageToPdf() {
         });
       }
       const pdf = imagesToPdf(pdfImages, { pageSize, orientation, margin });
-      downloadBlob(pdf, `zevylo-images-${Date.now()}.pdf`);
+      downloadBlob(pdf, `leadtools-images-${Date.now()}.pdf`);
     } catch (err) {
       alert(err instanceof Error ? err.message : 'Failed to build PDF.');
     } finally {

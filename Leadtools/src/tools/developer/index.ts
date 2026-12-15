@@ -26,6 +26,9 @@ import { curlToFetchConverterDefinition } from './curl-to-fetch-converter.defini
 import { cssNeumorphismGeneratorDefinition } from './css-neumorphism-generator.definition';
 import { cssBorderRadiusGeneratorDefinition } from './css-border-radius-generator.definition';
 import { cssFlexboxPlaygroundDefinition } from './css-flexbox-playground.definition';
+import { gitignoreGeneratorDefinition } from './gitignore-generator.definition';
+import { httpHeaderAnalyzerDefinition } from './http-header-analyzer.definition';
+import { userAgentParserDefinition } from './user-agent-parser.definition';
 import { registerTools } from '@/lib/tools/registry';
 
 export const developerTools = [
@@ -57,6 +60,9 @@ export const developerTools = [
   cssNeumorphismGeneratorDefinition,
   cssBorderRadiusGeneratorDefinition,
   cssFlexboxPlaygroundDefinition,
+  gitignoreGeneratorDefinition,
+  httpHeaderAnalyzerDefinition,
+  userAgentParserDefinition,
 ];
 
 registerTools(developerTools);
@@ -90,5 +96,8 @@ export {
   cssNeumorphismGeneratorDefinition,
   cssBorderRadiusGeneratorDefinition,
   cssFlexboxPlaygroundDefinition,
+  gitignoreGeneratorDefinition,
+  httpHeaderAnalyzerDefinition,
+  userAgentParserDefinition,
 };
 

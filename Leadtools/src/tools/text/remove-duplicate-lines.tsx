@@ -29,13 +29,13 @@ export default function RemoveDuplicateLines() {
       } else if (keep === 'last') {
         // Replace the earlier occurrence's value and move it to the end.
         const prevIdx = seen.get(key)!;
-        result[prevIdx] = '\u0000__ZEVYLO_REMOVED__';
+        result[prevIdx] = '\u0000__LEADTOOLS_REMOVED__';
         seen.set(key, result.length);
         result.push(line);
       }
     }
 
-    let cleaned = result.filter((l) => l !== '\u0000__ZEVYLO_REMOVED__');
+    let cleaned = result.filter((l) => l !== '\u0000__LEADTOOLS_REMOVED__');
     if (sortOutput) {
       cleaned = [...cleaned].sort((a, b) =>
         caseInsensitive ? a.toLowerCase().localeCompare(b.toLowerCase()) : a.localeCompare(b)

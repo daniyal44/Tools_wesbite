@@ -1,13 +1,19 @@
+'use client';
+
 import Link from "next/link";
 import Image from "next/image";
 import { ShieldCheck, FolderTree, ExternalLink, Code2, Rss } from "lucide-react";
-import { getAllTools } from "@/lib/tools/registry";
-import { AI_TOOLS_DATABASE } from "@/lib/ai-directory/database";
-import { AI_CATEGORIES } from "@/lib/ai-directory/categories";
 import { SITE_NAME, SITE_LOGO } from "@/lib/site";
-import "@/tools";
+import { useLocale } from "@/components/i18n/locale-provider";
 
-export function Footer() {
+/**
+ * Footer is a client component so its labels can follow the interface-language
+ * picker. Counts are passed in from the root layout rather than importing the
+ * registries here, which keeps every tool definition out of the client bundle.
+ */
+export function Footer({ toolCount, aiToolCount }: { toolCount: number; aiToolCount: number }) {
+  const { t } = useLocale();
+
   return (
     <footer className="border-t border-gray-200 bg-gray-50 dark:border-gray-800 dark:bg-gray-950 text-gray-600 dark:text-gray-400">
       <div className="container mx-auto px-4 py-12 md:py-16">
@@ -19,7 +25,7 @@ export function Footer() {
               <Image
                 src={SITE_LOGO}
                 alt={`${SITE_NAME} — In-Browser Online Tools Suite Logo`}
-                title={`${SITE_NAME} — ${getAllTools().length}+ In-Browser Tools Suite (Zero Server Uploads)`}
+                title={`${SITE_NAME} — ${toolCount}+ In-Browser Tools Suite`}
                 width={122}
                 height={31}
                 style={{ height: "28px", width: "auto" }}
@@ -28,11 +34,11 @@ export function Footer() {
               />
             </div>
             <p className="text-xs text-gray-500 dark:text-gray-400 max-w-xs leading-relaxed">
-              One place. Every useful tool. {getAllTools().length}+ fast, private, browser-based utilities. More tools are added regularly on-demand based on community requirements.
+              One place. Every useful tool. {toolCount}+ fast, browser-based utilities. More tools are added based on community requirements.
             </p>
             <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 text-xs font-medium border border-emerald-200 dark:border-emerald-800">
               <ShieldCheck className="w-3.5 h-3.5" />
-              <span>Browser-Local Tools</span>
+              <span>Browser-local tools</span>
             </div>
             <div className="text-[11px] text-gray-400 leading-normal">
               No account • No upload queue • No watermarks
@@ -42,94 +48,88 @@ export function Footer() {
           {/* Categories Part 1 */}
           <div>
             <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-3.5 text-xs uppercase tracking-wider">
-              Tool Categories (A–I)
+              {t.footer.categoriesAtoI}
             </h3>
             <ul className="space-y-2 text-xs">
-              <li><Link href="/tools/text" className="hover:text-blue-600 dark:hover:text-blue-400">Text & Content Tools</Link></li>
-              <li><Link href="/tools/developer" className="hover:text-blue-600 dark:hover:text-blue-400">Developer & Code Tools</Link></li>
-              <li><Link href="/tools/image" className="hover:text-blue-600 dark:hover:text-blue-400">Image Editors & Converters</Link></li>
-              <li><Link href="/tools/video" className="hover:text-blue-600 dark:hover:text-blue-400">Video & Frame Tools</Link></li>
-              <li><Link href="/tools/audio" className="hover:text-blue-600 dark:hover:text-blue-400">Audio & Voice Utilities</Link></li>
+              <li><Link href="/tools/text" className="hover:text-blue-600 dark:hover:text-blue-400">Text &amp; Content Tools</Link></li>
+              <li><Link href="/tools/developer" className="hover:text-blue-600 dark:hover:text-blue-400">Developer &amp; Code Tools</Link></li>
+              <li><Link href="/tools/image" className="hover:text-blue-600 dark:hover:text-blue-400">Image Editors &amp; Converters</Link></li>
+              <li><Link href="/tools/video" className="hover:text-blue-600 dark:hover:text-blue-400">Video &amp; Frame Tools</Link></li>
+              <li><Link href="/tools/audio" className="hover:text-blue-600 dark:hover:text-blue-400">Audio &amp; Voice Utilities</Link></li>
               <li><Link href="/tools/pdf" className="hover:text-blue-600 dark:hover:text-blue-400">PDF Document Suite</Link></li>
-              <li><Link href="/tools/calculators" className="hover:text-blue-600 dark:hover:text-blue-400">Financial & Math Calculators</Link></li>
-              <li><Link href="/tools/converters" className="hover:text-blue-600 dark:hover:text-blue-400">Unit & File Converters</Link></li>
-              <li><Link href="/tools/generators" className="hover:text-blue-600 dark:hover:text-blue-400">Generators & QR Barcodes</Link></li>
+              <li><Link href="/tools/calculators" className="hover:text-blue-600 dark:hover:text-blue-400">Financial &amp; Math Calculators</Link></li>
+              <li><Link href="/tools/converters" className="hover:text-blue-600 dark:hover:text-blue-400">Unit &amp; File Converters</Link></li>
+              <li><Link href="/tools/generators" className="hover:text-blue-600 dark:hover:text-blue-400">Generators &amp; QR Barcodes</Link></li>
             </ul>
           </div>
 
           {/* Categories Part 2 */}
           <div>
             <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-3.5 text-xs uppercase tracking-wider">
-              Tool Categories (M–Z)
+              {t.footer.categoriesMtoZ}
             </h3>
             <ul className="space-y-2 text-xs">
-              <li><Link href="/tools/seo" className="hover:text-blue-600 dark:hover:text-blue-400">SEO & Web Auditing</Link></li>
-              <li><Link href="/tools/security" className="hover:text-blue-600 dark:hover:text-blue-400">Security & Hash Utilities</Link></li>
-              <li><Link href="/tools/business" className="hover:text-blue-600 dark:hover:text-blue-400">Business & Resume Builder</Link></li>
-              <li><Link href="/tools/marketing" className="hover:text-blue-600 dark:hover:text-blue-400">Marketing & Outreach</Link></li>
-              <li><Link href="/ai-tools" className="font-bold text-indigo-600 hover:underline dark:text-indigo-400 flex items-center gap-1"><span>✨ AI Directory (A to Z)</span></Link></li>
+              <li><Link href="/tools/seo" className="hover:text-blue-600 dark:hover:text-blue-400">SEO &amp; Web Auditing</Link></li>
+              <li><Link href="/tools/security" className="hover:text-blue-600 dark:hover:text-blue-400">Security &amp; Hash Utilities</Link></li>
+              <li><Link href="/tools/business" className="hover:text-blue-600 dark:hover:text-blue-400">Business &amp; Resume Builder</Link></li>
+              <li><Link href="/tools/marketing" className="hover:text-blue-600 dark:hover:text-blue-400">Marketing &amp; Outreach</Link></li>
+              <li><Link href="/ai-tools" className="font-bold text-indigo-600 hover:underline dark:text-indigo-400 flex items-center gap-1"><span>{t.footer.aiDirectory}</span></Link></li>
               <li><Link href="/tools/ai" className="hover:text-blue-600 dark:hover:text-blue-400">Built-in AI Utilities</Link></li>
-              <li><Link href="/ai-tools/categories" className="hover:text-blue-600 dark:hover:text-blue-400">{AI_CATEGORIES.length} AI Categories</Link></li>
-              <li><Link href="/tools/color" className="hover:text-blue-600 dark:hover:text-blue-400">Color Palette & Pickers</Link></li>
-              <li><Link href="/tools/date-time" className="hover:text-blue-600 dark:hover:text-blue-400">Date, Time & Alarms</Link></li>
-              <li><Link href="/tools/education" className="hover:text-blue-600 dark:hover:text-blue-400">Education & Science</Link></li>
-              <li><Link href="/categories" className="font-semibold text-blue-600 hover:underline dark:text-blue-400">Browse All Categories &rarr;</Link></li>
+              <li><Link href="/tools/translation" className="hover:text-blue-600 dark:hover:text-blue-400">Language &amp; Text Direction</Link></li>
+              <li><Link href="/tools/color" className="hover:text-blue-600 dark:hover:text-blue-400">Color Palette &amp; Pickers</Link></li>
+              <li><Link href="/tools/date-time" className="hover:text-blue-600 dark:hover:text-blue-400">Date, Time &amp; Alarms</Link></li>
+              <li><Link href="/tools/education" className="hover:text-blue-600 dark:hover:text-blue-400">Education &amp; Science</Link></li>
+              <li><Link href="/categories" className="font-semibold text-blue-600 hover:underline dark:text-blue-400">{t.footer.browseCategories} &rarr;</Link></li>
             </ul>
           </div>
 
           {/* Trending Tools Directory */}
           <div>
             <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-3.5 text-xs uppercase tracking-wider">
-              Trending Utilities
+              {t.footer.trendingUtilities}
             </h3>
             <ul className="space-y-2 text-xs">
-              <li><Link href="/tools/text/word-counter" className="hover:text-blue-600 dark:hover:text-blue-400">Word & Character Counter</Link></li>
-              <li><Link href="/tools/developer/json-formatter" className="hover:text-blue-600 dark:hover:text-blue-400">JSON Formatter & Validator</Link></li>
+              <li><Link href="/tools/text/word-counter" className="hover:text-blue-600 dark:hover:text-blue-400">Word &amp; Character Counter</Link></li>
+              <li><Link href="/tools/developer/json-formatter" className="hover:text-blue-600 dark:hover:text-blue-400">JSON Formatter &amp; Validator</Link></li>
               <li><Link href="/tools/video/video-to-frames" className="hover:text-blue-600 dark:hover:text-blue-400">Video to Image Frames</Link></li>
               <li><Link href="/tools/video/video-to-jpg" className="hover:text-blue-600 dark:hover:text-blue-400">Video to JPG Converter</Link></li>
               <li><Link href="/tools/video/video-to-png" className="hover:text-blue-600 dark:hover:text-blue-400">Video to PNG Converter</Link></li>
               <li><Link href="/tools/image/image-background-remover" className="hover:text-blue-600 dark:hover:text-blue-400">Background Remover</Link></li>
               <li><Link href="/tools/pdf/pdf-to-image" className="hover:text-blue-600 dark:hover:text-blue-400">PDF to Image Converter</Link></li>
-              <li><Link href="/tools/business/resume-cv-builder" className="hover:text-blue-600 dark:hover:text-blue-400">Free Resume & CV Builder</Link></li>
+              <li><Link href="/tools/business/resume-cv-builder" className="hover:text-blue-600 dark:hover:text-blue-400">Free Resume &amp; CV Builder</Link></li>
               <li><Link href="/tools/generators/barcode-generator" className="hover:text-blue-600 dark:hover:text-blue-400">Barcode Generator (Code 128)</Link></li>
-              <li><Link href="/tools" className="font-semibold text-blue-600 hover:underline dark:text-blue-400">View All {getAllTools().length}+ Tools &rarr;</Link></li>
+              <li><Link href="/tools" className="font-semibold text-blue-600 hover:underline dark:text-blue-400">{t.footer.allTools} ({toolCount}) &rarr;</Link></li>
             </ul>
           </div>
 
           {/* Crawl & Backlink Hub */}
           <div>
             <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-3.5 text-xs uppercase tracking-wider">
-              Crawl & Backlinks Hub
+              {t.footer.crawlHub}
             </h3>
             <ul className="space-y-2 text-xs">
               <li>
                 <Link href="/sitemap" className="flex items-center gap-1.5 font-medium text-gray-900 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400">
                   <FolderTree className="w-3.5 h-3.5 text-blue-500" />
-                  <span>HTML Tools Directory</span>
-                </Link>
-              </li>
-              <li>
-                <Link href="/tools" className="flex items-center gap-1.5 font-medium text-gray-900 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400">
-                  <ExternalLink className="w-3.5 h-3.5 text-blue-500" />
-                  <span>All Tools &amp; Usage Notes</span>
+                  <span>{t.footer.htmlSitemap}</span>
                 </Link>
               </li>
               <li>
                 <Link href="/ai-tools" className="flex items-center gap-1.5 font-medium text-indigo-600 dark:text-indigo-400 hover:underline">
                   <ExternalLink className="w-3.5 h-3.5" />
-                  <span>AI Directory ({AI_TOOLS_DATABASE.length} Listings)</span>
+                  <span>{t.footer.aiDirectory} ({aiToolCount})</span>
                 </Link>
               </li>
               <li>
                 <Link href="/badges" className="flex items-center gap-1.5 font-medium text-gray-900 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400">
                   <Code2 className="w-3.5 h-3.5 text-blue-500" />
-                  <span>Badges & Embed Widgets</span>
+                  <span>{t.footer.badges}</span>
                 </Link>
               </li>
               <li>
                 <Link href="/resources" className="flex items-center gap-1.5 font-medium text-gray-900 dark:text-gray-200 hover:text-blue-600 dark:hover:text-blue-400">
                   <ExternalLink className="w-3.5 h-3.5 text-blue-500" />
-                  <span>Web Standards & Directory</span>
+                  <span>{t.footer.resources}</span>
                 </Link>
               </li>
               <li>
@@ -143,20 +143,26 @@ export function Footer() {
                   <span>RSS 2.0 Syndication Feed</span>
                 </a>
               </li>
+              <li>
+                <Link href="/activity" className="flex items-center gap-1 hover:text-blue-600 dark:hover:text-blue-400">
+                  <Code2 className="w-3 h-3 text-emerald-500" />
+                  <span>Repository commit activity</span>
+                </Link>
+              </li>
               <li className="pt-2 border-t border-gray-200 dark:border-gray-800">
-                <Link href="/contact" className="hover:text-blue-600 dark:hover:text-blue-400 font-medium text-blue-600 dark:text-blue-400">Request a Tool On-Demand</Link>
+                <Link href="/contact" className="hover:text-blue-600 dark:hover:text-blue-400 font-medium text-blue-600 dark:text-blue-400">{t.footer.requestTool}</Link>
               </li>
               <li>
-                <Link href="/about" className="hover:text-blue-600 dark:hover:text-blue-400">About {SITE_NAME}</Link>
+                <Link href="/about" className="hover:text-blue-600 dark:hover:text-blue-400">{t.footer.about} {SITE_NAME}</Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-blue-600 dark:hover:text-blue-400">Contact & Partnerships</Link>
+                <Link href="/contact" className="hover:text-blue-600 dark:hover:text-blue-400">{t.footer.contact}</Link>
               </li>
               <li>
-                <Link href="/privacy" className="hover:text-blue-600 dark:hover:text-blue-400">Privacy Policy</Link>
+                <Link href="/privacy" className="hover:text-blue-600 dark:hover:text-blue-400">{t.footer.privacy}</Link>
               </li>
               <li>
-                <Link href="/terms" className="hover:text-blue-600 dark:hover:text-blue-400">Terms of Service</Link>
+                <Link href="/terms" className="hover:text-blue-600 dark:hover:text-blue-400">{t.footer.terms}</Link>
               </li>
             </ul>
           </div>
@@ -164,13 +170,13 @@ export function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-gray-500 dark:text-gray-400">
-          <p>&copy; {new Date().getFullYear()} {SITE_NAME}. All rights reserved. Built for builders, creators, and professionals worldwide.</p>
+          <p>&copy; {new Date().getFullYear()} {SITE_NAME}. {t.footer.allRights}</p>
           <div className="flex items-center gap-4">
-            <Link href="/sitemap" className="hover:underline">HTML Sitemap</Link>
-            <Link href="/badges" className="hover:underline">Badges</Link>
-            <Link href="/resources" className="hover:underline">Resources</Link>
-            <Link href="/privacy" className="hover:underline">Privacy</Link>
-            <Link href="/terms" className="hover:underline">Terms</Link>
+            <Link href="/sitemap" className="hover:underline">{t.footer.htmlSitemap}</Link>
+            <Link href="/badges" className="hover:underline">{t.footer.badges}</Link>
+            <Link href="/resources" className="hover:underline">{t.footer.resources}</Link>
+            <Link href="/privacy" className="hover:underline">{t.footer.privacy}</Link>
+            <Link href="/terms" className="hover:underline">{t.footer.terms}</Link>
           </div>
         </div>
       </div>

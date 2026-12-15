@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { Plus, ThumbsUp, Trash2, Download, Copy, Check, RotateCcw } from 'lucide-react';
+import { STORAGE_KEYS, readStorage, writeStorage } from '@/lib/storage';
 
 type ColumnType = 'went-well' | 'needs-improvement' | 'action-items' | 'kudos';
 
@@ -94,7 +95,7 @@ function createRetroCard(col: ColumnType, text: string, author: string): RetroCa
 export default function SprintRetroBoard() {
   const [cards, setCards] = useState<RetroCard[]>(() => {
     if (typeof window !== 'undefined') {
-      const saved = localStorage.getItem('zevylo_retro_cards');
+      const saved = readStorage(STORAGE_KEYS.retroCards);
       if (saved) {
         try {
           return JSON.parse(saved);
@@ -119,7 +120,7 @@ export default function SprintRetroBoard() {
   // Sync with localStorage
   useEffect(() => {
     if (typeof window !== 'undefined') {
-      localStorage.setItem('zevylo_retro_cards', JSON.stringify(cards));
+      writeStorage(STORAGE_KEYS.retroCards, JSON.stringify(cards));
     }
   }, [cards]);
 

@@ -13,6 +13,12 @@ import {
   X,
 } from 'lucide-react';
 import { SITE_NAME, absoluteUrl } from '@/lib/site';
+import {
+  STORAGE_KEYS,
+  FAVORITES_EVENT,
+  readStorage,
+  writeStorage,
+} from '@/lib/storage';
 
 interface ToolInteractiveBarProps {
   slug: string;
@@ -34,11 +40,11 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
   useEffect(() => {
     const timeout = setTimeout(() => {
       try {
-        const favs: string[] = JSON.parse(localStorage.getItem('zevylo_favorite_tools') || '[]');
+        const favs: string[] = JSON.parse(readStorage(STORAGE_KEYS.favorites) || '[]');
         setIsFavorite(favs.includes(slug));
 
         const feedbackStore: Record<string, 'up' | 'down'> = JSON.parse(
-          localStorage.getItem('zevylo_tool_feedback') || '{}'
+          readStorage(STORAGE_KEYS.feedback) || '{}'
         );
         if (feedbackStore[slug]) {
           setFeedback(feedbackStore[slug]);
@@ -50,10 +56,10 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
           category: string;
           timestamp: number;
         }
-        const recents: RecentItem[] = JSON.parse(localStorage.getItem('zevylo_recent_tools') || '[]');
+        const recents: RecentItem[] = JSON.parse(readStorage(STORAGE_KEYS.recent) || '[]');
         const filtered = recents.filter((item) => item.slug !== slug);
         const updated = [{ slug, name, category, timestamp: Date.now() }, ...filtered].slice(0, 8);
-        localStorage.setItem('zevylo_recent_tools', JSON.stringify(updated));
+        writeStorage(STORAGE_KEYS.recent, JSON.stringify(updated));
       } catch {
         // Ignore localStorage exceptions in private browsing
       }
@@ -64,7 +70,7 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
 
   const toggleFavorite = () => {
     try {
-      const favs: string[] = JSON.parse(localStorage.getItem('zevylo_favorite_tools') || '[]');
+      const favs: string[] = JSON.parse(readStorage(STORAGE_KEYS.favorites) || '[]');
       let updated: string[];
       if (favs.includes(slug)) {
         updated = favs.filter((s) => s !== slug);
@@ -73,8 +79,8 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
         updated = [...favs, slug];
         setIsFavorite(true);
       }
-      localStorage.setItem('zevylo_favorite_tools', JSON.stringify(updated));
-      window.dispatchEvent(new Event('zevylo_favorites_updated'));
+      writeStorage(STORAGE_KEYS.favorites, JSON.stringify(updated));
+      window.dispatchEvent(new Event(FAVORITES_EVENT));
     } catch {
       // Ignore error
     }
@@ -84,10 +90,10 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
     setFeedback(type);
     try {
       const feedbackStore: Record<string, 'up' | 'down'> = JSON.parse(
-        localStorage.getItem('zevylo_tool_feedback') || '{}'
+        readStorage(STORAGE_KEYS.feedback) || '{}'
       );
       feedbackStore[slug] = type;
-      localStorage.setItem('zevylo_tool_feedback', JSON.stringify(feedbackStore));
+      writeStorage(STORAGE_KEYS.feedback, JSON.stringify(feedbackStore));
     } catch {
       // Ignore
     }
@@ -112,7 +118,7 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
 
   // Social URLs
   const encodedUrl = encodeURIComponent(toolUrl);
-  const encodedTitle = encodeURIComponent(`${name} — Free 100% Private Browser Tool`);
+  const encodedTitle = encodeURIComponent(`${name} — Free Online Tool`);
 
   const twitterUrl = `https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}`;
   const linkedinUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
@@ -223,7 +229,9 @@ export function ToolInteractiveBar({ slug, name, category }: ToolInteractiveBarP
             </div>
 
             <p className="text-xs text-gray-600 dark:text-gray-300 leading-relaxed">
-              Add this responsive tool widget directly to your blog, documentation, or company portal. The widget runs 100% in-browser with zero tracking.
+              Add this tool to your blog, documentation, or company portal as a
+              responsive iframe. The frame loads this tool&apos;s own page, so its
+              data-handling notes stay with it.
             </p>
 
             <div className="space-y-2">

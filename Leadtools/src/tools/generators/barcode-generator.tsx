@@ -61,7 +61,7 @@ function encodeCode128B(text: string): { bits: string; valid: boolean } {
 }
 
 export default function BarcodeGenerator() {
-  const [text, setText] = useState<string>('ZEVYLO-84920');
+  const [text, setText] = useState<string>('LEADTOOLS-84920');
   const [barHeight, setBarHeight] = useState<number>(80);
   const [barWidth, setBarWidth] = useState<number>(2);
   const [showLabel, setShowLabel] = useState<boolean>(true);

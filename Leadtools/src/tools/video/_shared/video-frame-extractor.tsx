@@ -2,6 +2,7 @@
 
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import Link from 'next/link';
+import { STORAGE_KEYS, readStorage, writeStorage } from '@/lib/storage';
 import {
   Film,
   Camera,
@@ -100,7 +101,7 @@ export default function VideoFrameExtractor({
   const [fpsPreset, setFpsPreset] = useState<string>(() => {
     if (typeof window === 'undefined') return '1';
     try {
-      const saved = localStorage.getItem('zevylo_video_frames_settings');
+      const saved = readStorage(STORAGE_KEYS.videoFrames);
       if (saved) {
         const parsed = JSON.parse(saved);
         if (parsed.fpsPreset) return parsed.fpsPreset;
@@ -113,7 +114,7 @@ export default function VideoFrameExtractor({
   const [sizePreset, setSizePreset] = useState<SizePreset>(() => {
     if (typeof window === 'undefined') return 'original';
     try {
-      const saved = localStorage.getItem('zevylo_video_frames_settings');
+      const saved = readStorage(STORAGE_KEYS.videoFrames);
       if (saved) {
         const parsed = JSON.parse(saved);
         if (parsed.sizePreset) return parsed.sizePreset;
@@ -127,7 +128,7 @@ export default function VideoFrameExtractor({
   const [quality, setQuality] = useState<number>(() => {
     if (typeof window === 'undefined') return 90;
     try {
-      const saved = localStorage.getItem('zevylo_video_frames_settings');
+      const saved = readStorage(STORAGE_KEYS.videoFrames);
       if (saved) {
         const parsed = JSON.parse(saved);
         if (typeof parsed.quality === 'number') return parsed.quality;
@@ -140,7 +141,7 @@ export default function VideoFrameExtractor({
   const [zipOnly, setZipOnly] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
     try {
-      const saved = localStorage.getItem('zevylo_video_frames_settings');
+      const saved = readStorage(STORAGE_KEYS.videoFrames);
       if (saved) {
         const parsed = JSON.parse(saved);
         if (typeof parsed.zipOnly === 'boolean') return parsed.zipOnly;
@@ -153,7 +154,7 @@ export default function VideoFrameExtractor({
   const [rememberSettings, setRememberSettings] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;
     try {
-      return localStorage.getItem('zevylo_video_frames_settings') !== null;
+      return readStorage(STORAGE_KEYS.videoFrames) !== null;
     } catch {
       return false;
     }
@@ -184,14 +185,10 @@ export default function VideoFrameExtractor({
   // Save settings when requested
   useEffect(() => {
     if (rememberSettings) {
-      try {
-        localStorage.setItem(
-          'zevylo_video_frames_settings',
-          JSON.stringify({ fpsPreset, sizePreset, quality, zipOnly })
-        );
-      } catch {
-        // Ignore
-      }
+      writeStorage(
+        STORAGE_KEYS.videoFrames,
+        JSON.stringify({ fpsPreset, sizePreset, quality, zipOnly })
+      );
     }
   }, [rememberSettings, fpsPreset, sizePreset, quality, zipOnly]);
 

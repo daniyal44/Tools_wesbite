@@ -510,9 +510,9 @@ export const categories: Record<ToolCategory, CategoryDefinition> = {
   },
   translation: {
     id: 'translation',
-    name: 'Translation Tools',
+    name: 'Language Tools',
     slug: 'translation',
-    description: 'Language translation and localization tools.',
+    description: 'Detect the language of text, format right-to-left copy, inspect Unicode and clean Arabic or Urdu diacritics.',
     icon: 'Languages',
     sortOrder: 57,
     color: 'blue',

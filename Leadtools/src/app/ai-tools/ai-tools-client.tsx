@@ -19,8 +19,9 @@ import { AITool, AICategory, AIPricing } from '@/lib/ai-directory/types';
 import { AI_TOOLS_DATABASE } from '@/lib/ai-directory/database';
 import { AIToolLogo } from '@/components/ai/ai-tool-logo';
 import { SITE_NAME } from '@/lib/site';
+import { STORAGE_KEYS, readStorage, writeStorage } from '@/lib/storage';
 
-const SAVED_TOOLS_KEY = 'zevylo_saved_ai_tools';
+const SAVED_TOOLS_KEY = STORAGE_KEYS.savedAiTools;
 const EMPTY_SAVED_TOOLS: string[] = [];
 const savedToolsListeners = new Set<() => void>();
 let savedToolsCache: { raw: string | null; value: string[] } | null = null;
@@ -28,7 +29,7 @@ let savedToolsCache: { raw: string | null; value: string[] } | null = null;
 function readSavedTools(): string[] {
   let raw: string | null = null;
   try {
-    raw = localStorage.getItem(SAVED_TOOLS_KEY);
+    raw = readStorage(SAVED_TOOLS_KEY);
   } catch {
     raw = null;
   }
@@ -92,7 +93,7 @@ export function AIToolsClient({ initialTools, categories }: AIToolsClientProps) 
       ? savedTools.filter((t) => t !== id)
       : [...savedTools, id];
     try {
-      localStorage.setItem(SAVED_TOOLS_KEY, JSON.stringify(next));
+      writeStorage(SAVED_TOOLS_KEY, JSON.stringify(next));
     } catch {
       // ignore
     }

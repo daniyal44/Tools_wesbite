@@ -88,17 +88,20 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">4. Local storage on your device</h2>
           <p>
             {SITE_NAME} uses your browser&apos;s <code>localStorage</code> to remember preferences. It is
-            stored only in your browser profile and is not transmitted to us. The storage key
-            names below are kept unchanged from earlier releases so your existing saved
-            preferences and favourites are not lost:
+            stored only in your browser profile and is not transmitted to us. Earlier releases
+            used the same key names with a different brand prefix; on first load the current
+            site copies any existing value to the new key and removes the old one, so your saved
+            preferences and favourites are not lost.
           </p>
           <ul className="list-disc pl-5 space-y-1">
-            <li><code>zevylo-theme</code> — light or dark theme choice</li>
-            <li><code>zevylo_favorite_tools</code> — tools you star</li>
-            <li><code>zevylo_recent_tools</code> — tools you recently opened</li>
-            <li><code>zevylo_tool_feedback</code> — your local yes/no feedback on tools</li>
-            <li><code>zevylo_saved_ai_tools</code> — AI directory entries you bookmark</li>
-            <li><code>zevylo_retro_cards</code> — cards in the sprint retrospective tool</li>
+            <li><code>leadtools-theme</code> — light or dark theme choice</li>
+            <li><code>leadtools_favorite_tools</code> — tools you star</li>
+            <li><code>leadtools_recent_tools</code> — tools you recently opened</li>
+            <li><code>leadtools_tool_feedback</code> — your local yes/no feedback on tools</li>
+            <li><code>leadtools_saved_ai_tools</code> — AI directory entries you bookmark</li>
+            <li><code>leadtools_retro_cards</code> — cards in the sprint retrospective tool</li>
+            <li><code>leadtools_video_frames_settings</code> — saved frame-extraction settings</li>
+            <li><code>leadtools_locale</code> — your interface language choice</li>
           </ul>
           <p>
             You can clear this at any time through your browser&apos;s site-data settings. Clearing

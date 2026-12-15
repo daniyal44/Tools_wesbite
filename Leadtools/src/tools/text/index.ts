@@ -19,6 +19,7 @@ import { zalgoGlitchTextGeneratorDefinition } from './zalgo-glitch-text-generato
 import { slugToTitleConverterDefinition } from './slug-to-title-converter.definition';
 import { bulkTextCaseConverterDefinition } from './bulk-text-case-converter.definition';
 import { bulkFindReplaceDefinition } from './bulk-find-replace.definition';
+import { removeLineBreaksDefinition } from './remove-line-breaks.definition';
 import { registerTools } from '@/lib/tools/registry';
 
 export const textTools = [
@@ -43,6 +44,7 @@ export const textTools = [
   slugToTitleConverterDefinition,
   bulkTextCaseConverterDefinition,
   bulkFindReplaceDefinition,
+  removeLineBreaksDefinition,
 ];
 
 registerTools(textTools);
@@ -69,5 +71,6 @@ export {
   slugToTitleConverterDefinition,
   bulkTextCaseConverterDefinition,
   bulkFindReplaceDefinition,
+  removeLineBreaksDefinition,
 };
 

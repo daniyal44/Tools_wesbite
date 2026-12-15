@@ -2,6 +2,7 @@
   "name": "leadtools",
   "version": "0.1.0",
   "private": true,
+  "license": "Apache-2.0",
   "homepage": "https://leadtools.netlify.app",
   "author": "Muhammad Daniyal <m.daniyalkhan490@gmail.com> (https://github.com/daniyal44)",
   "scripts": {
@@ -9,10 +10,17 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/language.test.mts",
+    "check:catalog": "node scripts/validate-catalog.mjs",
+    "check:banned-strings": "node scripts/check-banned-strings.mjs",
+    "check": "npm run typecheck && npm run lint && npm run check:catalog && npm run check:banned-strings && npm test",
+    "rebrand": "node scripts/rebrand-leadtools.mjs",
     "audit:titles": "node scripts/audit-tool-titles.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
     "blog": "node scripts/generate-blog.mjs",
-    "verify:deploy": "node scripts/verify-deploy.mjs"
+    "verify:deploy": "node scripts/verify-deploy.mjs",
+    "verify:sitemap": "node scripts/validate-sitemap.mjs"
   },
   "dependencies": {
     "@ffmpeg/ffmpeg": "^0.12.15",

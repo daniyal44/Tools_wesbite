@@ -913,6 +913,58 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     ssr: false,
     loading: LoadingFallback,
   }),
+
+  // Language tools (interface + text direction)
+  'language-detector': dynamic(() => import('@/tools/translation/language-detector'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'rtl-text-formatter': dynamic(() => import('@/tools/translation/rtl-text-formatter'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'unicode-text-inspector': dynamic(() => import('@/tools/translation/unicode-text-inspector'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'arabic-diacritics-remover': dynamic(() => import('@/tools/translation/arabic-diacritics-remover'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  // SEO audits
+  'heading-structure-analyzer': dynamic(() => import('@/tools/seo/heading-structure-analyzer'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'canonical-tag-checker': dynamic(() => import('@/tools/seo/canonical-tag-checker'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'llms-txt-generator': dynamic(() => import('@/tools/seo/llms-txt-generator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  // Developer utilities
+  'gitignore-generator': dynamic(() => import('@/tools/developer/gitignore-generator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'http-header-analyzer': dynamic(() => import('@/tools/developer/http-header-analyzer'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'user-agent-parser': dynamic(() => import('@/tools/developer/user-agent-parser'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  // Text cleanup
+  'remove-line-breaks': dynamic(() => import('@/tools/text/remove-line-breaks'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
 };
 
 

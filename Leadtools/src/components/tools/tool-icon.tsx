@@ -34,6 +34,7 @@ import {
   Cpu,
   Crop,
   Database,
+  CornerDownLeft,
   Dices,
   Eraser,
   Eye,
@@ -48,6 +49,7 @@ import {
   FileStack,
   FileText,
   FileUp,
+  FileX2,
   Film,
   Filter,
   Fingerprint,
@@ -75,6 +77,7 @@ import {
   LineChart,
   Link as LinkIcon,
   Link2,
+  ListTree,
   Lock,
   Mail,
   Maximize2,
@@ -100,8 +103,10 @@ import {
   RotateCw,
   Ruler,
   Scissors,
+  ScanSearch,
   Search,
   Share2,
+  ServerCog,
   Shield,
   ShieldAlert,
   ShieldCheck,
@@ -375,10 +380,30 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'sitemap-generator': Network,
   'twitter-card-preview': Share2,
   'url-cleaner': Eraser,
+
+  // --- Language & SEO audits ---
+  'language-detector': Languages,
+  'rtl-text-formatter': Languages,
+  'unicode-text-inspector': Binary,
+  'arabic-diacritics-remover': Eraser,
+  'heading-structure-analyzer': ListTree,
+  'canonical-tag-checker': ScanSearch,
+  'llms-txt-generator': FileCode,
+  'gitignore-generator': FileX2,
+  'http-header-analyzer': ServerCog,
+  'user-agent-parser': Bot,
+  'remove-line-breaks': CornerDownLeft,
 };
 
 // Generic raw string map (handles kebab-case and aliases from tool definitions)
 const RAW_ICON_MAP: Record<string, LucideIcon> = {
+  'list-tree': ListTree,
+  'scan-search': ScanSearch,
+  'server-cog': ServerCog,
+  'file-x-2': FileX2,
+  'corner-down-left': CornerDownLeft,
+  'languages': Languages,
+  'eraser': Eraser,
   'activity': Activity,
   'alarm-clock': AlarmClock,
   'arrow-right-left': ArrowLeftRight,
@@ -486,6 +511,7 @@ const CATEGORY_ICON_MAP: Record<string, LucideIcon> = {
   education: GraduationCap,
   productivity: Layers,
   ai: Bot,
+  translation: Languages,
 };
 
 // Pinterest-style category themes: soft tinted pastel background, refined border, rich icon text color
@@ -579,6 +605,11 @@ const CATEGORY_THEMES: Record<string, { bg: string; text: string; border: string
     bg: 'bg-rose-50 dark:bg-rose-950/40',
     text: 'text-rose-600 dark:text-rose-400',
     border: 'border-rose-200/70 dark:border-rose-900/50',
+  },
+  translation: {
+    bg: 'bg-blue-50 dark:bg-blue-950/40',
+    text: 'text-blue-600 dark:text-blue-400',
+    border: 'border-blue-200/70 dark:border-blue-900/50',
   },
 };
 

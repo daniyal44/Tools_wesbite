@@ -10,6 +10,9 @@ import { twitterCardPreviewDefinition } from './twitter-card-preview.definition'
 import { urlCleanerDefinition } from './url-cleaner.definition';
 import { hreflangGeneratorDefinition } from './hreflang-generator.definition';
 import { hashtagGeneratorDefinition } from './hashtag-generator.definition';
+import { headingStructureAnalyzerDefinition } from './heading-structure-analyzer.definition';
+import { canonicalTagCheckerDefinition } from './canonical-tag-checker.definition';
+import { llmsTxtGeneratorDefinition } from './llms-txt-generator.definition';
 
 export const seoTools = [
   metaTagGeneratorDefinition,
@@ -23,6 +26,9 @@ export const seoTools = [
   urlCleanerDefinition,
   hreflangGeneratorDefinition,
   hashtagGeneratorDefinition,
+  headingStructureAnalyzerDefinition,
+  canonicalTagCheckerDefinition,
+  llmsTxtGeneratorDefinition,
 ];
 
 registerTools(seoTools);
@@ -39,4 +45,7 @@ export {
   urlCleanerDefinition,
   hreflangGeneratorDefinition,
   hashtagGeneratorDefinition,
+  headingStructureAnalyzerDefinition,
+  canonicalTagCheckerDefinition,
+  llmsTxtGeneratorDefinition,
 };

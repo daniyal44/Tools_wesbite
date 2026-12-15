@@ -87,7 +87,7 @@ export default function PdfMergeSplit() {
       const url = URL.createObjectURL(mergedBlob);
       const link = document.createElement('a');
       link.href = url;
-      link.download = `zevylo-merged-${Date.now()}.pdf`;
+      link.download = `leadtools-merged-${Date.now()}.pdf`;
       link.click();
       URL.revokeObjectURL(url);
     } catch {

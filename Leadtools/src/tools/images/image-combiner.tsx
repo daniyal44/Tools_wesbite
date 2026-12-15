@@ -172,7 +172,7 @@ export default function ImageCombiner() {
     if (!outUrl) return;
     const link = document.createElement('a');
     link.href = outUrl;
-    link.download = `zevylo-combined-${Date.now()}.${EXT[format]}`;
+    link.download = `leadtools-combined-${Date.now()}.${EXT[format]}`;
     link.click();
   };
 
