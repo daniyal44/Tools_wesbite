@@ -40,7 +40,7 @@ export function absoluteUrl(path = '/'): string {
 }
 
 /** Brand names used before the current one. Stripped from stored copy at render time. */
-const RETIRED_BRANDS = /leadtools/gi;
+const RETIRED_BRANDS = /Zevylo/gi;
 
 /**
  * Normalises a stored string (tool SEO title, description, FAQ answer …) so it
@@ -54,12 +54,12 @@ const RETIRED_BRANDS = /leadtools/gi;
 export function withBrand(input: string): string {
   return input
     .replace(RETIRED_BRANDS, SITE_NAME)
-    .replace(/https:\/\/leadtools\.netlify\.app/gi, SITE_URL);
+    .replace(/https:\/\/zevylo\.netlify\.app/gi, SITE_URL);
 }
 
 /** Same as {@link withBrand} but also neutralises references to retired logo files. */
 export function withBrandAndAssets(input: string): string {
   return withBrand(input)
-    .replace(/\/images\/leadtools_logo\.png/gi, SITE_LOGO)
-    .replace(/\/images\/leadtools_tab_logo\.png/gi, SITE_ICON);
+    .replace(/\/images\/Zevylo_logo\.png/gi, SITE_LOGO)
+    .replace(/\/images\/Zevylo_tab_logo\.png/gi, SITE_ICON);
 }

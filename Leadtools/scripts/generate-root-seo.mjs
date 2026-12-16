@@ -152,7 +152,7 @@ Disallow: /*?q=
 User-agent: Googlebot-Image
 Allow: /images/
 Allow: /badge.svg
-Allow: /Leadtools_tab_logo.png
+Allow: /icon.png
 
 Sitemap: ${SITE}/sitemap.xml
 Sitemap: ${SITE}/feed.xml

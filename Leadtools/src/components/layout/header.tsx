@@ -32,10 +32,15 @@ import {
 export function Header({ toolCount }: { toolCount: number }) {
   const { theme, setTheme } = useTheme()
   const { t } = useLocale()
+  const [mounted, setMounted] = React.useState(false)
   const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false)
   const [isSearchOpen, setIsSearchOpen] = React.useState(false)
   const [isMoreOpen, setIsMoreOpen] = React.useState(false)
   const moreMenuRef = React.useRef<HTMLDivElement>(null)
+
+  React.useEffect(() => {
+    setMounted(true)
+  }, [])
 
   // Close "More" dropdown when clicking outside
   React.useEffect(() => {
@@ -48,14 +53,30 @@ export function Header({ toolCount }: { toolCount: number }) {
     return () => document.removeEventListener("mousedown", handleClickOutside)
   }, [])
 
+  // Toggle search dialog with Cmd+K / Ctrl+K
+  React.useEffect(() => {
+    function handleKeyDown(event: KeyboardEvent) {
+      if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault()
+        setIsSearchOpen((prev) => !prev)
+      }
+    }
+    document.addEventListener("keydown", handleKeyDown)
+    return () => document.removeEventListener("keydown", handleKeyDown)
+  }, [])
+
   return (
     <header className="sticky top-0 z-40 w-full border-b border-gray-200/80 bg-white/90 backdrop-blur-md dark:border-gray-800/80 dark:bg-gray-950/90 transition-colors">
       <div className="container mx-auto flex h-16 items-center justify-between px-4 sm:px-6">
         {/* Left Side: Brand Logo + Desktop Nav */}
         <div className="flex items-center gap-6 lg:gap-8">
-          <Link href="/" className="flex items-center gap-2 shrink-0 group" aria-label={`${SITE_NAME} Home — ${toolCount}+ Free In-Browser Online Utilities`}>
+          <Link
+            href="/"
+            className="flex items-center gap-2 shrink-0 group"
+            aria-label={`${SITE_NAME} Home — ${toolCount}+ Free In-Browser Online Utilities`}
+          >
             <Image
-              src={SITE_LOGO}
+              src={SITE_LOGO || "/images/Leadtools_tab_logo.png"}
               alt={`${SITE_NAME} — ${toolCount} Free Online Browser Tools`}
               title={`${SITE_NAME} — ${toolCount} Free Online Browser Tools`}
               width={122}
@@ -119,7 +140,11 @@ export function Header({ toolCount }: { toolCount: number }) {
                 aria-expanded={isMoreOpen}
               >
                 <span>{t.nav.more}</span>
-                <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${isMoreOpen ? "rotate-180" : ""}`} />
+                <ChevronDown
+                  className={`w-3.5 h-3.5 transition-transform duration-200 ${
+                    isMoreOpen ? "rotate-180" : ""
+                  }`}
+                />
               </button>
 
               {isMoreOpen && (
@@ -150,7 +175,9 @@ export function Header({ toolCount }: { toolCount: number }) {
                     className="flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800"
                   >
                     <Info className="w-4 h-4 text-blue-500" />
-                    <span>{t.footer.about} {SITE_NAME}</span>
+                    <span>
+                      {t.footer.about} {SITE_NAME}
+                    </span>
                   </Link>
                   <Link
                     href="/contact"
@@ -158,7 +185,9 @@ export function Header({ toolCount }: { toolCount: number }) {
                     className="flex items-center gap-2.5 px-3 py-2 rounded-lg text-xs font-medium text-gray-700 hover:bg-gray-100 dark:text-gray-300 dark:hover:bg-gray-800"
                   >
                     <Mail className="w-4 h-4 text-purple-500" />
-                    <span>{t.footer.contact} / {t.footer.requestTool}</span>
+                    <span>
+                      {t.footer.contact} / {t.footer.requestTool}
+                    </span>
                   </Link>
                 </div>
               )}
@@ -188,7 +217,11 @@ export function Header({ toolCount }: { toolCount: number }) {
             className="p-2 text-gray-500 hover:text-gray-900 hover:bg-gray-100 dark:text-gray-400 dark:hover:text-gray-50 dark:hover:bg-gray-800/60 rounded-lg transition-colors"
             aria-label={t.nav.theme}
           >
-            {theme === "dark" ? <Sun className="h-4 w-4" /> : <Moon className="h-4 w-4" />}
+            {mounted && theme === "dark" ? (
+              <Sun className="h-4 w-4" />
+            ) : (
+              <Moon className="h-4 w-4" />
+            )}
           </button>
 
           {/* Mobile Menu Button */}
@@ -214,7 +247,9 @@ export function Header({ toolCount }: { toolCount: number }) {
           >
             <div className="flex items-center gap-2.5">
               <Sparkles className="w-4 h-4 text-amber-500" />
-              <span className="text-sm font-bold text-indigo-700 dark:text-indigo-300">{t.nav.aiTools}</span>
+              <span className="text-sm font-bold text-indigo-700 dark:text-indigo-300">
+                {t.nav.aiTools}
+              </span>
             </div>
             <span className="px-2 py-0.5 rounded-full text-[10px] font-black bg-indigo-600 text-white uppercase">
               Directory
@@ -232,7 +267,9 @@ export function Header({ toolCount }: { toolCount: number }) {
               onClick={() => setIsMobileMenuOpen(false)}
             >
               <Layers className="w-4 h-4 text-blue-500" />
-              <span>{t.nav.allTools} ({toolCount})</span>
+              <span>
+                {t.nav.allTools} ({toolCount})
+              </span>
             </Link>
             <Link
               href="/categories"
@@ -247,7 +284,7 @@ export function Header({ toolCount }: { toolCount: number }) {
           {/* Resources */}
           <div className="space-y-1 pt-2 border-t border-gray-100 dark:border-gray-800">
             <div className="text-[10px] font-bold uppercase tracking-wider text-gray-400 dark:text-gray-500 px-2 py-1">
-              Resources & Info
+              Resources &amp; Info
             </div>
             <Link
               href="/resources"
