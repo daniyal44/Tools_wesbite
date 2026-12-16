@@ -16,7 +16,7 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: 'Googlebot-Image',
-        allow: ['/images/', '/badge.svg', '/icon.png'],
+        allow: ['/images/', '/badge.svg', '/Leadtools_tab_logo.png'],
       },
     ],
     sitemap: [

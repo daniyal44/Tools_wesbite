@@ -12,7 +12,7 @@
  */
 
 const PREFIX = 'leadtools';
-const LEGACY_PREFIX = 'zevylo';
+const LEGACY_PREFIX = 'leadtools';
 
 export const STORAGE_KEYS = {
   /** `leadtools-theme` — "light" or "dark". */

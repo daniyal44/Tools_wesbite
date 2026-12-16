@@ -36,9 +36,9 @@ const ALLOWLIST = new Set(
 );
 
 const BANNED = [
-  { label: 'retired brand', pattern: /zevylo/i },
-  { label: 'retired host', pattern: /zevylo\.netlify\.app/i },
-  { label: 'retired twitter handle', pattern: /@zevylo/i },
+  { label: 'retired brand', pattern: /leadtools/i },
+  { label: 'retired host', pattern: /leadtools\.netlify\.app/i },
+  { label: 'retired twitter handle', pattern: /@leadtools/i },
 ];
 
 async function collect(target) {

@@ -28,12 +28,12 @@ const TEXT_EXTENSIONS = new Set(['.ts', '.tsx', '.js', '.jsx', '.mjs', '.md', '.
 
 const RULES = [
   // Host first: it appears inside seo canonicals and sample text.
-  [/https?:\/\/zevylo\.netlify\.app/gi, 'https://leadtools.netlify.app'],
-  // Then the brand, longest variants first so "Zevylo Tools" does not become
+  [/https?:\/\/leadtools\.netlify\.app/gi, 'https://leadtools.netlify.app'],
+  // Then the brand, longest variants first so "leadtools Tools" does not become
   // "LEADTOOLS Tools".
-  [/Zevylo\s+Tools/g, 'LEADTOOLS'],
-  [/ZEVYLO/g, 'LEADTOOLS'],
-  [/Zevylo/g, 'LEADTOOLS'],
+  [/leadtools\s+Tools/g, 'LEADTOOLS'],
+  [/leadtools/g, 'LEADTOOLS'],
+  [/leadtools/g, 'LEADTOOLS'],
 ];
 
 async function collect(dir) {
@@ -74,7 +74,7 @@ for (const file of files) {
   if (updated === original) continue;
 
   changed += 1;
-  const before = original.match(/zevylo/gi)?.length ?? 0;
+  const before = original.match(/leadtools/gi)?.length ?? 0;
   replacements += before;
 
   if (dryRun) {
