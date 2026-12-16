@@ -32,5 +32,5 @@ jobs:
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add ARCHITECTURE.md README.md Leadtools/docs/tools/
+          git add ARCHITECTURE.md README.md docs/commit-activity-graph.svg Leadtools/docs/tools/
           git diff --quiet && git diff --staged --quiet || (git commit -m "docs(graph): auto-update codebase architecture graph & tool metrics [skip ci]" && git push)

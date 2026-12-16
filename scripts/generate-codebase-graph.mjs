@@ -16,7 +16,8 @@
  * -------------------------------------------------------------
  */
 
-import { readFileSync, writeFileSync, readdirSync, statSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync, statSync, existsSync, mkdirSync } from 'node:fs';
+import { execSync } from 'node:child_process';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -26,6 +27,95 @@ const Leadtools_ROOT = join(ROOT, 'Leadtools');
 const TOOLS_DIR = join(Leadtools_ROOT, 'src', 'tools');
 const ARCHITECTURE_PATH = join(ROOT, 'ARCHITECTURE.md');
 const README_PATH = join(ROOT, 'README.md');
+const COMMIT_GRAPH_PATH = join(ROOT, 'docs', 'commit-activity-graph.svg');
+
+function localDate(d) {
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  return `${y}-${m}-${day}`;
+}
+
+// Scan real git history and draw a commit-per-day bar chart SVG (last 30 days).
+function generateCommitActivityGraph() {
+  let dates = [];
+  try {
+    const out = execSync('git log -n 3000 --date=short --pretty=format:%ad', {
+      cwd: ROOT,
+      encoding: 'utf8',
+    });
+    dates = out.split(/\r?\n/).filter(Boolean);
+  } catch {
+    return null;
+  }
+
+  const counts = new Map();
+  for (const d of dates) counts.set(d, (counts.get(d) ?? 0) + 1);
+
+  const DAYS = 30;
+  const today = new Date();
+  const days = [];
+  for (let i = DAYS - 1; i >= 0; i -= 1) {
+    const dt = new Date(today.getFullYear(), today.getMonth(), today.getDate() - i);
+    const key = localDate(dt);
+    days.push({ date: key, count: counts.get(key) ?? 0 });
+  }
+
+  const total = days.reduce((sum, d) => sum + d.count, 0);
+  const max = Math.max(1, ...days.map((d) => d.count));
+
+  const W = 720;
+  const H = 200;
+  const left = 36;
+  const right = 16;
+  const top = 34;
+  const bottom = 30;
+  const chartW = W - left - right;
+  const chartH = H - top - bottom;
+  const step = chartW / DAYS;
+  const barW = Math.max(4, step * 0.62);
+
+  const bars = days
+    .map((d, i) => {
+      const h = d.count === 0 ? 0 : Math.max(3, (d.count / max) * chartH);
+      const x = left + i * step + (step - barW) / 2;
+      const y = top + chartH - h;
+      return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${h.toFixed(1)}" rx="2" fill="${d.count ? '#10b981' : '#e5e7eb'}"><title>${d.date}: ${d.count} commit${d.count === 1 ? '' : 's'}</title></rect>`;
+    })
+    .join('');
+
+  const labels = days
+    .map((d, i) => {
+      if (i % 5 !== 0 && i !== DAYS - 1) return '';
+      const x = left + i * step + step / 2;
+      return `<text class="s" x="${x.toFixed(1)}" y="${H - 10}" font-size="10" text-anchor="middle" font-family="ui-monospace, monospace">${d.date.slice(5)}</text>`;
+    })
+    .join('');
+
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Commit activity for the last ${DAYS} days">
+  <style>
+    .t { fill: #334155; }
+    .s { fill: #64748b; }
+    .a { fill: #64748b; }
+    .l { stroke: #cbd5e1; }
+    @media (prefers-color-scheme: dark) {
+      .t { fill: #e2e8f0; }
+      .s, .a { fill: #94a3b8; }
+      .l { stroke: #334155; }
+    }
+  </style>
+  <text class="t" x="${left}" y="18" font-size="12" font-weight="700" font-family="system-ui, sans-serif">Commits per day — last ${DAYS} days</text>
+  <text class="a" x="${W - right}" y="18" font-size="11" text-anchor="end" font-family="system-ui, sans-serif">${total} commits · updated ${localDate(today)}</text>
+  <line class="l" x1="${left}" y1="${top + chartH}" x2="${W - right}" y2="${top + chartH}" stroke-width="1"/>
+  ${bars}
+  ${labels}
+</svg>`;
+
+  mkdirSync(dirname(COMMIT_GRAPH_PATH), { recursive: true });
+  writeFileSync(COMMIT_GRAPH_PATH, svg, 'utf8');
+  console.log(`[OK] Updated docs/commit-activity-graph.svg (${total} commits in last ${DAYS} days).`);
+  return { total, days: DAYS };
+}
 
 // 1. Recursive scan for all *.definition.ts
 function findDefinitions(dir) {
@@ -118,7 +208,7 @@ flowchart TB
         CAT_Prod["⚡ Productivity Suite (${categories['productivity']?.length || 0} tools)"]
         CAT_Gen["🎲 Generators Suite (${categories['generators']?.length || 0} tools)"]
         CAT_Color["🎨 Color Suite (${categories['color']?.length || 0} tools)"]
-        CAT_Other["🛠️ Date, Math, Security, Marketing (${(categories['date-time']?.length || 0) + (categories['marketing']?.length || 0) + (categories['education']?.length || 0) + (categories['security']?.length || 0) + (categories['business']?.length || 0)} tools)"]
+        CAT_Other["🛠️ Date, Math, Security, Marketing (${(categories['date-time']?.length || 0) + (categories['marketing']?.length || 0) + (categories['education']?.length || 0) + (categories['security']?.length || 0) + (categories['business']?.length || 0) + (categories['translation']?.length || 0)} tools)"]
     end
 
     subgraph ProcessingEngines["Browser Processing Engines (No Cloud Server Needed)"]
@@ -152,7 +242,7 @@ flowchart TB
     const samples = list.slice(0, 3).map(t => `\`${t.slug}\``).join(', ');
     categoryTable += `| **${cat.toUpperCase()}** | ${list.length} | ${samples}... | [\`Leadtools/src/tools/${cat}\`](Leadtools/src/tools/${cat}) |\n`;
   }
-  categoryTable += `| **TOTAL** | **${totalTools}** | *Fully client-side & in-browser* | 18 Active Suites |\n`;
+  categoryTable += `| **TOTAL** | **${totalTools}** | *Fully client-side & in-browser* | ${sortedCategories.length} Active Suites |\n`;
 
   console.log(`[OK] Scanned ${totalTools} tool definitions across ${sortedCategories.length} categories.`);
 
@@ -178,6 +268,9 @@ flowchart TB
     console.log('[OK] Updated ARCHITECTURE.md with latest codebase graph and category table.');
   }
 
+  // Real-time commit activity graph from local git history
+  const commitGraph = generateCommitActivityGraph();
+
   // Update README.md if present
   if (existsSync(README_PATH)) {
     let readmeContent = readFileSync(README_PATH, 'utf8');
@@ -185,6 +278,8 @@ flowchart TB
     const graphMarkerEnd = '<!-- END_DYNAMIC_CODEBASE_GRAPH -->';
     const tableMarkerStart = '<!-- BEGIN_CATEGORY_TABLE -->';
     const tableMarkerEnd = '<!-- END_CATEGORY_TABLE -->';
+    const commitMarkerStart = '<!-- BEGIN_COMMIT_ACTIVITY_GRAPH -->';
+    const commitMarkerEnd = '<!-- END_COMMIT_ACTIVITY_GRAPH -->';
 
     if (readmeContent.includes(graphMarkerStart) && readmeContent.includes(graphMarkerEnd)) {
       const regex = new RegExp(`${graphMarkerStart}[\\s\\S]*?${graphMarkerEnd}`);
@@ -194,6 +289,15 @@ flowchart TB
     if (readmeContent.includes(tableMarkerStart) && readmeContent.includes(tableMarkerEnd)) {
       const regex = new RegExp(`${tableMarkerStart}[\\s\\S]*?${tableMarkerEnd}`);
       readmeContent = readmeContent.replace(regex, `${tableMarkerStart}\n${categoryTable}\n${tableMarkerEnd}`);
+    }
+
+    if (readmeContent.includes(commitMarkerStart) && readmeContent.includes(commitMarkerEnd)) {
+      const regex = new RegExp(`${commitMarkerStart}[\\s\\S]*?${commitMarkerEnd}`);
+      const summary = commitGraph
+        ? `${commitGraph.total} commits in the last ${commitGraph.days} days.`
+        : 'Commit history is not available.';
+      const block = `${commitMarkerStart}\n![Real-time commit activity](docs/commit-activity-graph.svg)\n\n${summary} The chart is redrawn from the repository git history on every push.\n${commitMarkerEnd}`;
+      readmeContent = readmeContent.replace(regex, block);
     }
 
     writeFileSync(README_PATH, readmeContent, 'utf8');
