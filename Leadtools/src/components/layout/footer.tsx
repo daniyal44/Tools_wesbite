@@ -23,7 +23,7 @@ export function Footer({ toolCount, aiToolCount }: { toolCount: number; aiToolCo
           <div className="space-y-4 lg:col-span-1 sm:col-span-2">
             <div className="flex items-center gap-2">
               <Image
-                src="images/Leadtools.png"
+                src={SITE_LOGO}
                 alt={`${SITE_NAME} — In-Browser Online Tools Suite Logo`}
                 title={`${SITE_NAME} — ${toolCount}+ In-Browser Tools Suite`}
                 width={122}

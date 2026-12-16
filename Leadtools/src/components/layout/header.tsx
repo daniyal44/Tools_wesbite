@@ -76,7 +76,7 @@ export function Header({ toolCount }: { toolCount: number }) {
             aria-label={`${SITE_NAME} Home — ${toolCount}+ Free In-Browser Online Utilities`}
           >
             <Image
-              src="images/Leadtools.png"
+              src={SITE_LOGO}
               alt={`${SITE_NAME} — ${toolCount} Free Online Browser Tools`}
               title={`${SITE_NAME} — ${toolCount} Free Online Browser Tools`}
               width={122}

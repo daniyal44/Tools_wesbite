@@ -68,13 +68,13 @@ export default function FaviconGenerator() {
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-Leadtools_tab_logo.png">`;
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">`;
 
   const downloadIcon = (s: FaviconSize) => {
     if (!s.dataUrl) return;
     const link = document.createElement('a');
     link.href = s.dataUrl;
-    link.download = s.size === 180 ? 'apple-touch-Leadtools_tab_logo.png' : `favicon-${s.size}x${s.size}.png`;
+    link.download = s.size === 180 ? 'apple-touch-icon.png' : `favicon-${s.size}x${s.size}.png`;
     link.click();
   };
 

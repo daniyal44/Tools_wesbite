@@ -25,10 +25,10 @@ export const SITE_DESCRIPTION =
   'Free browser-based tools for converting, calculating, generating and analyzing — no account required.';
 
 /** Primary logo (1200x630-friendly). Used for Open Graph / Twitter cards. */
-export const SITE_LOGO = '/images/Leadtools_logo.png';
+export const SITE_LOGO = '/images/Leadtools.png';
 
 /** Square icon used for favicons and the PWA manifest. */
-export const SITE_ICON = '/images/Leadtools.png';
+export const SITE_ICON = '/images/Leadtools_tab_logo.png';
 
 /**
  * Absolute form of `path`, robust against both leading-slash and
