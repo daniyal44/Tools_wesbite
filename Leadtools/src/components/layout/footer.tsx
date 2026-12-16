@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ShieldCheck, FolderTree, ExternalLink, Code2, Rss } from "lucide-react";
-import { SITE_NAME} from "@/lib/site";
+import { SITE_NAME, SITE_LOGO } from "@/lib/site";
 import { useLocale } from "@/components/i18n/locale-provider";
 
 /**

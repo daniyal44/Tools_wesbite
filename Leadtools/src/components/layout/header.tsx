@@ -12,7 +12,7 @@ const SearchDialog = dynamic(
 )
 import { LanguageSelector } from "@/components/i18n/language-selector"
 import { useLocale } from "@/components/i18n/locale-provider"
-import { SITE_NAME } from "@/lib/site"
+import { SITE_NAME, SITE_LOGO } from "@/lib/site"
 import {
   Menu,
   X,
@@ -76,7 +76,7 @@ export function Header({ toolCount }: { toolCount: number }) {
             aria-label={`${SITE_NAME} Home — ${toolCount}+ Free In-Browser Online Utilities`}
           >
             <Image
-              src="images/Leadtools.png"
+              src={SITE_LOGO}
               alt={`${SITE_NAME} — ${toolCount} Free Online Browser Tools`}
               title={`${SITE_NAME} — ${toolCount} Free Online Browser Tools`}
               width={122}
