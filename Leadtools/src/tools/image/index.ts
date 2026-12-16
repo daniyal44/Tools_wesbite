@@ -38,6 +38,7 @@ import { bulkImageWatermarkerDefinition } from './bulk-image-watermarker.definit
 import { bulkImageCropperDefinition } from './bulk-image-cropper.definition';
 import { viewMetadataDefinition } from './view-metadata.definition';
 import { lottieToGifDefinition } from './lottie-to-gif.definition';
+import { passportPhotoMakerDefinition } from './passport-photo-maker.definition';
 import { registerTools } from '@/lib/tools/registry';
 
 export const imageTools = [
@@ -79,6 +80,7 @@ export const imageTools = [
   bulkImageCropperDefinition,
   viewMetadataDefinition,
   lottieToGifDefinition,
+  passportPhotoMakerDefinition,
 ];
 
 registerTools(imageTools);
@@ -122,4 +124,5 @@ export {
   bulkImageCropperDefinition,
   viewMetadataDefinition,
   lottieToGifDefinition,
+  passportPhotoMakerDefinition,
 };

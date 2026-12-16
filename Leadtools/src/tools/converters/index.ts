@@ -11,6 +11,7 @@ import { timezoneConverterDefinition } from './timezone-converter.definition';
 import { romanNumeralConverterDefinition } from './roman-numeral-converter.definition';
 import { numberToWordsDefinition } from './number-to-words.definition';
 import { htmlToMarkdownDefinition } from './html-to-markdown.definition';
+import { brailleTranslatorDefinition } from './braille-translator.definition';
 
 export const converterTools = [
   unitConverterDefinition,
@@ -25,6 +26,7 @@ export const converterTools = [
   romanNumeralConverterDefinition,
   numberToWordsDefinition,
   htmlToMarkdownDefinition,
+  brailleTranslatorDefinition,
 ];
 
 registerTools(converterTools);
@@ -42,4 +44,5 @@ export {
   romanNumeralConverterDefinition,
   numberToWordsDefinition,
   htmlToMarkdownDefinition,
+  brailleTranslatorDefinition,
 };

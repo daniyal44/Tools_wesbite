@@ -393,6 +393,16 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'http-header-analyzer': ServerCog,
   'user-agent-parser': Bot,
   'remove-line-breaks': CornerDownLeft,
+  'online-stopwatch': Timer,
+  'typing-speed-test': Keyboard,
+  'gst-calculator': Receipt,
+  'sip-calculator': TrendingUp,
+  'braille-translator': Languages,
+  'compress-pdf': FileArchive,
+  'text-to-pdf': FileText,
+  'random-name-picker': Dices,
+  'passport-photo-maker': Camera,
+  'pregnancy-due-date-calculator': CalendarDays,
 };
 
 // Generic raw string map (handles kebab-case and aliases from tool definitions)
@@ -482,6 +492,7 @@ const RAW_ICON_MAP: Record<string, LucideIcon> = {
   'tag': Tags,
   'tags': Tags,
   'terminal': Terminal,
+  'timer': Timer,
   'trending-up': TrendingUp,
   'type': Type,
   'user': UserCheck,

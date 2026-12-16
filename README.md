@@ -23,7 +23,7 @@ actually goes.
 
 | Area | Count | Notes |
 |---|---|---|
-| Interactive tools | 224 | Each has a working interface; verified by `npm run check:catalog` |
+| Interactive tools | 234 | Each has a working interface; verified by `npm run check:catalog` |
 | Categories with tools | 19 | Empty reserved categories are not public |
 | AI directory listings | 305 | Descriptions, pricing model, limitations, vendor link |
 | AI directory categories | 23 | |
@@ -94,7 +94,7 @@ The graph below is generated from the tool definitions in `Leadtools/src/tools` 
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — Generated on 2026-12-16 (224 tools across 19 categories)
+%% Dynamic Codebase Graph — Generated on 2026-12-16 (234 tools across 19 categories)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -119,19 +119,19 @@ flowchart TB
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
 
-    subgraph ToolCategories["Active Tool Suites (224 In-Browser Tools)"]
-        CAT_Image["🖼️ Image Suite (38 tools)"]
+    subgraph ToolCategories["Active Tool Suites (234 In-Browser Tools)"]
+        CAT_Image["🖼️ Image Suite (39 tools)"]
         CAT_Dev["💻 Developer Suite (30 tools)"]
-        CAT_Calc["🧮 Calculator Suite (19 tools)"]
+        CAT_Calc["🧮 Calculator Suite (22 tools)"]
         CAT_Text["📝 Text & Markdown Suite (22 tools)"]
         CAT_Video["🎥 Video & GIF Suite (17 tools)"]
         CAT_AI["🤖 AI Utility Suite (17 tools)"]
-        CAT_Convert["🔄 Converters Suite (10 tools)"]
+        CAT_Convert["🔄 Converters Suite (11 tools)"]
         CAT_SEO["📈 SEO & Web Suite (14 tools)"]
-        CAT_PDF["📄 PDF Document Suite (9 tools)"]
+        CAT_PDF["📄 PDF Document Suite (11 tools)"]
         CAT_Audio["🎵 Audio Suite (8 tools)"]
-        CAT_Prod["⚡ Productivity Suite (6 tools)"]
-        CAT_Gen["🎲 Generators Suite (6 tools)"]
+        CAT_Prod["⚡ Productivity Suite (8 tools)"]
+        CAT_Gen["🎲 Generators Suite (7 tools)"]
         CAT_Color["🎨 Color Suite (5 tools)"]
         CAT_Other["🛠️ Date, Math, Security, Marketing (23 tools)"]
     end
@@ -167,7 +167,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 <!-- BEGIN_COMMIT_ACTIVITY_GRAPH -->
 ![Real-time commit activity](docs/commit-activity-graph.svg)
 
-48 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
+49 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
 <!-- END_COMMIT_ACTIVITY_GRAPH -->
 
 ## Tool categories
@@ -175,26 +175,26 @@ Built from the real git history of this repository. The graph is redrawn on ever
 <!-- BEGIN_CATEGORY_TABLE -->
 | Category | Tool Count | Sample Tools | Directory |
 |:---|:---:|:---|:---|
-| **IMAGE** | 38 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`Leadtools/src/tools/image`](Leadtools/src/tools/image) |
+| **IMAGE** | 39 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`Leadtools/src/tools/image`](Leadtools/src/tools/image) |
 | **DEVELOPER** | 30 | `base64`, `chmod-calculator`, `code-minifier`... | [`Leadtools/src/tools/developer`](Leadtools/src/tools/developer) |
+| **CALCULATORS** | 22 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
 | **TEXT** | 22 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`Leadtools/src/tools/text`](Leadtools/src/tools/text) |
-| **CALCULATORS** | 19 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
 | **AI** | 17 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`Leadtools/src/tools/ai`](Leadtools/src/tools/ai) |
 | **VIDEO** | 17 | `crop-video`, `cut-video`, `gif-to-mp4`... | [`Leadtools/src/tools/video`](Leadtools/src/tools/video) |
 | **SEO** | 14 | `canonical-tag-checker`, `hashtag-generator`, `heading-structure-analyzer`... | [`Leadtools/src/tools/seo`](Leadtools/src/tools/seo) |
-| **CONVERTERS** | 10 | `binary-text-converter`, `currency-converter`, `data-size-converter`... | [`Leadtools/src/tools/converters`](Leadtools/src/tools/converters) |
-| **PDF** | 9 | `crop-pdf`, `pdf-merge-split`, `pdf-metadata-editor`... | [`Leadtools/src/tools/pdf`](Leadtools/src/tools/pdf) |
+| **CONVERTERS** | 11 | `binary-text-converter`, `braille-translator`, `currency-converter`... | [`Leadtools/src/tools/converters`](Leadtools/src/tools/converters) |
+| **PDF** | 11 | `compress-pdf`, `crop-pdf`, `pdf-merge-split`... | [`Leadtools/src/tools/pdf`](Leadtools/src/tools/pdf) |
 | **AUDIO** | 8 | `audio-speed-changer`, `audio-trimmer`, `metronome`... | [`Leadtools/src/tools/audio`](Leadtools/src/tools/audio) |
+| **PRODUCTIVITY** | 8 | `bulk-rename`, `coin-flip`, `online-stopwatch`... | [`Leadtools/src/tools/productivity`](Leadtools/src/tools/productivity) |
+| **GENERATORS** | 7 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`Leadtools/src/tools/generators`](Leadtools/src/tools/generators) |
 | **DATE-TIME** | 6 | `date-difference-calculator`, `timestamp-converter`, `timezone-converter`... | [`Leadtools/src/tools/date-time`](Leadtools/src/tools/date-time) |
-| **GENERATORS** | 6 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`Leadtools/src/tools/generators`](Leadtools/src/tools/generators) |
-| **PRODUCTIVITY** | 6 | `bulk-rename`, `coin-flip`, `pomodoro-timer`... | [`Leadtools/src/tools/productivity`](Leadtools/src/tools/productivity) |
 | **COLOR** | 5 | `color-contrast-checker`, `color-converter`, `color-generator`... | [`Leadtools/src/tools/color`](Leadtools/src/tools/color) |
 | **BUSINESS** | 4 | `price-estimator`, `resume-cv-builder`, `profit-loss-calculator`... | [`Leadtools/src/tools/business`](Leadtools/src/tools/business) |
 | **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`Leadtools/src/tools/marketing`](Leadtools/src/tools/marketing) |
 | **TRANSLATION** | 4 | `arabic-diacritics-remover`, `language-detector`, `rtl-text-formatter`... | [`Leadtools/src/tools/translation`](Leadtools/src/tools/translation) |
 | **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`Leadtools/src/tools/education`](Leadtools/src/tools/education) |
 | **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
-| **TOTAL** | **224** | *Fully client-side & in-browser* | 19 Active Suites |
+| **TOTAL** | **234** | *Fully client-side & in-browser* | 19 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
 

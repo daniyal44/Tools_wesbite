@@ -965,6 +965,48 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     ssr: false,
     loading: LoadingFallback,
   }),
+
+  // New tools
+  'online-stopwatch': dynamic(() => import('@/tools/productivity/online-stopwatch'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'typing-speed-test': dynamic(() => import('@/tools/productivity/typing-speed-test'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'gst-calculator': dynamic(() => import('@/tools/calculators/gst-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'sip-calculator': dynamic(() => import('@/tools/calculators/sip-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'braille-translator': dynamic(() => import('@/tools/converters/braille-translator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'compress-pdf': dynamic(() => import('@/tools/pdf/compress-pdf'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'text-to-pdf': dynamic(() => import('@/tools/pdf/text-to-pdf'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'random-name-picker': dynamic(() => import('@/tools/generators/random-name-picker'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'passport-photo-maker': dynamic(() => import('@/tools/image/passport-photo-maker'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'pregnancy-due-date-calculator': dynamic(() => import('@/tools/calculators/pregnancy-due-date-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
 };
 
 

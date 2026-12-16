@@ -6,6 +6,7 @@ import { utmBuilderDefinition } from './utm-builder.definition';
 import { barcodeGeneratorDefinition } from './barcode-generator.definition';
 import { randomNumberGeneratorDefinition } from './random-number-generator.definition';
 import { bulkQrGeneratorDefinition } from './bulk-qr-generator.definition';
+import { randomNamePickerDefinition } from './random-name-picker.definition';
 
 export const generatorsTools = [
   passwordGeneratorDefinition,
@@ -15,6 +16,7 @@ export const generatorsTools = [
   barcodeGeneratorDefinition,
   randomNumberGeneratorDefinition,
   bulkQrGeneratorDefinition,
+  randomNamePickerDefinition,
 ];
 
 registerTools(generatorsTools);
@@ -27,4 +29,5 @@ export {
   barcodeGeneratorDefinition,
   randomNumberGeneratorDefinition,
   bulkQrGeneratorDefinition,
+  randomNamePickerDefinition,
 };

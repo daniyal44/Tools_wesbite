@@ -5,6 +5,8 @@ import { invoiceGeneratorDefinition } from './invoice-generator.definition';
 import { signaturePadDefinition } from './signature-pad.definition';
 import { bulkRenameDefinition } from './bulk-rename.definition';
 import { pomodoroTimerDefinition } from './pomodoro-timer.definition';
+import { onlineStopwatchDefinition } from './online-stopwatch.definition';
+import { typingSpeedTestDefinition } from './typing-speed-test.definition';
 import { registerTools } from '@/lib/tools/registry';
 
 export const productivityTools = [
@@ -15,6 +17,8 @@ export const productivityTools = [
   signaturePadDefinition,
   bulkRenameDefinition,
   pomodoroTimerDefinition,
+  onlineStopwatchDefinition,
+  typingSpeedTestDefinition,
 ];
 
 registerTools(productivityTools);
@@ -27,4 +31,6 @@ export {
   signaturePadDefinition,
   bulkRenameDefinition,
   pomodoroTimerDefinition,
+  onlineStopwatchDefinition,
+  typingSpeedTestDefinition,
 };

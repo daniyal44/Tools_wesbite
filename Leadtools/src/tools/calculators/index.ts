@@ -21,6 +21,9 @@ import { profitLossCalculatorDefinition } from './profit-loss-calculator.definit
 import { averageCalculatorDefinition } from './average-calculator.definition';
 import { cryptoProfitCalculatorDefinition } from './crypto-profit-calculator.definition';
 import { inflationCalculatorDefinition } from './inflation-calculator.definition';
+import { gstCalculatorDefinition } from './gst-calculator.definition';
+import { sipCalculatorDefinition } from './sip-calculator.definition';
+import { pregnancyDueDateCalculatorDefinition } from './pregnancy-due-date-calculator.definition';
 
 export const calculatorTools = [
   percentageCalculatorDefinition,
@@ -45,6 +48,9 @@ export const calculatorTools = [
   averageCalculatorDefinition,
   cryptoProfitCalculatorDefinition,
   inflationCalculatorDefinition,
+  gstCalculatorDefinition,
+  sipCalculatorDefinition,
+  pregnancyDueDateCalculatorDefinition,
 ];
 
 registerTools(calculatorTools);
@@ -72,5 +78,8 @@ export {
   averageCalculatorDefinition,
   cryptoProfitCalculatorDefinition,
   inflationCalculatorDefinition,
+  gstCalculatorDefinition,
+  sipCalculatorDefinition,
+  pregnancyDueDateCalculatorDefinition,
 };
 
