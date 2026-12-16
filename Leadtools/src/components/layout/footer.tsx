@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { ShieldCheck, FolderTree, ExternalLink, Code2, Rss } from "lucide-react";
-import { SITE_NAME, SITE_LOGO } from "@/lib/site";
+import { SITE_NAME} from "@/lib/site";
 import { useLocale } from "@/components/i18n/locale-provider";
 
 /**
@@ -23,7 +23,7 @@ export function Footer({ toolCount, aiToolCount }: { toolCount: number; aiToolCo
           <div className="space-y-4 lg:col-span-1 sm:col-span-2">
             <div className="flex items-center gap-2">
               <Image
-                src={SITE_LOGO}
+                src="images/Leadtools.png"
                 alt={`${SITE_NAME} — In-Browser Online Tools Suite Logo`}
                 title={`${SITE_NAME} — ${toolCount}+ In-Browser Tools Suite`}
                 width={122}
