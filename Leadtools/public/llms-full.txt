@@ -25,25 +25,25 @@ The site therefore does not claim "100% private", "zero bytes leave the device",
 
 | Category | Tools | URL |
 |---|---|---|
-| Image | 38 | https://leadtools.netlify.apptools/image |
-| Developer | 31 | https://leadtools.netlify.apptools/developer |
-| Calculators | 22 | https://leadtools.netlify.apptools/calculators |
-| Text | 22 | https://leadtools.netlify.apptools/text |
-| Video | 17 | https://leadtools.netlify.apptools/video |
-| AI utilities | 16 | https://leadtools.netlify.apptools/ai |
-| SEO | 14 | https://leadtools.netlify.apptools/seo |
-| Converters | 12 | https://leadtools.netlify.apptools/converters |
-| PDF | 9 | https://leadtools.netlify.apptools/pdf |
-| Audio | 8 | https://leadtools.netlify.apptools/audio |
-| Productivity | 7 | https://leadtools.netlify.apptools/productivity |
-| Generators | 7 | https://leadtools.netlify.apptools/generators |
-| Color | 5 | https://leadtools.netlify.apptools/color |
-| Language | 4 | https://leadtools.netlify.apptools/translation |
-| Marketing | 3 | https://leadtools.netlify.apptools/marketing |
-| Date & time | 3 | https://leadtools.netlify.apptools/date-time |
-| Security | 2 | https://leadtools.netlify.apptools/security |
-| Education | 2 | https://leadtools.netlify.apptools/education |
-| Business | 2 | https://leadtools.netlify.apptools/business |
+| Image | 38 | https://leadtools.netlify.app/tools/image |
+| Developer | 31 | https://leadtools.netlify.app/tools/developer |
+| Calculators | 22 | https://leadtools.netlify.app/tools/calculators |
+| Text | 22 | https://leadtools.netlify.app/tools/text |
+| Video | 17 | https://leadtools.netlify.app/tools/video |
+| AI utilities | 16 | https://leadtools.netlify.app/tools/ai |
+| SEO | 14 | https://leadtools.netlify.app/tools/seo |
+| Converters | 12 | https://leadtools.netlify.app/tools/converters |
+| PDF | 9 | https://leadtools.netlify.app/tools/pdf |
+| Audio | 8 | https://leadtools.netlify.app/tools/audio |
+| Productivity | 7 | https://leadtools.netlify.app/tools/productivity |
+| Generators | 7 | https://leadtools.netlify.app/tools/generators |
+| Color | 5 | https://leadtools.netlify.app/tools/color |
+| Language | 4 | https://leadtools.netlify.app/tools/translation |
+| Marketing | 3 | https://leadtools.netlify.app/tools/marketing |
+| Date & time | 3 | https://leadtools.netlify.app/tools/date-time |
+| Security | 2 | https://leadtools.netlify.app/tools/security |
+| Education | 2 | https://leadtools.netlify.app/tools/education |
+| Business | 2 | https://leadtools.netlify.app/tools/business |
 
 Every tool page follows `/tools/<category>/<slug>` and documents what the tool does, its inputs and outputs, practical limits, and FAQs. The complete URL list is in the XML sitemap.
 
@@ -53,11 +53,11 @@ The header offers an interface-language selector for English, Urdu, Arabic, Span
 
 ## Repository activity
 
-https://leadtools.netlify.appactivity shows daily commit counts from the GitHub repository daniyal44/Tools_wesbite, read through the GitHub API and cached for one hour. It is repository commit activity, not website traffic or user engagement.
+https://leadtools.netlify.app/activity shows daily commit counts from the GitHub repository daniyal44/Tools_wesbite, read through the GitHub API and cached for one hour. It is repository commit activity, not website traffic or user engagement.
 
 ## AI directory (305 listings, 23 categories)
 
-https://leadtools.netlify.appai-tools
+https://leadtools.netlify.app/ai-tools
 
 Each profile contains a description, pricing model, feature list, limitations, and a link to the official vendor site. Entries are compiled from public information and are not independently benchmarked or ranked. Traffic estimates, star ratings, review counts, and benchmark scores are intentionally not published. Pricing and features change; verify with the vendor.
 
@@ -66,15 +66,15 @@ Each profile contains a description, pricing model, feature list, limitations, a
 - No invented authors, reviews, ratings, traffic figures, or benchmarks.
 - No simulated tools: a tool is listed only when its page provides a working interaction.
 - No promises of undetectable output, unlimited capacity, or lossless conversion where the format is lossy.
-- Corrections can be sent through https://leadtools.netlify.appcontact.
+- Corrections can be sent through https://leadtools.netlify.app/contact.
 
 ## Machine-readable endpoints
 
-- XML sitemap: https://leadtools.netlify.appsitemap.xml
-- RSS feed: https://leadtools.netlify.appfeed.xml
-- robots.txt: https://leadtools.netlify.approbots.txt
-- Repository activity: https://leadtools.netlify.appactivity
-- ads.txt: https://leadtools.netlify.appads.txt
+- XML sitemap: https://leadtools.netlify.app/sitemap.xml
+- RSS feed: https://leadtools.netlify.app/feed.xml
+- robots.txt: https://leadtools.netlify.app/robots.txt
+- Repository activity: https://leadtools.netlify.app/activity
+- ads.txt: https://leadtools.netlify.app/ads.txt
 
 ## Citation
 

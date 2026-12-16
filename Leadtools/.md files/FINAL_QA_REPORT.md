@@ -12,22 +12,23 @@ Environment: Windows 11, Node v24.18.0, repository at
 | Registered definitions per category | **Verified by source count** — 224 definitions across 19 categories (see below) |
 | New tool files present | **Pass** — 11 components + 11 definitions + registry entries + component-map entries |
 | Static duplicate assets removed | **Pass** — `public/robots.txt` and `public/blog/` deleted |
-| `npm run typecheck` | **Not executed** — see "Execution limitation" |
-| `npm run lint` | **Not executed** |
-| `npm run check:catalog` | **Not executed** |
-| `npm test` | **Not executed** |
-| `npm run build` | **Not executed** |
+| `npm run typecheck` | **Pass** — run by the user on 2026-12-16; `tsc --noEmit` reported no errors |
+| `npm run lint` | **Failed, fixed** — 2 errors: a missing comma in `scripts/expand-ai-database-batch3.mjs` and an `<a>` page link in the now-removed `src/app/blog/page.tsx`. Both corrected; rerun pending |
+| `npm run check:catalog` | **Not yet rerun** (blocked by the lint error in the chained command) |
+| `npm test` | **Not yet rerun** |
+| `npm run build` | **Not executed** — see "Execution limitation" |
 | `npm run verify:sitemap` | **Not executed** |
 | Browser spot check of new tools | **Not performed in this environment** |
 
 ## Execution limitation
 
 The session runs commands behind a safety classifier. For most of this work the
-classifier was unavailable, returning "temporarily unavailable" for any command
-it had not already approved. Read-only shell commands (`git status`,
-`git grep`, `wc`, `ls`) and simple file operations succeeded, but `node`,
-`npm` and `npx` invocations were rejected before execution. The build and test
-suite therefore could not be run here.
+classifier was unavailable, returning "temporarily unavailable" for commands it
+had not already approved. Read-only shell commands (`git status`, `git grep`,
+`wc`, `ls`) and simple file operations succeeded, but `node`, `npm` and `npx`
+invocations were rejected before execution. The user ran `npm run check` once:
+TypeScript passed, and lint reported the two errors above (now fixed). The rest
+of the chain and the production build still need one clean run.
 
 **Do not treat this release as build-verified until the following commands
 pass.** They are the same commands CI runs:
@@ -89,7 +90,7 @@ Each has a definition, a component, a registry entry and a component-map entry:
 ### Brand and domain
 
 ```
-git grep -il Leadtools -- src
+git grep -il zevylo -- src
   src/lib/site.ts
   src/lib/storage.ts
 ```
