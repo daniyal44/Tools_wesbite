@@ -16,6 +16,7 @@ actually goes.
 - **Production:** <https://leadtools.netlify.app>
 - **Repository:** <https://github.com/daniyal44/Tools_wesbite>
 - **Owner:** Muhammad Daniyal ([@daniyal44](https://github.com/daniyal44))
+- **Contact:** m.daniyalkhan490@gmail.com
 - **Documentation:** [`.md files/`](./.md%20files/README.md)
 
 ## What is in the repository
@@ -31,7 +32,47 @@ actually goes.
 Counts come from the registry and the AI database, and the catalogue check fails
 if a tool has no component.
 
-## Highlights in this release
+## Pages and features
+
+| Route | What it shows |
+|---|---|
+| `/` | Home page with featured tools, categories and the AI directory entry |
+| `/tools` | All tools, with search and filters |
+| `/tools/<category>` | Tools in one category |
+| `/tools/<category>/<slug>` | A single tool, its instructions, limits and FAQs |
+| `/categories` | All categories that contain tools |
+| `/ai-tools` | AI product directory with search and filters |
+| `/ai-tools/categories` | All AI categories |
+| `/ai-tools/<category>` | AI products in one category |
+| `/ai-tools/tool/<slug>` | AI product profile |
+| `/activity` | Repository commit activity from the GitHub commits API |
+| `/resources`, `/badges` | Guides and embeddable badges |
+| `/search` | Site search |
+| `/sitemap` | HTML sitemap |
+| `/about`, `/contact`, `/privacy`, `/terms` | Static pages; contact uses Netlify Forms |
+| `/sitemap.xml`, `/robots.txt` | Generated SEO endpoints |
+| `/feed.xml`, `/rss` | RSS feed |
+| `/manifest.webmanifest` | PWA manifest (from `src/app/manifest.ts`) |
+| `/llms.txt`, `/llms-full.txt` | Machine-readable site summaries for AI readers |
+| `/ads.txt`, `/api/health`, `/api/tools` | Ads file, health check and tools JSON |
+
+Other features:
+
+- **Favorites and recents.** Starred tools and recently opened tools are stored
+  in `localStorage`, with a one-time migration from the old storage keys.
+- **Dark and light theme.**
+- **Interface language selector** for 10 languages, with right-to-left layout
+  for Urdu and Arabic. It translates site chrome only, not tool interfaces.
+- **Legacy URL handling.** Retired `/articles`, `/blog` and
+  `/ai-tools/article` URLs redirect to live pages (`next.config.ts` plus route
+  handlers).
+- **Advertising.** Google AdSense is installed; no ad units are shown while the
+  publisher account is under review.
+
+`.md files/CHANGELOG.md` has the full list of recent changes, and
+`.md files/FINAL_QA_REPORT.md` records what was verified.
+
+## Recent release (2026-12-15)
 
 - **Rebrand completed at source.** The retired brand and host are gone from
   shipped files; a CI check enforces it.
@@ -46,9 +87,6 @@ if a tool has no component.
   and clearly labelled as commit activity, not traffic.
 - **Quality gates**: type check, lint, catalogue validation, banned-string
   scan, unit tests, production build and sitemap validation in CI.
-
-See [`.md files/CHANGELOG.md`](./.md%20files/CHANGELOG.md) for the full list and
-[`FINAL_QA_REPORT.md`](./.md%20files/FINAL_QA_REPORT.md) for what was verified.
 
 ## How processing works
 
@@ -73,7 +111,7 @@ involve data leaving the browser, and the pages say so.
 - **Language:** TypeScript (strict)
 - **Styling:** Tailwind CSS 4
 - **Icons:** lucide-react
-- **Client-side processing:** `pdf-lib`, `pdfjs-dist`, Canvas API, Web Audio, Web Crypto, FFmpeg WASM (video routes only)
+- **Client-side processing:** `pdf-lib`, `pdfjs-dist`, `qrcode`, `heic2any`, Canvas API, Web Audio, Web Crypto, FFmpeg WASM (video routes only)
 - **Validation:** `zod`
 - **Hosting:** Netlify (`@netlify/plugin-nextjs`)
 - **Tests:** Node's built-in test runner over DOM-free modules
@@ -87,32 +125,41 @@ opened.
 ```
 src/
   app/                     App Router routes
-    tools/[category]/[slug]        individual tool page
-    ai-tools/tool/[slug]           AI directory profile
-    activity/                      repository commit graph
-    sitemap.ts, robots.ts          generated SEO endpoints
-    manifest.ts, feed.xml/         PWA manifest, RSS
+    tools/                 tool list, category and tool pages
+    ai-tools/              AI directory, categories and product profiles
+    activity/              repository commit graph
+    about/, contact/, privacy/, terms/, resources/, badges/, search/, sitemap/
+    articles/[slug]/, blog/[slug]/   legacy redirect handlers
+    feed.xml/, rss/        RSS routes
+    api/                   health, tools, indexnow, blog generation
+    sitemap.ts, robots.ts, manifest.ts
   components/
     layout/                header, footer, sidebar
     i18n/                  locale provider and language selector
-    tools/                 tool shell, renderer, icons, interactive bar
-    ui/                    primitives
+    search/                search dialog
+    tools/                 tool shell, renderer, icons, interaction bar, favorites strip
+    ai/                    AI directory logo helper
+    ui/                    primitives, theme provider
   lib/
     site.ts                single source of truth for URL and brand
     storage.ts             storage keys + legacy migration
     i18n/                  locales and dictionaries
     language/              detection, bidi, Unicode, Arabic helpers
+    ai-directory/          AI listings and categories
     github/activity.ts     commit-history aggregation
-    tools/                 types, registry, categories, component map
     seo/meta.ts            title/description clamping
+    search/, analytics/, crypto/, image/, hooks/, utils/
+    tools/                 types, registry, categories, component map
   tools/<category>/        one *.definition.ts and one *.tsx per tool
 scripts/                   checks, codemods, deploy helpers
 tests/                     unit tests
-public/                    static assets, llms.txt
+public/                    static assets, llms.txt, llms-full.txt, ads.txt
 .md files/                 project documentation
 ```
 
 ## Getting started
+
+Requires **Node.js 22** (the version used by Netlify and CI).
 
 ```bash
 npm install
@@ -136,14 +183,18 @@ npm run dev          # http://localhost:3000
 | `npm run verify:deploy` | Post-deploy route, sitemap and redirect checks |
 | `npm run audit:titles` | Check tool titles against the SERP length rule |
 | `npm run docs:catalog` | Regenerate `.md files/TOOLS_CATALOG.md` |
-| `npm run indexnow` | Submit changed URLs to IndexNow (requires key) |
+| `npm run indexnow` | Submit sitemap URLs to IndexNow (key lives in `scripts/submit-indexnow.mjs`) |
+| `npm run rebrand` | Rewrite retired brand strings at source |
 
 ### Environment variables
 
 | Variable | Required | Purpose |
 |---|---|---|
-| `NEXT_PUBLIC_BASE_URL` | Recommended | Canonical origin. Read only by `src/lib/site.ts`; defaults to `https://leadtools.netlify.app`. |
+| `NEXT_PUBLIC_BASE_URL` | Recommended | Canonical origin. Read by `src/lib/site.ts`; defaults to `https://leadtools.netlify.app`. |
 | `GITHUB_TOKEN` | Optional | Server-only. Raises GitHub API limits for `/activity`; never exposed to the browser. |
+| `BLOG_GENERATION_ENABLED` | Optional | Set to `true` to allow `/api/blog/generate` in production. Disabled by default. |
+| `VERIFY_BASE_URL` | Optional | Default base URL for `scripts/verify-deploy.mjs`. |
+| `SITEMAP_EXPECTED_URLS` | Optional | Expected sitemap URL count for `scripts/verify-deploy.mjs` (default 567). |
 
 No other secret keys are required to build or run the site. Do not commit
 `.env` files — they are ignored.
@@ -156,6 +207,11 @@ Netlify builds from `main` using `netlify.toml`:
 - Node version: 22
 - Next.js plugin: `@netlify/plugin-nextjs`
 
+CI (`.github/workflows/ci.yml`) runs typecheck, lint, catalogue check,
+banned-string scan, unit tests, production build and sitemap validation on
+every push and pull request to `main`. A weekly workflow
+(`automatic-updates.yml`) repeats the checks and validates the live sitemap.
+
 After a deploy, run `npm run verify:deploy` and
 `npm run verify:sitemap -- --base https://leadtools.netlify.app --check-status`.
 
@@ -163,12 +219,12 @@ After a deploy, run `npm run verify:deploy` and
 
 - `src/app/sitemap.ts` generates a canonical-only sitemap from the registry;
   empty categories are excluded and `lastModified` is omitted.
-- `src/app/robots.ts` is the only robots source (the duplicate static file was
-  removed).
+- `src/app/robots.ts` is the only robots source (no static `public/robots.txt`).
 - `public/llms.txt` and `public/llms-full.txt` describe the site for automated
   readers; llms.txt is a proposal, not a standard.
-- Per page JSON-LD: `Organization` and `WebSite` in the layout;
-  `WebApplication`, `BreadcrumbList`, `HowTo` and `FAQPage` on tools.
+- Per-page JSON-LD: `Organization` and `WebSite` in the layout;
+  `WebApplication`, `BreadcrumbList`, `HowTo` and `FAQPage` on tools
+  (`src/components/tools/tool-page.tsx`); `BreadcrumbList` on hub pages.
 - Interface translation does not create localized URLs and no hreflang is
   emitted — see `.md files/INTERNATIONAL_SEO.md` for why.
 
