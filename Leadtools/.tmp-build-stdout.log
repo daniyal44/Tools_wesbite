@@ -1,0 +1,76 @@
+
+> leadtools@0.1.0 build
+> next build
+
+▲ Next.js 16.3.8 (Turbopack)
+- Environments: .env.production, .env
+✓ Running next.config.ts took 58ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 1701ms
+  Running TypeScript ...
+  Finished TypeScript in 4.3s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/609) ...
+  Generating static pages using 7 workers (152/609) 
+  Generating static pages using 7 workers (304/609) 
+  Generating static pages using 7 workers (456/609) 
+✓ Generating static pages using 7 workers (609/609) in 9.7s
+  Finalizing page optimization ...
+
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /a8f4c2e6b10d48729548b29c01f65492.txt
+├ ○ /about
+├ ƒ /activity
+├ ○ /ai-tools
+├   /ai-tools/[category]
+│ ├ ● /ai-tools/ai-writing
+│ ├ ● /ai-tools/ai-image-generation
+│ ├ ● /ai-tools/ai-video
+│ └ ● [+20 more paths]
+├ ○ /ai-tools/categories
+├   /ai-tools/tool/[slug]
+│ ├ ● /ai-tools/tool/anthropic-claude
+│ ├ ● /ai-tools/tool/adobe-firefly
+│ ├ ● /ai-tools/tool/audiocraft-meta
+│ └ ● [+298 more paths]
+├ ƒ /api/blog/generate
+├ ƒ /api/health
+├ ƒ /api/indexnow
+├ ƒ /api/tools
+├ ƒ /articles/[slug]
+├ ƒ /badge.svg
+├ ○ /badges
+├ ƒ /blog/[slug]
+├ ○ /categories
+├ ○ /contact
+├ ƒ /feed.xml
+├ ○ /icon.png
+├ ƒ /indexnow.txt
+├ ○ /manifest.webmanifest
+├ ○ /privacy
+├ ○ /resources
+├ ○ /robots.txt
+├ ƒ /rss
+├ ○ /sitemap
+├ ○ /sitemap.xml
+├ ○ /terms
+├ ○ /tools
+├   /tools/[category]
+│ ├ ● /tools/text
+│ ├ ● /tools/developer
+│ ├ ● /tools/seo
+│ └ ● [+18 more paths]
+└   /tools/[category]/[slug]
+  ├ ● /tools/text/word-counter
+  ├ ● /tools/developer/json-formatter
+  ├ ● /tools/seo/meta-tag-generator
+  └ ● [+233 more paths]
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+
