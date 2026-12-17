@@ -37,7 +37,7 @@ Monthly EMI is calculated using the formula E = P × r × (1 + r)^n / ((1 + r)^n
 
 **Does this calculator include an amortization schedule?**
 
-Yes! Leadtools displays a complete year-by-year amortization breakdown showing opening balances, principal repaid, interest paid, and closing balances.
+Yes! LEADTOOLS displays a complete year-by-year amortization breakdown showing opening balances, principal repaid, interest paid, and closing balances.
 
 **Is my financial loan data stored on your servers?**
 

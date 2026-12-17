@@ -37,7 +37,7 @@ Google Chrome, Microsoft Edge, and Safari have native support for speech recogni
 
 **Is my audio uploaded or saved?**
 
-No. Transcription occurs directly through your browser speech recognition engine. Leadtools never stores or records your voice audio.
+No. Transcription occurs directly through your browser speech recognition engine. LEADTOOLS never stores or records your voice audio.
 
 ## Related tools
 

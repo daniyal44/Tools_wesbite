@@ -37,7 +37,7 @@ Over 35 major world currencies are supported, including USD, EUR, GBP, JPY, CAD,
 
 **Does this currency converter work offline?**
 
-Yes! Leadtools includes offline baseline rates that calculate instantly in your browser without requiring an active internet connection.
+Yes! LEADTOOLS includes offline baseline rates that calculate instantly in your browser without requiring an active internet connection.
 
 ## Related tools
 

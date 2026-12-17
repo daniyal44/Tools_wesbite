@@ -37,7 +37,7 @@ Since trimming runs locally in your web browser, file size is limited only by yo
 
 **Does trimming add any watermark?**
 
-No. Leadtools leaves your video 100% untouched and clean with zero watermarks.
+No. LEADTOOLS leaves your video 100% untouched and clean with zero watermarks.
 
 ## Related tools
 

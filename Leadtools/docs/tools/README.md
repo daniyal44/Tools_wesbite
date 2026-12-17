@@ -1,7 +1,13 @@
 # Tool Reference Index
 
-Auto-generated catalog of **213** tools. One file per tool lives in
+Auto-generated catalog of **245** tools. One file per tool lives in
 `docs/tools/<category>/<slug>.md`. Regenerate with `node scripts/generate-tool-docs.mjs`.
+
+## aeo_tools (3)
+
+- [AEO Answer Readiness Checker](aeo_tools/aeo-answer-readiness.md) — Score how well a drafted answer is set up to be used as a direct, citation-ready response.
+- [AEO FAQ Builder](aeo_tools/aeo-faq-builder.md) — Turn a draft answer into a clean FAQ-style question and answer pair with a recommended focus phrase.
+- [Direct Answer Snapshot](aeo_tools/direct-answer-snapshot.md) — Build a concise answer blurb you can use as a reference snippet for how you would phrase the core answer.
 
 ## ai (17)
 
@@ -41,7 +47,7 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Profit and Loss (P&L) & Break-Even Calculator](business/profit-loss-calculator.md) — Calculate net profit margin, operating profit, and break-even sales unit volume for businesses.
 - [Free Resume & CV Builder (Print to PDF & Word DOC)](business/resume-cv-builder.md) — Build professional ATS-friendly resumes and CVs with instant Letter/A4 live preview and PDF/DOC export.
 
-## calculators (19)
+## calculators (22)
 
 - [Age & Birthday Countdown Calculator](calculators/age-calculator.md) — Calculate exact age in years, months, days, hours, and minutes, plus next birthday countdown.
 - [Average Calculator](calculators/average-calculator.md) — Calculate mean, median, mode, range, variance, and standard deviation from a list of numbers.
@@ -51,14 +57,17 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Dice Roller & Coin Flipper](calculators/dice-roller.md) — Virtual polyhedral 3D dice roller (d4, d6, d8, d10, d12, d20, d100) and heads or tails coin flipper.
 - [Discount & Sale Price Calculator](calculators/discount-calculator.md) — Calculate sale savings, promo code discounts, and final price with tax.
 - [Fuel Cost & Trip Mileage Calculator](calculators/fuel-cost-calculator.md) — Calculate total gas cost, fuel volume needed, and passenger cost splits for road trips.
+- [GST Calculator (Inclusive & Exclusive)](calculators/gst-calculator.md) — Calculate GST, CGST, SGST, and IGST for inclusive or exclusive prices with common tax slabs.
 - [Inflation & Purchasing Power Calculator](calculators/inflation-calculator.md) — Calculate how inflation erodes purchasing power over time with year-by-year breakdowns.
 - [Loan EMI Calculator](calculators/loan-emi-calculator.md) — Calculate monthly loan EMI payments, total interest, and annual amortization schedule.
 - [Percentage Calculator](calculators/percentage-calculator.md) — Calculate percentages, percentage change, and percentage of a number.
+- [Pregnancy Due Date Calculator](calculators/pregnancy-due-date-calculator.md) — Estimate your due date from your last period or conception date, with current week and trimester.
 - [Profit Margin Calculator](calculators/profit-margin-calculator.md) — Calculate gross margin, markup, and profit amount.
 - [ROI Calculator](calculators/roi-calculator.md) — Calculate Return on Investment, net profit, and annualized ROI.
 - [Salary & Hourly Wage Calculator](calculators/salary-calculator.md) — Convert hourly wage to annual salary, monthly, bi-weekly, and take-home pay.
 - [Sales Tax & VAT Calculator](calculators/sales-tax-calculator.md) — Calculate sales tax, VAT, gross price, and net price with customizable tax rates.
 - [Scientific Calculator Online](calculators/scientific-calculator.md) — Free online scientific calculator with trigonometric, logarithmic, and exponential functions.
+- [SIP Calculator with Step-Up](calculators/sip-calculator.md) — Estimate the future value of a monthly SIP investment with optional annual step-up.
 - [Steps to Miles & Kilometers Calculator](calculators/steps-to-distance.md) — Convert walking steps to miles, kilometers, calories burned, and estimated walking time.
 - [TDEE & Calorie Burn Calculator](calculators/tdee-calculator.md) — Calculate Total Daily Energy Expenditure (TDEE), BMR, and cutting/bulking calories.
 - [Tip & Bill Split Calculator](calculators/tip-calculator.md) — Calculate restaurant tips and easily split bills evenly among friends.
@@ -71,9 +80,10 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Image Color Palette Extractor](color/color-palette-extractor.md) — Extract dominant color palettes and hex codes from any photo or graphic.
 - [Color Palette Generator & Harmony Studio](color/color-palette-generator.md) — Generate harmonic color schemes with HEX, RGB, HSL codes and contrast scores.
 
-## converters (10)
+## converters (11)
 
 - [Binary to Text & Text to Binary Converter](converters/binary-text-converter.md) — Convert plain text to 8-bit binary code (0s and 1s) and decode binary back to English text.
+- [Braille Translator (English Grade 1)](converters/braille-translator.md) — Convert English text into Unicode Braille patterns with numbers, capitals, and punctuation.
 - [Currency Converter](converters/currency-converter.md) — Free real-time currency converter across 35+ global world currencies with live rate matrix.
 - [Data Size Converter](converters/data-size-converter.md) — Convert between bytes, KB, MB, GB, TB, and more.
 - [HTML to Markdown Converter](converters/html-to-markdown.md) — Convert HTML code into clean, well-formatted Markdown in real time.
@@ -93,7 +103,7 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Timestamp Converter](date-time/timestamp-converter.md) — Convert between Unix timestamps and human-readable dates.
 - [Time Zone Converter & Meeting Planner](date-time/timezone-converter.md) — Interactive world clock and 24-hour time scrubber to convert timezones and plan global meetings.
 
-## developer (27)
+## developer (30)
 
 - [Base64 Encoder/Decoder](developer/base64.md) — Encode and decode Base64 strings.
 - [Chmod Permissions Calculator](developer/chmod-calculator.md) — Calculate Linux / Unix chmod file permissions in numeric (octal) and symbolic notation.
@@ -109,8 +119,10 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [CSS Neumorphism (Soft UI) Generator](developer/css-neumorphism-generator.md) — Design soft UI / neumorphic components with realistic dual-shadow highlights and CSS code export.
 - [CSV to JSON Converter](developer/csv-json-converter.md) — Convert CSV to JSON and JSON to CSV with correct quote and delimiter handling.
 - [cURL to Fetch & Axios Converter](developer/curl-to-fetch-converter.md) — Convert raw cURL commands instantly into JavaScript Fetch, Axios, Python Requests, and Go HTTP client code.
+- [.gitignore Generator](developer/gitignore-generator.md) — Combine ignore rules for Node, Next.js, Python, Java, Go, Rust, editors, OS files and secrets.
 - [Hash Generator](developer/hash-generator.md) — Generate MD5, SHA-1, SHA-256, and SHA-512 hashes.
 - [HTML Entity Encoder & Decoder](developer/html-entity-encoder.md) — Encode special characters into HTML entities or decode entities back into raw text.
+- [HTTP Header Analyzer](developer/http-header-analyzer.md) — Parse response headers and check CSP, HSTS, framing, CORS, cookies and caching flags.
 - [JSON Formatter](developer/json-formatter.md) — Format, minify, and validate JSON data.
 - [JSON to TypeScript Converter](developer/json-to-typescript.md) — Convert JSON objects into strongly-typed TypeScript interfaces and types automatically.
 - [JWT Decoder](developer/jwt-decoder.md) — Decode JSON Web Tokens and view claims.
@@ -120,6 +132,7 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [SQL Formatter & Beautifier](developer/sql-formatter.md) — Format, indent, and beautify messy SQL queries with uppercase keyword styling.
 - [IPv4 CIDR Subnet Calculator](developer/subnet-calculator.md) — Calculate network ranges, broadcast IP, netmask, wildcard, and usable host capacity from any CIDR.
 - [URL Encoder / Decoder & Query Parser](developer/url-encoder.md) — Encode, decode URLs and query parameters with real-time parameter breakdown.
+- [User-Agent Parser](developer/user-agent-parser.md) — Identify browser, version, rendering engine, operating system and device from a UA string.
 - [XML Formatter & Validator](developer/xml-formatter.md) — Beautify, minify, and validate XML with adjustable indentation — all in your browser.
 - [YAML to JSON & JSON to YAML Converter](developer/yaml-json-converter.md) — Bi-directional converter between YAML and JSON formats with real-time syntax validation.
 
@@ -129,16 +142,23 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [GPA & Grade Point Calculator](education/gpa-calculator.md) — Calculate semester and cumulative Grade Point Average (GPA) on standard 4.0 scale.
 - [Realistic Handwriting & Notes Generator](education/handwriting-generator.md) — Convert typed digital text into realistic handwritten notes on lined paper with custom ink and font styles.
 
-## generators (6)
+## generators (7)
 
 - [Barcode Generator (Code 128)](generators/barcode-generator.md) — Free online Code 128 barcode generator with instant PNG and SVG vector download.
 - [Bulk QR Code Generator](generators/bulk-qr-generator.md) — Generate hundreds of QR codes at once — one per line — and download them all.
 - [Password Generator](generators/password-generator.md) — Generate secure, random passwords.
 - [QR Code Generator](generators/qr-code-generator.md) — Generate custom QR codes for URLs and text.
+- [Random Name Picker Wheel](generators/random-name-picker.md) — Spin a wheel to pick a random winner from a list of names or options.
 - [Random Number Generator](generators/random-number-generator.md) — Generate random numbers in any range — integers or decimals, unique or repeatable.
 - [UUID Generator](generators/uuid-generator.md) — Generate universally unique identifiers (UUIDs).
 
-## image (38)
+## geo_tools (3)
+
+- [AI Search Readiness Checklist](geo_tools/ai-search-readiness-checklist.md) — Walk through a practical checklist of on-page and content signals that often matter for AI-visible answers and citations.
+- [GEO Citation Prompt Tester](geo_tools/geo-citation-prompt-tester.md) — Test how well a draft answer invites a citation by being specific, sourced, and easy to quote.
+- [GEO Entity Prompt Tester](geo_tools/geo-entity-prompt-tester.md) — Check how clearly a page or draft defines its main entity and related entities for AI-visible content.
+
+## image (39)
 
 - [ASCII Art & Text Banner Generator](image/ascii-art-generator.md) — Convert plain text headlines or images into retro ASCII character art and banners.
 - [Aspect Ratio Calculator](image/aspect-ratio-calculator.md) — Calculate dimensions and scale images, videos, and screens across standard aspect ratios.
@@ -169,6 +189,7 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [JPG to WebP Converter](image/jpg-to-webp.md) — Convert JPG/JPEG images to WebP for smaller, faster-loading files.
 - [Lottie & TGS to GIF Converter (Ezgif Lottie to GIF)](image/lottie-to-gif.md) — Convert Lottie JSON and Telegram TGS vector animations into animated GIF or WebM format.
 - [Meme Generator Online](image/meme-generator.md) — Create funny memes online with custom top and bottom text, font styles, and templates.
+- [Passport Photo Maker (Resize & Crop)](image/passport-photo-maker.md) — Crop and resize a photo to common passport and visa photo sizes in pixels.
 - [PNG to ICO Converter](image/png-to-ico.md) — Turn a PNG into a multi-resolution Windows .ico favicon file.
 - [PNG to JPG Converter](image/png-to-jpg.md) — Convert PNG images to JPG/JPEG with adjustable quality — batch supported.
 - [PNG to WebP Converter](image/png-to-webp.md) — Convert PNG images to modern WebP for much smaller files — transparency preserved.
@@ -179,6 +200,11 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [WebP to JPG Converter](image/webp-to-jpg.md) — Convert WebP images to universally-compatible JPG/JPEG files.
 - [WebP to PNG Converter](image/webp-to-png.md) — Convert WebP images to widely-compatible PNG — transparency preserved.
 
+## keyword_research (2)
+
+- [Keyword Density Checker](keyword_research/keyword-density-checker.md) — Check how often target keywords appear in pasted content and spot over-optimized pages.
+- [Keyword Idea Generator](keyword_research/keyword-idea-generator.md) — Turn one seed phrase into a brainstormed list of long-tail keyword ideas and content angles.
+
 ## marketing (4)
 
 - [Bulk Personalized Email Outreach Generator](marketing/bulk-email-generator.md) — Generate personalized bulk email templates with variables, merge tags, and TXT/CSV batch exports.
@@ -186,8 +212,9 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [UTM Link Builder](marketing/utm-builder.md) — Generate trackable URLs with UTM parameters.
 - [YouTube Title, Tag & SEO Generator](marketing/youtube-tag-generator.md) — Generate high-CTR video titles, ranking YouTube tags, viral hashtags, and SEO descriptions.
 
-## pdf (9)
+## pdf (11)
 
+- [Compress PDF (Reduce File Size)](pdf/compress-pdf.md) — Shrink a PDF file size by re-rendering pages as compressed images, fully in your browser.
 - [Crop PDF Online (Ezgif PDF Cropper)](pdf/crop-pdf.md) — Crop PDF page margins, trim white space, or crop to custom bounding boxes online.
 - [PDF Merge & Combine Tool](pdf/pdf-merge-split.md) — Merge multiple PDF documents client-side without uploading to any remote server.
 - [PDF Metadata Editor & Inspector](pdf/pdf-metadata-editor.md) — View, edit, or remove Title, Author, Subject, and Keywords metadata from PDF files.
@@ -197,26 +224,32 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [PDF to Text Extractor](pdf/pdf-to-text.md) — Extract plain text, words, and content from PDF documents directly in browser.
 - [PDF Watermark Applier](pdf/pdf-watermark.md) — Add custom security text watermarks or stamps to PDF documents in your browser.
 - [Protect PDF with Password](pdf/protect-pdf.md) — Encrypt and password-protect confidential PDF files directly in your browser.
+- [Text to PDF Converter](pdf/text-to-pdf.md) — Turn plain text or notes into a clean, downloadable PDF with page size and font options.
 
-## productivity (6)
+## productivity (8)
 
 - [Bulk File Renamer (Ezgif Bulk Renamer)](productivity/bulk-rename.md) — Rename hundreds of files at once with prefixes, numbering, find & replace, and case conversions.
 - [Coin Flip Simulator (3D Heads or Tails)](productivity/coin-flip.md) — Realistic 3D animated coin flipper with streak tracking, fair cryptographic RNG, and multi-coin batch mode.
+- [Online Stopwatch with Laps](productivity/online-stopwatch.md) — Start, pause, and record lap splits with hundredth-of-a-second precision in your browser.
 - [Pomodoro Timer](productivity/pomodoro-timer.md) — Focus timer with work/break cycles, session tracking, and an alert chime.
 - [Digital Signature Pad (Draw & Download PNG)](productivity/signature-pad.md) — Smooth online canvas to draw digital signatures with custom pen stroke width, colors, and transparent PNG download.
 - [Agile Sprint Retrospective Board](productivity/sprint-retro-board.md) — Collaborate and organize agile sprint retrospectives with voting, categories, and report exports.
 - [3D STL File Viewer & Inspector](productivity/stl-viewer.md) — Preview, rotate, and inspect 3D STL CAD models in browser without any plugins.
+- [Typing Speed Test (WPM)](productivity/typing-speed-test.md) — Measure your typing speed in words per minute and accuracy with a 15, 30, or 60 second test.
 
 ## security (2)
 
 - [HMAC Generator (SHA-256, SHA-384, SHA-512)](security/hmac-generator.md) — Generate keyed-hash message authentication codes (HMAC) using the browser Web Crypto API.
 - [Password Strength Checker](security/password-strength.md) — Test the strength and security of your passwords.
 
-## seo (11)
+## seo (14)
 
+- [Canonical & Meta Tag Checker](seo/canonical-tag-checker.md) — Audit canonical, robots, viewport, Open Graph, hreflang and structured data in pasted page HTML.
 - [Social Media & SEO Hashtag Generator](seo/hashtag-generator.md) — Generate trending hashtags for Instagram, TikTok, LinkedIn, and YouTube by topic with limit counters.
+- [Heading Structure Analyzer](seo/heading-structure-analyzer.md) — Check H1–H6 order, skipped levels, empty headings and repeated text in pasted HTML or Markdown.
 - [Hreflang Tags & International SEO Generator](seo/hreflang-generator.md) — Generate valid multi-language and regional hreflang tags for global SEO.
 - [Keyword Density & N-Gram Analyzer](seo/keyword-density-analyzer.md) — Analyze 1-word, 2-word, and 3-word keyword density with SEO stuffing alerts.
+- [llms.txt Generator](seo/llms-txt-generator.md) — Build an llms.txt file describing your site, its main pages and optional links.
 - [Meta Tag Generator](seo/meta-tag-generator.md) — Generate HTML meta tags for SEO optimization.
 - [Open Graph Generator](seo/og-generator.md) — Generate Open Graph and Twitter Card tags.
 - [Robots.txt Generator](seo/robots-txt-generator.md) — Generate robots.txt files for search engine crawlers.
@@ -226,7 +259,7 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Twitter / X Card Preview & Meta Generator](seo/twitter-card-preview.md) — Preview and generate Twitter / X summary and summary_large_image card meta tags.
 - [URL Cleaner & Tracking Stripper](seo/url-cleaner.md) — Remove UTM tags, tracking parameters, fbclid, and click IDs from web links.
 
-## text (21)
+## text (22)
 
 - [Bionic Reading Converter](text/bionic-reading-converter.md) — Convert any text into high-focus Bionic Reading format to boost speed and comprehension.
 - [Bulk Find & Replace](text/bulk-find-replace.md) — Replace one or many terms across large blocks of text at once, with case, whole-word and regex options.
@@ -238,6 +271,7 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Markdown Table Generator](text/markdown-table-generator.md) — Interactive visual spreadsheet editor to generate clean Markdown and HTML tables.
 - [Readability Score & Grade Level Calculator](text/readability-calculator.md) — Calculate Flesch Reading Ease, Flesch-Kincaid Grade Level, and reading metrics.
 - [Remove Duplicate Lines](text/remove-duplicate-lines.md) — Remove duplicate lines from a list, with case, trim, sort, and keep-first/last options.
+- [Remove Line Breaks](text/remove-line-breaks.md) — Join text copied from a PDF or spreadsheet into paragraphs or a single line.
 - [URL Slug Generator](text/slug-generator.md) — Convert article titles and headlines into clean, SEO-friendly kebab-case URL slugs.
 - [Slug to Title & Heading Converter](text/slug-to-title-converter.md) — Convert URL slugs, snake_case, and kebab-case into clean, grammatical titles.
 - [Stylish Text & Fancy Font Generator](text/stylish-text-generator.md) — Convert regular text into 18+ aesthetic Unicode fonts, cursive script, gothic fraktur, and cute bio styles.
@@ -249,6 +283,13 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Whitespace & Line Cleaner](text/whitespace-cleaner.md) — Remove extra spaces, blank lines, tabs, and line breaks from messy text.
 - [Word Counter](text/word-counter.md) — Count words, characters, sentences, and more.
 - [Zalgo Glitch & Cursed Text Generator](text/zalgo-glitch-text-generator.md) — Generate eerie glitch, corrupted, and cursed Zalgo text with chaos controls.
+
+## translation (4)
+
+- [Arabic & Urdu Diacritics Remover](translation/arabic-diacritics-remover.md) — Strip harakat and tatweel from Arabic or Urdu text, with optional letter normalisation.
+- [Language Detector](translation/language-detector.md) — Estimate the language of a text from its script and common words, offline in your browser.
+- [RTL Text Formatter](translation/rtl-text-formatter.md) — Fix the punctuation and numbering of Arabic, Urdu and Hebrew text with explicit bidi marks.
+- [Unicode Text Inspector](translation/unicode-text-inspector.md) — Inspect every character: code points, UTF-8 and UTF-16 size, script and Unicode category.
 
 ## video (17)
 
@@ -269,3 +310,9 @@ Auto-generated catalog of **213** tools. One file per tool lives in
 - [Online MP4 Converter (Ezgif Video to MP4)](video/video-to-mp4.md) — Convert WebM, MOV, MKV, AVI, and FLV video files into universally compatible MP4 video.
 - [Video to PNG Converter (Lossless Frame Extractor)](video/video-to-png.md) — Extract uncompressed, lossless PNG pictures and frames from MP4, WebM, and MOV videos with zero quality loss.
 - [Video Trimmer & Cutter (No Upload)](video/video-trimmer.md) — Cut and trim video clips online directly in your browser with interactive start/end scrubbers.
+
+## website_auditing (3)
+
+- [Broken Link Checker](website_auditing/broken-link-checker.md) — Paste a list of URLs and find which ones look unreachable before you publish a page or a sitemap.
+- [Indexability Checker](website_auditing/indexability-checker.md) — Check whether a page is likely to be indexable based on common robots and meta signals you paste.
+- [Redirect Checker](website_auditing/redirect-checker.md) — Follow a URL through its redirects and show the final destination, status codes, and chain length.

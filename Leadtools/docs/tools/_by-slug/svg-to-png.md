@@ -37,7 +37,7 @@ Because SVGs are mathematical vectors, scaling them up (2x, 4x, 8x) before rende
 
 **Can I keep transparent backgrounds?**
 
-Yes! Leadtools preserves transparent alpha channels by default, or allows you to fill the background with white or custom colors.
+Yes! LEADTOOLS preserves transparent alpha channels by default, or allows you to fill the background with white or custom colors.
 
 ## Related tools
 

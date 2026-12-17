@@ -37,7 +37,7 @@ Chronological age compares the birth date directly against today’s date, facto
 
 **Does this calculator find my birth day of the week and zodiac?**
 
-Yes! Leadtools automatically determines the exact day of the week you were born on (e.g. Tuesday) and your astrological zodiac sign.
+Yes! LEADTOOLS automatically determines the exact day of the week you were born on (e.g. Tuesday) and your astrological zodiac sign.
 
 ## Related tools
 

@@ -5,11 +5,11 @@ import assert from 'node:assert/strict';
 // component logic so we can regression-test the contracts without importing
 // React components in a Node test environment.
 
-function expandSeed(seed) {
+function expandSeed(seed: string): string[] {
   const trimmed = String(seed).trim();
   if (!trimmed) return [];
 
-  const patterns = [
+  const patterns: Array<(s: string) => string[]> = [
     (s) => ['how to ' + s, 'how to use ' + s, 'how to choose ' + s, 'how to fix ' + s, 'how to start ' + s],
     (s) => ['what is ' + s, 'what is ' + s + ' used for', 'what is the best ' + s, 'what makes a good ' + s],
     (s) => {
@@ -28,7 +28,7 @@ function expandSeed(seed) {
     (s) => [s + ' mistakes', 'common ' + s + ' problems', 'avoid ' + s + ' errors', s + ' tips'],
   ];
 
-  const results = new Set();
+  const results = new Set<string>();
   for (const pattern of patterns) {
     for (const phrase of pattern(trimmed)) results.add(phrase);
   }
@@ -36,7 +36,7 @@ function expandSeed(seed) {
   return Array.from(results).slice(0, 120);
 }
 
-function buildQuestions(seed) {
+function buildQuestions(seed: string): string[] {
   const base = [
     'how does ' + seed + ' work',
     'why use ' + seed,
@@ -47,7 +47,14 @@ function buildQuestions(seed) {
   return base.map((q) => q.trim()).filter(Boolean);
 }
 
-function topN(text, n) {
+interface TopNEntry {
+  phrase: string;
+  count: number;
+  density: number;
+  words: 1 | 2 | 3;
+}
+
+function topN(text: string, n: number): TopNEntry[] {
   const tokens = text
     .toLowerCase()
     .replace(/[^a-z0-9\s'-]/g, ' ')
@@ -57,9 +64,9 @@ function topN(text, n) {
   const totalWords = tokens.length;
   if (totalWords === 0) return [];
 
-  const single = {};
-  const bigram = {};
-  const trigram = {};
+  const single: Record<string, number> = {};
+  const bigram: Record<string, number> = {};
+  const trigram: Record<string, number> = {};
 
   for (let i = 0; i < tokens.length; i++) {
     const word = tokens[i];
@@ -72,16 +79,23 @@ function topN(text, n) {
     if (prev && prev2) trigram[prev2 + ' ' + prev + ' ' + word] = (trigram[prev2 + ' ' + prev + ' ' + word] || 0) + 1;
   }
 
-  const rows = [
-    ...Object.entries(single).map(([phrase, count]) => ({ phrase, count, density: (count / totalWords) * 100, words: 1 })).sort((a, b) => b.count - a.count),
-    ...Object.entries(bigram).map(([phrase, count]) => ({ phrase, count, density: (count / totalWords) * 100, words: 2 })).sort((a, b) => b.count - a.count),
-    ...Object.entries(trigram).map(([phrase, count]) => ({ phrase, count, density: (count / totalWords) * 100, words: 3 })).sort((a, b) => b.count - a.count),
+  const rows: TopNEntry[] = [
+    ...Object.entries(single).map(([phrase, count]) => ({ phrase, count, density: (count / totalWords) * 100, words: 1 }) as TopNEntry).sort((a, b) => b.count - a.count),
+    ...Object.entries(bigram).map(([phrase, count]) => ({ phrase, count, density: (count / totalWords) * 100, words: 2 }) as TopNEntry).sort((a, b) => b.count - a.count),
+    ...Object.entries(trigram).map(([phrase, count]) => ({ phrase, count, density: (count / totalWords) * 100, words: 3 }) as TopNEntry).sort((a, b) => b.count - a.count),
   ];
 
   return rows.slice(0, n);
 }
 
-function targetRows(text, targets) {
+interface TargetRow {
+  phrase: string;
+  count: number;
+  density: number;
+  words: number;
+}
+
+function targetRows(text: string, targets: string[]): TargetRow[] {
   const lower = text.toLowerCase();
   const totalWords = text.match(/\b\w+\b/g)?.length || 0;
   if (totalWords === 0) return [];
@@ -118,9 +132,9 @@ function targetRows(text, targets) {
     .sort((a, b) => b.count - a.count);
 }
 
-function likelyKind(phrase) {
+function likelyKind(phrase: string): string {
   const lower = phrase.toLowerCase();
-  const kindHints = [
+  const kindHints: Array<{ pattern: RegExp; label: string }> = [
     { pattern: /\b(api|library|framework|tool|platform|service|app|application|plugin|package|module|extension|sdk|cli)\b/i, label: 'Tech product or service' },
     { pattern: /\b(company|business|startup|firm|corp|agency|organization|institute|university|school|team)\b/i, label: 'Organization' },
     { pattern: /\b(city|town|city|state|country|region|district|neighborhood|metro|area|location|place|metropolitan)\b/i, label: 'Place or region' },
@@ -138,9 +152,9 @@ function likelyKind(phrase) {
   return 'General topic or noun';
 }
 
-function context(phrase) {
+function context(phrase: string): string {
   const lower = phrase.toLowerCase();
-  const contextHints = [
+  const contextHints: Array<{ pattern: RegExp; label: string }> = [
     { pattern: /\b(for|by|from|in|on|with|about|around|near|under|after|before|during|since|until|between|among|across|throughout|across|versus|compared|popular|common|trending|recommended|used|built|designed|created|developed|maintained|owned|operated|based|certified|approved|verified|used by|used for|known for|best for|ideal for|aimed at|targeted at|optimized for|available for|available in|available on|available at|launched|released|updated|maintained|supported|integrated|connected|linked|related|similar|part of|type of|category|consisting|including|such as|for example|like|e\.g|i\.e|as|when|where|why|how)\b/i, label: 'Mentioned with context cues' },
     { pattern: /\b(https?|http|url|link|source|reference|citation|quote|mention|page|site|domain|website|blog|article|post|guide|book|report|document|profile|home|about|contact|search|directory|list|catalog|directory|index|database|repository|wiki|forum|community|group|channel|account|profile|landing|page|url|href|src|link|resource|reference|citation)\b/i, label: 'May reference a source, page, or account' },
     { pattern: /\b(price|cost|paid|free|charge|fee|rate|value|worth|estimate|approximate|roughly|about|around|approximately|average|typical|usual|standard|normal|common|popular|trending|best|top|recommended|review|pros|cons|advantage|disadvantage|comparison|vs|versus|alternative|similar|different|unlike|like|same|equal|greater|less|higher|lower|more|fewer|small|large|big|long|short|fast|slow|easy|hard|simple|complex|basic|advanced|professional|commercial|enterprise|business|power|strength|weakness|limitation|risk|problem|issue|bug|error|warning|caution|note|tip|advice|suggestion|recommendation|preference|usage|use|used|using|used for|used by|by|for|in|on|with|about|around|near|under|after|before|during|since|until|between|among|across|throughout|across|versus|compared)\b/i, label: 'Mentioned with descriptive detail' },
@@ -152,10 +166,16 @@ function context(phrase) {
   return 'Limited context detected';
 }
 
-function extractEntities(text) {
+interface Entity {
+  phrase: string;
+  likelyKind: string;
+  context: string;
+}
+
+function extractEntities(text: string): Entity[] {
   const sentences = text.split(/[.!?]+/).filter(Boolean);
-  const seen = new Set();
-  const entities = [];
+  const seen = new Set<string>();
+  const entities: Entity[] = [];
 
   for (const sentence of sentences) {
     const words = sentence.trim().split(/\s+/).filter(Boolean);
@@ -188,12 +208,12 @@ function extractEntities(text) {
   return entities.slice(0, 30);
 }
 
-function firstSentence(text) {
+function firstSentence(text: string): string {
   const s = text.split(/[.!?]+/).find(Boolean);
   return s ? s.trim() : '';
 }
 
-function summarize(text) {
+function summarize(text: string): string {
   const s = firstSentence(text);
   if (!s) return '';
   const words = s.split(/\s+/).filter(Boolean);
@@ -201,7 +221,7 @@ function summarize(text) {
   return words.slice(0, 24).join(' ') + ' …';
 }
 
-function definitionLine(text) {
+function definitionLine(text: string): string {
   const lower = text.toLowerCase();
   const match = /^(the|this is|that|it|answer|summary|definition|in short|basically|generally|on average|usually|typically|to |for |a |an )/i.exec(lower);
   if (match) {
@@ -215,7 +235,7 @@ function definitionLine(text) {
   return 'This is ' + s + '.';
 }
 
-function blurb(text) {
+function blurb(text: string): string {
   const s = firstSentence(text);
   if (!s) return '';
   const words = s.split(/\s+/).filter(Boolean);
@@ -223,7 +243,7 @@ function blurb(text) {
   return words.slice(0, 26).join(' ') + ' …';
 }
 
-function suggestQuestion(text) {
+function suggestQuestion(text: string): string {
   const lower = text.toLowerCase();
   if (/how to/i.test(lower)) return 'How do I do that?';
   if (/what is/i.test(lower) || /are you/i.test(lower)) return 'What is this?';
@@ -240,7 +260,7 @@ function suggestQuestion(text) {
   return 'How would you explain this briefly?';
 }
 
-function buildFaqAnswer(text) {
+function buildFaqAnswer(text: string): string {
   const lower = text.toLowerCase();
   const sentences = text.split(/[.!?]+/).filter(Boolean);
 
@@ -251,9 +271,9 @@ function buildFaqAnswer(text) {
   return mainWords.slice(0, 22).join(' ').slice(0, 200) + (mainWords.slice(0, 22).join(' ').length >= 200 ? ' …' : '');
 }
 
-function suggestFocus(text) {
+function suggestFocus(text: string): string {
   const words = text.toLowerCase().split(/\s+/).filter((w) => w.length > 3 && !/^(the|this|that|with|from|what|when|where|which|would|should|could|might|about|into|over|under|after|before|between|through|during|without|within|including|according|because|although|whereas|whether|while|until|unless|since|once)/i.test(w));
-  const freq = {};
+  const freq: Record<string, number> = {};
   for (const w of words) freq[w] = (freq[w] || 0) + 1;
   const sorted = Object.entries(freq).filter(([, count]) => count >= 2).sort((a, b) => b[1] - a[1]);
   if (sorted.length > 0) return sorted[0][0];
@@ -261,7 +281,12 @@ function suggestFocus(text) {
   return longPhrase || 'topic';
 }
 
-function analyzeAeo(text) {
+interface AeoSnapshot {
+  score: number;
+  criteria: Array<{ label: string; status: string; note?: string }>;
+}
+
+function analyzeAeo(text: string): AeoSnapshot {
   if (!text.trim()) {
     return { score: 0, criteria: [{ label: 'Input', status: 'fail', note: 'Paste a draft answer first.' }] };
   }
@@ -270,8 +295,7 @@ function analyzeAeo(text) {
   const sentences = text.split(/[.!?]+/).filter(Boolean);
   const firstSentence_ = sentences[0] || '';
   const wordCount = text.match(/\b\w+\b/g)?.length || 0;
-  const uniqueWords = new Set(text.toLowerCase().split(/\s+/).filter(Boolean));
-  const criteria = [];
+  const criteria: Array<{ label: string; status: string; note?: string }> = [];
 
   const startsWithDirectAnswer = /^(the|this is|yes|no|it is|it's|answer|summary|definition|in short|basically|generally|on average|usually|typically|to |for |a |an )/i.test(firstSentence_.trim());
   criteria.push({
@@ -322,9 +346,15 @@ function analyzeAeo(text) {
   return { score, criteria };
 }
 
-function analyzeIndex(markup) {
+interface IndexFinding {
+  label: string;
+  status: string;
+  detail?: string;
+}
+
+function analyzeIndex(markup: string): IndexFinding[] {
   const lower = markup.toLowerCase();
-  const findings = [];
+  const findings: IndexFinding[] = [];
 
   if (!markup.trim()) {
     return [{ label: 'Input', status: 'fail', detail: 'Paste some HTML or directives first.' }];

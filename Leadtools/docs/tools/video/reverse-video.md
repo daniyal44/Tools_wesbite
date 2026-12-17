@@ -41,7 +41,7 @@ Our exporter maintains original frame resolution and high bitrate encoding to mi
 
 **Is it free with no watermark?**
 
-Yes! Leadtools adds zero watermarks, imposes no signups, and processes everything locally on your computer.
+Yes! LEADTOOLS adds zero watermarks, imposes no signups, and processes everything locally on your computer.
 
 ## Related tools
 

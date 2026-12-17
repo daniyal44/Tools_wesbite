@@ -37,7 +37,7 @@ Standard cron expressions consist of five fields separated by spaces: Minute (0-
 
 **Can I choose from popular schedule presets?**
 
-Yes! Leadtools includes quick presets for "Every minute", "Every 15 minutes", "Daily at midnight", "Weekdays at 9 AM", and more.
+Yes! LEADTOOLS includes quick presets for "Every minute", "Every 15 minutes", "Daily at midnight", "Weekdays at 9 AM", and more.
 
 ## Related tools
 

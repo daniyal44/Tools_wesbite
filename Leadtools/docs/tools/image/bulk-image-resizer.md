@@ -37,7 +37,7 @@ There is no hard server limit because everything runs in your browser. Practical
 
 **Do my images get uploaded anywhere?**
 
-No. Images are decoded and resized with the HTML5 Canvas API inside your tab. Nothing is transmitted to Leadtools or any third party.
+No. Images are decoded and resized with the HTML5 Canvas API inside your tab. Nothing is transmitted to LEADTOOLS or any third party.
 
 **How do I keep the aspect ratio when resizing in bulk?**
 

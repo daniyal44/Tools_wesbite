@@ -33,7 +33,7 @@ Turn your source code snippets into gorgeous, shareable images with customizable
 
 **Is this an alternative to Ray.so and Carbon?**
 
-Yes! Leadtools Code to Image provides stunning code card exports with customizable padding, multiple IDE themes, window dots, and vibrant gradients without watermarks.
+Yes! LEADTOOLS Code to Image provides stunning code card exports with customizable padding, multiple IDE themes, window dots, and vibrant gradients without watermarks.
 
 **Can I copy the generated code card directly to clipboard?**
 

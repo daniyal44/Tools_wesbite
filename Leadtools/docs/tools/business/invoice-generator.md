@@ -33,7 +33,7 @@ Create clean, professional commercial invoices in seconds. Customize sender and 
 
 **Is this invoice generator really 100% free with no watermarks?**
 
-Yes! Leadtools produces clean, unbranded, watermark-free invoices ready for immediate client billing.
+Yes! LEADTOOLS produces clean, unbranded, watermark-free invoices ready for immediate client billing.
 
 **Are my clients or billing data stored on your servers?**
 

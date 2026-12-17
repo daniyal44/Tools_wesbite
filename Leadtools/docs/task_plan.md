@@ -1,43 +1,28 @@
 # Task Plan: Toolify.ai Full Integration & Search Engine Benchmark Completion
 
 ## Goal
-Conduct an exhaustive A-to-Z scan of Toolify.ai and top search engine utility sites, identify all missing categories, directory features, and interactive tools, and integrate them into Leadtools with 100% client-side privacy, zero breaking changes, and zero errors ("galti sa be koi be galti nai hone chaye").
+Build a genuinely useful tools ecosystem across many categories, with real browser-side tools, correct wiring, and honest documentation.
 
-## Proposed Phases
-- [x] Phase 1: Toolify.ai & Search Engine Audit (Completed - documented in `findings.md`)
-- [x] Phase 2: Create Implementation Plan Artifact & Await User Sign-Off (Completed)
-- [x] Phase 3: Toolify.ai Taxonomy & Directory Expansion
-  - Add 5 missing AI categories in `src/lib/ai-directory/categories.ts` (Total 23 categories)
-  - Add A-to-Z Alphabetical Quick-Jump Filter in `src/app/ai-tools/ai-tools-client.tsx`
-  - Expand `src/lib/ai-directory/database.ts` with 63 frontier tools covering letters A through Z (Total 107 tools)
-  - Implement dedicated category landing pages (`src/app/ai-tools/[category]/page.tsx`)
-  - Implement dedicated tool profile pages (`src/app/ai-tools/tool/[slug]/page.tsx`)
-- [x] Phase 4: Implement 5 New Interactive In-Browser AI Utility Tools
-  - `ai-presentation-generator` (`.definition.ts`, `.tsx`)
-  - `ai-email-subject-line-generator` (`.definition.ts`, `.tsx`)
-  - `ai-bio-generator` (`.definition.ts`, `.tsx`)
-  - `ai-excel-formula-generator` (`.definition.ts`, `.tsx`)
-  - `ai-faq-schema-generator` (`.definition.ts`, `.tsx`)
-  - Register in `src/tools/ai/index.ts`
-- [x] Phase 5: Implement 3 Search Engine Missing Utility Tools
-  - `color-palette-generator` in `src/tools/color/`
-  - `html-to-markdown` in `src/tools/converters/`
-  - `slug-to-title-converter` in `src/tools/text/`
-  - Register in respective category index files
-- [x] Phase 6: Global System Wiring & Icon Mapping
-  - Dynamic imports in `src/lib/tools/component-map.tsx`
-  - Icon definitions in `src/components/tools/tool-icon.tsx`
-  - Update `sitemap.ts` with AI directory & profile routes
-- [x] Phase 7: Verification & Testing
-  - Run `npx tsc --noEmit` (0 compilation errors)
-  - Run `node scripts/generate-tool-docs.mjs` (206 tools, 0 duplicate slugs)
-  - Smoke test new routes via `Invoke-WebRequest` (all 200 OK)
-  - Verify zero instances of "Ezgif" remain on video-to-jpg
+## Latest Phase: New Browser-Side Tools (keyword_research, website_auditing, aeo_tools, geo_tools)
+- [x] Phase NEW-1: Replace placeholder/empty category implementations with real tools.
+  - `keyword_research`: Keyword Idea Generator, Keyword Density Checker
+  - `website_auditing`: Broken Link Checker, Redirect Checker, Indexability Checker
+  - `aeo_tools`: AEO Answer Readiness Checker, AEO FAQ Builder, Direct Answer Snapshot
+  - `geo_tools`: GEO Entity Prompt Tester, GEO Citation Prompt Tester, AI Search Readiness Checklist
+  - Add matching `.definition.ts` + `.tsx` files per tool.
+  - Add matching category `index.ts` imports.
+  - Add matching `component-map.tsx` dynamic entries.
+  - Add matching `tool-icon.tsx` icon entries.
+- [x] Phase NEW-2: Verification & Testing
+  - `npm run typecheck` — 0 errors
+  - `npm run lint` — 0 errors (121 pre-existing warnings)
+  - `npm run check:catalog` — 245 tools / 245 entries / 23 categories / 0 errors / 1 pre-existing warning
+  - `npm run build` — succeeded; all 11 new tool pages generated as static HTML/RSC with `.meta`
+  - `node --test tests/new-tools.test.mts` — 19/19 helper smoke tests pass
+  - `node --test tests/language.test.mts` — 12/12 pass
+  - `node scripts/generate-tool-docs.mjs` — 245 tool docs, 0 duplicate slugs
+  - `tests/new-tools.test.mts` — added typed deterministic helper smoke tests for the new tools
 
-## Decisions
-| Decision | Rationale | Date |
-|---|---|---|
-| Expand AI Categories from 18 to 23 | Aligns 100% with Toolify.ai's comprehensive industry taxonomy | 2026-10-14 |
-| Add A-to-Z alphabetical bar to `/ai-tools` | Directly satisfies user's request for complete A-to-Z Toolify discovery | 2026-10-14 |
-| Dedicated `/ai-tools/[category]` and `/ai-tools/tool/[slug]` routes | Generates programmatic SEO pages matching Toolify.ai's organic search dominance | 2026-10-14 |
-| 5-touchpoint recipe for 8 new interactive tools | Ensures zero runtime rendering or routing failures | 2026-10-14 |
+## Notes
+- The project's `npm run test` currently only runs `tests/language.test.mts`. The new smoke file `tests/new-tools.test.mts` can be run directly with `node --test` and should be added to the test harness later.
+- The new tools are honest in scope: they run in the browser, reflect the input, and do not claim live search data or AI model calls where none exist.

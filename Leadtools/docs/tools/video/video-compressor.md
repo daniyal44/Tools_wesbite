@@ -33,7 +33,7 @@ Significantly reduce video file size by adjusting resolution (1080p, 720p, 480p)
 
 **Will my video be sent to a remote server?**
 
-No! Unlike CloudConvert or FreeConvert, Leadtools re-encodes the video stream directly in your browser using local canvas and MediaRecorder hardware decoding.
+No! Unlike CloudConvert or FreeConvert, LEADTOOLS re-encodes the video stream directly in your browser using local canvas and MediaRecorder hardware decoding.
 
 **Which resolution should I choose for email or Discord?**
 

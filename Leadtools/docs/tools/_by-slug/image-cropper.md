@@ -37,7 +37,7 @@ No! All cropping and image rendering occurs 100% locally on your computer inside
 
 **Does this cropper maintain image quality?**
 
-Yes! Leadtools crops directly from the original full-resolution image pixels to preserve maximum sharpness.
+Yes! LEADTOOLS crops directly from the original full-resolution image pixels to preserve maximum sharpness.
 
 ## Related tools
 

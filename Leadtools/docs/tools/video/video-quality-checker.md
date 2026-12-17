@@ -33,7 +33,7 @@ Analyze video specifications in seconds. Checks 4K/1080p resolution, aspect rati
 
 **Can I check 4K video files without buffering or lag?**
 
-Yes! Leadtools reads video metadata headers directly via your browser video engine in milliseconds without transferring large gigabyte files over the internet.
+Yes! LEADTOOLS reads video metadata headers directly via your browser video engine in milliseconds without transferring large gigabyte files over the internet.
 
 **What is the recommended video resolution for TikTok and Instagram Reels?**
 

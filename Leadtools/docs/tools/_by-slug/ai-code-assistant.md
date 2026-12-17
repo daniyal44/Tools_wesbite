@@ -37,7 +37,7 @@ JavaScript, TypeScript, Python, Go, Rust, Java, C++, and SQL.
 
 **Is my proprietary code kept private?**
 
-Yes. 100% client-side privacy ensures your algorithms, tokens, and proprietary code never leave your browser.
+The analysis runs in the browser tab and your code is not sent to a LEADTOOLS application server. Normal page requests, hosting logs and advertising still occur, as described in the privacy policy.
 
 ## Related tools
 

@@ -41,7 +41,7 @@ Standard browser-supported video formats including MP4 (H.264), WebM (VP8/VP9), 
 
 **Can I download all extracted frames at once?**
 
-Yes! Leadtools includes an integrated client-side ZIP builder that bundles all your extracted frames into a single ZIP archive (.zip) for instant download with zero server delay.
+Yes! LEADTOOLS includes an integrated client-side ZIP builder that bundles all your extracted frames into a single ZIP archive (.zip) for instant download with zero server delay.
 
 ## Related tools
 

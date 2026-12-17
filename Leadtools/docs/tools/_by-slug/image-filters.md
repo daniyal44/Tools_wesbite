@@ -37,7 +37,7 @@ No! All filter effects and Canvas pixel rendering happen 100% in your browser. Z
 
 **Can I export the image at its original resolution?**
 
-Yes! Leadtools applies filters directly to the native pixel resolution of your image when exporting to PNG.
+Yes! LEADTOOLS applies filters directly to the native pixel resolution of your image when exporting to PNG.
 
 ## Related tools
 
