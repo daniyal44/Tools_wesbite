@@ -439,9 +439,6 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'currency-converter': Banknote,
   'timezone-converter': Globe,
   'braille-translator': Languages,
-
-  // --- Video Tools repeat (mapped above) ---
-  // (kept intentionally separate for clarity if needed)
 };
 
 // Generic raw string map (handles kebab-case and aliases from tool definitions)
