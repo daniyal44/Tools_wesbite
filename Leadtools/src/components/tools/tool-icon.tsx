@@ -504,7 +504,6 @@ const RAW_ICON_MAP: Record<string, LucideIcon> = {
 
 // Category fallback icon
 const CATEGORY_ICON_MAP: Record<string, LucideIcon> = {
-  pdf: FileText,
   video: Film,
   audio: Music,
   image: ImageIcon,
@@ -525,13 +524,8 @@ const CATEGORY_ICON_MAP: Record<string, LucideIcon> = {
   translation: Languages,
 };
 
-// Pinterest-style category themes: soft tinted pastel background, refined border, rich icon text color
+// WordPress-style category themes: soft tinted pastel background, refined border, rich icon text color
 const CATEGORY_THEMES: Record<string, { bg: string; text: string; border: string }> = {
-  pdf: {
-    bg: 'bg-rose-50 dark:bg-rose-950/40',
-    text: 'text-rose-600 dark:text-rose-400',
-    border: 'border-rose-200/70 dark:border-rose-900/50',
-  },
   video: {
     bg: 'bg-indigo-50 dark:bg-indigo-950/40',
     text: 'text-indigo-600 dark:text-indigo-400',
