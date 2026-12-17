@@ -15,6 +15,7 @@
     "check:catalog": "node scripts/validate-catalog.mjs",
     "check:banned-strings": "node scripts/check-banned-strings.mjs",
     "check": "npm run typecheck && npm run lint && npm run check:catalog && npm run check:banned-strings && npm test",
+    "check:all": "npm run typecheck && npm run lint && npm run check:catalog && npm run check:banned-strings && npm test && npm run build",
     "rebrand": "node scripts/rebrand-leadtools.mjs",
     "audit:titles": "node scripts/audit-tool-titles.mjs",
     "indexnow": "node scripts/submit-indexnow.mjs",
