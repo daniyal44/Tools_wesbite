@@ -84,7 +84,6 @@ export function Header({ toolCount }: { toolCount: number }) {
               style={{ height: "30px", width: "auto" }}
               className="max-h-7 sm:max-h-8 w-auto object-contain rounded transition-transform group-hover:scale-[1.02]"
               priority
-              unoptimized
             />
           </Link>
 

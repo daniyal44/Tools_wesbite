@@ -27,6 +27,25 @@ interface ToolPageProps {
 }
 
 export function ToolPage({ tool, children }: ToolPageProps) {
+  return (
+    <React.Suspense fallback={
+      <div className="mx-auto max-w-4xl py-8 px-4">
+        <div className="flex h-72 w-full items-center justify-center rounded-xl border border-dashed border-gray-300 dark:border-gray-800 bg-gray-50 dark:bg-gray-900/50">
+          <div className="flex flex-col items-center gap-3">
+            <div className="h-8 w-8 animate-spin rounded-full border-4 border-blue-600 border-t-transparent" />
+            <span className="text-sm font-medium text-gray-500 dark:text-gray-400">Loading tool…</span>
+          </div>
+        </div>
+      </div>
+    }>
+      <ToolPageInner tool={tool}>
+        {children}
+      </ToolPageInner>
+    </React.Suspense>
+  );
+}
+
+function ToolPageInner({ tool, children }: ToolPageProps) {
   // Construct JSON-LD Structured Data for Google Rich Snippets & AI Search Crawlers
   const webAppSchema = {
     "@context": "https://schema.org",

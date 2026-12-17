@@ -5,6 +5,26 @@ const nextConfig: NextConfig = {
   // Pin the tracing root to this app so the lockfile in the parent folder is ignored.
   outputFileTracingRoot: process.cwd(),
 
+  images: {
+    // Allow the site logo and tool images from the same origin to be optimised.
+    remotePatterns: [
+      {
+        protocol: 'https',
+        hostname: 'leadtools.netlify.app',
+      },
+      {
+        protocol: 'https',
+        hostname: 'www.google.com',
+        pathname: '/s2/favicons*',
+      },
+      {
+        protocol: 'https',
+        hostname: 'icons.duckduckgo.com',
+        pathname: '/ip3/*.ico',
+      },
+    ],
+  },
+
   // The per-tool "guides" and per-product AI "reviews" were generated from
   // templates and contained unsupported claims. They have been retired in
   // favour of the live tool pages and the directory profiles.

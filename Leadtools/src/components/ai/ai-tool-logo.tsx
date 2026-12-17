@@ -714,7 +714,6 @@ export function AIToolLogo({
           height={pixelSize}
           className="w-full h-full object-contain rounded-lg"
           onError={() => setSourceIndex((prev) => prev + 1)}
-          unoptimized
         />
       </div>
     );

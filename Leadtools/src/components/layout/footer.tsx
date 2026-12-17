@@ -30,7 +30,6 @@ export function Footer({ toolCount, aiToolCount }: { toolCount: number; aiToolCo
                 height={31}
                 style={{ height: "28px", width: "auto" }}
                 className="max-h-7 w-auto object-contain rounded"
-                unoptimized
               />
             </div>
             <p className="text-xs text-gray-500 dark:text-gray-400 max-w-xs leading-relaxed">
