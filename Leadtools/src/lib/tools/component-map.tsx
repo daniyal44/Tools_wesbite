@@ -966,6 +966,16 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     loading: LoadingFallback,
   }),
 
+  // Keyword research
+  'keyword-idea-generator': dynamic(() => import('@/tools/keyword_research/keyword-idea-generator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'keyword-density-checker': dynamic(() => import('@/tools/keyword_research/keyword-density-checker'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
   // New tools
   'online-stopwatch': dynamic(() => import('@/tools/productivity/online-stopwatch'), {
     ssr: false,
