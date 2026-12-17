@@ -54,7 +54,6 @@ import {
   Languages,
   Layers,
   LineChart,
-  Link as LinkIcon,
   Link2,
   ListTree,
   Mail,
@@ -121,7 +120,7 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'pdf-to-image': ImageIcon,
   'pdf-to-text': FileSearch,
   'pdf-watermark': Stamp,
-  'pdf-page-numberer': FileSearch,
+  'pdf-page-numberer': FileText,
   'protect-pdf': Lock,
   'pdf-metadata-editor': FileSearch,
 
