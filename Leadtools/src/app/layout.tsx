@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
+import Script from 'next/script';
 import { ThemeProvider } from '@/components/ui/theme-provider';
 import { LocaleProvider } from '@/components/i18n/locale-provider';
 import { Header } from '@/components/layout/header';
@@ -190,10 +191,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="shortcut icon" type="image/png" href={SITE_ICON} />
         <link rel="apple-touch-icon" href={SITE_ICON} />
         <link rel="help" type="text/plain" href="/llms.txt" />
-        {/* Google AdSense Script */}
-        <script
-          async
+        {/* Google AdSense Script — deferred so ad code does not block page/interaction render */}
+        <Script
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5869892726772309"
+          strategy="afterInteractive"
           crossOrigin="anonymous"
         />
         <script

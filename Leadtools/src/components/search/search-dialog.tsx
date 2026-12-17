@@ -68,7 +68,7 @@ export function SearchDialog({ open, onOpenChange }: { open: boolean, onOpenChan
                 <button
                   key={tool.slug}
                   onClick={() => {
-                    router.push(`/tools/${tool.category}/${tool.slug}`)
+                    router.replace(`/tools/${tool.category}/${tool.slug}`)
                     onOpenChange(false)
                   }}
                   className="flex w-full items-center justify-between rounded-md px-4 py-3 text-left hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors"
