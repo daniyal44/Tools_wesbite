@@ -976,6 +976,48 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     loading: LoadingFallback,
   }),
 
+  // Website auditing
+  'broken-link-checker': dynamic(() => import('@/tools/website_auditing/broken-link-checker'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'redirect-checker': dynamic(() => import('@/tools/website_auditing/redirect-checker'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'indexability-checker': dynamic(() => import('@/tools/website_auditing/indexability-checker'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  // AEO tools
+  'aeo-answer-readiness': dynamic(() => import('@/tools/aeo_tools/aeo-answer-readiness'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'aeo-faq-builder': dynamic(() => import('@/tools/aeo_tools/aeo-faq-builder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'direct-answer-snapshot': dynamic(() => import('@/tools/aeo_tools/direct-answer-snapshot'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  // GEO tools
+  'geo-entity-prompt-tester': dynamic(() => import('@/tools/geo_tools/geo-entity-prompt-tester'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'geo-citation-prompt-tester': dynamic(() => import('@/tools/geo_tools/geo-citation-prompt-tester'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'ai-search-readiness-checklist': dynamic(() => import('@/tools/geo_tools/ai-search-readiness-checklist'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
   // New tools
   'online-stopwatch': dynamic(() => import('@/tools/productivity/online-stopwatch'), {
     ssr: false,

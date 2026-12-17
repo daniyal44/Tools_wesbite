@@ -4,17 +4,17 @@ import React, { useMemo, useState } from 'react';
 import { Tag, Copy, Download, RefreshCw, List, Lightbulb } from 'lucide-react';
 import { copyToClipboard, downloadFile } from '@/lib/utils';
 
-const EXPANSION_PATTERNS = [
-  (seed) => [`how to ${seed}`, `how to use ${seed}`, `how to choose ${seed}`, `how to fix ${seed}`, `how to start ${seed}`],
-  (seed) => [`what is ${seed}`, `what is ${seed} used for`, `what is the best ${seed}`, `what makes a good ${seed}`],
-  (seed) => [`best ${seed}`, `best ${seed} for beginners`, `best ${seed} for ${['home','business','students','developers','creators','small business','travel'].map((g) => g).join(', ')}`],
-  (seed) => [`${seed} vs`, `${seed} alternative`, `${seed} compared to`, `${seed} or`],
-  (seed) => [`${seed} benefits`, `${seed} pros and cons`, `${seed} advantages`, `${seed} disadvantages`, `${seed} review`],
-  (seed) => [`${seed} for ${['kids','adults','beginners','professionals','freelancers','companies','schools'].map((g) => g).join(', ')}`],
-  (seed) => [`cheap ${seed}`, `affordable ${seed}`, `free ${seed}`, `open source ${seed}`, `online ${seed}`],
-  (seed) => [`${seed} tutorial`, `${seed} guide`, `${seed} examples`, `${seed} checklist`, `${seed} template`],
-  (seed) => [`why ${seed} matters`, `when to use ${seed}`, `where to buy ${seed}`, `how much ${seed} cost`],
-  (seed) => [`${seed} mistakes', `common ${seed} problems', `avoid ${seed} errors', `${seed} tips`],
+const EXPANSION_PATTERNS: Array<(seed: string) => string[]> = [
+  (seed: string) => [`how to ${seed}`, `how to use ${seed}`, `how to choose ${seed}`, `how to fix ${seed}`, `how to start ${seed}`],
+  (seed: string) => [`what is ${seed}`, `what is ${seed} used for`, `what is the best ${seed}`, `what makes a good ${seed}`],
+  (seed: string) => [`best ${seed}`, `best ${seed} for beginners`, `best ${seed} for ${['home','business','students','developers','creators','small business','travel'].join(', ')}`],
+  (seed: string) => [`${seed} vs`, `${seed} alternative`, `${seed} compared to`, `${seed} or`],
+  (seed: string) => [`${seed} benefits`, `${seed} pros and cons`, `${seed} advantages`, `${seed} disadvantages`, `${seed} review`],
+  (seed: string) => [`${seed} for ${['kids','adults','beginners','professionals','freelancers','companies','schools'].join(', ')}`],
+  (seed: string) => [`cheap ${seed}`, `affordable ${seed}`, `free ${seed}`, `open source ${seed}`, `online ${seed}`],
+  (seed: string) => [`${seed} tutorial`, `${seed} guide`, `${seed} examples`, `${seed} checklist`, `${seed} template`],
+  (seed: string) => [`why ${seed} matters`, `when to use ${seed}`, `where to buy ${seed}`, `how much ${seed} cost`],
+  (seed: string) => [`${seed} mistakes`, `common ${seed} problems`, `avoid ${seed} errors`, `${seed} tips`],
 ];
 
 function expandSeed(seed: string): string[] {
