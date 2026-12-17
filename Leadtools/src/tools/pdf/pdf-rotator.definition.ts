@@ -7,7 +7,7 @@ export const pdfRotatorDefinition: ToolDefinition = {
   shortDescription: 'Permanently rotate PDF document pages by 90, 180, or 270 degrees client-side.',
   longDescription: 'Rotate upside-down or sideways PDF scans and documents permanently. Select clockwise 90°, 180°, or 270° counter-clockwise rotations across all pages. Processes files directly in your web browser with zero server uploads, keeping sensitive documents and financial records 100% confidential. Direct Stirling-PDF and TinyWow alternative.',
   category: 'pdf',
-  icon: 'rotate-cw',
+  icon: '@/icons/pdf/pdf-rotator.svg',
   keywords: ['rotate pdf', 'pdf rotator', 'rotate pdf pages', 'stirling pdf alternative', 'tinywow alternative', 'turn pdf upside down', 'fix scanned pdf rotation'],
   searchableText: 'rotate pdf rotator pages orientation 90 180 270 degrees clock wise stirling pdf tinywow client side',
   version: '1.0.0',

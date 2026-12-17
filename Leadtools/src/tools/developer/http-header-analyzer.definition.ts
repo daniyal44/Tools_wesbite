@@ -8,7 +8,7 @@ export const httpHeaderAnalyzerDefinition: ToolDefinition = {
   longDescription:
     'Paste response headers copied from browser devtools or curl to parse them into a table and review security-relevant settings: Content-Security-Policy, Strict-Transport-Security, X-Content-Type-Options, framing protection, Referrer-Policy, CORS and cookie flags. Each finding explains what the header controls and why the current value matters.',
   category: 'developer',
-  icon: 'server-cog',
+  icon: '@/icons/developer/http-header-analyzer.svg',
   keywords: ['http header analyzer', 'security headers checker', 'csp checker', 'hsts checker', 'response headers'],
   searchableText: 'http header analyzer security headers csp hsts cors cookies cache-control response devtools curl',
   version: '1.0.0',

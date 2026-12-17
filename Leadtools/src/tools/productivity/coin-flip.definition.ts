@@ -7,7 +7,7 @@ export const coinFlipDefinition: ToolDefinition = {
   shortDescription: 'Realistic 3D animated coin flipper with streak tracking, fair cryptographic RNG, and multi-coin batch mode.',
   longDescription: 'Make quick, unbiased random decisions with this 3D physics-inspired coin toss simulator. Includes streak counters, heads/tails probability statistics, and a batch simulator to flip up to 1,000 coins simultaneously.',
   category: 'productivity',
-  icon: 'circle-dot',
+  icon: '@/icons/productivity/coin-flip.svg',
   keywords: ['coin flip', 'flip a coin', 'heads or tails', 'coin toss online', 'random coin flipper', 'probability simulator'],
   searchableText: 'coin flip flip a coin heads or tails coin toss probability random decider 3d coin simulator batch coin flipper',
   version: '1.0.0',

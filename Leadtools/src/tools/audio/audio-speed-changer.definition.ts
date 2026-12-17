@@ -7,7 +7,7 @@ export const audioSpeedChangerDefinition: ToolDefinition = {
   shortDescription: 'Speed up or slow down audio files from 0.25x to 3.0x with optional pitch preservation.',
   longDescription: 'Adjust playback speed and tempo of podcasts, lectures, and music tracks from 0.25x (slow motion) to 3.0x (fast forward). Features realtime preview, pitch lock toggle (preventing chipmunk distortion), and offline Web Audio rendering to download your modified track as a WAV file.',
   category: 'audio',
-  icon: 'fast-forward',
+  icon: '@/icons/audio/audio-speed-changer.svg',
   keywords: ['audio speed changer', 'change tempo of song', 'slow down audio', 'speed up mp3', 'nightcore maker', 'podcast speed controller', 'pitch preserve'],
   searchableText: 'audio speed changer tempo slow down speed up playback rate pitch preserve nightcore podcast voice audio wav offline rendering',
   version: '1.0.0',

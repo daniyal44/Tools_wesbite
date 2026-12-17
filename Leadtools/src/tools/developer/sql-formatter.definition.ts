@@ -7,7 +7,7 @@ export const sqlFormatterDefinition: ToolDefinition = {
   shortDescription: 'Format, indent, and beautify messy SQL queries with uppercase keyword styling.',
   longDescription: 'Turn disorganized, single-line SQL queries into clean, beautifully indented, readable SQL code. Automatically standardizes keywords (SELECT, FROM, WHERE, JOIN, GROUP BY, ORDER BY, INSERT, UPDATE, DELETE) to uppercase and aligns clauses.',
   category: 'developer',
-  icon: 'database',
+  icon: '@/icons/developer/sql-formatter.svg',
   keywords: ['sql formatter', 'sql beautifier', 'format sql online', 'sql query prettifier', 'sql indent', 'it-tools alternative'],
   searchableText: 'sql formatter beautify indent format sql query select from where join group by order by',
   version: '1.0.0',

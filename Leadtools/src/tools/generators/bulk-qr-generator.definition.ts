@@ -8,7 +8,7 @@ export const bulkQrGeneratorDefinition: ToolDefinition = {
   longDescription:
     'Create QR codes in bulk for free. Paste a list of URLs, texts, phone numbers or emails (one per line), choose the size, colours and error-correction level, and the tool renders a QR code for every line at once. Preview the whole batch, then download each PNG or copy any code. Generation runs with a local JavaScript QR engine, so your links and data stay in your browser.',
   category: 'generators',
-  icon: 'qr-code',
+  icon: '@/icons/generators/bulk-qr-generator.svg',
   keywords: [
     'bulk qr code generator',
     'batch qr codes',

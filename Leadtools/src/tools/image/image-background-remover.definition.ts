@@ -7,7 +7,7 @@ export const imageBackgroundRemoverDefinition: ToolDefinition = {
   shortDescription: 'Remove solid white, black, green screen backgrounds and create transparent PNG photos.',
   longDescription: 'Easily cut out backgrounds from photos, logos, and product shots. Features interactive color sampling eyedropper, adjustable color distance tolerance slider, alpha feather smoothing, and instant transparent PNG image downloads with zero server uploads.',
   category: 'image',
-  icon: 'sparkles',
+  icon: '@/icons/image/image-background-remover.svg',
   keywords: ['image background remover', 'remove background free', 'transparent png maker', 'background eraser', 'white background remover', 'green screen keyer'],
   searchableText: 'image background remover transparent png maker cut out photo white background green screen chroma key feathering free',
   version: '1.0.0',

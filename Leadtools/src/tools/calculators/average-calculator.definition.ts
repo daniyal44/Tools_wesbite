@@ -8,7 +8,7 @@ export const averageCalculatorDefinition: ToolDefinition = {
   longDescription:
     'Paste or type a set of numbers and instantly get the full statistical summary: mean (average), median, mode, minimum, maximum, range, sum, count, population variance, and population standard deviation. Accepts numbers separated by commas, spaces, or new lines, and ignores anything that is not a valid number. All math runs locally in your browser with no rounding until display.',
   category: 'calculators',
-  icon: 'calculator',
+  icon: '@/icons/calculators/average-calculator.svg',
   keywords: ['average calculator', 'mean median mode', 'standard deviation calculator', 'variance calculator', 'statistics calculator', 'mean calculator', 'range calculator'],
   searchableText: 'average calculator mean median mode range variance standard deviation statistics sum count numbers list',
   version: '1.0.0',

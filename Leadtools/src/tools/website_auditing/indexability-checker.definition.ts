@@ -7,7 +7,7 @@ export const indexabilityCheckerDefinition: ToolDefinition = {
   shortDescription: 'Check whether a page is likely to be indexable based on common robots and meta signals you paste.',
   longDescription: 'Paste the HTML or the meta/robots directives you want to inspect and the tool checks for common signals that affect indexing, such as robots meta tags, X-Robots-Tag style directives, rel="canonical", and noindex cues. The check works on the text you provide, so it is best used on the source you have access to rather than on live pages you do not control.',
   category: 'website_auditing',
-  icon: 'Search',
+  icon: '@/icons/website_auditing/indexability-checker.svg',
   keywords: ['indexability checker', 'noindex checker', 'canonical checker', 'robots meta checker'],
   searchableText: 'indexability checker noindex checker canonical checker robots meta checker indexability audit',
   version: '1.0.0',

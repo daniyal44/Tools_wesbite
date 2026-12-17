@@ -7,7 +7,7 @@ export const roiCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate Return on Investment, net profit, and annualized ROI.',
   longDescription: 'Easily calculate your Return on Investment (ROI). Input your initial investment and final value to see your net profit, ROI percentage, and annualized return. Essential tool for investors and business owners.',
   category: 'calculators',
-  icon: 'trending-up',
+  icon: '@/icons/calculators/roi-calculator.svg',
   keywords: ['roi', 'calculator', 'investment', 'return', 'profit', 'finance', 'annualized'],
   searchableText: 'roi calculator return on investment profit loss finance annualized',
   version: '1.0.0',

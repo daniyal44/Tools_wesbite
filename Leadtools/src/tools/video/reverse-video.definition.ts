@@ -7,7 +7,7 @@ export const reverseVideoDefinition: ToolDefinition = {
   shortDescription: 'Play and save your video backwards in reverse motion online with custom speed options.',
   longDescription: 'Play and save your video backwards in rewind motion online. 100% private client-side processing without uploading files, with custom speed multiplier controls.',
   category: 'video',
-  icon: 'history',
+  icon: '@/icons/video/reverse-video.svg',
   keywords: ['reverse video', 'ezgif reverse', 'rewind video', 'backward video', 'play backwards', 'reverse mp4'],
   searchableText: 'reverse video rewind backwards play backwards rewind clip ezgif mp4 webm free fast client side',
   version: '1.0.0',

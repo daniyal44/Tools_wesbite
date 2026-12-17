@@ -7,7 +7,7 @@ export const assignmentWritingHelperDefinition: ToolDefinition = {
   shortDescription: 'Plan structured essays, academic research papers, thesis statements, and word count allocations.',
   longDescription: 'Overcome academic writing roadblocks. Formulate strong thesis statements, organize PEEL body paragraphs (Point, Evidence, Explanation, Link), allocate target word counts across essay sections, and export complete markdown outlines.',
   category: 'education',
-  icon: 'book-open',
+  icon: '@/icons/education/assignment-writing-helper.svg',
   keywords: ['assignment writing tool', 'essay outline maker', 'thesis statement generator', 'academic paper planner', 'homework guidance tool'],
   searchableText: 'assignment writing essay outline thesis statement academic paper peel paragraphs word count homework research guidance free',
   version: '1.0.0',

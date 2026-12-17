@@ -7,7 +7,7 @@ export const pdfMetadataEditorDefinition: ToolDefinition = {
   shortDescription: 'View, edit, or remove Title, Author, Subject, and Keywords metadata from PDF files.',
   longDescription: 'Inspect and edit embedded PDF document metadata properties including Document Title, Author, Subject, Keywords, Creator, and Producer. Cleanse sensitive author history or optimize document metadata for search indexing with 100% in-browser privacy.',
   category: 'pdf',
-  icon: 'file-cog',
+  icon: '@/icons/pdf/pdf-metadata-editor.svg',
   keywords: ['pdf metadata editor', 'edit pdf author title', 'remove pdf metadata', 'pdf properties editor', 'change pdf info online'],
   searchableText: 'pdf metadata editor inspector change title author subject keywords producer creator pdf-lib client side',
   version: '1.0.0',

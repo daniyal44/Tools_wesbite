@@ -7,7 +7,7 @@ export const slugGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Convert article titles and headlines into clean, SEO-friendly kebab-case URL slugs.',
   longDescription: 'Create clean, readable, and search-optimized URL slugs for blogs, CMSs, and eCommerce stores. Automatically converts to lowercase, replaces spaces with hyphens, strips emojis and punctuation, and removes common English stopwords.',
   category: 'text',
-  icon: 'link',
+  icon: '@/icons/text/slug-generator.svg',
   keywords: ['slug generator', 'url slugify', 'seo url generator', 'kebab case generator', 'clean url maker', 'it-tools alternative'],
   searchableText: 'slug generator convert url slugify kebab case lowercase clean seo link permalink',
   version: '1.0.0',

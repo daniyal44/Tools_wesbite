@@ -7,7 +7,7 @@ export const videoQualityCheckerDefinition: ToolDefinition = {
   shortDescription: 'Inspect video resolution, aspect ratio, estimated bitrate, and social media platform readiness.',
   longDescription: 'Analyze video specifications in seconds. Checks 4K/1080p resolution, aspect ratios (16:9, 9:16 vertical), duration, estimated bitrates, file size, and gives instant readiness status for YouTube, TikTok Reels, and Discord limits.',
   category: 'video',
-  icon: 'info',
+  icon: '@/icons/video/video-quality-checker.svg',
   keywords: ['video quality checker', 'video metadata inspector', 'check video resolution', 'video bitrate checker', 'aspect ratio check'],
   searchableText: 'video quality checker video metadata resolution 4k 1080p aspect ratio bitrate duration discord limit tiktok reels client side',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const lottieToGifDefinition: ToolDefinition = {
   shortDescription: 'Convert Lottie JSON and Telegram TGS vector animations into animated GIF or WebM format.',
   longDescription: 'Convert Bodymovin / Lottie JSON and Telegram animated sticker (TGS) files into animated GIFs online for free. Custom resolution, frame rate, and loop settings with 100% private in-browser rendering.',
   category: 'image',
-  icon: 'sparkles',
+  icon: '@/icons/image/lottie-to-gif.svg',
   keywords: ['lottie to gif', 'ezgif lottie to gif', 'convert lottie json to gif', 'tgs to gif', 'telegram sticker to gif', 'bodymovin to gif'],
   searchableText: 'lottie to gif convert lottie json to gif tgs telegram sticker animated vector free ezgif',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const textExtractorDefinition: ToolDefinition = {
   shortDescription: 'Extract email addresses, web links, phone numbers, IP addresses, hashtags, and numbers from raw text.',
   longDescription: 'Fast, client-side regex data scraper and entity parser. Extract structured emails, URLs, international phone numbers, IPv4 addresses, social hashtags, mentions, and hex codes with automatic deduplication, sorting, and CSV/JSON export.',
   category: 'text',
-  icon: 'filter',
+  icon: '@/icons/text/text-extractor.svg',
   keywords: ['text extractor', 'email extractor', 'url extractor', 'phone number extractor', 'extract emails from text', 'regex text scraper'],
   searchableText: 'text extractor email extractor url extractor phone extractor ip address hashtag regex scrape parse raw text export csv json',
   version: '1.0.0',

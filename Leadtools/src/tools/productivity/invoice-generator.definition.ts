@@ -7,7 +7,7 @@ export const invoiceGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Professional client-side invoice maker with customizable line items, tax rates, and 1-click Print/PDF export.',
   longDescription: 'Create clean, professional commercial invoices in seconds. Customize sender and client details, itemized goods and services, tax percentages, discounts, and payment terms with zero watermark and 100% private client-side processing.',
   category: 'business',
-  icon: 'file-text',
+  icon: '@/icons/productivity/invoice-generator.svg',
   keywords: ['invoice generator', 'free invoice maker', 'create invoice pdf', 'printable invoice', 'freelance invoice template'],
   searchableText: 'invoice generator invoice maker create invoice pdf print invoice freelance billing line items tax vat discount receipt',
   version: '1.0.0',

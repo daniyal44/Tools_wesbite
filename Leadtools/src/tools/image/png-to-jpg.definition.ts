@@ -8,7 +8,7 @@ export const pngToJpgDefinition: ToolDefinition = {
   longDescription:
     'Convert one or many PNG images into optimized JPG (JPEG) files directly in your browser. Transparent areas are flattened onto a white background, and an adjustable quality slider lets you balance file size against visual fidelity. No uploads, no watermarks, no limits.',
   category: 'image',
-  icon: 'file-image',
+  icon: '@/icons/image/png-to-jpg.svg',
   keywords: ['png to jpg', 'png to jpeg', 'convert png to jpg', 'image converter', 'batch png to jpg'],
   searchableText: 'png to jpg jpeg converter image convert batch quality compress transparent',
   version: '1.0.0',

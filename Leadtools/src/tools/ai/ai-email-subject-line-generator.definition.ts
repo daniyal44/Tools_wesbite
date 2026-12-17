@@ -7,7 +7,7 @@ export const aiEmailSubjectLineGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate high-CTR email subject lines with spam trigger audits and open-rate scores.',
   longDescription: 'Craft catchy, conversion-optimized email subject lines across 6 proven marketing psychological frameworks: Curiosity Gap, Urgent FOMO, Direct Benefit, Social Proof, and Question Hooks. Features character length audits, spam trigger warnings, and preview text pairings.',
   category: 'ai',
-  icon: 'mail',
+  icon: '@/icons/ai/ai-email-subject-line-generator.svg',
   keywords: ['ai email subject line generator', 'email subject lines', 'open rate booster', 'cold email subject line', 'spam trigger audit'],
   searchableText: 'ai email subject line generator open rate booster cold outreach newsletter spam checker preview text character count high ctr marketing client side free',
   version: '1.0.0',

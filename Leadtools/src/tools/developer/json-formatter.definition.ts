@@ -7,7 +7,7 @@ export const jsonFormatterDefinition: ToolDefinition = {
   shortDescription: 'Format, minify, and validate JSON data.',
   longDescription: 'A versatile JSON formatter and validator with syntax highlighting, minification, and line error detection.',
   category: 'developer',
-  icon: 'Code',
+  icon: '@/icons/developer/json-formatter.svg',
   keywords: ['json', 'json formatter', 'json validator', 'json minifier'],
   searchableText: 'json formatter validator minifier beautifier',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const keywordDensityCheckerDefinition: ToolDefinition = {
   shortDescription: 'Check how often target keywords appear in pasted content and spot over-optimized pages.',
   longDescription: 'Paste a page or draft and compare the actual usage of your target keywords against the surrounding text. The tool reports raw counts, density percentages, and the top phrases so you can see whether a page reads naturally or looks stuffed. Results are computed in the browser from the text you provide.',
   category: 'keyword_research',
-  icon: 'Type',
+  icon: '@/icons/keyword_research/keyword-density-checker.svg',
   keywords: ['keyword density checker', 'keyword usage analyzer', 'on page keyword check', 'seo text analyzer'],
   searchableText: 'keyword density checker keyword usage on page seo text analyzer over optimization check phrase frequency',
   version: '1.0.0',

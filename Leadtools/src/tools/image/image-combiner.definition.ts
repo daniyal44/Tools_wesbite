@@ -8,7 +8,7 @@ export const imageCombinerDefinition: ToolDefinition = {
   longDescription:
     'Combine several images into a single picture — place them horizontally, stack them vertically, or arrange them in a grid. Control the spacing, background color (or transparency), output format and quality, with a live preview. Everything is composited locally in your browser.',
   category: 'image',
-  icon: 'layers',
+  icon: '@/icons/image/image-combiner.svg',
   keywords: ['image combiner', 'merge images', 'combine photos', 'image collage', 'stitch images', 'join images'],
   searchableText: 'image combiner merge combine photos collage stitch join horizontal vertical grid',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const bulkImageConverterDefinition: ToolDefinition = {
   shortDescription: 'Batch convert hundreds of images between WebP, AVIF, PNG, JPG, and BMP simultaneously.',
   longDescription: 'Convert hundreds of images in batch online for free. Select source files (PNG, JPG, WebP, AVIF, BMP), choose target format and quality compression, and download all converted files individually or as a batch ZIP.',
   category: 'image',
-  icon: 'layers',
+  icon: '@/icons/image/bulk-image-converter.svg',
   keywords: ['bulk image converter', 'ezgif bulk converter', 'batch convert images', 'webp to jpg bulk', 'avif to png bulk', 'mass image converter'],
   searchableText: 'bulk image converter batch convert webp avif png jpg bmp multiple images zip free ezgif',
   version: '1.0.0',

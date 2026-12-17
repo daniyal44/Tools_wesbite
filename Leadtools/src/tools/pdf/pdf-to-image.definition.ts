@@ -7,7 +7,7 @@ export const pdfToImageDefinition: ToolDefinition = {
   shortDescription: 'Convert PDF pages and embedded graphics into high-resolution PNG, JPG, or WebP images.',
   longDescription: 'Turn your PDF documents into crisp high-resolution images. Extract embedded photo streams or rasterize document pages into PNG, JPEG, or WebP formats at up to 300 DPI with 100% private browser processing.',
   category: 'pdf',
-  icon: 'file-image',
+  icon: '@/icons/pdf/pdf-to-image.svg',
   keywords: ['pdf to image', 'convert pdf to png', 'pdf to jpg', 'pdf to webp', 'extract images from pdf', 'free pdf converter'],
   searchableText: 'pdf to image convert pdf to png jpg webp rasterize document extract high resolution 300 dpi client side free',
   version: '1.0.0',

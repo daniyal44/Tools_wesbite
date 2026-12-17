@@ -7,7 +7,7 @@ export const jsonToTypeScriptDefinition: ToolDefinition = {
   shortDescription: 'Convert JSON objects into strongly-typed TypeScript interfaces and types automatically.',
   longDescription: 'Instantly convert any JSON payload into clean, recursive TypeScript interfaces or type aliases. Automatically detects nested models, primitive types, array shapes, and optional fields. The ultimate transform.tools alternative.',
   category: 'developer',
-  icon: 'file-code',
+  icon: '@/icons/developer/json-to-typescript.svg',
   keywords: ['json to typescript', 'json to ts', 'transform tools alternative', 'convert json to type', 'generate typescript interface'],
   searchableText: 'json to typescript converter ts interfaces types models transform.tools quicktype alternative',
   version: '1.0.0',

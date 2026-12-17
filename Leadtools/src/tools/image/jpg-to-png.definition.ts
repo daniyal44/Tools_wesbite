@@ -8,7 +8,7 @@ export const jpgToPngDefinition: ToolDefinition = {
   longDescription:
     'Convert JPG (JPEG) images into lossless PNG files in your browser. Useful when you need a format that supports clean edges and further editing without additional compression artifacts. Convert multiple files at once and download them individually or all together.',
   category: 'image',
-  icon: 'file-image',
+  icon: '@/icons/image/jpg-to-png.svg',
   keywords: ['jpg to png', 'jpeg to png', 'convert jpg to png', 'image converter', 'lossless png'],
   searchableText: 'jpg jpeg to png converter lossless image convert batch',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const cropPdfDefinition: ToolDefinition = {
   shortDescription: 'Crop PDF page margins, trim white space, or crop to custom bounding boxes online.',
   longDescription: 'Crop PDF documents online for free. Trim unneeded page margins, remove extra blank white borders, or specify custom crop margins with 100% private in-browser execution.',
   category: 'pdf',
-  icon: 'crop',
+  icon: '@/icons/pdf/crop-pdf.svg',
   keywords: ['crop pdf', 'ezgif crop pdf', 'trim pdf margins', 'crop pdf pages online', 'remove white borders pdf'],
   searchableText: 'crop pdf trim margins whitespace borders resize pages document client side free ezgif',
   version: '1.0.0',

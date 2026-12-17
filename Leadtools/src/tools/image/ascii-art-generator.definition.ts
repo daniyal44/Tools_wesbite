@@ -7,7 +7,7 @@ export const asciiArtGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Convert plain text headlines or images into retro ASCII character art and banners.',
   longDescription: 'Create retro ASCII art for code comments, README markdown files, terminal headers, and social posts. Generate ASCII banner text with multiple font styles, or convert uploaded photos into detailed character-density ASCII art with customizable width and invert settings.',
   category: 'image',
-  icon: 'terminal',
+  icon: '@/icons/image/ascii-art-generator.svg',
   keywords: ['ascii art generator', 'text to ascii', 'image to ascii', 'ascii banner', 'retro terminal art', 'it-tools alternative'],
   searchableText: 'ascii art generator convert text image to ascii art banner terminal characters mono',
   version: '1.0.0',

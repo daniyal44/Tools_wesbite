@@ -8,7 +8,7 @@ export const romanNumeralConverterDefinition: ToolDefinition = {
   longDescription:
     'Convert between Arabic numbers and Roman numerals both ways. Enter any whole number from 1 to 3999 to get its correct Roman numeral form, or type a Roman numeral to decode its value — with strict validation that rejects malformed numerals. Great for dates, clock faces, outlines, book chapters, and tattoos. Runs entirely in your browser.',
   category: 'converters',
-  icon: 'type',
+  icon: '@/icons/converters/roman-numeral-converter.svg',
   keywords: ['roman numeral converter', 'roman numerals', 'number to roman', 'roman to number', 'convert roman numerals', 'roman numeral date'],
   searchableText: 'roman numeral converter number to roman to number arabic decode date mmxxvi',
   version: '1.0.0',

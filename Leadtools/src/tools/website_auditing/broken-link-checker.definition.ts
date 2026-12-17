@@ -7,7 +7,7 @@ export const brokenLinkCheckerDefinition: ToolDefinition = {
   shortDescription: 'Paste a list of URLs and find which ones look unreachable before you publish a page or a sitemap.',
   longDescription: 'Check a list of links you provide by requesting each one in the browser and reporting the HTTP status where the request completes. The tool flags obvious failures, redirects, and timeouts so you can decide which links to fix. Requests go to the live URLs you enter, so only check links you control or expect to inspect.',
   category: 'website_auditing',
-  icon: 'Link',
+  icon: '@/icons/website_auditing/broken-link-checker.svg',
   keywords: ['broken link checker', 'link checker', 'dead link checker', 'website link audit'],
   searchableText: 'broken link checker dead link checker website link audit http status check url tester',
   version: '1.0.0',

@@ -8,7 +8,7 @@ export const pngToWebpDefinition: ToolDefinition = {
   longDescription:
     'Convert PNG images into next-generation WebP format to dramatically reduce file size while keeping full alpha transparency. Great for faster-loading websites. Batch conversion and a quality slider are included, and everything runs locally in your browser.',
   category: 'image',
-  icon: 'file-image',
+  icon: '@/icons/image/png-to-webp.svg',
   keywords: ['png to webp', 'convert png to webp', 'webp converter', 'optimize images', 'batch png to webp'],
   searchableText: 'png to webp converter optimize image transparency batch quality web performance',
   version: '1.0.0',

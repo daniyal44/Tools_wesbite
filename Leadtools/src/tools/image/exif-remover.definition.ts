@@ -7,7 +7,7 @@ export const exifRemoverDefinition: ToolDefinition = {
   shortDescription: 'Strip camera details, GPS location data, timestamps, and device info from photos.',
   longDescription: 'Wipe camera specs, GPS latitude and longitude, shooting date and timestamps from photos before sharing online. 100% private in-browser metadata cleaner.',
   category: 'image',
-  icon: 'shield-alert',
+  icon: '@/icons/image/exif-remover.svg',
   keywords: ['exif remover', 'ezgif metadata', 'remove exif', 'strip photo metadata', 'remove gps from photo', 'exif cleaner online'],
   searchableText: 'exif remover metadata strip gps location camera model clean photos privacy ezgif',
   version: '1.0.0',

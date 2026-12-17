@@ -7,7 +7,7 @@ export const pdfToTextDefinition: ToolDefinition = {
   shortDescription: 'Extract plain text, words, and content from PDF documents directly in browser.',
   longDescription: 'Fast, secure client-side PDF text extractor. Pull text, paragraphs, and content out of PDF files without uploading them to any cloud or third-party server. Includes live text search, word and character counters, clean text formatting, one-click clipboard copy, and instant .txt file export. Direct private Stirling-PDF and TinyWow alternative.',
   category: 'pdf',
-  icon: 'file-text',
+  icon: '@/icons/pdf/pdf-to-text.svg',
   keywords: ['pdf to text', 'extract text from pdf', 'pdf text extractor', 'convert pdf to txt', 'stirling pdf alternative', 'tinywow pdf to text', 'read pdf text online'],
   searchableText: 'pdf to text extract text from pdf convert pdf txt word counter search stirling pdf tinywow client side',
   version: '1.0.0',

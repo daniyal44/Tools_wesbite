@@ -7,7 +7,7 @@ export const aiStoryGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate original story outlines, multi-layered characters, plot twists, and opening chapters.',
   longDescription: 'Banish writer’s block with this creative storytelling studio. Generates high-stakes character motivations, 3-act story structures, unexpected plot twists, immersive sensory world-building, and vivid opening scene prose across fantasy, sci-fi, thriller, and mystery genres.',
   category: 'ai',
-  icon: 'book-open',
+  icon: '@/icons/ai/ai-story-generator.svg',
   keywords: ['ai story generator', 'novel outline generator', 'plot twist generator', 'creative writing ai', 'fiction character builder'],
   searchableText: 'ai story generator creative narrative novel outline plot twist characters protagonist fantasy sci fi thriller world building client side',
   version: '1.0.0',

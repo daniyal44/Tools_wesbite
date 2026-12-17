@@ -7,7 +7,7 @@ export const fuelCostCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate total gas cost, fuel volume needed, and passenger cost splits for road trips.',
   longDescription: 'Plan your road trips and daily commutes accurately. Compute required fuel volume and expense based on distance, vehicle fuel economy (MPG or L/100km), and gas price. Easily split the cost among multiple passengers.',
   category: 'calculators',
-  icon: 'fuel',
+  icon: '@/icons/calculators/fuel-cost-calculator.svg',
   keywords: ['fuel cost calculator', 'gas calculator', 'trip cost calculator', 'mileage calculator', 'road trip gas split', 'calcprotool alternative'],
   searchableText: 'fuel cost calculator calculate trip gas mileage cost mpg fuel consumption split passengers',
   version: '1.0.0',

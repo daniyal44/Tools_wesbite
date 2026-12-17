@@ -7,7 +7,7 @@ export const mp4ToMp3Definition: ToolDefinition = {
   shortDescription: 'Extract high-fidelity audio tracks from MP4, WebM, and MOV video clips into MP3 / WAV audio.',
   longDescription: 'Convert MP4 videos into high-quality audio files directly in your browser. Extract speeches, background songs, and podcast sound tracks with zero server uploads and no watermark.',
   category: 'video',
-  icon: 'music',
+  icon: '@/icons/video/mp4-to-mp3.svg',
   keywords: ['mp4 to mp3', 'ezgif mp4 to mp3', 'convert video to mp3', 'video to audio converter', 'extract mp3 from mp4', 'rip audio from video'],
   searchableText: 'mp4 to mp3 convert video to audio wav sound extract music speech offline free ezgif',
   version: '1.0.0',

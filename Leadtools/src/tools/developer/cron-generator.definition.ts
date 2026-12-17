@@ -7,7 +7,7 @@ export const cronGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Build, validate, and understand crontab schedules with human-readable English translations.',
   longDescription: 'Easily construct complex cron schedules for crontab, GitHub Actions, and cloud tasks using an intuitive interactive visual schedule builder. Translates raw expressions into clear plain English sentences.',
   category: 'developer',
-  icon: 'clock',
+  icon: '@/icons/developer/cron-generator.svg',
   keywords: ['cron generator', 'crontab generator', 'cron expression', 'schedule builder', 'it tools alternative', 'crontab guru alternative'],
   searchableText: 'cron expression generator crontab builder schedule explainer it-tools crontab guru',
   version: '1.0.0',

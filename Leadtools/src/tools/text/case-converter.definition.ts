@@ -7,7 +7,7 @@ export const caseConverterDefinition: ToolDefinition = {
   shortDescription: 'Convert text between different letter cases.',
   longDescription: 'Easily convert text to uppercase, lowercase, title case, camelCase, snake_case, and more.',
   category: 'text',
-  icon: 'Type',
+  icon: '@/icons/text/case-converter.svg',
   keywords: ['case converter', 'uppercase', 'lowercase', 'camelcase'],
   searchableText: 'case converter uppercase lowercase titlecase camelcase snakecase',
   version: '1.0.0',

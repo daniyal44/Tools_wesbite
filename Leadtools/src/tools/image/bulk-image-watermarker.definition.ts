@@ -8,7 +8,7 @@ export const bulkImageWatermarkerDefinition: ToolDefinition = {
   longDescription:
     'Watermark multiple images in one pass, for free. Drop in JPG, PNG, WebP, AVIF or GIF files, type your brand name or copyright text, choose one of nine anchor positions (or a repeated tiled pattern), tune the font size, colour and opacity, then export every watermarked image as JPG, PNG or WebP and download the whole batch. Everything is drawn on an HTML5 canvas inside your browser, so your photos never leave your device.',
   category: 'image',
-  icon: 'image',
+  icon: '@/icons/image/bulk-image-watermarker.svg',
   keywords: [
     'bulk image watermarker',
     'watermark multiple images',

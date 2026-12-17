@@ -7,7 +7,7 @@ export const stlViewerDefinition: ToolDefinition = {
   shortDescription: 'Preview, rotate, and inspect 3D STL CAD models in browser without any plugins.',
   longDescription: 'Direct alternative to Vectary and ViewSTL. Pure client-side 3D viewer supporting both Binary and ASCII STL file formats. Inspect 3D models with interactive mouse drag rotation, zoom, wireframe and solid lighting modes, bounding box dimension measurements (X, Y, Z in mm), triangle / facet counters, and sample models (Cube, Prism, Tetrahedron). Completely private: files are never uploaded to any remote server.',
   category: 'productivity',
-  icon: 'box',
+  icon: '@/icons/productivity/stl-viewer.svg',
   keywords: ['stl viewer', 'view stl', 'vectary alternative', 'viewstl alternative', '3d stl viewer online', 'cad viewer', '3d print file preview', 'ascii stl viewer'],
   searchableText: 'stl viewer viewstl vectary 3d file viewer cad 3d printing inspect mesh triangles wireframe rotation zoom binary ascii stl',
   version: '1.0.0',

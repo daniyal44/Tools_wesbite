@@ -7,7 +7,7 @@ export const handwritingGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Convert typed digital text into realistic handwritten notes on lined paper with custom ink and font styles.',
   longDescription: 'Turn typed text into authentic simulated handwritten letters and school notes. Choose from cursive, script, or student print styles, adjust ink colors (ballpoint blue, black gel, red ink), customize lined or legal pad paper, and export as PNG image or print to PDF.',
   category: 'education',
-  icon: 'edit-3',
+  icon: '@/icons/education/handwriting-generator.svg',
   keywords: ['handwriting generator', 'text to handwriting', 'handwritten notes maker', 'handwriting changer', 'lined paper note generator'],
   searchableText: 'handwriting generator text to handwriting notes cursive script lined paper pen ink print pdf homework assignment free',
   version: '1.0.0',

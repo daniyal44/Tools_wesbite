@@ -8,7 +8,7 @@ export const compressPdfDefinition: ToolDefinition = {
   longDescription:
     'Reduce the size of a PDF before you email, upload, or submit it. This tool renders each page in your browser and rebuilds the PDF with compressed JPEG pages at the quality level you choose. Because pages become images, text inside the output is no longer selectable or searchable — pick the High quality option if you need readable text. Choose from three size presets and see the original size, new size, and reduction before you download.',
   category: 'pdf',
-  icon: 'file-text',
+  icon: '@/icons/pdf/compress-pdf.svg',
   keywords: ['compress pdf', 'reduce pdf size', 'pdf compressor', 'shrink pdf', 'compress pdf online', 'make pdf smaller'],
   searchableText: 'compress pdf reduce pdf file size shrink pdf compressor online smaller email upload',
   version: '1.0.0',

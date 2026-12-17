@@ -7,7 +7,7 @@ export const videoToMp4Definition: ToolDefinition = {
   shortDescription: 'Convert WebM, MOV, MKV, AVI, and FLV video files into universally compatible MP4 video.',
   longDescription: 'Convert any video file into high-quality MP4 / WebM format online. Ensure compatibility across iPhones, Android, Mac, and Windows with zero server uploads and no watermark.',
   category: 'video',
-  icon: 'video',
+  icon: '@/icons/video/video-to-mp4.svg',
   keywords: ['video to mp4', 'ezgif video to mp4', 'convert webm to mp4', 'mov to mp4', 'online mp4 converter', 'mkv to mp4'],
   searchableText: 'video to mp4 convert webm mov mkv flv avi mp4 player client side free ezgif',
   version: '1.0.0',

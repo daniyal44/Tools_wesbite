@@ -7,7 +7,7 @@ export const rotateVideoDefinition: ToolDefinition = {
   shortDescription: 'Rotate video 90°, 180°, 270° clockwise or counter-clockwise, and flip horizontally or vertically.',
   longDescription: 'Rotate videos 90, 180, or 270 degrees clockwise or counter-clockwise, and mirror flip horizontally or vertically. Pure client-side processing with zero server uploads.',
   category: 'video',
-  icon: 'rotate-cw',
+  icon: '@/icons/video/rotate-video.svg',
   keywords: ['rotate video', 'ezgif rotate', 'flip video', 'turn video 90 degrees', 'rotate mp4', 'mirror video'],
   searchableText: 'rotate video ezgif flip turn 90 180 270 clockwise counter-clockwise mirror horizontal vertical mp4 webm',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const codeToImageDefinition: ToolDefinition = {
   shortDescription: 'Generate beautiful syntax-highlighted code images for Twitter, blog posts, and slides.',
   longDescription: 'Turn your source code snippets into gorgeous, shareable images with customizable editor themes (Dracula, Nord, Monokai, Synthwave, GitHub Light), window controls, padding, and vibrant gradient backgrounds. The ultimate free Ray.so alternative.',
   category: 'developer',
-  icon: 'code-2',
+  icon: '@/icons/developer/code-to-image.svg',
   keywords: ['code to image', 'code screenshot', 'ray so alternative', 'code snippet card', 'carbon alternative', 'syntax highlighter to png'],
   searchableText: 'code to image generator ray.so carbon code snippet screenshot syntax highlight png export dracula theme',
   version: '1.0.0',

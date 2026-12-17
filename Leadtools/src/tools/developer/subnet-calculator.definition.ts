@@ -7,7 +7,7 @@ export const subnetCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate network ranges, broadcast IP, netmask, wildcard, and usable host capacity from any CIDR.',
   longDescription: 'Comprehensive networking subnet calculator. Input any IPv4 address with CIDR prefix notation (/8 to /32) or standard netmask to instantly compute Network Address, Broadcast Address, Usable Host Range, Total Usable IPs, Wildcard Mask, Binary IP breakdown, and Network Class (A, B, C) with zero server reliance.',
   category: 'developer',
-  icon: 'network',
+  icon: '@/icons/developer/subnet-calculator.svg',
   keywords: ['subnet calculator', 'cidr calculator', 'ipv4 subnetting', 'netmask calculator', 'ip range calculator'],
   searchableText: 'subnet calculator cidr ipv4 netmask broadcast usable host range wildcard ip address networking client side',
   version: '1.0.0',

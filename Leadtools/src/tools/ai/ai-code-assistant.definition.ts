@@ -7,7 +7,7 @@ export const aiCodeAssistantDefinition: ToolDefinition = {
   shortDescription: 'Explain logic, audit syntax vulnerabilities, estimate Big O complexity, and convert code between languages.',
   longDescription: 'Master unfamiliar algorithms and refactor code instantly. Deconstructs complex functions, audits common null-pointer and boundary errors, estimates Big-O time and space complexity, and translates snippets between TypeScript, Python, Go, Rust, and Java.',
   category: 'ai',
-  icon: 'code-2',
+  icon: '@/icons/ai/ai-code-assistant.svg',
   keywords: ['ai code assistant', 'code explainer', 'code converter', 'big o calculator', 'bug finder'],
   searchableText: 'ai code assistant code explainer multi language converter big o complexity bug detection python typescript rust go java client side',
   version: '1.0.0',

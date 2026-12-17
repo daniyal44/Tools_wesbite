@@ -7,7 +7,7 @@ export const voiceToTextDefinition: ToolDefinition = {
   shortDescription: 'Transcribe spoken voice and microphone dictation into clean text in real-time.',
   longDescription: 'Turn your voice into written notes effortlessly. Features live real-time speech-to-text dictation using the browser Web Speech API, multi-language support (English, Spanish, Urdu, Hindi, Arabic, and more), word count statistics, and one-click TXT transcript export.',
   category: 'audio',
-  icon: 'mic',
+  icon: '@/icons/audio/voice-to-text.svg',
   keywords: ['voice to text', 'speech to text', 'audio transcriber', 'voice typing', 'speech recognition free', 'microphone dictation'],
   searchableText: 'voice to text speech to text dictation voice typing speech recognition microphone audio transcribe word count free',
   version: '1.0.0',

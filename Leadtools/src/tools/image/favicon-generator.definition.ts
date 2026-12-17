@@ -7,7 +7,7 @@ export const faviconGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate standard multi-size website favicons (16x16, 32x32, 48x48, 180x180) and HTML link tags.',
   longDescription: 'Turn any image or logo into standard cross-platform website icons. Generates 16x16 browser tab icons, 32x32 taskbar icons, 48x48 desktop icons, and 180x180 Apple Touch Icons. Includes interactive browser tab preview and HTML meta tags copy.',
   category: 'image',
-  icon: 'globe',
+  icon: '@/icons/image/favicon-generator.svg',
   keywords: ['favicon generator', 'make favicon', 'apple touch icon', 'website icon generator', 'ico generator', 'squoosh alternative', 'tinywow alternative'],
   searchableText: 'favicon generator website icon apple touch 16x16 32x32 48x48 180x180 browser tab meta tags',
   version: '1.0.0',

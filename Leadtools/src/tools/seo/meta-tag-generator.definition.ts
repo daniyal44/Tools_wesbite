@@ -7,7 +7,7 @@ export const metaTagGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate HTML meta tags for SEO optimization.',
   longDescription: "Create optimized meta tags including title, description, keywords, robots, viewport, and social media Open Graph and Twitter Cards. Easily generate HTML tags to improve your website's SEO and social sharing appearance.",
   category: 'seo',
-  icon: 'Tags',
+  icon: '@/icons/seo/meta-tag-generator.svg',
   keywords: ['meta tags', 'seo generator', 'html head', 'open graph generator', 'twitter cards'],
   searchableText: 'generate html meta tags seo optimization title description keywords open graph twitter cards',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const videoToPngDefinition: ToolDefinition = {
   shortDescription: 'Extract uncompressed, lossless PNG pictures and frames from MP4, WebM, and MOV videos with zero quality loss.',
   longDescription: 'Turn video clips into pristine lossless PNG images with zero compression artifacts. Scrub to any exact millisecond to take crystal-clear snapshots, or batch extract high-fidelity PNG frame sequences at custom time intervals with 1-click ZIP download. 100% private in-browser canvas execution.',
   category: 'video',
-  icon: 'film',
+  icon: '@/icons/video/video-to-png.svg',
   keywords: ['video to png', 'convert video to png', 'extract png from video', 'lossless video frame extractor', 'mp4 to png', 'webm to png', 'save video frame as png lossless'],
   searchableText: 'video to png convert video to png lossless frame extractor mp4 to png webm mov high fidelity screenshot snapshot canvas timeline client side zip download',
   version: '1.0.0',

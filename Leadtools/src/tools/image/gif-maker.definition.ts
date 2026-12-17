@@ -7,7 +7,7 @@ export const gifMakerDefinition: ToolDefinition = {
   shortDescription: 'Combine multiple images or photos into an animated GIF with customizable frame rates and resolution.',
   longDescription: 'Combine multiple images, photos, or frames into an animated GIF. Customize frame delay, animation speed, resolution, and loop settings directly in your browser with zero server uploads.',
   category: 'image',
-  icon: 'film',
+  icon: '@/icons/image/gif-maker.svg',
   keywords: ['gif maker', 'ezgif gif maker', 'images to gif', 'png to gif', 'jpg to gif', 'make animated gif', 'create gif online'],
   searchableText: 'gif maker images to gif animated gif png jpg webp delay frames create gif ezgif',
   version: '1.0.0',

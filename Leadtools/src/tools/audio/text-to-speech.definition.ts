@@ -7,7 +7,7 @@ export const textToSpeechDefinition: ToolDefinition = {
   shortDescription: 'Free natural-sounding text to speech reader with multi-voice selection and speed/pitch modulation.',
   longDescription: 'High-quality browser-native speech synthesizer that converts written text into natural-sounding spoken audio. Features multiple accents, voice speed/pitch controls, and zero server transmission for 100% private text reading.',
   category: 'audio',
-  icon: 'mic',
+  icon: '@/icons/audio/text-to-speech.svg',
   keywords: ['text to speech', 'tts online', 'read text aloud', 'speech synthesizer', 'voice reader', 'free tts'],
   searchableText: 'text to speech tts voice synthesizer read aloud voice reader speech audio natural voice pronunciation web speech api',
   version: '1.0.0',

@@ -8,7 +8,7 @@ export const llmsTxtGeneratorDefinition: ToolDefinition = {
   longDescription:
     'Generate an llms.txt file in the published convention: an H1 site name, a blockquote summary, site endpoints and grouped markdown links. Add, reorder and remove links, then copy or download the file. The generator writes only the details you enter and reminds you that llms.txt is a proposal, not a standard that search engines or AI providers guarantee to use.',
   category: 'seo',
-  icon: 'file-code',
+  icon: '@/icons/seo/llms-txt-generator.svg',
   keywords: ['llms.txt generator', 'llms txt', 'ai crawler file', 'generative engine optimization', 'geo file'],
   searchableText: 'llms.txt generator create llms txt ai crawler generative engine optimization geo site description links',
   version: '1.0.0',

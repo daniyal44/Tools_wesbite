@@ -8,7 +8,7 @@ export const userAgentParserDefinition: ToolDefinition = {
   longDescription:
     'Paste a user-agent string to identify the browser, its version, the rendering engine, the operating system and whether the client is mobile, tablet, desktop or an automated bot. The parser reports unknown values instead of guessing and explains user-agent reduction and other reasons a string can be misleading.',
   category: 'developer',
-  icon: 'bot',
+  icon: '@/icons/developer/user-agent-parser.svg',
   keywords: ['user agent parser', 'ua string parser', 'browser detection', 'device detection', 'useragent lookup'],
   searchableText: 'user agent parser ua string browser version engine operating system device mobile bot detection',
   version: '1.0.0',

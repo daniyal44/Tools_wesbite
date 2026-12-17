@@ -7,7 +7,7 @@ export const hreflangGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate valid multi-language and regional hreflang tags for global SEO.',
   longDescription: 'Master international SEO with error-free hreflang tag generation. Create Google-compliant multi-regional and multi-lingual alternate links with ISO 639-1 language codes (en, es, fr, de, it, ja, zh, etc.) and ISO 3166-1 Alpha 2 country targeting (US, GB, CA, AU, etc.). Includes automatic x-default fallback generation, bidirectional reciprocal link guidelines, HTML `<head>` snippet export, and XML sitemap hreflang node output.',
   category: 'seo',
-  icon: 'globe',
+  icon: '@/icons/seo/hreflang-generator.svg',
   keywords: ['hreflang generator', 'international seo tags', 'hreflang validator', 'alternate language link tags', 'x-default hreflang', 'multilingual seo generator'],
   searchableText: 'hreflang generator international seo multi language country alternate link tags x default google search xml sitemap iso codes',
   version: '1.0.0',

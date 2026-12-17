@@ -7,7 +7,7 @@ export const pdfWatermarkDefinition: ToolDefinition = {
   shortDescription: 'Add custom security text watermarks or stamps to PDF documents in your browser.',
   longDescription: 'Protect confidential documents, contracts, drafts, and invoices by applying customizable watermark stamps (such as "CONFIDENTIAL", "DRAFT", "COPY", or custom text). Customize opacity, angle (45° diagonal or horizontal), font size, and color. Generates download-ready watermarked PDFs client-side without any server processing. Stirling-PDF and TinyWow alternative.',
   category: 'pdf',
-  icon: 'stamp',
+  icon: '@/icons/pdf/pdf-watermark.svg',
   keywords: ['pdf watermark', 'add watermark to pdf', 'watermark pdf online', 'confidential watermark', 'stirling pdf watermark', 'tinywow watermark alternative'],
   searchableText: 'pdf watermark add watermark confidential draft stamp opacity angle font stirling pdf tinywow client side',
   version: '1.0.0',

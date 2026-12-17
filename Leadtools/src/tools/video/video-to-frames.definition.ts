@@ -7,7 +7,7 @@ export const videoToFramesDefinition: ToolDefinition = {
   shortDescription: 'Extract high-resolution JPG, PNG, and WebP image frames from MP4, WebM, and MOV videos online.',
   longDescription: 'Turn video clips into high-quality JPG, PNG, or WebP photo frames. Scrub through any video to capture exact millisecond snapshots, or batch extract frames with custom time ranges, exact intervals (0.1s to 10s), and 1-click ZIP export. 100% private in-browser canvas processing.',
   category: 'video',
-  icon: 'film',
+  icon: '@/icons/video/video-to-frames.svg',
   keywords: ['video to frames', 'video to jpg', 'extract frames from video', 'video to image sequence', 'save video frame as png', 'video snapshot tool', 'convert video to pictures'],
   searchableText: 'video to frames video to jpg extract frames video to image mp4 to jpg mp4 to png webm mov screenshot snapshot canvas timeline client side download zip',
   version: '2.0.0',

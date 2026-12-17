@@ -7,7 +7,7 @@ export const audioTrimmerDefinition: ToolDefinition = {
   shortDescription: 'Cut and trim MP3, WAV, and audio files with interactive waveform visualization.',
   longDescription: 'Easily cut, slice, and trim songs, voice memos, and audio files directly in your web browser. Features visual interactive canvas waveforms, precision millisecond start/end markers, realtime preview playback, and instant WAV download with 100% client-side privacy.',
   category: 'audio',
-  icon: 'scissors',
+  icon: '@/icons/audio/audio-trimmer.svg',
   keywords: ['audio trimmer', 'mp3 cutter online', 'cut audio file', 'trim sound', 'waveform audio cutter', 'ringtone maker', 'crop audio'],
   searchableText: 'audio trimmer cutter cut mp3 wav ogg m4a waveform web audio canvas start end markers ringtone crop sound edit browser client side',
   version: '1.0.0',

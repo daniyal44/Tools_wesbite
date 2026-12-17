@@ -7,7 +7,7 @@ export const viewMetadataDefinition: ToolDefinition = {
   shortDescription: 'Inspect EXIF data, file headers, dimensions, camera settings, and color profiles.',
   longDescription: 'View full EXIF and file metadata from photos, images, and videos online for free. Inspect camera models, shutter speeds, ISO, image dimensions, color profiles, and raw binary headers with 100% private in-browser analysis.',
   category: 'image',
-  icon: 'info',
+  icon: '@/icons/image/view-metadata.svg',
   keywords: ['view metadata', 'ezgif metadata viewer', 'exif viewer online', 'image metadata inspector', 'photo info viewer'],
   searchableText: 'view metadata exif viewer online inspect camera settings dimensions color profile header free ezgif',
   version: '1.0.0',

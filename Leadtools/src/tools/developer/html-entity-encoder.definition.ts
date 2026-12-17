@@ -7,7 +7,7 @@ export const htmlEntityEncoderDefinition: ToolDefinition = {
   shortDescription: 'Encode special characters into HTML entities or decode entities back into raw text.',
   longDescription: 'Safely escape characters for web development and XSS prevention. Convert reserved HTML characters (<, >, &, ", \') into named or numeric HTML entities, or decode entity-escaped strings back to plain text.',
   category: 'developer',
-  icon: 'code',
+  icon: '@/icons/developer/html-entity-encoder.svg',
   keywords: ['html entity encoder', 'html decoder', 'escape html', 'html special chars', 'xss escape', 'it-tools alternative'],
   searchableText: 'html entity encoder decode escape special characters ampersand lt gt quotes',
   version: '1.0.0',

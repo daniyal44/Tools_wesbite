@@ -8,7 +8,7 @@ export const textRepeaterDefinition: ToolDefinition = {
   longDescription:
     'Repeat a word, sentence, or block of text as many times as you need. Choose how the copies are separated — new lines, spaces, commas, nothing, or your own custom separator — and optionally number each repeat. Useful for filling test data, creating repeated captions, spamming-safe placeholder content, or bulk list generation. Runs entirely in your browser with live character and word counts.',
   category: 'text',
-  icon: 'type',
+  icon: '@/icons/text/text-repeater.svg',
   keywords: ['text repeater', 'repeat text', 'repeat word', 'duplicate text', 'repeat text generator', 'copy text multiple times', 'repeat string'],
   searchableText: 'text repeater repeat text word multiple times duplicate string separator numbering bulk',
   version: '1.0.0',

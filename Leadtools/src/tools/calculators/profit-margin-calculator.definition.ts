@@ -7,7 +7,7 @@ export const profitMarginCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate gross margin, markup, and profit amount.',
   longDescription: 'Easily calculate your business profit margins. Input your cost and selling price to find your gross margin percentage, markup percentage, and total profit amount. Crucial for pricing products correctly.',
   category: 'calculators',
-  icon: 'pie-chart',
+  icon: '@/icons/calculators/profit-margin-calculator.svg',
   keywords: ['profit', 'margin', 'markup', 'calculator', 'business', 'pricing', 'gross', 'revenue'],
   searchableText: 'profit margin markup calculator business pricing gross revenue cost selling price',
   version: '1.0.0',

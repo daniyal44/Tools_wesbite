@@ -8,7 +8,7 @@ export const brailleTranslatorDefinition: ToolDefinition = {
   longDescription:
     'Translate English text into Grade 1 (uncontracted) Braille using standard Unicode Braille Patterns. Letters, numbers, capital letters, and common punctuation are converted as you type. Copy the Braille output for use in documents, learning material, or accessible designs. The converter runs entirely in your browser.',
   category: 'converters',
-  icon: 'languages',
+  icon: '@/icons/converters/braille-translator.svg',
   keywords: ['braille translator', 'text to braille', 'english to braille', 'braille converter', 'unicode braille generator'],
   searchableText: 'braille translator text to braille english grade 1 unicode braille converter accessibility',
   version: '1.0.0',

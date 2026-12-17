@@ -7,7 +7,7 @@ export const bmiCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate Body Mass Index (BMI), healthy weight range, and WHO weight status.',
   longDescription: 'Easily calculate your Body Mass Index (BMI) using metric (kg/cm) or imperial (lbs/inches) measurements. Discover whether you are in the underweight, normal, overweight, or obese category according to World Health Organization (WHO) standards.',
   category: 'calculators',
-  icon: 'activity',
+  icon: '@/icons/calculators/bmi-calculator.svg',
   keywords: ['bmi calculator', 'body mass index', 'ideal weight calculator', 'healthy weight range', 'calcprotool alternative'],
   searchableText: 'bmi calculator calculate body mass index healthy weight normal overweight underweight',
   version: '1.0.0',

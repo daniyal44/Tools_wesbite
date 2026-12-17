@@ -7,7 +7,7 @@ export const toneGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate pure frequency sine, square, sawtooth, and triangle audio tones from 20Hz to 20kHz.',
   longDescription: 'Create clean audio tones and waveforms using the Web Audio API. Perfect for speaker testing, hearing checks, instrument tuning (440Hz Concert A, 432Hz), acoustics analysis, and audio equipment calibration. Features real-time Canvas oscilloscope visualization, precise frequency steppers, volume gain control, and dual-tone binaural beats mode.',
   category: 'audio',
-  icon: 'activity',
+  icon: '@/icons/audio/tone-generator.svg',
   keywords: ['tone generator', 'online tone generator', 'frequency generator', 'audio oscillator', 'sound wave generator', '440hz tuning', 'hearing test tone'],
   searchableText: 'tone generator frequency oscillator sine square triangle sawtooth wave 440hz 1000hz audio test speaker acoustics calibration oscilloscope',
   version: '1.0.0',

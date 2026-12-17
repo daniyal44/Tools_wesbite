@@ -7,7 +7,7 @@ export const gifToMp4Definition: ToolDefinition = {
   shortDescription: 'Convert animated GIFs into lightweight, hardware-accelerated MP4 and WebM videos.',
   longDescription: 'Reduce animated GIF file sizes by up to 90% by converting them to modern MP4 or WebM video format. Features loop duration control, crisp hardware video encoding via MediaRecorder, and instant 1-click video downloads with zero server uploads.',
   category: 'video',
-  icon: 'film',
+  icon: '@/icons/video/gif-to-mp4.svg',
   keywords: ['gif to mp4', 'convert gif to video', 'gif to webm', 'ezgif gif to mp4', 'compress gif to mp4', 'animated gif converter'],
   searchableText: 'gif to mp4 convert gif to video webm animation hardware encode size reduction ezgif alternative client side free',
   version: '1.0.0',

@@ -8,7 +8,7 @@ export const imageSizeCheckerDefinition: ToolDefinition = {
   longDescription:
     'Instantly inspect any image to see its exact width and height, total pixel count, megapixels, simplified aspect ratio, file size and print dimensions at 72/150/300 DPI. Drop several images to compare them side by side. Read-only and 100% private — nothing is uploaded.',
   category: 'image',
-  icon: 'ruler',
+  icon: '@/icons/image/image-size-checker.svg',
   keywords: ['image size checker', 'image dimensions', 'pixel counter', 'megapixel', 'aspect ratio', 'resolution checker'],
   searchableText: 'image size checker dimensions pixel count megapixel aspect ratio resolution print dpi',
   version: '1.0.0',

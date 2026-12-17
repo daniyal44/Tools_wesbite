@@ -7,7 +7,7 @@ export const barcodeGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Free online Code 128 barcode generator with instant PNG and SVG vector download.',
   longDescription: 'Generate standard Code 128 barcodes for products, SKUs, inventory tracking, and shipping labels. Fully customizable bar height, thickness, colors, text labels, and zero-dependency SVG vector export.',
   category: 'generators',
-  icon: 'barcode',
+  icon: '@/icons/generators/barcode-generator.svg',
   keywords: ['barcode generator', 'code 128 generator', 'free barcode maker', 'create barcode svg', 'sku barcode'],
   searchableText: 'barcode generator code 128 sku retail inventory tracking label svg png barcode maker online',
   version: '1.0.0',

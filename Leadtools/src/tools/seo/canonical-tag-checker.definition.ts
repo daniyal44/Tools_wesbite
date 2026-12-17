@@ -8,7 +8,7 @@ export const canonicalTagCheckerDefinition: ToolDefinition = {
   longDescription:
     'Paste a page\'s HTML source to check the tags that decide how it is indexed and shared: title and description length, a single absolute canonical URL, robots directives, viewport, HTML lang, Open Graph and Twitter cards, hreflang entries, image alt text and JSON-LD validity. Each result is marked pass, warning or failure with a short explanation.',
   category: 'seo',
-  icon: 'scan-search',
+  icon: '@/icons/seo/canonical-tag-checker.svg',
   keywords: ['canonical checker', 'meta tag checker', 'og tags checker', 'hreflang checker', 'seo head audit'],
   searchableText: 'canonical tag checker meta tags audit og open graph twitter card robots viewport hreflang json-ld seo html',
   version: '1.0.0',

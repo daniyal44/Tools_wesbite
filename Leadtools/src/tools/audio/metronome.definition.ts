@@ -7,7 +7,7 @@ export const metronomeDefinition: ToolDefinition = {
   shortDescription: 'Accurate, jitter-free interactive metronome with visual pendulum and time signatures.',
   longDescription: 'High precision digital metronome powered by the Web Audio API with sub-millisecond scheduling to prevent timing drift. Offers custom tempo ranges (30-300 BPM), time signatures (2/4, 3/4, 4/4, 6/8, 5/4), distinct accented downbeats, visual bouncing pendulum, and tap tempo synchronization.',
   category: 'audio',
-  icon: 'music',
+  icon: '@/icons/audio/metronome.svg',
   keywords: ['online metronome', 'free metronome', 'digital metronome', 'bpm metronome', 'tempo keeper', 'guitar metronome', 'piano practice metronome'],
   searchableText: 'online metronome free digital bpm tempo keeper time signature beats audio click pendulum',
   version: '1.0.0',

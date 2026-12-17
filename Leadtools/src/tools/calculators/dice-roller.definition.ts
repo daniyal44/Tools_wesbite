@@ -7,7 +7,7 @@ export const diceRollerDefinition: ToolDefinition = {
   shortDescription: 'Virtual polyhedral 3D dice roller (d4, d6, d8, d10, d12, d20, d100) and heads or tails coin flipper.',
   longDescription: 'Roll virtual polyhedral RPG dice for tabletop gaming (D&D, Pathfinder), board games, or make decisions with a random coin flipper. Supports multiple dice, custom modifiers (+/-), and stores a detailed roll history.',
   category: 'calculators',
-  icon: 'dices',
+  icon: '@/icons/calculators/dice-roller.svg',
   keywords: ['dice roller', 'dnd dice', 'd20 roller', 'coin flipper', 'random number generator', 'calcprotool alternative'],
   searchableText: 'dice roller roll d4 d6 d8 d10 d12 d20 d100 coin flipper random polyhedral tabletop',
   version: '1.0.0',

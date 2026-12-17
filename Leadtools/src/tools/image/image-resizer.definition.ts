@@ -8,7 +8,7 @@ export const imageResizerDefinition: ToolDefinition = {
   longDescription:
     'Resize any image precisely by width/height in pixels or by percentage, with an optional aspect-ratio lock so proportions stay correct. Scale down for the web or up for printing, choose the output format (PNG, JPG, WebP) and quality, then download. Everything runs locally in your browser.',
   category: 'image',
-  icon: 'ruler',
+  icon: '@/icons/image/image-resizer.svg',
   keywords: ['image resizer', 'resize image', 'scale image', 'enlarge image', 'shrink image', 'change image size'],
   searchableText: 'image resizer resize scale enlarge shrink dimensions pixels percent aspect ratio',
   version: '1.0.0',

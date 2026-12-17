@@ -7,7 +7,7 @@ export const salesTaxCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate sales tax, VAT, gross price, and net price with customizable tax rates.',
   longDescription: 'Easily calculate sales tax and Value Added Tax (VAT) for consumer purchases or business invoices. Add tax to a net price or reverse-calculate tax from a gross total in seconds.',
   category: 'calculators',
-  icon: 'receipt',
+  icon: '@/icons/calculators/sales-tax-calculator.svg',
   keywords: ['sales tax calculator', 'vat calculator', 'reverse tax calculator', 'gross net calculator', 'tax rate calculator', 'calcprotool alternative'],
   searchableText: 'sales tax calculator calculate vat sales tax reverse gross net invoice tax',
   version: '1.0.0',

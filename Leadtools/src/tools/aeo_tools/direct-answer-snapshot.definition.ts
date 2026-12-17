@@ -7,7 +7,7 @@ export const directAnswerSnapshotDefinition: ToolDefinition = {
   shortDescription: 'Build a concise answer blurb you can use as a reference snippet for how you would phrase the core answer.',
   longDescription: 'Paste the main explanation you want to be quotable and the tool produces a shortened direct-answer blurb, a one-line summary, and a plain-language definition line. The output is generated from your text, so it is a drafting tool for answer-style formatting rather than a live citation tool.',
   category: 'aeo_tools',
-  icon: 'Memo',
+  icon: '@/icons/aeo_tools/direct-answer-snapshot.svg',
   keywords: ['direct answer snapshot', 'answer blurb generator', 'short answer draft', 'citation-ready snippet'],
   searchableText: 'direct answer snapshot answer blurb generator short answer draft citation-ready snippet answer summary',
   version: '1.0.0',

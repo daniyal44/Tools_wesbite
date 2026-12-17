@@ -7,7 +7,7 @@ export const textDiffDefinition: ToolDefinition = {
   shortDescription: 'Compare two text snippets to find differences.',
   longDescription: 'A text comparison tool that highlights additions, deletions, and unchanged text. View diff side-by-side or inline.',
   category: 'text',
-  icon: 'GitPullRequest',
+  icon: '@/icons/text/text-diff.svg',
   keywords: ['diff', 'compare text', 'text difference', 'diff checker'],
   searchableText: 'text diff checker compare text differences',
   version: '1.0.0',

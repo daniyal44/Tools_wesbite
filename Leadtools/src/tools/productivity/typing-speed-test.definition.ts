@@ -8,7 +8,7 @@ export const typingSpeedTestDefinition: ToolDefinition = {
   longDescription:
     'Take a timed typing test and see your speed in words per minute (WPM), accuracy, errors, and characters typed. Choose 15, 30, or 60 seconds. Type the passage shown; the test starts on your first keystroke and ends when the timer runs out or you finish the passage. Everything runs in your browser — your typing is never sent to a server.',
   category: 'productivity',
-  icon: 'keyboard',
+  icon: '@/icons/productivity/typing-speed-test.svg',
   keywords: ['typing speed test', 'wpm test', 'typing test', 'words per minute', 'typing accuracy test', 'free typing test'],
   searchableText: 'typing speed test wpm words per minute accuracy keyboard practice timed typing test',
   version: '1.0.0',

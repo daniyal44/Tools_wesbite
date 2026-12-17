@@ -7,7 +7,7 @@ export const pdfMergeSplitDefinition: ToolDefinition = {
   shortDescription: 'Merge multiple PDF documents client-side without uploading to any remote server.',
   longDescription: 'Easily combine multiple PDF documents into a single consolidated file directly in your browser. Reorder pages, check file sizes, and download the combined document instantly with 100% privacy guarantee. The Stirling-PDF & TinyWow alternative.',
   category: 'pdf',
-  icon: 'layers',
+  icon: '@/icons/pdf/pdf-merge-split.svg',
   keywords: ['merge pdf', 'combine pdf', 'pdf merger online', 'stirling pdf alternative', 'tinywow alternative', 'private pdf merger'],
   searchableText: 'merge pdf combine pdf documents stirling-pdf tinywow private client-side no upload',
   version: '1.0.0',

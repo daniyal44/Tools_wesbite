@@ -7,7 +7,7 @@ export const socialVideoDownloaderHelperDefinition: ToolDefinition = {
   shortDescription: 'Inspect video links from YouTube, TikTok, Instagram, and Facebook with HD thumbnail downloader and lossless download commands.',
   longDescription: 'Safely inspect social media video URLs, extract video IDs, download original Full HD 1080p thumbnails, and generate clean lossless command-line download scripts for YouTube, TikTok, Instagram Reels, and Facebook videos without malware or intrusive ads.',
   category: 'marketing',
-  icon: 'video',
+  icon: '@/icons/marketing/social-video-downloader-helper.svg',
   keywords: ['video downloader', 'youtube video download', 'facebook video download', 'instagram video download', 'tiktok video download', 'video link inspector'],
   searchableText: 'social video downloader youtube video download facebook video download instagram reel tiktok video thumbnail command line privacy',
   version: '1.0.0',

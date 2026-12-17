@@ -8,7 +8,7 @@ export const csvJsonConverterDefinition: ToolDefinition = {
   longDescription:
     'A two-way CSV ⇄ JSON converter that parses properly per RFC 4180 — quoted fields, escaped quotes, and commas or line breaks inside values are all handled correctly. Choose your delimiter (comma, semicolon, tab, or pipe), toggle a header row, then copy or download the result. Everything runs locally in your browser; your data is never uploaded.',
   category: 'developer',
-  icon: 'arrow-right-left',
+  icon: '@/icons/developer/csv-json-converter.svg',
   keywords: ['csv to json', 'json to csv', 'csv converter', 'json converter', 'csv parser', 'convert csv', 'data converter', 'spreadsheet to json'],
   searchableText: 'csv to json json to csv converter parser delimiter rfc 4180 data spreadsheet convert',
   version: '1.0.0',

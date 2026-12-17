@@ -8,7 +8,7 @@ export const textToPdfDefinition: ToolDefinition = {
   longDescription:
     'Create a PDF from plain text. Paste notes, an article, a letter, or a list, choose the page size (A4 or Letter), font, font size, and margins, and download a properly wrapped multi-page PDF. Everything is built inside your browser with no upload. The tool supports basic Latin characters; other characters are replaced with a question mark.',
   category: 'pdf',
-  icon: 'file-text',
+  icon: '@/icons/pdf/text-to-pdf.svg',
   keywords: ['text to pdf', 'txt to pdf', 'convert text to pdf', 'notes to pdf', 'plain text to pdf', 'create pdf from text'],
   searchableText: 'text to pdf converter txt to pdf convert notes document create pdf from text page size font',
   version: '1.0.0',

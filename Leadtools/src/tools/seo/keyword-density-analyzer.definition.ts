@@ -7,7 +7,7 @@ export const keywordDensityAnalyzerDefinition: ToolDefinition = {
   shortDescription: 'Analyze 1-word, 2-word, and 3-word keyword density with SEO stuffing alerts.',
   longDescription: 'Ensure your content strikes the perfect balance for search engine algorithms. Calculates 1-word, 2-word, and 3-word n-gram frequencies and density percentages, flags potential keyword stuffing penalties, and computes estimated reading times. An essential Ahrefs / SEO Spider companion.',
   category: 'seo',
-  icon: 'bar-chart-2',
+  icon: '@/icons/seo/keyword-density-analyzer.svg',
   keywords: ['keyword density analyzer', 'seo keyword counter', 'n-gram analyzer', 'keyword frequency', 'ahrefs free alternative', 'seo spider'],
   searchableText: 'keyword density analyzer seo keyword counter n-gram frequency ahrefs stuffing checker',
   version: '1.0.0',

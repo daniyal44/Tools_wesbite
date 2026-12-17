@@ -7,7 +7,7 @@ export const bulkEmailGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate personalized bulk email templates with variables, merge tags, and TXT/CSV batch exports.',
   longDescription: 'Speed up cold email and outreach campaigns. Merge dynamic contact variables like name, company, and role directly into customized subject lines and email copy. Preview individual emails and export the entire batch in one click.',
   category: 'marketing',
-  icon: 'mail',
+  icon: '@/icons/marketing/bulk-email-generator.svg',
   keywords: ['bulk email generator', 'cold email template generator', 'email merge tool', 'outreach email generator', 'personalized email maker'],
   searchableText: 'bulk email generator outreach template personalization mail merge variables recipient csv batch cold email free',
   version: '1.0.0',

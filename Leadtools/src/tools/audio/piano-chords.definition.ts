@@ -7,7 +7,7 @@ export const pianoChordsDefinition: ToolDefinition = {
   shortDescription: 'Play piano keys online, discover chords, and learn musical scales with polyphonic audio.',
   longDescription: 'Direct alternative to ChordChord and ChordSeqAI. Interactive 2-octave responsive virtual piano keyboard with realistic polyphonic synthesizers powered by Web Audio API. Explore Major, Minor, 7th, Major 7th, Minor 7th, Diminished, Augmented, Sus2, and Sus4 chords across all 12 musical keys. Visual keys highlight note intervals and chord formulas in real-time.',
   category: 'audio',
-  icon: 'music',
+  icon: '@/icons/audio/piano-chords.svg',
   keywords: ['piano chords', 'virtual piano', 'online piano keyboard', 'chord finder', 'chord chord alternative', 'music theory chord dictionary', 'play piano online'],
   searchableText: 'piano chords virtual keyboard chord finder online piano synthesizer major minor 7th chordchord chordseqai music theory notes scale',
   version: '1.0.0',

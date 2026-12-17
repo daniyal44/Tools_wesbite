@@ -7,7 +7,7 @@ export const loremIpsumGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate placeholder dummy text by paragraphs, sentences, words, or HTML lists.',
   longDescription: 'Generate mock filler copy for web designs, layouts, and typography testing. Customize number of paragraphs, sentences, or words, toggle "Lorem ipsum dolor sit amet..." starting phrase, and wrap in HTML tags (<p>, <li>) with one-click copy.',
   category: 'text',
-  icon: 'file-text',
+  icon: '@/icons/text/lorem-ipsum-generator.svg',
   keywords: ['lorem ipsum generator', 'dummy text', 'placeholder text', 'filler text', 'mock text', 'it-tools alternative'],
   searchableText: 'lorem ipsum generator dummy text placeholder filler copy paragraphs sentences words html',
   version: '1.0.0',

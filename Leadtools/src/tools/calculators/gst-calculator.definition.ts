@@ -8,7 +8,7 @@ export const gstCalculatorDefinition: ToolDefinition = {
   longDescription:
     'Calculate Goods and Services Tax (GST) for any amount. Add GST to a base price or extract GST from a total that already includes tax. Choose a slab from 0% to 28%, pick supply type to split the tax into CGST and SGST or show IGST, and see the taxable value, tax amount, and invoice total. Works fully in your browser.',
   category: 'calculators',
-  icon: 'receipt',
+  icon: '@/icons/calculators/gst-calculator.svg',
   keywords: ['gst calculator', 'gst inclusive calculator', 'gst exclusive calculator', 'cgst sgst calculator', 'igst calculator', 'reverse gst calculator'],
   searchableText: 'gst calculator goods services tax inclusive exclusive cgst sgst igst reverse tax invoice slab india',
   version: '1.0.0',

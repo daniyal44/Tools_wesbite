@@ -8,7 +8,7 @@ export const pregnancyDueDateCalculatorDefinition: ToolDefinition = {
   longDescription:
     'Estimate a pregnancy due date using the last menstrual period (LMP) with your cycle length, or a known conception date. The tool also shows the current gestational age in weeks and days, the trimester, the number of days remaining, and progress through the 40-week timeline. It runs in your browser and is an estimate only, not medical advice.',
   category: 'calculators',
-  icon: 'calendar',
+  icon: '@/icons/calculators/pregnancy-due-date-calculator.svg',
   keywords: ['pregnancy due date calculator', 'due date calculator', 'pregnancy calculator', 'EDD calculator', 'how many weeks pregnant', 'conception date calculator'],
   searchableText: 'pregnancy due date calculator edd estimated delivery date last period lmp conception weeks pregnant trimester',
   version: '1.0.0',

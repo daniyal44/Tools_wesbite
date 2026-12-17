@@ -7,7 +7,7 @@ export const bulkRenameDefinition: ToolDefinition = {
   shortDescription: 'Rename hundreds of files at once with prefixes, numbering, find & replace, and case conversions.',
   longDescription: 'Batch rename multiple files online for free. Add custom prefixes, suffixes, sequential zero-padded numbering (001, 002), find-and-replace strings, and letter-case adjustments with instant 1-click batch download.',
   category: 'productivity',
-  icon: 'file-text',
+  icon: '@/icons/productivity/bulk-rename.svg',
   keywords: ['bulk file renamer', 'ezgif bulk rename', 'batch file renamer online', 'mass rename files', 'rename multiple files'],
   searchableText: 'bulk file renamer batch rename prefix suffix numbering replace case lowercase uppercase free ezgif',
   version: '1.0.0',

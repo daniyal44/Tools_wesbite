@@ -8,7 +8,7 @@ export const removeLineBreaksDefinition: ToolDefinition = {
   longDescription:
     'Clean up text whose visual line endings became real newlines. Join lines into paragraphs while keeping blank-line breaks, join everything into one line, or collapse repeated spaces, with an option to keep bullet and numbered list items on their own lines. The output and line counts update as you type.',
   category: 'text',
-  icon: 'corner-down-left',
+  icon: '@/icons/text/remove-line-breaks.svg',
   keywords: ['remove line breaks', 'remove newlines', 'join lines', 'fix copied text', 'remove carriage returns'],
   searchableText: 'remove line breaks newlines join lines paragraphs fix pdf copied text single line whitespace',
   version: '1.0.0',

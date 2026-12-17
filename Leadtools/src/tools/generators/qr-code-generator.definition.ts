@@ -7,7 +7,7 @@ export const qrCodeGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate custom QR codes for URLs and text.',
   longDescription: 'Create quick response (QR) codes for your links, text, emails, or phone numbers. Customize colors, size, and error correction levels, then download the result as a PNG image.',
   category: 'generators',
-  icon: 'QrCode',
+  icon: '@/icons/generators/qr-code-generator.svg',
   keywords: ['qr code', 'qrcode generator', '2d barcode', 'create qr'],
   searchableText: 'generate qr code quick response 2d barcode links text customize png download',
   version: '1.0.0',

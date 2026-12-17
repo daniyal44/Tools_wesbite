@@ -7,7 +7,7 @@ export const hmacGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate keyed-hash message authentication codes (HMAC) using the browser Web Crypto API.',
   longDescription: 'Calculate secure HMAC message signatures using SHA-256, SHA-384, and SHA-512 cryptographic hash functions with client-side Web Crypto API. Supports Hex and Base64 output formatting and signature verification.',
   category: 'security',
-  icon: 'shield-alert',
+  icon: '@/icons/security/hmac-generator.svg',
   keywords: ['hmac generator', 'hmac sha256', 'hmac sha512', 'hash message authentication code', 'crypto signature', 'web crypto'],
   searchableText: 'hmac generator sha256 sha384 sha512 secret key signature web crypto hex base64 message verification api security',
   version: '1.0.0',

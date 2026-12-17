@@ -7,7 +7,7 @@ export const currencyConverterDefinition: ToolDefinition = {
   shortDescription: 'Free real-time currency converter across 35+ global world currencies with live rate matrix.',
   longDescription: 'Convert between 35+ major world currencies including USD, EUR, GBP, JPY, CAD, AUD, INR, PKR, AED, and SAR with real-time exchange rates, multi-currency matrix comparison, and 100% private client-side speed.',
   category: 'converters',
-  icon: 'arrow-right-left',
+  icon: '@/icons/converters/currency-converter.svg',
   keywords: ['currency converter', 'money exchange', 'usd to eur', 'gbp to usd', 'exchange rate calculator', 'forex converter'],
   searchableText: 'currency converter money exchange forex exchange rate usd eur gbp inr pkr aed sar cad jpy aud foreign currency calculator',
   version: '1.0.0',

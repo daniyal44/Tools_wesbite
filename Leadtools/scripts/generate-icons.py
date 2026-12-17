@@ -185,8 +185,126 @@ CATEGORY_SHAPES = {
     'construction': '<path d="M4 20 L12 4 L20 20 Z" stroke="#fff" stroke-width="2" fill="none"/><line x1="4" y1="20" x2="20" y2="20" stroke="#fff" stroke-width="2"/><line x1="12" y1="4" x2="12" y2="20" stroke="#fff" stroke-width="2"/>',
 }
 
-# Tools per category (empty list = no tools yet)
-EXISTING_TOOLS = {
+# Original project categories (from actual tool definitions)
+ORIGINAL_TOOLS = {
+    'developer': [
+        'code-editor', 'code-to-image', 'json-formatter', 'json-to-typescript',
+        'sql-formatter', 'html-entity-encoder', 'css-gradient-generator',
+        'regex-tester', 'base64', 'hash-generator', 'cron-generator',
+        'url-encoder', 'chmod-calculator', 'keycode-inspector', 'code-minifier',
+        'prompt-enhancer', 'css-neumorphism-generator', 'css-border-radius-generator',
+        'css-flexbox-playground', 'gitignore-generator', 'http-header-analyzer',
+        'user-agent-parser', 'subnet-calculator', 'curl-to-fetch-converter',
+        'number-base-converter', 'csv-json-converter', 'xml-formatter',
+        'jwt-decoder', 'css-clamp-generator', 'css-box-shadow-generator',
+        'css-glassmorphism-generator', 'yaml-json-converter',
+    ],
+    'calculators': [
+        'average-calculator', 'percentage-calculator', 'profit-margin-calculator',
+        'roi-calculator', 'loan-emi-calculator', 'compound-interest-calculator',
+        'sales-tax-calculator', 'salary-calculator', 'gpa-calculator',
+        'fuel-cost-calculator', 'date-difference-calculator', 'scientific-calculator',
+        'dice-roller', 'age-calculator', 'discount-calculator', 'tip-calculator',
+        'steps-to-distance', 'profit-loss-calculator', 'crypto-profit-calculator',
+        'inflation-calculator', 'gst-calculator', 'sip-calculator',
+        'pregnancy-due-date-calculator', 'bmi-calculator', 'tdee-calculator',
+    ],
+    'image': [
+        'image-compressor', 'sketch-canvas', 'aspect-ratio-calculator',
+        'image-cropper', 'svg-to-png', 'favicon-generator', 'meme-generator',
+        'image-filters', 'ascii-art-generator', 'png-to-jpg', 'png-to-webp',
+        'jpg-to-png', 'jpg-to-webp', 'webp-to-png', 'webp-to-jpg',
+        'png-to-ico', 'jpg-to-ico', 'webp-to-ico', 'image-to-pdf',
+        'image-resizer', 'image-size-checker', 'image-combiner',
+        'image-comparator', 'image-background-remover', 'gif-maker',
+        'exif-remover', 'image-to-datauri', 'jpg-to-pdf', 'avif-to-jpg',
+        'heic-to-jpg', 'bmp-to-png', 'bulk-image-converter',
+        'bulk-image-watermarker', 'bulk-image-cropper', 'bulk-image-resizer',
+        'bulk-image-compressor', 'passport-photo-maker', 'view-metadata',
+        'lottie-to-gif',
+    ],
+    'text': [
+        'case-converter', 'text-diff', 'word-counter', 'lorem-ipsum-generator',
+        'slug-generator', 'readability-calculator', 'markdown-table-generator',
+        'remove-duplicate-lines', 'find-replace', 'text-sorter',
+        'whitespace-cleaner', 'text-repeater', 'markdown-previewer',
+        'number-to-words', 'stylish-text-generator', 'text-extractor',
+        'slug-to-title-converter', 'bulk-find-replace', 'bulk-text-case-converter',
+        'remove-line-breaks', 'bionic-reading-converter',
+        'upside-down-text-generator', 'zalgo-glitch-text-generator',
+    ],
+    'converters': [
+        'data-size-converter', 'timestamp-converter', 'unit-converter',
+        'binary-text-converter', 'rot13-encoder', 'srt-to-vtt-converter',
+        'morse-code-translator', 'currency-converter', 'timezone-converter',
+        'html-to-markdown', 'braille-translator', 'roman-numeral-converter',
+    ],
+    'generators': [
+        'random-number-generator', 'password-generator', 'qr-code-generator',
+        'utm-builder', 'uuid-generator', 'barcode-generator',
+        'random-name-picker', 'bulk-qr-generator',
+    ],
+    'security': ['password-strength', 'hmac-generator'],
+    'color': [
+        'color-contrast-checker', 'color-converter', 'color-palette-extractor',
+        'color-generator', 'color-palette-generator',
+    ],
+    'pdf': [
+        'pdf-merge-split', 'pdf-rotator', 'pdf-to-text', 'pdf-watermark',
+        'pdf-to-image', 'crop-pdf', 'pdf-page-numberer', 'protect-pdf',
+        'pdf-metadata-editor', 'compress-pdf', 'text-to-pdf',
+    ],
+    'audio': [
+        'tap-bpm', 'metronome', 'tone-generator', 'piano-chords',
+        'text-to-speech', 'voice-to-text', 'audio-trimmer', 'audio-speed-changer',
+    ],
+    'ai': [
+        'ai-prompt-generator', 'ai-humanizer', 'ai-content-detector',
+        'ai-code-assistant', 'ai-sql-regex-generator', 'ai-social-hook-generator',
+        'ai-story-generator', 'ai-business-name-generator', 'ai-article-writer',
+        'geo-aeo-optimizer', 'youtube-summarizer', 'ai-presentation-generator',
+        'ai-email-subject-line-generator', 'ai-bio-generator',
+        'ai-excel-formula-generator', 'ai-faq-schema-generator',
+    ],
+    'video': [
+        'video-to-frames', 'video-to-jpg', 'video-to-png', 'video-compressor',
+        'video-trimmer', 'video-quality-checker', 'video-to-gif', 'gif-to-mp4',
+        'rotate-video', 'reverse-video', 'video-speed-changer', 'mute-video',
+        'screen-recorder', 'crop-video', 'video-to-mp4', 'mp4-to-mp3', 'cut-video',
+    ],
+    'productivity': [
+        'pomodoro-timer', 'stl-viewer', 'sprint-retro-board', 'coin-flip',
+        'signature-pad', 'online-stopwatch', 'typing-speed-test', 'bulk-rename',
+        'invoice-generator',
+    ],
+    'business': ['resume-cv-builder', 'price-estimator'],
+    'seo': [
+        'meta-tag-generator', 'og-generator', 'robots-txt-generator', 'serp-preview',
+        'keyword-density-analyzer', 'sitemap-generator', 'serp-pixel-checker',
+        'twitter-card-preview', 'url-cleaner', 'hreflang-generator',
+        'hashtag-generator', 'heading-structure-analyzer', 'canonical-tag-checker',
+        'llms-txt-generator',
+    ],
+    'marketing': [
+        'youtube-tag-generator', 'social-video-downloader-helper', 'bulk-email-generator',
+    ],
+    'translation': [
+        'language-detector', 'rtl-text-formatter', 'unicode-text-inspector',
+        'arabic-diacritics-remover',
+    ],
+    'education': ['assignment-writing-helper', 'handwriting-generator'],
+    'date-time': ['countdown-timer', 'birthday-calculator', 'alarm-clock-timer'],
+    'website_auditing': ['broken-link-checker', 'redirect-checker', 'indexability-checker'],
+    'keyword_research': ['keyword-idea-generator', 'keyword-density-checker'],
+    'aeo_tools': ['aeo-answer-readiness', 'aeo-faq-builder', 'direct-answer-snapshot'],
+    'geo_tools': [
+        'geo-entity-prompt-tester', 'geo-citation-prompt-tester',
+        'ai-search-readiness-checklist',
+    ],
+}
+
+# New category icons (for future use)
+NEW_CATEGORY_TOOLS = {
     'coding': [
         'code-editor', 'code-to-image', 'json-formatter', 'json-to-typescript',
         'sql-formatter', 'html-entity-encoder', 'css-gradient-generator',
@@ -301,26 +419,22 @@ EXISTING_TOOLS = {
     'construction': [],
 }
 
-# Other existing tools (not in main categories)
-OTHER_TOOLS = {
-    'productivity': ['pomodoro-timer', 'stl-viewer', 'sprint-retro-board', 'coin-flip', 'signature-pad', 'online-stopwatch', 'typing-speed-test', 'bulk-rename'],
-    'color': ['color-contrast-checker', 'color-converter', 'color-palette-extractor', 'color-generator', 'color-palette-generator'],
-    'calculators': ['average-calculator', 'percentage-calculator', 'profit-margin-calculator', 'roi-calculator', 'loan-emi-calculator', 'compound-interest-calculator', 'sales-tax-calculator', 'salary-calculator', 'gpa-calculator', 'fuel-cost-calculator', 'date-difference-calculator', 'scientific-calculator', 'dice-roller', 'age-calculator', 'discount-calculator', 'tip-calculator', 'steps-to-distance', 'profit-loss-calculator', 'crypto-profit-calculator', 'inflation-calculator', 'gst-calculator', 'sip-calculator', 'pregnancy-due-date-calculator'],
-    'converters': ['data-size-converter', 'timestamp-converter', 'unit-converter', 'binary-text-converter', 'rot13-encoder', 'srt-to-vtt-converter', 'morse-code-translator', 'currency-converter', 'timezone-converter', 'html-to-markdown', 'braille-translator'],
-    'generators': ['random-number-generator', 'password-generator', 'qr-code-generator', 'utm-builder', 'uuid-generator', 'barcode-generator', 'random-name-picker', 'bulk-qr-generator'],
-    'images': ['image-compressor', 'sketch-canvas', 'aspect-ratio-calculator', 'image-cropper', 'svg-to-png', 'favicon-generator', 'meme-generator', 'image-filters', 'ascii-art-generator', 'png-to-jpg', 'png-to-webp', 'jpg-to-png', 'jpg-to-webp', 'webp-to-png', 'webp-to-jpg', 'png-to-ico', 'jpg-to-ico', 'webp-to-ico', 'image-to-pdf', 'image-resizer', 'image-size-checker', 'image-combiner', 'image-comparator', 'image-background-remover', 'gif-maker', 'exif-remover', 'image-to-datauri', 'jpg-to-pdf', 'avif-to-jpg', 'heic-to-jpg', 'bmp-to-png', 'bulk-image-converter', 'bulk-image-watermarker', 'bulk-image-cropper', 'bulk-image-resizer', 'bulk-image-compressor', 'passport-photo-maker', 'view-metadata', 'lottie-to-gif'],
-    'pdf': ['pdf-merge-split', 'pdf-rotator', 'pdf-to-text', 'pdf-watermark', 'pdf-to-image', 'crop-pdf', 'pdf-page-numberer', 'protect-pdf', 'pdf-metadata-editor', 'compress-pdf', 'text-to-pdf'],
-    'security': ['password-strength', 'hmac-generator'],
-    'text': ['case-converter', 'text-diff', 'word-counter', 'lorem-ipsum-generator', 'slug-generator', 'readability-calculator', 'markdown-table-generator', 'remove-duplicate-lines', 'find-replace', 'text-sorter', 'whitespace-cleaner', 'text-repeater', 'markdown-previewer', 'number-to-words', 'stylish-text-generator', 'text-extractor', 'slug-to-title-converter', 'bulk-find-replace', 'bulk-text-case-converter', 'remove-line-breaks', 'bionic-reading-converter', 'upside-down-text-generator', 'zalgo-glitch-text-generator'],
-    'audio': ['tap-bpm', 'metronome', 'tone-generator', 'piano-chords', 'text-to-speech', 'voice-to-text', 'audio-trimmer', 'audio-speed-changer'],
-    'ai': ['ai-prompt-generator', 'ai-humanizer', 'ai-content-detector', 'ai-code-assistant', 'ai-sql-regex-generator', 'ai-social-hook-generator', 'ai-story-generator', 'ai-business-name-generator', 'ai-article-writer', 'geo-aeo-optimizer', 'youtube-summarizer', 'ai-presentation-generator', 'ai-email-subject-line-generator', 'ai-bio-generator', 'ai-excel-formula-generator', 'ai-faq-schema-generator'],
-    'video': ['video-to-frames', 'video-to-jpg', 'video-to-png', 'video-compressor', 'video-trimmer', 'video-quality-checker', 'video-to-gif', 'gif-to-mp4', 'rotate-video', 'reverse-video', 'video-speed-changer', 'mute-video', 'screen-recorder', 'crop-video', 'video-to-mp4', 'mp4-to-mp3', 'cut-video'],
-    'translation': ['language-detector', 'rtl-text-formatter', 'unicode-text-inspector', 'arabic-diacritics-remover'],
-    'website_auditing': ['broken-link-checker', 'redirect-checker', 'indexability-checker'],
-    'keyword_research': ['keyword-idea-generator', 'keyword-density-checker'],
-    'education': ['assignment-writing-helper', 'handwriting-generator'],
-    'date_time': ['countdown-timer', 'birthday-calculator', 'alarm-clock-timer'],
-}
+# Combine all tools to generate
+ALL_TOOLS = {}
+ALL_TOOLS.update(ORIGINAL_TOOLS)
+ALL_TOOLS.update(NEW_CATEGORY_TOOLS)
+
+# Remove duplicates (keep first occurrence)
+for cat in NEW_CATEGORY_TOOLS:
+    if cat in ORIGINAL_TOOLS:
+        # Only add tools that aren't already in ORIGINAL_TOOLS
+        existing = set(ORIGINAL_TOOLS.get(cat, []))
+        new_tools = [t for t in NEW_CATEGORY_TOOLS[cat] if t not in existing]
+        if new_tools:
+            ALL_TOOLS[cat] = ORIGINAL_TOOLS.get(cat, []) + new_tools
+
+# Tools per category (empty list = no tools yet)
+EXISTING_TOOLS = ALL_TOOLS
 
 
 def generate_svg(category: str, tool_name: str, size: int = 24) -> str:
@@ -344,7 +458,7 @@ def create_icons():
     base_dir = 'icons'
     
     # Create category directories and icons for ALL categories
-    for category in ALL_CATEGORIES:
+    for category in EXISTING_TOOLS:
         cat_dir = os.path.join(base_dir, category)
         os.makedirs(cat_dir, exist_ok=True)
         
@@ -360,7 +474,7 @@ def create_icons():
             f.write(generate_svg(category, category, size=48))
         print(f'Created: {lg_path}')
     
-    # Also create specific tool icons from EXISTING_TOOLS
+    # Create specific tool icons per category
     for category, tools in EXISTING_TOOLS.items():
         if not tools:
             continue
@@ -384,9 +498,9 @@ def main():
     create_icons()
     print('=' * 40)
     # Report summary
-    total_cats = len(ALL_CATEGORIES)
+    total_cats = len(EXISTING_TOOLS)
     total_icons = total_cats  # one placeholder per category
-    for cat, tools in EXISTING_TOOLS.items():
+    for tools in EXISTING_TOOLS.values():
         total_icons += len(tools)
     print(f'Total categories: {total_cats}')
     print(f'Total icons created: {total_icons}')

@@ -8,7 +8,7 @@ export const arabicDiacriticsRemoverDefinition: ToolDefinition = {
   longDescription:
     'Remove Arabic and Urdu diacritics (tashkeel/harakat) and the elongation character from text, and optionally unify alef, yeh and ta-marbuta forms. Every transformation is optional and the tool reports how many marks it removed, which suits search normalisation, word counting, subtitle cleanup and pasting into systems that render vowel marks inconsistently.',
   category: 'translation',
-  icon: 'eraser',
+  icon: '@/icons/translation/arabic-diacritics-remover.svg',
   keywords: ['remove arabic diacritics', 'remove harakat', 'urdu tashkeel remover', 'arabic text cleaner', 'remove tatweel'],
   searchableText: 'arabic urdu diacritics remover harakat tashkeel tatweel normalize alef yeh ta marbuta text cleanup',
   version: '1.0.0',

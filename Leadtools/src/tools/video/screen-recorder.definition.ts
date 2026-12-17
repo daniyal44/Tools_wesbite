@@ -7,7 +7,7 @@ export const screenRecorderDefinition: ToolDefinition = {
   shortDescription: 'Record your screen, browser tab, or app window with audio directly in your browser.',
   longDescription: 'Record your entire desktop, specific application window, or browser tab with optional audio. Zero watermarks, zero time limits, and no software download required.',
   category: 'video',
-  icon: 'monitor-play',
+  icon: '@/icons/video/screen-recorder.svg',
   keywords: ['screen recorder', 'ezgif screen recorder', 'record screen online', 'record desktop', 'record chrome tab', 'browser screen recorder'],
   searchableText: 'screen recorder online record desktop window chrome tab audio free no watermark ezgif',
   version: '1.0.0',

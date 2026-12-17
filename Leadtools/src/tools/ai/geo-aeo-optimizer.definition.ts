@@ -7,7 +7,7 @@ export const geoAeoOptimizerDefinition: ToolDefinition = {
   shortDescription: 'Audit and optimize articles and content for ChatGPT Search, Perplexity AI, Claude, and Google AI Overviews.',
   longDescription: 'Prepare your content for the era of generative AI search. Evaluates your writing for Direct Answer Clarity, Citation Density, Entity Recognition, and Structured Lists to ensure high probability of citation by LLMs and Answer Engines.',
   category: 'ai',
-  icon: 'bot',
+  icon: '@/icons/ai/geo-aeo-optimizer.svg',
   keywords: ['geo optimizer', 'aeo optimizer', 'generative engine optimization', 'answer engine optimization', 'chatgpt search seo', 'perplexity optimization'],
   searchableText: 'geo aeo optimizer generative engine answer engine optimization chatgpt perplexity google ai overviews citations schema',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const hashGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate MD5, SHA-1, SHA-256, and SHA-512 hashes.',
   longDescription: 'Quickly compute cryptographic hashes for your text strings using standard algorithms. Operations run fully in the browser.',
   category: 'developer',
-  icon: 'Lock',
+  icon: '@/icons/developer/hash-generator.svg',
   keywords: ['hash generator', 'md5', 'sha256', 'sha512', 'checksum'],
   searchableText: 'hash generator md5 sha1 sha256 sha384 sha512 checksum crypto',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const avifToJpgDefinition: ToolDefinition = {
   shortDescription: 'Convert next-generation AVIF images into universally compatible JPG / JPEG format.',
   longDescription: 'Convert AVIF files to high-quality JPG images online. Ensure full compatibility across older image viewers, browsers, and software with fast client-side conversion and zero server uploads.',
   category: 'image',
-  icon: 'image',
+  icon: '@/icons/image/avif-to-jpg.svg',
   keywords: ['avif to jpg', 'ezgif avif to jpg', 'convert avif to jpg', 'avif to jpeg', 'free avif converter'],
   searchableText: 'avif to jpg convert avif to jpeg images offline fast client side free ezgif',
   version: '1.0.0',

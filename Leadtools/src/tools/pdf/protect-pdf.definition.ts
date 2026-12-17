@@ -7,7 +7,7 @@ export const protectPdfDefinition: ToolDefinition = {
   shortDescription: 'Encrypt and password-protect confidential PDF files directly in your browser.',
   longDescription: 'Secure confidential legal documents, bank statements, and sensitive business reports. Encrypts PDF files with standard password security so only authorized recipients with the correct password can open and view the content.',
   category: 'pdf',
-  icon: 'lock',
+  icon: '@/icons/pdf/protect-pdf.svg',
   keywords: ['protect pdf', 'password protect pdf', 'encrypt pdf online', 'lock pdf free', 'secure pdf client side'],
   searchableText: 'protect pdf password protect pdf encrypt lock security confidential legal pdf-lib client side',
   version: '1.0.0',

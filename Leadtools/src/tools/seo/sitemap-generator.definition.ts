@@ -7,7 +7,7 @@ export const sitemapGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Build Google-compliant XML sitemaps with priorities, change frequencies, and lastmod tags.',
   longDescription: 'Generate valid, standard-compliant XML sitemaps ready for submission to Google Search Console and Bing Webmaster Tools. Add individual or batch URLs, configure priority levels (0.1 to 1.0), set change frequencies (always, hourly, daily, weekly, monthly, yearly, never), and include ISO 8601 last modified timestamps. Includes live syntax validation, one-click copy, and instant sitemap.xml file download.',
   category: 'seo',
-  icon: 'network',
+  icon: '@/icons/seo/sitemap-generator.svg',
   keywords: ['xml sitemap generator', 'sitemap creator', 'google search console sitemap', 'sitemap validator', 'generate sitemap xml', 'website sitemap builder'],
   searchableText: 'xml sitemap generator create sitemap google search console bing webmaster urlset changefreq priority lastmod download xml validator',
   version: '1.0.0',

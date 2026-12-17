@@ -7,7 +7,7 @@ export const cssNeumorphismGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Design soft UI / neumorphic components with realistic dual-shadow highlights and CSS code export.',
   longDescription: 'Create beautiful neumorphic soft UI designs with customizable light angles, shadow distance, blur intensity, and surface elevations (flat, concave, convex, pressed). Generate clean CSS box-shadow and gradient code with 1-click clipboard copy.',
   category: 'developer',
-  icon: 'layers',
+  icon: '@/icons/developer/css-neumorphism-generator.svg',
   keywords: ['css neumorphism', 'soft ui generator', 'neumorphic box shadow', 'css shadow generator', 'ui design tool', 'frontend styling'],
   searchableText: 'css neumorphism soft ui box shadow generator dual shadow light angle concave convex pressed elevation border radius',
   version: '1.0.0',

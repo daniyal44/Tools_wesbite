@@ -7,7 +7,7 @@ export const regexTesterDefinition: ToolDefinition = {
   shortDescription: 'Test and debug regular expressions.',
   longDescription: 'Real-time regex matching, highlighting, and extraction. Test your patterns against text quickly.',
   category: 'developer',
-  icon: 'Search',
+  icon: '@/icons/developer/regex-tester.svg',
   keywords: ['regex', 'regular expression', 'regex tester', 'regex match'],
   searchableText: 'regex tester regular expression matcher pattern',
   version: '1.0.0',

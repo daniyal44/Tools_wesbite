@@ -7,7 +7,7 @@ export const aiArticleWriterDefinition: ToolDefinition = {
   shortDescription: 'Generate comprehensive blog post outlines, high-CTR headlines, and structured draft frameworks.',
   longDescription: 'Overcome writer block with this structured article outline studio. Generates 5 viral headline angles, hook introductions, semantic H2/H3 subheadings, actionable bullet takeaways, and conclusion summaries tailored to your target audience.',
   category: 'ai',
-  icon: 'pen-tool',
+  icon: '@/icons/ai/ai-article-writer.svg',
   keywords: ['ai article writer', 'blog outline generator', 'article generator', 'content writing tool', 'free blog post creator'],
   searchableText: 'ai article writer blog outline generator content writing blog posts headlines headings markdown reading time client side',
   version: '1.0.0',

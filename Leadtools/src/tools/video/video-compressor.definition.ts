@@ -7,7 +7,7 @@ export const videoCompressorDefinition: ToolDefinition = {
   shortDescription: 'Compress MP4 and WebM videos directly in your browser without uploading to any server.',
   longDescription: 'Significantly reduce video file size by adjusting resolution (1080p, 720p, 480p) and target bitrate. Pure client-side hardware-accelerated re-encoding keeps your private clips, recordings, and media 100% confidential.',
   category: 'video',
-  icon: 'film',
+  icon: '@/icons/video/video-compressor.svg',
   keywords: ['video compressor', 'compress video online', 'reduce video size', 'mp4 compressor no upload', 'free video compression'],
   searchableText: 'video compressor reduce video file size mp4 webm bitrate resolution 720p 1080p client side private no upload',
   version: '1.0.0',

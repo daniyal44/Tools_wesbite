@@ -7,7 +7,7 @@ export const keywordIdeaGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Turn one seed phrase into a brainstormed list of long-tail keyword ideas and content angles.',
   longDescription: 'Start from a single seed keyword and generate a broad set of related long-tail keyword ideas, question-based queries, and content angles. The results are produced locally from common search patterns such as "how to", "what is", "best", "vs", "for", and numbered lists. This is a brainstorming aid, not live search-volume data.',
   category: 'keyword_research',
-  icon: 'Tag',
+  icon: '@/icons/keyword_research/keyword-idea-generator.svg',
   keywords: ['keyword idea generator', 'keyword brainstorming', 'long tail keywords', 'seo keyword ideas'],
   searchableText: 'keyword idea generator long tail keyword brainstorming seo content angles search query ideas',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const bionicReadingConverterDefinition: ToolDefinition = {
   shortDescription: 'Convert any text into high-focus Bionic Reading format to boost speed and comprehension.',
   longDescription: 'Transform standard articles, essays, and text into Bionic Reading format. Highlights the initial letters of each word to guide the eye through text, reducing cognitive strain and accelerating reading speed. Includes customizable fixation levels, font sizing, and markdown/HTML export.',
   category: 'text',
-  icon: 'book-open',
+  icon: '@/icons/text/bionic-reading-converter.svg',
   keywords: ['bionic reading converter', 'speed reading tool', 'adhd reader online', 'focus reading', 'text fixation', 'fast reading generator'],
   searchableText: 'bionic reading converter speed reading adhd focus eye fixation bold initial letters text comprehension markdown html reader mode',
   version: '1.0.0',

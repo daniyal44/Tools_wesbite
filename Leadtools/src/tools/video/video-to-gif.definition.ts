@@ -7,7 +7,7 @@ export const videoToGifDefinition: ToolDefinition = {
   shortDescription: 'Convert MP4, WebM, and MOV video clips into lightweight, looping animated GIFs.',
   longDescription: 'Turn your video clips into high-quality animated GIFs. Choose custom resolution widths, adjust frame rates (5 to 15 FPS), set duration limits, and download looping GIF files with 100% private client-side processing.',
   category: 'video',
-  icon: 'film',
+  icon: '@/icons/video/video-to-gif.svg',
   keywords: ['video to gif', 'convert mp4 to gif', 'webm to gif', 'ezgif alternative', 'free video to gif maker', 'gif converter'],
   searchableText: 'video to gif convert mp4 to gif webm mov animated loop fps resolution ezgif alternative client side free',
   version: '1.0.0',

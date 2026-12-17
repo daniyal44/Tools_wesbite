@@ -7,7 +7,7 @@ export const twitterCardPreviewDefinition: ToolDefinition = {
   shortDescription: 'Preview and generate Twitter / X summary and summary_large_image card meta tags.',
   longDescription: 'Ensure your links look clean and engaging when shared on Twitter / X. Test and validate summary_large_image and summary card formats in both light and dark feed appearances. Generates standard twitter:card, twitter:title, twitter:description, twitter:image, and twitter:site meta tags with instant copy functionality.',
   category: 'seo',
-  icon: 'share-2',
+  icon: '@/icons/seo/twitter-card-preview.svg',
   keywords: ['twitter card preview', 'x card validator', 'twitter card generator', 'twitter summary_large_image', 'twitter meta tags', 'social share preview'],
   searchableText: 'twitter card preview x validator summary large image social share meta tags generator dark light mode feed',
   version: '1.0.0',

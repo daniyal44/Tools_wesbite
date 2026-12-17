@@ -7,7 +7,7 @@ export const upsideDownTextGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Flip your text upside down (˙ʇxǝʇ uʍop ǝpᴉsdn) or backwards in real-time.',
   longDescription: 'Turn words, letters, and sentences upside down and backwards using special Unicode characters. Features multiple styles including classic inverted flip, backwards order, and mirror reflections for Instagram bios, TikTok captions, Discord handles, and fun messaging.',
   category: 'text',
-  icon: 'arrow-down-az',
+  icon: '@/icons/text/upside-down-text-generator.svg',
   keywords: ['upside down text generator', 'flip text online', 'reverse text', 'backwards text', 'upside down font', 'mirror text converter'],
   searchableText: 'upside down text generator flip text backwards reverse mirror reflection unicode upside down letters font flipper social media',
   version: '1.0.0',

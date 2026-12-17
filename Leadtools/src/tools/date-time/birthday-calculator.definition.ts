@@ -7,7 +7,7 @@ export const birthdayCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate exact age, countdown to next birthday, total seconds/days lived, and milestone anniversaries.',
   longDescription: 'Discover the exact milestones of your lifespan. Calculates real-time countdown to your next birthday or marriage anniversary, total days, hours, and live seconds lived, weekday of birth, zodiac sign, and biological heartbeat estimates.',
   category: 'date-time',
-  icon: 'cake',
+  icon: '@/icons/date-time/birthday-calculator.svg',
   keywords: ['birthday calculator', 'birthday countdown', 'birthday to seconds', 'birthday to days', 'anniversary reminder', 'age in seconds'],
   searchableText: 'birthday calculator birthday countdown age in seconds days hours live ticker anniversary marriage milestone zodiac free',
   version: '1.0.0',

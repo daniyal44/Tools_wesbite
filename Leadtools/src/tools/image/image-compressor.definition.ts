@@ -9,7 +9,7 @@ export const imageCompressorDefinition: ToolDefinition = {
   longDescription:
     'Re-encode images in your browser with HTML5 Canvas and download the result as WebP, JPEG, or PNG. Adjust the quality level and optional maximum width/height, then compare the original and output file sizes before downloading. JPEG and WebP output is lossy: lower quality settings reduce size but can introduce visible artifacts. PNG output is re-encoded losslessly but may not shrink every image.',
   category: 'image',
-  icon: 'image',
+  icon: '@/icons/image/image-compressor.svg',
   keywords: ['image compressor', 'compress image', 'convert png to webp', 'reduce image size online', 'resize image browser'],
   searchableText: 'image compressor reduce png jpg webp convert resize client-side canvas quality',
   version: '1.0.0',

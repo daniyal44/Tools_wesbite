@@ -7,7 +7,7 @@ export const yamlJsonConverterDefinition: ToolDefinition = {
   shortDescription: 'Bi-directional converter between YAML and JSON formats with real-time syntax validation.',
   longDescription: 'Easily convert Kubernetes configs, GitHub Actions workflows, Docker compose files, and API schemas between YAML and JSON. Features bidirectional instant conversion and syntax error indicators without sending code to third-party servers.',
   category: 'developer',
-  icon: 'file-code',
+  icon: '@/icons/developer/yaml-json-converter.svg',
   keywords: ['yaml to json', 'json to yaml', 'yaml converter', 'yaml parser', 'kubernetes yaml to json', 'transform.tools alternative'],
   searchableText: 'yaml to json converter json to yaml convert parse format kubernetes docker compose schema',
   version: '1.0.0',

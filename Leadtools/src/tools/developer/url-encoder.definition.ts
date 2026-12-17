@@ -7,7 +7,7 @@ export const urlEncoderDefinition: ToolDefinition = {
   shortDescription: 'Encode, decode URLs and query parameters with real-time parameter breakdown.',
   longDescription: 'Safely encode and decode strings, URIs, and query components adhering to RFC 3986 specifications. Includes an interactive URL query string inspector that parses parameters into clean key-value pairs.',
   category: 'developer',
-  icon: 'link-2',
+  icon: '@/icons/developer/url-encoder.svg',
   keywords: ['url encoder', 'url decoder', 'percent encoding', 'query parser', 'it tools alternative', 'url component encoder'],
   searchableText: 'url encoder decode encodeuri url component query string params parser rfc 3986',
   version: '1.0.0',

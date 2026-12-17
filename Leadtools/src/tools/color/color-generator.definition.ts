@@ -7,7 +7,7 @@ export const colorGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate harmonious 5-color aesthetic palettes with spacebar randomizer, lock swatches, and CSS/JSON export.',
   longDescription: 'Create stunning color schemes for web design, branding, and illustration. Supports Analogous, Monochromatic, Triadic, and Complementary harmony algorithms. Lock individual colors, test contrast accessibility, and export directly as CSS custom properties or JSON.',
   category: 'color',
-  icon: 'palette',
+  icon: '@/icons/color/color-generator.svg',
   keywords: ['color palette generator', 'color generator', 'random color palette', 'color schemes', 'coolors alternative', 'hex color palette'],
   searchableText: 'color palette generator color generator random colors harmony analogous triadic complementary monochromatic css variables hex export',
   version: '1.0.0',

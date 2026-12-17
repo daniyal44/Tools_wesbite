@@ -7,7 +7,7 @@ export const percentageCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate percentages, percentage change, and percentage of a number.',
   longDescription: 'A versatile percentage calculator that helps you quickly calculate percentages in various ways. Calculate what percentage one number is of another, find a specific percentage of a number, or determine the percentage increase or decrease between two values.',
   category: 'calculators',
-  icon: 'percent',
+  icon: '@/icons/calculators/percentage-calculator.svg',
   keywords: ['percentage', 'calculator', 'percent', 'change', 'increase', 'decrease'],
   searchableText: 'percentage calculator calculate percent change increase decrease',
   version: '1.0.0',

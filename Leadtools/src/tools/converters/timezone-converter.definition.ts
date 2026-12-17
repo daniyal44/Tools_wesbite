@@ -7,7 +7,7 @@ export const timezoneConverterDefinition: ToolDefinition = {
   shortDescription: 'Interactive world clock and 24-hour time scrubber to convert timezones and plan global meetings.',
   longDescription: 'Easily convert times across international time zones including UTC, EST, PST, GMT, CET, PKT, IST, JST, and AEST. Features a 24-hour slider scrubber that highlights overlapping office hours for distributed remote teams.',
   category: 'date-time',
-  icon: 'clock',
+  icon: '@/icons/converters/timezone-converter.svg',
   keywords: ['timezone converter', 'world clock', 'meeting planner', 'est to pst', 'gmt to utc', 'time difference calculator'],
   searchableText: 'timezone converter time zone world clock meeting planner time difference est pst gmt utc cet ist pkt jst aest daylight savings',
   version: '1.0.0',

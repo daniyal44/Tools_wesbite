@@ -7,7 +7,7 @@ export const heicToJpgDefinition: ToolDefinition = {
   shortDescription: 'Convert Apple iPhone HEIC and HEIF photos into universally compatible JPG format.',
   longDescription: 'Convert iPhone HEIC photos into standard JPG / JPEG format online for free. Open and view iOS camera photos on any Windows, Android, or Mac device with 100% private in-browser processing.',
   category: 'image',
-  icon: 'smartphone',
+  icon: '@/icons/image/heic-to-jpg.svg',
   keywords: ['heic to jpg', 'ezgif heic to jpg', 'convert heic to jpg', 'heic to jpeg', 'iphone photo to jpg', 'heif to jpg'],
   searchableText: 'heic to jpg convert heic to jpeg iphone photos apple ios heif offline free ezgif',
   version: '1.0.0',

@@ -8,7 +8,7 @@ export const webpToJpgDefinition: ToolDefinition = {
   longDescription:
     'Convert WebP images into standard JPG (JPEG) files that work everywhere. Transparent areas are flattened onto white, and a quality slider controls the output size. Batch conversion is supported, and your images stay private in your browser.',
   category: 'image',
-  icon: 'file-image',
+  icon: '@/icons/image/webp-to-jpg.svg',
   keywords: ['webp to jpg', 'webp to jpeg', 'convert webp to jpg', 'image converter', 'batch webp to jpg'],
   searchableText: 'webp to jpg jpeg converter image convert batch quality compatibility',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const scientificCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Free online scientific calculator with trigonometric, logarithmic, and exponential functions.',
   longDescription: 'Perform advanced mathematical operations right in your browser. Includes trigonometry (sin, cos, tan), logarithms (log10, natural log ln), square roots, exponents, parentheses, factorials, constants (π, e), and degree/radian toggles.',
   category: 'calculators',
-  icon: 'calculator',
+  icon: '@/icons/calculators/scientific-calculator.svg',
   keywords: ['scientific calculator', 'online calculator', 'trig calculator', 'log calculator', 'math calculator free', 'calcprotool alternative'],
   searchableText: 'scientific calculator calculate online trigonometric sin cos tan logarithm sqrt exponent math',
   version: '1.0.0',

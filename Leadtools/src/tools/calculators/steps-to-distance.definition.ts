@@ -7,7 +7,7 @@ export const stepsToDistanceDefinition: ToolDefinition = {
   shortDescription: 'Convert walking steps to miles, kilometers, calories burned, and estimated walking time.',
   longDescription: 'Accurately convert your step count into distance (miles, km, feet, meters) and estimate active calories burned based on gender, height-adjusted stride length, and walking pace.',
   category: 'calculators',
-  icon: 'calculator',
+  icon: '@/icons/calculators/steps-to-distance.svg',
   keywords: ['steps to miles', 'steps to km', 'how many miles is 10000 steps', 'steps to calories', 'walking distance calculator'],
   searchableText: 'steps to miles steps to km steps to distance calories burned 10000 steps stride length walking pace pedometer fitness',
   version: '1.0.0',
