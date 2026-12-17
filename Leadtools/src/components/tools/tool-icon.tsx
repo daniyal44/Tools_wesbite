@@ -47,7 +47,6 @@ import {
   FileSearch,
   FileSpreadsheet,
   FileStack,
-  FileText,
   FileUp,
   FileX2,
   Film,
@@ -198,73 +197,60 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'png-to-jpg': ArrowLeftRight,
   'png-to-webp': Zap,
   'sketch-canvas': PenTool,
-  'svg-to-png': Code2,
-  'view-metadata': Info,
-  'webp-to-ico': AppWindow,
-  'webp-to-jpg': ArrowLeftRight,
-  'webp-to-png': ArrowLeftRight,
+  'view-metadata': FileSearch,
+  'image-to-text': FileSearch,
+  'passport-photo-maker': Camera,
+  'bulk-meme-generator': Smile,
+  'bulk-image-watermarker': Stamp,
+  'bulk-image-cropper': Crop,
+  'bulk-image-resizer': Maximize2,
+  'bulk-image-compressor': Minimize2,
+  'bulk-qr-generator': QrCode,
+  'bulk-text-case-converter': Type,
+  'bulk-email-generator': Mail,
+  'text-to-pdf': FileText,
+  'compress-pdf': FileArchive,
+  'pdf-page-numberer': FileText,
+  'pdf-metadata-editor': FileSearch,
+  'pdf-watermark': Stamp,
+  'pdf-merge-split': FileStack,
+  'pdf-rotator': RotateCw,
+  'pdf-to-text': FileSearch,
+  'pdf-to-image': ImageIcon,
+  'crop-pdf': Scissors,
+  'protect-pdf': Lock,
 
   // --- Developer Tools ---
-  'base64': Binary,
-  'number-base-converter': Binary,
-  'csv-json-converter': ArrowLeftRight,
-  'chmod-calculator': Terminal,
-  'code-minifier': Minimize2,
-  'code-to-image': Camera,
+  'base64': Braces,
+  'chmod-calculator': Lock,
+  'code-minifier': Code,
+  'code-to-image': ImageIcon,
   'cron-generator': CalendarClock,
+  'css-border-radius-generator': Ruler,
   'css-box-shadow-generator': Box,
-  'css-glassmorphism-generator': Sparkles,
-  'css-clamp-generator': Type,
+  'css-clamp-generator': Sliders,
+  'css-flexbox-playground': Layout,
+  'css-glassmorphism-generator': Wand2,
   'css-gradient-generator': Palette,
-  'hash-generator': Lock,
-  'html-entity-encoder': Code,
-  'json-formatter': Braces,
-  'json-to-typescript': FileCode,
+  'css-neumorphism-generator': Sparkles,
+  'csv-json-converter': FileSpreadsheet,
+  'curl-to-fetch-converter': Link2,
+  'gitignore-generator': FileX2,
+  'hash-generator': Fingerprint,
+  'html-entity-encoder': Type,
+  'http-header-analyzer': ServerCog,
+  'json-formatter': FileJson,
+  'json-to-typescript': Code2,
   'jwt-decoder': KeyRound,
   'keycode-inspector': Keyboard,
+  'number-base-converter': Binary,
+  'prompt-enhancer': Wand2,
   'regex-tester': Search,
-  'sql-formatter': Database,
-  'url-encoder': Link2,
-  'yaml-json-converter': ArrowLeftRight,
-  'xml-formatter': FileCode,
+  'sql-formatter': FileCode,
   'subnet-calculator': Network,
-  'curl-to-fetch-converter': Terminal,
-  'css-neumorphism-generator': Layers,
-  'css-border-radius-generator': Box,
-  'css-flexbox-playground': Columns,
-
-  // --- Calculators ---
-  'age-calculator': Cake,
-  'bmi-calculator': Activity,
-  'compound-interest-calculator': TrendingUp,
-  'dice-roller': Dices,
-  'discount-calculator': BadgePercent,
-  'fuel-cost-calculator': Fuel,
-  'loan-emi-calculator': Landmark,
-  'percentage-calculator': Percent,
-  'profit-margin-calculator': PieChart,
-  'roi-calculator': LineChart,
-  'salary-calculator': Banknote,
-  'sales-tax-calculator': Receipt,
-  'scientific-calculator': Calculator,
-  'steps-to-distance': Footprints,
-  'tdee-calculator': Flame,
-  'tip-calculator': UtensilsCrossed,
-  'average-calculator': BarChart3,
-  'crypto-profit-calculator': TrendingUp,
-  'inflation-calculator': TrendingDown,
-
-
-  // --- Converters ---
-  'binary-text-converter': Binary,
-  'currency-converter': ArrowLeftRight,
-  'data-size-converter': HardDrive,
-  'morse-code-translator': Radio,
-  'rot13-encoder': ShieldAlert,
-  'srt-to-vtt-converter': Subtitles,
-  'unit-converter': Ruler,
-  'roman-numeral-converter': Type,
-  'number-to-words': Languages,
+  'url-encoder': LinkIcon,
+  'yaml-json-converter': FileCode,
+  'user-agent-parser': Bot,
 
   // --- Generators ---
   'barcode-generator': Barcode,
@@ -272,6 +258,7 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'qr-code-generator': QrCode,
   'uuid-generator': Fingerprint,
   'random-number-generator': Dices,
+  'random-name-picker': User,
 
   // --- Security ---
   'password-strength': ShieldCheck,
@@ -296,6 +283,7 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'bionic-reading-converter': BookOpen,
   'upside-down-text-generator': ArrowDownAZ,
   'zalgo-glitch-text-generator': Flame,
+  'remove-line-breaks': CornerDownLeft,
 
   // --- Audio Tools ---
   'metronome': Timer,
@@ -312,6 +300,7 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'color-generator': Palette,
   'color-contrast-checker': Eye,
   'color-palette-extractor': Pipette,
+  'color-palette-generator': Palette,
 
   // --- Date & Time ---
   'date-difference-calculator': CalendarDays,
@@ -320,12 +309,19 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'alarm-clock-timer': AlarmClock,
   'countdown-timer': CalendarClock,
   'birthday-calculator': Cake,
+  'online-stopwatch': Timer,
+  'typing-speed-test': Keyboard,
 
   // --- Business ---
   'price-estimator': CircleDollarSign,
   'resume-cv-builder': UserCheck,
   'profit-loss-calculator': TrendingUp,
+  'profit-margin-calculator': TrendingUp,
+  'roi-calculator': TrendingUp,
   'invoice-generator': Receipt,
+  'gst-calculator': Receipt,
+  'sip-calculator': TrendingUp,
+  'pregnancy-due-date-calculator': CalendarDays,
 
   // --- Education ---
   'gpa-calculator': GraduationCap,
@@ -358,9 +354,6 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'ai-bio-generator': User,
   'ai-excel-formula-generator': Table,
   'ai-faq-schema-generator': HelpCircle,
-  'color-palette-generator': Palette,
-  'html-to-markdown': FileText,
-  'slug-to-title-converter': Type,
 
   // --- Marketing ---
   'utm-builder': LinkIcon,
@@ -380,6 +373,9 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'sitemap-generator': Network,
   'twitter-card-preview': Share2,
   'url-cleaner': Eraser,
+  'heading-structure-analyzer': ListTree,
+  'canonical-tag-checker': ScanSearch,
+  'llms-txt-generator': FileCode,
 
   // --- Language & SEO audits ---
   'language-detector': Languages,
@@ -393,16 +389,59 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'http-header-analyzer': ServerCog,
   'user-agent-parser': Bot,
   'remove-line-breaks': CornerDownLeft,
-  'online-stopwatch': Timer,
-  'typing-speed-test': Keyboard,
+
+  // --- Finance & Calculators ---
+  'percentage-calculator': Calculator,
+  'average-calculator': Calculator,
+  'compound-interest-calculator': Calculator,
+  'crypto-profit-calculator': TrendingUp,
+  'discount-calculator': Tag,
+  'fuel-cost-calculator': Car,
+  'inflation-calculator': TrendingDown,
+  'loan-emi-calculator': Calculator,
+  'sales-tax-calculator': Receipt,
+  'salary-calculator': Briefcase,
+  'gpa-calculator': GraduationCap,
+  'bmi-calculator': Activity,
+  'age-calculator': CalendarDays,
+  'tip-calculator': Calculator,
+  'scientific-calculator': Calculator,
+  'dice-roller': Dices,
+  'steps-to-distance': Activity,
+  'tdee-calculator': Activity,
+  'profit-margin-calculator': TrendingUp,
+  'profit-loss-calculator': TrendingUp,
+  'roi-calculator': TrendingUp,
+  'loan-emi-calculator': Calculator,
+  'compound-interest-calculator': Calculator,
+  'sales-tax-calculator': Receipt,
+  'salary-calculator': Briefcase,
   'gst-calculator': Receipt,
   'sip-calculator': TrendingUp,
-  'braille-translator': Languages,
-  'compress-pdf': FileArchive,
-  'text-to-pdf': FileText,
-  'random-name-picker': Dices,
-  'passport-photo-maker': Camera,
   'pregnancy-due-date-calculator': CalendarDays,
+  'inflation-calculator': TrendingDown,
+  'crypto-profit-calculator': TrendingUp,
+  'fuel-cost-calculator': Car,
+  'discount-calculator': Tag,
+  'percentage-calculator': Calculator,
+  'average-calculator': Calculator,
+
+  // --- Converters ---
+  'data-size-converter': HardDrive,
+  'timestamp-converter': Clock,
+  'unit-converter': Ruler,
+  'binary-text-converter': Binary,
+  'rot13-encoder': Type,
+  'srt-to-vtt-converter': Subtitles,
+  'morse-code-translator': Type,
+  'html-to-markdown': FileText,
+  'slug-to-title-converter': Type,
+  'currency-converter': Banknote,
+  'timezone-converter': Globe,
+  'braille-translator': Languages,
+
+  // --- Video Tools repeat (mapped above) ---
+  // (kept intentionally separate for clarity if needed)
 };
 
 // Generic raw string map (handles kebab-case and aliases from tool definitions)
@@ -428,7 +467,6 @@ const RAW_ICON_MAP: Record<string, LucideIcon> = {
   'box': Box,
   'braces': Braces,
   'cake': Cake,
-  'calculator': Calculator,
   'calendar': CalendarDays,
   'camera': Camera,
   'circle-dot': Dices,
@@ -655,18 +693,30 @@ export function ToolIcon({
     ResolvedIcon = RAW_ICON_MAP[rawKey];
   }
 
-  // 3. Try name keyword hints
+  // 3. Try name keyword hints (non-generic only)
   if (!ResolvedIcon && (normalizedSlug || name)) {
     const combined = `${normalizedSlug} ${name.toLowerCase()}`;
-    if (combined.includes('pdf')) ResolvedIcon = FileText;
-    else if (combined.includes('video') || combined.includes('mp4')) ResolvedIcon = Film;
-    else if (combined.includes('audio') || combined.includes('mp3') || combined.includes('sound')) ResolvedIcon = Headphones;
-    else if (combined.includes('image') || combined.includes('photo') || combined.includes('jpg') || combined.includes('png')) ResolvedIcon = ImageIcon;
-    else if (combined.includes('calc')) ResolvedIcon = Calculator;
-    else if (combined.includes('convert')) ResolvedIcon = ArrowLeftRight;
-    else if (combined.includes('code') || combined.includes('json') || combined.includes('dev')) ResolvedIcon = Code2;
-    else if (combined.includes('pass') || combined.includes('secure') || combined.includes('shield')) ResolvedIcon = ShieldCheck;
-    else if (combined.includes('text') || combined.includes('word')) ResolvedIcon = FileText;
+    if (combined.includes('mp4') || combined.includes('video-to') || combined.includes('video-trimmer') || combined.includes('video-compressor') || combined.includes('video-quality') || combined.includes('video-speed') || combined.includes('video-to-gif') || combined.includes('video-to-frames') || combined.includes('video-to-jpg') || combined.includes('video-to-png') || combined.includes('video-to-mp4') || combined.includes('reverse-video') || combined.includes('rotate-video') || combined.includes('mute-video') || combined.includes('screen-recorder') || combined.includes('gif-to-mp4') || combined.includes('cut-video') || combined.includes('crop-video')) ResolvedIcon = Film;
+    else if (combined.includes('mp3') || combined.includes('audio-trimmer') || combined.includes('audio-speed') || combined.includes('text-to-speech') || combined.includes('tone-generator') || combined.includes('piano-chords') || combined.includes('tap-bpm') || combined.includes('metronome') || combined.includes('voice-to-text') || combined.includes('audio-waveform')) ResolvedIcon = Headphones;
+    else if (combined.includes('jpg-to-png') || combined.includes('jpg-to-webp') || combined.includes('png-to-jpg') || combined.includes('png-to-webp') || combined.includes('webp-to-jpg') || combined.includes('webp-to-png') || combined.includes('avif-to-jpg') || combined.includes('heic-to-jpg') || combined.includes('bmp-to-png') || combined.includes('image-to-pdf') || combined.includes('image-resizer') || combined.includes('image-cropper') || combined.includes('image-compressor') || combined.includes('image-comparator') || combined.includes('image-combiner') || combined.includes('image-filters') || combined.includes('image-size-checker') || combined.includes('image-to-datauri') || combined.includes('image-background-remover') || combined.includes('exif-remover') || combined.includes('favicon-generator') || combined.includes('png-to-ico') || combined.includes('jpg-to-ico') || combined.includes('webp-to-ico') || combined.includes('svg-to-png') || combined.includes('bulk-image') || combined.includes('passport-photo') || combined.includes('meme-generator') || combined.includes('ascii-art') || combined.includes('sketch-canvas') || combined.includes('lottie-to-gif') || combined.includes('gif-maker')) ResolvedIcon = ImageIcon;
+    else if (combined.includes('color-contrast') || combined.includes('color-converter') || combined.includes('color-generator') || combined.includes('color-palette') || combined.includes('palette-extractor')) ResolvedIcon = Palette;
+    else if (combined.includes('calc') && (combined.includes('loan') || combined.includes('emi') || combined.includes('roi') || combined.includes('margin') || combined.includes('profit') || combined.includes('compound') || combined.includes('scientific') || combined.includes('bmi') || combined.includes('age') || combined.includes('discount') || combined.includes('tip') || combined.includes('percentage') || combined.includes('average') || combined.includes('fuel') || combined.includes('steps') || combined.includes('tdee') || combined.includes('inflation') || combined.includes('crypto') || combined.includes('salary') || combined.includes('gst') || combined.includes('sip') || combined.includes('pregnancy'))) ResolvedIcon = Calculator;
+    else if (combined.includes('convert') && (combined.includes('unit') || combined.includes('data-size') || combined.includes('timestamp') || combined.includes('timezone') || combined.includes('currency') || combined.includes('binary') || combined.includes('rot13') || combined.includes('srt-to') || combined.includes('morse') || combined.includes('html-to-markdown') || combined.includes('slug-to'))) ResolvedIcon = ArrowLeftRight;
+    else if (combined.includes('code') && (combined.includes('json') || combined.includes('formatter') || combined.includes('minifier') || combined.includes('to-image') || combined.includes('to-typescript') || combined.includes('sql') || combined.includes('regex') || combined.includes('base64') || combined.includes('hash') || combined.includes('chmod') || combined.includes('jwt') || combined.includes('cron') || combined.includes('css') || combined.includes('curl') || combined.includes('yaml') || combined.includes('user-agent'))) ResolvedIcon = Code2;
+    else if (combined.includes('pdf') && (combined.includes('merge') || combined.includes('split') || combined.includes('crop') || combined.includes('rotate') || combined.includes('watermark') || combined.includes('to-text') || combined.includes('to-image') || combined.includes('page') || combined.includes('protect') || combined.includes('metadata') || combined.includes('compress') || combined.includes('text-to-pdf'))) ResolvedIcon = FileText;
+    else if (combined.includes('secure') || combined.includes('hmac') || combined.includes('password-strength')) ResolvedIcon = ShieldCheck;
+    else if (combined.includes('text') && (combined.includes('word-counter') || combined.includes('case-converter') || combined.includes('slug') || combined.includes('remove-duplicate') || combined.includes('find-replace') || combined.includes('text-sorter') || combined.includes('whitespace') || combined.includes('text-repeater') || combined.includes('markdown-preview') || combined.includes('bionic') || combined.includes('upside-down') || combined.includes('zalgo') || combined.includes('stylish') || combined.includes('lorem') || combined.includes('readability') || combined.includes('text-diff') || combined.includes('text-extractor') || combined.includes('remove-line'))) ResolvedIcon = Type;
+    else if (combined.includes('seo') && (combined.includes('meta-tag') || combined.includes('og') || combined.includes('robots') || combined.includes('serp') || combined.includes('sitemap') || combined.includes('twitter') || combined.includes('url-cleaner') || combined.includes('hreflang') || combined.includes('keyword-density') || combined.includes('hashtag') || combined.includes('canonical') || combined.includes('heading') || combined.includes('llms'))) ResolvedIcon = Search;
+    else if (combined.includes('marketing') && (combined.includes('utm') || combined.includes('bulk-email') || combined.includes('youtube-tag') || combined.includes('social-video'))) ResolvedIcon = Tags;
+    else if (combined.includes('generator') && (combined.includes('password') || combined.includes('qr') || combined.includes('uuid') || combined.includes('barcode') || combined.includes('random'))) ResolvedIcon = Sparkles;
+    else if (combined.includes('security') && (combined.includes('password') || combined.includes('hmac'))) ResolvedIcon = ShieldCheck;
+    else if (combined.includes('business') && (combined.includes('invoice') || combined.includes('resume') || combined.includes('price') || combined.includes('profit') || combined.includes('roi'))) ResolvedIcon = Briefcase;
+    else if (combined.includes('productivity') && (combined.includes('pomodoro') || combined.includes('sprint') || combined.includes('signature') || combined.includes('stl') || combined.includes('bulk-rename') || combined.includes('coin') || combined.includes('stopwatch') || combined.includes('typing'))) ResolvedIcon = Clock;
+    else if (combined.includes('generator') && (combined.includes('password') || combined.includes('qr') || combined.includes('uuid'))) ResolvedIcon = Sparkles;
+    else if (combined.includes('color')) ResolvedIcon = Palette;
+    else if (combined.includes('audio')) ResolvedIcon = Music;
+    else if (combined.includes('video')) ResolvedIcon = Film;
+    else if (combined.includes('image') || combined.includes('photo') || combined.includes('jpg') || combined.includes('png') || combined.includes('webp')) ResolvedIcon = ImageIcon;
   }
 
   // 4. Try category match
@@ -712,11 +762,9 @@ export function ToolIcon({
 
   return (
     <div
-      className={`shrink-0 flex items-center justify-center border shadow-xs transition-transform duration-200 group-hover:scale-105 ${sizeConfig.container} ${theme.bg} ${theme.text} ${theme.border} ${className}`}
-      aria-hidden="true"
+      className={`${sizeConfig.container} ${theme.bg} ${theme.border} border ${iconClassName}`}
     >
-      <ResolvedIcon className={`${sizeConfig.icon} ${iconClassName}`} />
+      <ResolvedIcon className={`${sizeConfig.icon} ${theme.text}`} aria-hidden="true" />
     </div>
   );
 }
-export default ToolIcon;
