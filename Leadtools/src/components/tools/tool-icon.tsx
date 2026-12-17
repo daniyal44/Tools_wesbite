@@ -36,7 +36,6 @@ import {
   Fingerprint,
   Flame,
   FolderEdit,
-  FontResize,
   Gauge,
   GitCompare,
   Globe,
@@ -79,7 +78,7 @@ import {
   RotateCcw,
   RotateCw,
   Ruler,
-  Scanner,
+  ScanSearch,
   Scissors,
   Search,
   Share2,
@@ -123,7 +122,7 @@ const SLUG_ICON_MAP: Record<string, LucideIcon> = {
   'pdf-watermark': Stamp,
   'pdf-page-numberer': FileSearch,
   'protect-pdf': Lock,
-  'pdf-metadata-editor': FileSearch,
+  'pdf-metadata-editor': Lock,
 
   // --- Video Tools ---
   'crop-video': Crop,
