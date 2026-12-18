@@ -100,6 +100,14 @@ exposes a typed dictionary. English renders on the server; the stored locale is
 applied after hydration. Tool copy remains English, and no hreflang is emitted
 (see MULTILINGUAL_GUIDE.md).
 
+## Expansion plan (2026-12-18)
+
+New tools, real per-tool icons (served from `public/icons/` at `/icons/...`), category expansion
+waves, and the authored blog hierarchy (`/blog` → `/blog/<sub-blog>` → `/blog/<sub-blog>/<article>`
+→ `/blog/<sub-blog>/<article>/<sub-article>`) are specified in
+[MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md). The 2026-12-18 audit snapshot is in
+[EXPANSION_AUDIT.md](./EXPANSION_AUDIT.md).
+
 ## Failure behaviour
 
 | Failure | Behaviour |

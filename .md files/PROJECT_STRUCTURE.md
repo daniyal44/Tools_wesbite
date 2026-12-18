@@ -2,6 +2,14 @@
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)
+>
+> **Status note (2026-12-18):** Parts of this file describe an older layout (for example `/tool/[slug]`).
+> The **authoritative current routes** are `/tools`, `/tools/[category]`, and `/tools/[category]/[slug]`
+> under `Leadtools/src/app/`. Tool definitions live in `Leadtools/src/tools/<category>/` and register
+> through `src/tools/<category>/index.ts` → `src/lib/tools/registry.ts`. Icons are generated into
+> `Leadtools/icons/` and must be served from `Leadtools/public/icons/` at `/icons/...` (see
+> `.md files/MASTER_PROMPT_EXPANSION.md` for the icon migration plan). Current counts: **245 tools,
+> 23 active categories, 305 AI directory listings** — verify with `npm run check:catalog`.
 
 This document provides a comprehensive guide to the folder hierarchy, architectural conventions, and file organization of the **Leadtools** repository.
 

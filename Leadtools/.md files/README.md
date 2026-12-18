@@ -30,6 +30,8 @@ repository root (`README.md`, `AGENTS.md`, `CLAUDE.md`, `LICENSE`) stay there.
 | [CONTRIBUTING.md](./CONTRIBUTING.md) | Contribution rules |
 | [KNOWN_ISSUES.md](./KNOWN_ISSUES.md) | Known limitations and open questions |
 | [FINAL_QA_REPORT.md](./FINAL_QA_REPORT.md) | What was tested in this release and the results |
+| [MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) | Master expansion prompt: new categories/tools, real icons, blog hierarchy, SEO/AEO/GEO, phased waves, honest scoring |
+| [EXPANSION_AUDIT.md](./EXPANSION_AUDIT.md) | Read-only audit snapshot (2026-12-18): counts, icon wiring defect, mismatches, duplicates, stale docs |
 
 ## Ground rules used throughout
 

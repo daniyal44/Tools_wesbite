@@ -1,5 +1,43 @@
 # Changelog
 
+## 2026-12-18 — expansion plan, audit and documentation sync
+
+### Added
+
+- `MASTER_PROMPT_EXPANSION.md`: copy-paste master prompt for any coding agent covering
+  - canonical mapping of all requested categories (coding, business, SEO/AEO/GEO, science,
+    engineering, home, legal, safety, data, etc.);
+  - duplicate-prevention and alias rules, tool implementation contract (6 touchpoints),
+    real per-tool icon contract, SEO/AEO/GEO playbook;
+  - blog → sub-blog → article → sub-article architecture (authored only, no thin stubs);
+  - phased execution waves, quality gates, required documentation updates and an honest
+    0–10 scoring rubric.
+- `EXPANSION_AUDIT.md`: read-only audit snapshot (245 definitions, 23 active categories,
+  105 icon folders / 798 SVGs, icon path defect, folder-vs-category mismatches, duplicate
+  intents, stale counts).
+- `scripts/audit-icons.mjs`: read-only icon reference audit (counts `@/icons` paths, missing
+  files, and duplicate icon content hashes).
+
+### Changed
+
+- Counts synchronised with the registry (245 tools / 23 active categories) in:
+  root `README.md`, root `.md files/README.md`, `.md files/TOOLS_CATALOG.md`,
+  root `.md files/PROJECT_STRUCTURE.md` (status note added), `Leadtools/README.md`,
+  `TOOL_REGISTRY.md`, `public/llms.txt`, `public/llms-full.txt`.
+- `ROADMAP.md`: added authored blog hierarchy, icon pipeline migration and category expansion
+  waves; removed the blanket "generated blog articles not planned" line in favour of
+  "authored, reviewed blog content is allowed; thin generated stubs stay retired".
+- `scripts/generate-icons.py`: docstring now states it is a placeholder category-shape
+  generator and describes the intended real icon pipeline.
+
+### Not changed in this pass
+
+- No tools, components, definitions or icons were deleted or refactored.
+- The icon path migration (`@/icons/...` → `/icons/...` under `public/icons/`) and real icon
+  generation are specified in `MASTER_PROMPT_EXPANSION.md` §7 and remain to be implemented.
+- Unit tests, typecheck, lint and production build were not all re-run in this documentation
+  pass; see `EXPANSION_AUDIT.md` for the verification commands.
+
 ## 2026-12-15 — rebrand, catalogue integrity, language tools, quality gates
 
 ### Brand and domain

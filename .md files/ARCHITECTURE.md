@@ -2,8 +2,10 @@
 
 > **Live Production Website**: [https://leadtools.netlify.app/](https://leadtools.netlify.app/)  
 > **Source Repository**: [https://github.com/daniyal44/Tools_wesbite](https://github.com/daniyal44/Tools_wesbite)  
-> **Privacy-First, 100% In-Browser Execution Engine**  
-> All 206+ utility tools execute strictly within the user's web browser using WebAssembly, HTML5 Canvas, Web Audio, and Web Crypto APIs. Zero files or user data are ever uploaded to a remote server.
+> **Status note (2026-12-18):** This legacy architecture document may lag the live code. Current
+> snapshot: 245 tools / 23 active categories; icon pipeline migration and expansion plan are in
+> `Leadtools/.md files/MASTER_PROMPT_EXPANSION.md`. Every tool page shows its real `executionMode`
+> (client / hybrid / server / external-api / ai) — do not assume all are 100% in-browser.
 
 ---
 
@@ -13,7 +15,7 @@ The diagram below reflects the live architecture of the codebase and updates aut
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — Generated on 2026-11-22 (213 tools across 18 categories)
+%% Dynamic Codebase Graph — snapshot 2026-12-18 (245 tools across 23 categories; see root README for live graph)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -22,7 +24,7 @@ flowchart TB
     subgraph AppRouter["Next.js 16 App Router (Leadtools/src/app)"]
         Landing["/ — Main Catalog & Hub"]
         CategoryPage["/[category] — Category Portals"]
-        ToolDynamicRoute["/tool/[slug] — Universal Dynamic Tool Engine"]
+        ToolDynamicRoute["/tools/[category]/[slug] — Universal Dynamic Tool Engine"]
         AIPage["/ai-tools — AI Frontier Directory (A-to-Z)"]
     end
 
@@ -38,21 +40,21 @@ flowchart TB
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
 
-    subgraph ToolCategories["Active Tool Suites (213 In-Browser Tools)"]
-        CAT_Image["🖼️ Image Suite (38 tools)"]
-        CAT_Dev["💻 Developer Suite (27 tools)"]
-        CAT_Calc["🧮 Calculator Suite (19 tools)"]
-        CAT_Text["📝 Text & Markdown Suite (21 tools)"]
+    subgraph ToolCategories["Active Tool Suites (245 In-Browser Tools, 23 Categories)"]
+        CAT_Image["🖼️ Image Suite (39 tools)"]
+        CAT_Dev["💻 Developer Suite (30 tools)"]
+        CAT_Calc["🧮 Calculator Suite (22 tools)"]
+        CAT_Text["📝 Text & Markdown Suite (22 tools)"]
         CAT_Video["🎥 Video & GIF Suite (17 tools)"]
         CAT_AI["🤖 AI Utility Suite (17 tools)"]
-        CAT_Convert["🔄 Converters Suite (10 tools)"]
-        CAT_SEO["📈 SEO & Web Suite (11 tools)"]
-        CAT_PDF["📄 PDF Document Suite (9 tools)"]
+        CAT_SEO["📈 SEO Suite (14 tools)"]
+        CAT_Convert["🔄 Converters Suite (11 tools)"]
+        CAT_PDF["📄 PDF Document Suite (11 tools)"]
         CAT_Audio["🎵 Audio Suite (8 tools)"]
-        CAT_Prod["⚡ Productivity Suite (6 tools)"]
-        CAT_Gen["🎲 Generators Suite (6 tools)"]
+        CAT_Prod["⚡ Productivity Suite (8 tools)"]
+        CAT_Gen["🎲 Generators Suite (7 tools)"]
         CAT_Color["🎨 Color Suite (5 tools)"]
-        CAT_Other["🛠️ Date, Math, Security, Marketing (19 tools)"]
+        CAT_Other["🛠️ Other active categories (49 tools)"]
     end
 
     subgraph ProcessingEngines["Browser Processing Engines (No Cloud Server Needed)"]
@@ -104,7 +106,7 @@ flowchart TB
 | **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`Leadtools/src/tools/marketing`](Leadtools/src/tools/marketing) |
 | **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`Leadtools/src/tools/education`](Leadtools/src/tools/education) |
 | **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
-| **TOTAL** | **213** | *Fully client-side & in-browser* | 18 Active Suites |
+| **TOTAL** | **245** | *See tool pages for executionMode* | 23 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
 

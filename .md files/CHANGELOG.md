@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Documentation sync] — 2026-12-18
+
+- Added the expansion master prompt and audit snapshot under `Leadtools/.md files/`
+  (`MASTER_PROMPT_EXPANSION.md`, `EXPANSION_AUDIT.md`).
+- Synchronised counts to 245 tools / 23 active categories in root `README.md`, root `.md files/README.md`,
+  `.md files/TOOLS_CATALOG.md`, and the status note in `.md files/PROJECT_STRUCTURE.md`.
+- Recorded the known icon-path wiring issue and the folder-vs-category mismatches in the audit; no source
+  code was deleted.
+
+---
+
 ## [1.0.0] — 2026-10-14
 
 ### 🚀 Initial Public Release

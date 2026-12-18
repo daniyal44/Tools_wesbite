@@ -14,7 +14,7 @@
 [![Privacy: 100% Client-Side](https://img.shields.io/badge/Privacy-100%25_Client--Side-10B981?style=for-the-badge)](SECURITY_AND_PRIVACY.md)
 
 <p align="center">
-  <b>A comprehensive, open-source browser utility ecosystem featuring 206+ tools.</b><br>
+  <b>A comprehensive, open-source browser utility ecosystem featuring 245 tools across 23 active categories.</b><br>
   Available as both a modern web app and an <b>open-source desktop application</b>.<br>
   Convert, calculate, generate, analyze, optimize, and create without uploading your files to third-party servers.
 </p>
@@ -47,7 +47,7 @@ The graph below visualizes how requests route from the client browser through th
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — Generated on 2026-11-22 (213 tools across 18 categories)
+%% Dynamic Codebase Graph — snapshot 2026-12-18 (245 tools across 23 categories; see root README for live graph)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -56,7 +56,7 @@ flowchart TB
     subgraph AppRouter["Next.js 16 App Router (Leadtools/src/app)"]
         Landing["/ — Main Catalog & Hub"]
         CategoryPage["/[category] — Category Portals"]
-        ToolDynamicRoute["/tool/[slug] — Universal Dynamic Tool Engine"]
+        ToolDynamicRoute["/tools/[category]/[slug] — Universal Dynamic Tool Engine"]
         AIPage["/ai-tools — AI Frontier Directory (A-to-Z)"]
     end
 
@@ -72,21 +72,21 @@ flowchart TB
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
 
-    subgraph ToolCategories["Active Tool Suites (213 In-Browser Tools)"]
-        CAT_Image["🖼️ Image Suite (38 tools)"]
-        CAT_Dev["💻 Developer Suite (27 tools)"]
-        CAT_Calc["🧮 Calculator Suite (19 tools)"]
-        CAT_Text["📝 Text & Markdown Suite (21 tools)"]
+    subgraph ToolCategories["Active Tool Suites (245 In-Browser Tools, 23 Categories)"]
+        CAT_Image["🖼️ Image Suite (39 tools)"]
+        CAT_Dev["💻 Developer Suite (30 tools)"]
+        CAT_Calc["🧮 Calculator Suite (22 tools)"]
+        CAT_Text["📝 Text & Markdown Suite (22 tools)"]
         CAT_Video["🎥 Video & GIF Suite (17 tools)"]
         CAT_AI["🤖 AI Utility Suite (17 tools)"]
-        CAT_Convert["🔄 Converters Suite (10 tools)"]
-        CAT_SEO["📈 SEO & Web Suite (11 tools)"]
-        CAT_PDF["📄 PDF Document Suite (9 tools)"]
+        CAT_SEO["📈 SEO Suite (14 tools)"]
+        CAT_Convert["🔄 Converters Suite (11 tools)"]
+        CAT_PDF["📄 PDF Document Suite (11 tools)"]
         CAT_Audio["🎵 Audio Suite (8 tools)"]
-        CAT_Prod["⚡ Productivity Suite (6 tools)"]
-        CAT_Gen["🎲 Generators Suite (6 tools)"]
+        CAT_Prod["⚡ Productivity Suite (8 tools)"]
+        CAT_Gen["🎲 Generators Suite (7 tools)"]
         CAT_Color["🎨 Color Suite (5 tools)"]
-        CAT_Other["🛠️ Date, Math, Security, Marketing (19 tools)"]
+        CAT_Other["🛠️ Date-Time (6), Business/Marketing/Translation (12), AEO/GEO/Auditing/Education (12), Keyword Research/Security (4)"]
     end
 
     subgraph ProcessingEngines["Browser Processing Engines (No Cloud Server Needed)"]
@@ -115,32 +115,41 @@ flowchart TB
 
 ---
 
-## 🗂️ Active Tool Categories (206+ Built-in Tools)
+## 🗂️ Active Tool Categories (245 Built-in Tools)
 
 <!-- BEGIN_CATEGORY_TABLE -->
 | Category | Tool Count | Sample Tools | Directory |
 |:---|:---:|:---|:---|
-| **IMAGE** | 38 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`Leadtools/src/tools/image`](Leadtools/src/tools/image) |
-| **DEVELOPER** | 27 | `base64`, `chmod-calculator`, `code-minifier`... | [`Leadtools/src/tools/developer`](Leadtools/src/tools/developer) |
-| **TEXT** | 21 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`Leadtools/src/tools/text`](Leadtools/src/tools/text) |
-| **CALCULATORS** | 19 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
+| **IMAGE** | 39 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`Leadtools/src/tools/image`](Leadtools/src/tools/image) |
+| **DEVELOPER** | 30 | `base64`, `chmod-calculator`, `code-minifier`... | [`Leadtools/src/tools/developer`](Leadtools/src/tools/developer) |
+| **CALCULATORS** | 22 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
+| **TEXT** | 22 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`Leadtools/src/tools/text`](Leadtools/src/tools/text) |
 | **AI** | 17 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`Leadtools/src/tools/ai`](Leadtools/src/tools/ai) |
 | **VIDEO** | 17 | `crop-video`, `cut-video`, `gif-to-mp4`... | [`Leadtools/src/tools/video`](Leadtools/src/tools/video) |
-| **SEO** | 11 | `hashtag-generator`, `hreflang-generator`, `keyword-density-analyzer`... | [`Leadtools/src/tools/seo`](Leadtools/src/tools/seo) |
-| **CONVERTERS** | 10 | `binary-text-converter`, `currency-converter`, `data-size-converter`... | [`Leadtools/src/tools/converters`](Leadtools/src/tools/converters) |
-| **PDF** | 9 | `crop-pdf`, `pdf-merge-split`, `pdf-metadata-editor`... | [`Leadtools/src/tools/pdf`](Leadtools/src/tools/pdf) |
+| **SEO** | 14 | `canonical-tag-checker`, `hashtag-generator`, `heading-structure-analyzer`... | [`Leadtools/src/tools/seo`](Leadtools/src/tools/seo) |
+| **CONVERTERS** | 11 | `binary-text-converter`, `braille-translator`, `currency-converter`... | [`Leadtools/src/tools/converters`](Leadtools/src/tools/converters) |
+| **PDF** | 11 | `compress-pdf`, `crop-pdf`, `pdf-merge-split`... | [`Leadtools/src/tools/pdf`](Leadtools/src/tools/pdf) |
 | **AUDIO** | 8 | `audio-speed-changer`, `audio-trimmer`, `metronome`... | [`Leadtools/src/tools/audio`](Leadtools/src/tools/audio) |
+| **PRODUCTIVITY** | 8 | `bulk-rename`, `coin-flip`, `online-stopwatch`... | [`Leadtools/src/tools/productivity`](Leadtools/src/tools/productivity) |
+| **GENERATORS** | 7 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`Leadtools/src/tools/generators`](Leadtools/src/tools/generators) |
 | **DATE-TIME** | 6 | `date-difference-calculator`, `timestamp-converter`, `timezone-converter`... | [`Leadtools/src/tools/date-time`](Leadtools/src/tools/date-time) |
-| **GENERATORS** | 6 | `barcode-generator`, `bulk-qr-generator`, `password-generator`... | [`Leadtools/src/tools/generators`](Leadtools/src/tools/generators) |
-| **PRODUCTIVITY** | 6 | `bulk-rename`, `coin-flip`, `pomodoro-timer`... | [`Leadtools/src/tools/productivity`](Leadtools/src/tools/productivity) |
 | **COLOR** | 5 | `color-contrast-checker`, `color-converter`, `color-generator`... | [`Leadtools/src/tools/color`](Leadtools/src/tools/color) |
 | **BUSINESS** | 4 | `price-estimator`, `resume-cv-builder`, `profit-loss-calculator`... | [`Leadtools/src/tools/business`](Leadtools/src/tools/business) |
 | **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`Leadtools/src/tools/marketing`](Leadtools/src/tools/marketing) |
+| **TRANSLATION** | 4 | `arabic-diacritics-remover`, `language-detector`, `rtl-text-formatter`... | [`Leadtools/src/tools/translation`](Leadtools/src/tools/translation) |
+| **AEO_TOOLS** | 3 | `aeo-answer-readiness`, `aeo-faq-builder`, `direct-answer-snapshot`... | [`Leadtools/src/tools/aeo_tools`](Leadtools/src/tools/aeo_tools) |
 | **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`Leadtools/src/tools/education`](Leadtools/src/tools/education) |
+| **GEO_TOOLS** | 3 | `ai-search-readiness-checklist`, `geo-citation-prompt-tester`, `geo-entity-prompt-tester`... | [`Leadtools/src/tools/geo_tools`](Leadtools/src/tools/geo_tools) |
+| **WEBSITE_AUDITING** | 3 | `broken-link-checker`, `indexability-checker`, `redirect-checker`... | [`Leadtools/src/tools/website_auditing`](Leadtools/src/tools/website_auditing) |
+| **KEYWORD_RESEARCH** | 2 | `keyword-density-checker`, `keyword-idea-generator`... | [`Leadtools/src/tools/keyword_research`](Leadtools/src/tools/keyword_research) |
 | **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
-| **TOTAL** | **213** | *Fully client-side & in-browser* | 18 Active Suites |
+| **TOTAL** | **245** | *See live registry for exact executionMode per tool* | 23 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
+
+> **Source of truth (2026-12-18 audit):** `npm run check:catalog` in `Leadtools/`.
+> 245 tool definitions across 23 active categories. Each tool page states its `executionMode`
+> (client / hybrid / server / external-api / ai); do not assume every tool is 100% local.
 
 > 📖 **Browse the complete tools catalog with detailed descriptions in [TOOLS_DIRECTORY.md](TOOLS_DIRECTORY.md).**
 
@@ -261,7 +270,7 @@ Your tool will automatically appear in the catalog, search index, sitemap, and a
 | ⚙️ [**FUNCTIONS_AND_ENGINES.md**](FUNCTIONS_AND_ENGINES.md) | Technical reference for FFmpeg WASM, Canvas 2D math, PDF-Lib, and Web Crypto |
 | 🏛️ [**ARCHITECTURE.md**](ARCHITECTURE.md) | In-depth architectural breakdown, sequence diagrams, and dynamic codebase graphs |
 | 🗂️ [**PROJECT_STRUCTURE.md**](PROJECT_STRUCTURE.md) | Detailed directory conventions, file roles, and monorepo design |
-| 🧰 [**TOOLS_DIRECTORY.md**](TOOLS_DIRECTORY.md) | Complete master catalog of all 206 tools across 18 categories |
+| 🧰 [**TOOLS_DIRECTORY.md**](TOOLS_DIRECTORY.md) | Complete master catalog of tools across 23 active categories (counts may lag; run `npm run docs:catalog`) |
 | 🤝 [**CONTRIBUTING.md**](CONTRIBUTING.md) | Step-by-step contribution guide, code standards, and PR instructions |
 | 🔒 [**SECURITY_AND_PRIVACY.md**](SECURITY_AND_PRIVACY.md) | Client-side execution proof, WASM sandbox, zero-cloud architecture |
 | 🖥️ [**DESKTOP.md**](DESKTOP.md) | **Cross-platform desktop application guide (Windows, macOS, Linux)** |

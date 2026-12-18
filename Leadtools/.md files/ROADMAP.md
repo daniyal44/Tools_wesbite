@@ -19,9 +19,11 @@ the changelog.
 
 ## Later
 
-6. **Authored guides**, one per high-demand tool, only where they add
-   information beyond the tool page. Target an initial set of five, written and
-   reviewed, not generated.
+6. **Authored blog hierarchy**: build `/blog`, `/blog/<sub-blog>`, `/blog/<sub-blog>/<article>`,
+   and `/blog/<sub-blog>/<article>/<sub-article>` with original, reviewed content (see
+   `MASTER_PROMPT_EXPANSION.md` §9). The retired templated stubs stay retired; only authored
+   content is published. Target an initial set of five pillar articles written and reviewed,
+   not generated.
 7. **Localized tool pages** behind `/[locale]/` with reviewed translations,
    hreflang and localized sitemaps (see INTERNATIONAL_SEO.md).
 8. **Server-side page fetching for the SEO checker**, with SSRF protection,
@@ -32,10 +34,14 @@ the changelog.
     with status labels, replacing email-only review.
 11. **Search quality**: synonyms and typo tolerance in `searchTools`.
 12. **Web Workers** for text analysis on very large documents.
+13. **Icon pipeline migration**: serve unique per-tool SVGs from `public/icons/` at `/icons/...`,
+    add `check:icons` validation, and replace placeholder category shapes.
+14. **Category expansion waves**: follow `MASTER_PROMPT_EXPANSION.md` §5–§6 — canonical category
+    mapping, duplicate policy, and phased tool additions with tests and real icons.
 
 ## Explicitly not planned
 
-- Generated blog articles or per-tool review stubs.
+- Generated thin blog articles or per-tool review stubs (only authored, reviewed blog content is allowed).
 - Claims of AI-detector accuracy or "humanising" guarantees.
 - Rank tracking, backlink or search-volume data without a licensed API.
 - Translation without a translation engine.

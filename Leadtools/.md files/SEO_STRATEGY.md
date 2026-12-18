@@ -60,3 +60,11 @@ not in the sitemap.
 No search-console or ranking data is published on the site. Indexing must be
 monitored in Google Search Console and Bing Webmaster Tools; listing a URL in a
 sitemap does not guarantee indexing.
+
+## Expansion (2026-12-18)
+
+The full per-tool keyword/intent, schema, AEO/GEO and blog hierarchy plan is in
+[MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) §8–§9. Current registry snapshot:
+245 tools across 23 active categories. Blog URLs (`/blog`, `/blog/<sub-blog>`,
+`/blog/<sub-blog>/<article>`, `/blog/<sub-blog>/<article>/<sub-article>`) are planned; only
+authored, reviewed content may be published.

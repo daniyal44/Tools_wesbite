@@ -33,3 +33,6 @@
 - When a new public page type is added, add it to `llms.txt` and the sitemap.
 - Review the "What the site does not claim" list whenever a tool changes its
   processing mode.
+- 2026-12-18: `public/llms.txt` and `public/llms-full.txt` were synchronized to 245 tools / 23 active
+  categories. The expansion GEO playbook (entity consistency, sources, blog hierarchy) is in
+  [MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) §8–§9.

@@ -1,7 +1,19 @@
 #!/usr/bin/env python3
 """
-LeadTools Icon Generator
-Generates SVG icons for all tools in each category.
+LeadTools Icon Generator (category-shape placeholder generator).
+
+NOTE (2026-12-18 audit): this script writes generic category shapes into
+`Leadtools/icons/` and repeats the same shape for many tools. It is NOT the
+final per-tool icon pipeline. Tool definitions currently reference
+`@/icons/...` paths that do not resolve under the app's tsconfig.
+
+Planned migration (see `.md files/MASTER_PROMPT_EXPANSION.md` §7):
+  - generate/fetch unique, recognizable per-tool SVGs;
+  - serve them from `Leadtools/public/icons/<category>/<slug>.svg` at `/icons/...`;
+  - rewrite definition `icon` values to `/icons/<category>/<slug>.svg`;
+  - validate with `scripts/validate-icons.mjs` (no duplicate hashes, no missing files).
+
+Keep this script for reference only until the real icon pipeline replaces it.
 """
 
 import os

@@ -73,5 +73,17 @@ reused across definitions.
 
 ## Current status
 
-Run `npm run check:catalog` for the authoritative numbers. At the end of this
-release it reported 224 registered tools across 19 categories with tools.
+Run `npm run check:catalog` for the authoritative numbers.
+
+**Audited 2026-12-18:** 245 registered tool definitions across 23 active categories
+(`image` 39, `developer` 30, `calculators` 22, `text` 22, `ai` 17, `video` 17, `seo` 14,
+`converters` 11, `pdf` 11, `audio` 8, `productivity` 8, `generators` 7, `date-time` 6,
+`color` 5, `business` 4, `marketing` 4, `translation` 4, `aeo_tools` 3, `education` 3,
+`geo_tools` 3, `website_auditing` 3, `keyword_research` 2, `security` 2).
+
+Note: the declared `category` field in a definition determines the tool's public URL
+(`/tools/<category>/<slug>`), even when the definition file sits in a differently named folder
+under `src/tools/` (for example `src/tools/developer/prompt-enhancer.definition.ts` declares
+`category: 'ai'`). Icon paths currently use `@/icons/...`; the expansion plan migrates them to
+`/icons/...` served from `public/icons/` and adds a validation check
+(see `MASTER_PROMPT_EXPANSION.md` §7).

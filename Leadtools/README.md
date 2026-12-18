@@ -14,12 +14,32 @@ This repo contains both. All in-browser tools run 100% client-side. No user inpu
 - **Registered tools:** 245
 - **Component-map entries:** 245
 - **Active categories with tools:** 23
-- **Catalog errors:** 0
+- **Category definitions (incl. reserved slots):** 63
+- **AI directory listings:** 305 across 23 categories
+- **Icon source archive:** `icons/` (105 category folders, 798 SVGs — many are placeholder shapes)
+- **Tool icon wiring:** definitions currently use `@/icons/...` paths; no `src/icons/` exists, so this
+  must be migrated to `public/icons/<category>/<slug>.svg` (served at `/icons/...`) as specified in
+  [`.md files/MASTER_PROMPT_EXPANSION.md`](./.md%20files/MASTER_PROMPT_EXPANSION.md) §7.
+- **Catalog errors:** 0 (run `npm run check:catalog` after changes)
 - **Catalog warnings:** 1 (pre-existing in `ai_powered_utilities/index.ts`)
-- **Typecheck:** clean
-- **Lint:** 0 errors, 121 pre-existing warnings
-- **Build:** succeeds; new tool pages generated as static HTML/RSC with matching metadata files
-- **Tests:** 12/12 language tests pass; 19/19 new-tool helper smoke tests pass
+- **Typecheck:** run `npm run typecheck` to verify current state
+- **Lint:** run `npm run lint` to verify current state
+- **Build:** run `npm run build` to verify current state
+- **Tests:** `tests/language.test.mts`, `tests/new-tools.test.mts` (run with `node --test <file>`)
+
+## Expansion plan
+
+The master prompt for adding new tools, real per-tool icons, blog/sub-blog/article/sub-article
+architecture, and SEO/AEO/GEO work is in
+[`.md files/MASTER_PROMPT_EXPANSION.md`](./.md%20files/MASTER_PROMPT_EXPANSION.md). It contains the
+audited current state, requested-category-to-slug mapping, duplicate policy, phased execution waves,
+quality gates, and an honest scoring rubric.
+
+A read-only icon audit script is available at `scripts/audit-icons.mjs`:
+
+```bash
+node scripts/audit-icons.mjs
+```
 
 ## What changed recently
 

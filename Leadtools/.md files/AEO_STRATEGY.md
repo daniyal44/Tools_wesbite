@@ -48,3 +48,10 @@ marketing copy.
 - `npm run check:catalog` — every tool has a component and metadata.
 - Manual spot check: compare the FAQ section with the JSON-LD in page source.
 - Google Rich Results Test / Schema Markup Validator for vocabulary validity.
+
+## Expansion (2026-12-18)
+
+Per-page AEO rules for new tools and the blog hierarchy are in
+[MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) §8.4 and §9.4: answer-first
+paragraphs, visible FAQs matching `FAQPage`, concise `HowTo` steps, data tables and definitions,
+unique content per page.

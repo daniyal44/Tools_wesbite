@@ -23,8 +23,8 @@ actually goes.
 
 | Area | Count | Notes |
 |---|---|---|
-| Interactive tools | 234 | Each has a working interface; verified by `npm run check:catalog` |
-| Categories with tools | 19 | Empty reserved categories are not public |
+| Interactive tools | 245 | Each has a working interface; verified by `npm run check:catalog` |
+| Categories with tools | 23 | Empty reserved categories are not public |
 | AI directory listings | 305 | Descriptions, pricing model, limitations, vendor link |
 | AI directory categories | 23 | |
 | Interface languages | 10 | Header/footer chrome, with RTL for Urdu and Arabic |
@@ -71,6 +71,12 @@ Other features:
 
 `.md files/CHANGELOG.md` has the full list of recent changes, and
 `.md files/FINAL_QA_REPORT.md` records what was verified.
+
+The expansion plan for adding new tools, real per-tool icons, blog/sub-blog/article/sub-article
+content, and SEO/AEO/GEO work is documented in
+[`Leadtools/.md files/MASTER_PROMPT_EXPANSION.md`](./Leadtools/.md%20files/MASTER_PROMPT_EXPANSION.md).
+It includes the audited current state, icon-wiring fixes, duplicate policy, phased waves, and an
+honest scoring rubric.
 
 ## Recent release (2026-12-15)
 
@@ -167,7 +173,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 <!-- BEGIN_COMMIT_ACTIVITY_GRAPH -->
 ![Real-time commit activity](docs/commit-activity-graph.svg)
 
-159 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
+160 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
 <!-- END_COMMIT_ACTIVITY_GRAPH -->
 
 ## Tool categories

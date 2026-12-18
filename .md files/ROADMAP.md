@@ -16,12 +16,23 @@ To build the world's most capable, private, and open-source in-browser utility s
 
 ### 🟢 Phase 1: Foundation & Scale (Completed)
 - [x] **Next.js 16 App Router & React 19 Core**
-- [x] **206+ Interactive Built-in Tools across 18 Categories** (Image, Video, Audio, PDF, Dev, Math, AI, Text, SEO)
+- [x] **245 Interactive Built-in Tools across 23 Active Categories** (Image, Video, Audio, PDF, Dev, Math, AI, Text, SEO, AEO, GEO, Auditing, Keyword Research, Language, …)
 - [x] **WebAssembly Engine**: Multi-threaded FFmpeg WASM for in-browser video/audio processing.
 - [x] **Dynamic Component Loader**: Lazy loading to preserve fast initial page loads (<100ms FCP).
-- [x] **A-to-Z AI Directory**: 100+ curated frontier AI tools cataloged with alphabetical quick jump.
+- [x] **A-to-Z AI Directory**: 305 curated AI products in 23 categories with dedicated profile pages.
 - [x] **Single Source of Truth (`*.definition.ts`)**: Programmatic SEO metadata, JSON-LD, FAQs, and sitemaps.
 - [x] **Automated Codebase Graph CI**: Dynamic Mermaid diagrams updating on git push.
+
+---
+
+### 🟠 Phase 1.5: Expansion waves, real icons, authored blog (Planned — see `Leadtools/.md files/MASTER_PROMPT_EXPANSION.md`)
+- [ ] **Icon pipeline migration**: serve unique per-tool SVGs at `/icons/<category>/<slug>.svg` from `public/icons/`; add `check:icons`.
+- [ ] **Category expansion waves**: activate/define the requested categories (science, engineering, real estate,
+  home/kitchen, legal/court, safety/education, data, dev/AI tooling, etc.) using the canonical slug map.
+- [ ] **Duplicate audit automation**: `check:duplicates` for normalized names/slugs/intents.
+- [ ] **Authored blog hierarchy**: `/blog`, `/blog/<sub-blog>`, `/blog/<sub-blog>/<article>`,
+  `/blog/<sub-blog>/<article>/<sub-article>` with original, reviewed content, schema, sitemap and RSS.
+- [ ] **SEO/AEO/GEO audit**: unique titles/descriptions, schema validation, keyword map, llms.txt sync.
 
 ---
 
