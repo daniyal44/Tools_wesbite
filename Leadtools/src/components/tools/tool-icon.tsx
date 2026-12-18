@@ -224,15 +224,16 @@ export function ToolIcon({
   }
 
   // Lucide icon name passed directly in the definition.
-  const directLucide =
-    icon && !icon.endsWith('.svg')
-      ? (LucideIcons as unknown as Record<string, LucideComponent>)[icon]
-      : undefined;
+  let directLucide: LucideComponent | undefined;
+  if (icon && !icon.endsWith('.svg')) {
+    directLucide = (LucideIcons as unknown as Record<string, LucideComponent>)[icon];
+  }
 
   if (directLucide) {
+    const DirectLucide = directLucide;
     return (
       <div className={`flex items-center justify-center ${className}`}>
-        <directLucide size={numericSize} className="rounded object-contain" />
+        <DirectLucide size={numericSize} className="rounded object-contain" />
       </div>
     );
   }
