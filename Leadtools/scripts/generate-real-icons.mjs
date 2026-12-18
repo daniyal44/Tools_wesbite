@@ -18,7 +18,7 @@
  * Usage (from Leadtools/):  node scripts/generate-real-icons.mjs
  */
 
-import { readdir, readFile, writeFile, mkdir, stat } from 'node:fs/promises';
+import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
@@ -272,6 +272,35 @@ const EXPLICIT = {
   'json': 'braces',
   'code-editor': 'code',
   'sql': 'database',
+  // Expansion wave 1 (2026-12-18)
+  'kinetic-energy-calculator': 'orbit',
+  'force-calculator': 'move',
+  'density-calculator': 'box',
+  'wavelength-frequency-calculator': 'waves',
+  'molarity-calculator': 'flask-conical',
+  'dilution-calculator': 'droplets',
+  'ideal-gas-law-calculator': 'wind',
+  'ph-calculator': 'test-tube',
+  'ohms-law-calculator': 'zap',
+  'voltage-divider-calculator': 'split',
+  'resistor-color-code-calculator': 'rainbow',
+  'led-resistor-calculator': 'flashlight',
+  'concrete-volume-calculator': 'blocks',
+  'brick-calculator': 'brick-wall',
+  'slope-calculator': 'mountain',
+  'rebar-weight-calculator': 'grip',
+  'rental-yield-calculator': 'house',
+  'cap-rate-calculator': 'badge-dollar-sign',
+  'rent-to-income-ratio-calculator': 'wallet-minimal',
+  'property-appreciation-calculator': 'line-chart',
+  'quadratic-equation-solver': 'square-function',
+  'gcd-lcm-calculator': 'divide',
+  'prime-factorization-calculator': 'hash',
+  'standard-deviation-calculator': 'chart-bar',
+  'one-rep-max-calculator': 'dumbbell',
+  'heart-rate-zones-calculator': 'heart-pulse',
+  'running-pace-calculator': 'route',
+  'body-fat-navy-calculator': 'scale',
 };
 
 // Ordered token → candidate icon names (all must exist in Lucide; existence is verified at runtime).
@@ -358,7 +387,7 @@ const TOKEN_ICONS = {
   'hmac': ['key-round'],
   'random': ['shuffle', 'dices'],
   'name': ['shuffle', 'user-round'],
-  'uuid': ['fingerprint'],
+  'uuid': ['fingerprint-pattern', 'fingerprint'],
   'generator': ['wand-sparkles', 'sparkles'],
   'converter': ['arrow-left-right', 'repeat'],
   'converter2': ['arrow-up-down'],
@@ -775,11 +804,7 @@ async function walkDefinitions(dir, out = []) {
   return out;
 }
 
-async function pathExists(p) {
-  try { await stat(p); return true; } catch { return false; }
-}
-
-function nodesToSvg(iconName, nodes) {
+async function nodesToSvg(iconName, nodes) {
   const inner = nodes
     .map(([tag, attrs]) => {
       const attrsStr = Object.entries(attrs)
@@ -795,7 +820,7 @@ function nodesToSvg(iconName, nodes) {
 async function readLucideSvg(name) {
   const file = path.join(LUCIDE_DIR, `${name}.mjs`);
   const source = await readFile(file, 'utf8');
-  const match = /const __iconData = (\{[\s\S]*?\});\s*\nconst/.exec(source);
+  const match = /const __iconData = (\{[\s\S]*?\});\s*\n/.exec(source);
   if (!match) throw new Error(`Could not parse lucide icon data for "${name}"`);
   const data = new Function(`return (${match[1]});`)();
   if (!data || !Array.isArray(data.node)) throw new Error(`Invalid lucide icon data for "${name}"`);
@@ -806,13 +831,31 @@ async function main() {
   const files = await walkDefinitions(TOOLS_DIR);
   const available = new Set(
     (await readdir(LUCIDE_DIR))
-      .filter((name) => name.endsWith('.mjs'))
+      .filter((name) => name.endsWith('.mjs') && name !== 'index.mjs')
       .map((name) => name.replace(/\.mjs$/, '')),
   );
 
   const used = new Set();
   const records = [];
-  const missingNotes = [];
+
+  // Pre-parse definitions and reserve explicit icons first so new/key tools
+  // get their intended glyphs before generic tools fill the pool.
+  const parsed = [];
+  for (const file of files) {
+    const source = await readFile(file, 'utf8');
+    const slug = parseField(source, 'slug');
+    const category = parseField(source, 'category');
+    if (slug && category) parsed.push({ file, slug, category });
+  }
+  const reservedBySlug = new Map();
+  const reservedIcons = new Set();
+  for (const { slug } of parsed) {
+    const preferred = EXPLICIT[slug];
+    if (preferred && available.has(preferred) && !reservedIcons.has(preferred)) {
+      reservedBySlug.set(slug, preferred);
+      reservedIcons.add(preferred);
+    }
+  }
 
   const pickUnused = (candidates) => {
     for (const name of candidates) {
@@ -824,15 +867,10 @@ async function main() {
     return null;
   };
 
-  for (const file of files) {
-    const source = await readFile(file, 'utf8');
-    const slug = parseField(source, 'slug');
-    const category = parseField(source, 'category');
-    if (!slug || !category) continue;
-
+  for (const { file, slug, category } of parsed) {
     let iconName = null;
-    if (EXPLICIT[slug] && available.has(EXPLICIT[slug]) && !used.has(EXPLICIT[slug])) {
-      iconName = EXPLICIT[slug];
+    if (reservedBySlug.has(slug)) {
+      iconName = reservedBySlug.get(slug);
       used.add(iconName);
     }
 
@@ -892,7 +930,6 @@ async function main() {
     real_estate: 'house', mathematics: 'sigma', physical_fitness: 'dumbbell',
     diet_control: 'salad', gym: 'dumbbell', data_scrapping: 'scan-line', industrial: 'factory',
   };
-  const catIconUsed = new Set(records.map((r) => r.iconName));
   const catFallback = ['folder', 'folder-open', 'bookmark', 'flag', 'grid-3x3', 'layers'];
   for (const category of categories) {
     let iconName = CATEGORY_ICONS[category];

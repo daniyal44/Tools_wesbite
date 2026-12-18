@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const idealGasLawCalculatorDefinition: ToolDefinition = {
+  id: 'ideal-gas-law-calculator',
+  slug: 'ideal-gas-law-calculator',
+  name: 'Ideal Gas Law Calculator (PV = nRT)',
+  shortDescription: 'Calculate pressure from moles, temperature and volume using PV = nRT.',
+  longDescription: 'Compute the pressure of an ideal gas from its amount in moles, temperature in kelvin and volume in litres. Results are shown in kPa and atm.',
+  category: 'chemical',
+  icon: '/icons/chemical/ideal-gas-law-calculator.svg',
+  keywords: ['ideal gas law calculator', 'pv nrt calculator', 'gas pressure calculator', 'chemistry gas law'],
+  searchableText: 'ideal gas law calculator pv nrt pressure moles temperature volume kelvin chemistry',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Ideal Gas Law Calculator — PV = nRT | LEADTOOLS',
+    description: 'Calculate ideal gas pressure in kPa and atm from moles, temperature and volume.',
+    keywords: ['ideal gas law calculator', 'pv nrt calculator'],
+  },
+  faq: [
+    { question: 'What value of R is used?', answer: 'R = 8.314 J/(mol·K), which gives pressure in pascals when volume is in m³ and temperature is in kelvin.' },
+    { question: 'Should temperature be in Celsius?', answer: 'No. The ideal gas law requires absolute temperature in kelvin. Add 273.15 to a Celsius value.' },
+  ],
+  relatedTools: ['molarity-calculator', 'dilution-calculator', 'density-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 813,
+  component: 'chemical/ideal-gas-law-calculator',
+};

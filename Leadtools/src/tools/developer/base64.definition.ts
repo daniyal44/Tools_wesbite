@@ -22,6 +22,11 @@ export const base64Definition: ToolDefinition = {
     title: 'Base64 Encoder & Decoder | LEADTOOLS',
     description: 'Encode text to Base64 or decode Base64 to text instantly.',
   },
+  faq: [
+    { question: 'What is Base64 encoding?', answer: 'Base64 represents binary or text data using 64 printable characters so it can be stored or transmitted in text-only contexts.' },
+    { question: 'Is my input uploaded?', answer: 'No. Encoding and decoding run locally in your browser tab.' },
+    { question: 'Does it support URL-safe Base64?', answer: 'Yes. URL-safe encoding replaces + and / with - and _ for use in URLs and filenames.' },
+  ],
   relatedTools: ['hash-generator', 'jwt-decoder'],
   status: 'active',
   visibility: 'public',

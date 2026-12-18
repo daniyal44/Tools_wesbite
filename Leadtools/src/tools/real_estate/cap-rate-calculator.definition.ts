@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const capRateCalculatorDefinition: ToolDefinition = {
+  id: 'cap-rate-calculator',
+  slug: 'cap-rate-calculator',
+  name: 'Cap Rate Calculator',
+  shortDescription: 'Calculate capitalization rate from net operating income and property value.',
+  longDescription: 'Enter annual net operating income (NOI) and the property value or purchase price to calculate the capitalization rate percentage.',
+  category: 'real_estate',
+  icon: '/icons/real_estate/cap-rate-calculator.svg',
+  keywords: ['cap rate calculator', 'capitalization rate calculator', 'noi property value', 'real estate cap rate'],
+  searchableText: 'cap rate calculator capitalization rate net operating income property value real estate investment',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Cap Rate Calculator — NOI ÷ Property Value | LEADTOOLS',
+    description: 'Calculate capitalization rate from net operating income and property value or purchase price.',
+    keywords: ['cap rate calculator', 'capitalization rate calculator'],
+  },
+  faq: [
+    { question: 'What is a cap rate?', answer: 'Cap rate is the annual return on a property assuming it was bought in cash: NOI ÷ property value, expressed as a percentage.' },
+    { question: 'What is NOI?', answer: 'Net operating income is annual rental income minus operating expenses, before financing costs and income tax.' },
+  ],
+  relatedTools: ['rental-yield-calculator', 'rent-to-income-ratio-calculator', 'property-appreciation-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 842,
+  component: 'real_estate/cap-rate-calculator',
+};

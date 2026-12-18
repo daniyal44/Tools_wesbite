@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const densityCalculatorDefinition: ToolDefinition = {
+  id: 'density-calculator',
+  slug: 'density-calculator',
+  name: 'Density Calculator',
+  shortDescription: 'Calculate density from mass and volume in kg/m³ and g/cm³.',
+  longDescription: 'Enter mass and volume to calculate density using ρ = m / V. Results are shown in kilograms per cubic metre and grams per cubic centimetre.',
+  category: 'physics',
+  icon: '/icons/physics/density-calculator.svg',
+  keywords: ['density calculator', 'mass volume density', 'density formula', 'kg per cubic meter'],
+  searchableText: 'density calculator mass volume kg m3 g cm3 physics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Density Calculator — ρ = m/V | LEADTOOLS',
+    description: 'Calculate density from mass and volume in kg/m³ and g/cm³ using ρ = m ÷ V.',
+    keywords: ['density calculator', 'density formula'],
+  },
+  faq: [
+    { question: 'What should volume be in?', answer: 'Volume is entered in cubic metres (m³). To use litres, divide by 1,000 first; 1 m³ = 1,000 L.' },
+    { question: 'How do I convert kg/m³ to g/cm³?', answer: 'Divide the kg/m³ value by 1,000. For example, 1,000 kg/m³ = 1 g/cm³.' },
+  ],
+  relatedTools: ['kinetic-energy-calculator', 'force-calculator', 'dilution-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 803,
+  component: 'physics/density-calculator',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const forceCalculatorDefinition: ToolDefinition = {
+  id: 'force-calculator',
+  slug: 'force-calculator',
+  name: 'Force Calculator (F = ma)',
+  shortDescription: 'Calculate force from mass and acceleration using Newton\'s second law.',
+  longDescription: 'Compute net force in newtons from mass in kilograms and acceleration in metres per second squared. Includes the formula and weight comparison.',
+  category: 'physics',
+  icon: '/icons/physics/force-calculator.svg',
+  keywords: ['force calculator', 'f=ma calculator', 'newton second law calculator', 'mass acceleration force'],
+  searchableText: 'force calculator f ma mass acceleration newtons physics mechanics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Force Calculator — F = ma | LEADTOOLS',
+    description: 'Calculate force in newtons from mass and acceleration using F = m × a. Free and browser-based.',
+    keywords: ['force calculator', 'f ma calculator'],
+  },
+  faq: [
+    { question: 'What is Newton\'s second law?', answer: 'Force equals mass times acceleration: F = m × a. Mass is in kilograms, acceleration in m/s², and force in newtons.' },
+    { question: 'Can acceleration be negative?', answer: 'Yes. A negative acceleration produces a negative force, indicating the force acts opposite to the chosen positive direction.' },
+  ],
+  relatedTools: ['kinetic-energy-calculator', 'density-calculator', 'ohms-law-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 802,
+  component: 'physics/force-calculator',
+};

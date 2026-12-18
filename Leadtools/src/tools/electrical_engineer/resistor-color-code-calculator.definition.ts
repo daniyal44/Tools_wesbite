@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const resistorColorCodeCalculatorDefinition: ToolDefinition = {
+  id: 'resistor-color-code-calculator',
+  slug: 'resistor-color-code-calculator',
+  name: 'Resistor Color Code Calculator',
+  shortDescription: 'Decode 4-band resistor colours into resistance and tolerance.',
+  longDescription: 'Select the four colour bands of a through-hole resistor to decode its resistance value and tolerance. Supports the standard E-series colour codes.',
+  category: 'electrical_engineer',
+  icon: '/icons/electrical_engineer/resistor-color-code-calculator.svg',
+  keywords: ['resistor color code calculator', '4 band resistor', 'resistor decoder', 'electronics color code'],
+  searchableText: 'resistor color code calculator 4 band value tolerance ohm electronics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Resistor Color Code Calculator (4-Band) | LEADTOOLS',
+    description: 'Decode 4-band resistor colours into resistance and tolerance. Standard colour codes included.',
+    keywords: ['resistor color code calculator', '4 band resistor calculator'],
+  },
+  faq: [
+    { question: 'How does a 4-band resistor read?', answer: 'Band 1 and band 2 are significant digits, band 3 is the multiplier (power of ten) and band 4 is the tolerance.' },
+    { question: 'Does this support 5-band resistors?', answer: 'No. This calculator covers standard 4-band resistors; 5-band parts use three significant digits and a different layout.' },
+  ],
+  relatedTools: ['ohms-law-calculator', 'voltage-divider-calculator', 'led-resistor-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 823,
+  component: 'electrical_engineer/resistor-color-code-calculator',
+};

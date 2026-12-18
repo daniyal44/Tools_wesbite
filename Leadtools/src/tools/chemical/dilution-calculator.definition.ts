@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const dilutionCalculatorDefinition: ToolDefinition = {
+  id: 'dilution-calculator',
+  slug: 'dilution-calculator',
+  name: 'Dilution Calculator (C₁V₁ = C₂V₂)',
+  shortDescription: 'Find the stock volume and diluent volume needed using C₁V₁ = C₂V₂.',
+  longDescription: 'Calculate how much of a concentrated stock solution to take and how much solvent to add to reach a target concentration and final volume.',
+  category: 'chemical',
+  icon: '/icons/chemical/dilution-calculator.svg',
+  keywords: ['dilution calculator', 'c1v1 c2v2 calculator', 'solution dilution', 'chemistry dilution'],
+  searchableText: 'dilution calculator c1v1 c2v2 stock solution concentration solvent volume chemistry',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Dilution Calculator — C₁V₁ = C₂V₂ | LEADTOOLS',
+    description: 'Calculate stock volume and diluent volume for a dilution using C₁V₁ = C₂V₂.',
+    keywords: ['dilution calculator', 'c1v1 c2v2'],
+  },
+  faq: [
+    { question: 'Which formula is used?', answer: 'The dilution equation C₁V₁ = C₂V₂, solved for the stock volume V₁ = C₂V₂ ÷ C₁.' },
+    { question: 'How is diluent volume computed?', answer: 'Diluent volume is the final volume V₂ minus the stock volume V₁.' },
+  ],
+  relatedTools: ['molarity-calculator', 'ph-calculator', 'density-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 812,
+  component: 'chemical/dilution-calculator',
+};

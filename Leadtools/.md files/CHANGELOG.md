@@ -1,5 +1,57 @@
 # Changelog
 
+## 2026-12-18 — per-page SEO / AEO / GEO enrichment for every tool and category
+
+### Added
+
+- `src/lib/seo/tool-keywords.ts` — builds natural, deduplicated keyword phrases per tool
+  (name variants, online/free modifiers, guide/alternatives phrases, definition keywords,
+  category terms) and a visible related-search term list.
+- `src/lib/seo/category-seo.ts` — unique intro copy, keyword list and 2 FAQs for all 30 active
+  categories.
+- `scripts/audit-seo.mjs` + `npm run check:seo` — audits every definition for unique title/description,
+  ≥3 keywords, ≥2 FAQs, ≥1 related tool, and category SEO copy coverage. Added to CI.
+- Authored FAQ entries added to the 17 legacy definitions that previously relied only on generated
+  fallback FAQs (base64, hash-generator, json-formatter, jwt-decoder, regex-tester,
+  password-generator, qr-code-generator, utm-builder, uuid-generator, password-strength,
+  meta-tag-generator, og-generator, robots-txt-generator, serp-preview, case-converter,
+  text-diff, word-counter).
+
+### Changed
+
+- Tool metadata now emits a richer keyword set plus explicit robots directives.
+- Tool JSON-LD `WebApplication` now includes `keywords`, `alternateName`, `applicationSubCategory`,
+  `about` entities, `audience`, `isPartOf`, `mainEntityOfPage` and `speakable` (Quick Answer section
+  has class `quick-answer`).
+- Tool pages render a visible "Key Terms & Related Searches" section built from the tool's own
+  keywords (no hidden text or stuffing).
+- Category hubs render unique intro copy, keyword chips and FAQ sections with `FAQPage` JSON-LD.
+
+## 2026-12-18 — expansion wave 1 + real icon pipeline
+
+### Added
+
+- 28 new browser-side tools across 7 new categories:
+  - **physics**: kinetic-energy-calculator, force-calculator, density-calculator, wavelength-frequency-calculator
+  - **chemical**: molarity-calculator, dilution-calculator, ideal-gas-law-calculator, ph-calculator
+  - **electrical_engineer**: ohms-law-calculator, voltage-divider-calculator, resistor-color-code-calculator, led-resistor-calculator
+  - **civil_engineer**: concrete-volume-calculator, brick-calculator, slope-calculator, rebar-weight-calculator
+  - **real_estate**: rental-yield-calculator, cap-rate-calculator, rent-to-income-ratio-calculator, property-appreciation-calculator
+  - **mathematics**: quadratic-equation-solver, gcd-lcm-calculator, prime-factorization-calculator, standard-deviation-calculator
+  - **physical_fitness**: one-rep-max-calculator, heart-rate-zones-calculator, running-pace-calculator, body-fat-navy-calculator
+- `scripts/generate-real-icons.mjs`: generates unique per-tool SVGs from Lucide icons into
+  `public/icons/<category>/<slug>.svg`, writes category icons, and rewrites definition `icon` paths to `/icons/...`.
+- `scripts/validate-icons.mjs` + `npm run check:icons`: fails on missing/duplicate/placeholder icons or legacy `@/icons` paths.
+- Shared tool UI helper `src/components/tools/mini-tool-ui.tsx`.
+
+### Changed
+
+- `src/components/tools/tool-icon.tsx` now resolves `/icons/...` public SVGs (and legacy `@/icons/...` defensively) with
+  a plain lazy `<img>`; category fallback uses `/icons/<category>/<category>.svg`.
+- Registry expanded: `ToolCategory` union and `categories.ts` gained physics, chemical, electrical_engineer,
+  civil_engineer, real_estate, mathematics, physical_fitness; `src/tools/index.ts` and `component-map.tsx` updated.
+- Counts synced to 273 tools / 30 categories in README, docs, llms.txt.
+
 ## 2026-12-18 — expansion plan, audit and documentation sync
 
 ### Added

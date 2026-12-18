@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const bodyFatNavyCalculatorDefinition: ToolDefinition = {
+  id: 'body-fat-navy-calculator',
+  slug: 'body-fat-navy-calculator',
+  name: 'Body Fat Calculator (US Navy Method)',
+  shortDescription: 'Estimate body fat percentage from tape measurements using the US Navy formula.',
+  longDescription: 'Enter height, neck, waist and (for females) hip circumference to estimate body fat percentage with the US Navy circumference method, plus fat mass and lean mass if weight is provided.',
+  category: 'physical_fitness',
+  icon: '/icons/physical_fitness/body-fat-navy-calculator.svg',
+  keywords: ['body fat calculator', 'us navy body fat', 'body fat percentage', 'fat mass calculator'],
+  searchableText: 'body fat calculator us navy method neck waist hip height circumference fitness',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Body Fat Calculator — US Navy Method | LEADTOOLS',
+    description: 'Estimate body fat percentage, fat mass and lean mass using the US Navy tape method.',
+    keywords: ['body fat calculator', 'us navy body fat calculator'],
+  },
+  faq: [
+    { question: 'What measurements are needed?', answer: 'For males: height, neck and waist. For females: height, neck, waist and hip. Measure in centimetres at the level specified by the US Navy method.' },
+    { question: 'How accurate is this estimate?', answer: 'It is an estimate (±3–4 percentage points typical error). It is not a medical measurement; use DEXA or a qualified professional for clinical assessment.' },
+  ],
+  relatedTools: ['one-rep-max-calculator', 'heart-rate-zones-calculator', 'bmi-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 864,
+  component: 'physical_fitness/body-fat-navy-calculator',
+};

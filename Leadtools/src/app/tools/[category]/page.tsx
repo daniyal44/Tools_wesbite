@@ -6,6 +6,7 @@ import { getToolsByCategory } from '@/lib/tools/registry';
 import { categories, getActiveCategories } from '@/lib/tools/categories';
 import { ToolCategory } from '@/lib/tools/types';
 import { SITE_NAME, SITE_LOGO, SITE_URL, absoluteUrl } from '@/lib/site';
+import { getCategorySeo } from '@/lib/seo/category-seo';
 import { ChevronRight, ArrowRight, ShieldCheck, Sparkles } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui';
 import { ToolIcon } from '@/components/tools/tool-icon';
@@ -42,10 +43,21 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const canonicalUrl = `/tools/${cat.slug}`;
+  const seo = getCategorySeo(category);
+  const categoryKeywords = [
+    ...(seo?.keywords ?? []),
+    cat.name,
+    `${cat.name} online`,
+    `${cat.name} free`,
+    `free ${cat.name.toLowerCase()} tools`,
+    `${cat.slug.replace(/_/g, ' ')} tools`,
+  ].filter((v, i, arr) => arr.indexOf(v) === i);
 
   return {
     title: `${cat.name} — Free Online Utilities | ${SITE_NAME}`,
     description: cat.description,
+    keywords: categoryKeywords,
+    robots: { index: true, follow: true },
     alternates: {
       canonical: canonicalUrl,
     },
@@ -87,6 +99,7 @@ export default async function CategoryPageRoute({ params }: PageProps) {
   }
 
   const tools = getToolsByCategory(category as ToolCategory);
+  const categorySeo = getCategorySeo(category);
 
   // Reserved categories without tools are not public pages. Serving them would
   // publish empty, duplicate-intent hubs, so they resolve to a 404 until the
@@ -94,6 +107,19 @@ export default async function CategoryPageRoute({ params }: PageProps) {
   if (tools.length === 0) {
     notFound();
   }
+
+  const faqSchema =
+    categorySeo && categorySeo.faqs.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: categorySeo.faqs.map((entry) => ({
+            '@type': 'Question',
+            name: entry.question,
+            acceptedAnswer: { '@type': 'Answer', text: entry.answer },
+          })),
+        }
+      : null;
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -148,6 +174,12 @@ export default async function CategoryPageRoute({ params }: PageProps) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
 
       {/* Breadcrumb */}
       <nav className="flex items-center text-sm text-gray-500 dark:text-gray-400">
@@ -186,6 +218,27 @@ export default async function CategoryPageRoute({ params }: PageProps) {
           </div>
         </div>
       </div>
+
+      {categorySeo && (
+        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-4">
+          <h2 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100">
+            About {cat.name}
+          </h2>
+          <p className="text-sm sm:text-base text-gray-600 dark:text-gray-300 leading-relaxed">
+            {categorySeo.intro}
+          </p>
+          <div className="flex flex-wrap gap-2 pt-1">
+            {categorySeo.keywords.map((keyword) => (
+              <span
+                key={keyword}
+                className="px-3 py-1 rounded-lg border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-950 text-xs font-medium text-gray-600 dark:text-gray-300"
+              >
+                {keyword}
+              </span>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Tool Grid */}
       <div className="space-y-6">
@@ -252,6 +305,29 @@ export default async function CategoryPageRoute({ params }: PageProps) {
           </div>
         )}
       </div>
+
+      {categorySeo && categorySeo.faqs.length > 0 && (
+        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 sm:p-8 space-y-5">
+          <h2 className="text-xl sm:text-2xl font-bold text-gray-900 dark:text-gray-100">
+            {cat.name} — Frequently Asked Questions
+          </h2>
+          <div className="grid gap-4">
+            {categorySeo.faqs.map((entry) => (
+              <div
+                key={entry.question}
+                className="rounded-xl border border-gray-100 dark:border-gray-800/80 bg-gray-50/60 dark:bg-gray-950/40 p-4 space-y-1.5"
+              >
+                <h3 className="text-base font-semibold text-gray-900 dark:text-gray-100">
+                  {entry.question}
+                </h3>
+                <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+                  {entry.answer}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       {/* Category Navigation Pills */}
       <div className="pt-8 border-t border-gray-200 dark:border-gray-800">

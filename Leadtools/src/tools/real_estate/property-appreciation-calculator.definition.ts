@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const propertyAppreciationCalculatorDefinition: ToolDefinition = {
+  id: 'property-appreciation-calculator',
+  slug: 'property-appreciation-calculator',
+  name: 'Property Appreciation Calculator',
+  shortDescription: 'Project future property value from an annual appreciation rate.',
+  longDescription: 'Enter the current property value, expected annual appreciation percentage and number of years to estimate future value and total gain.',
+  category: 'real_estate',
+  icon: '/icons/real_estate/property-appreciation-calculator.svg',
+  keywords: ['property appreciation calculator', 'home value growth', 'real estate future value', 'compound appreciation'],
+  searchableText: 'property appreciation calculator home value growth annual rate years compound future value real estate',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Property Appreciation Calculator | LEADTOOLS',
+    description: 'Estimate future property value and total gain from an annual appreciation rate and holding period.',
+    keywords: ['property appreciation calculator', 'home appreciation calculator'],
+  },
+  faq: [
+    { question: 'What formula is used?', answer: 'Future value = current value × (1 + annual rate ÷ 100)^years. Returns compound each year.' },
+    { question: 'Is appreciation guaranteed?', answer: 'No. This is a what-if projection based only on the rate you enter; real estate values can also fall.' },
+  ],
+  relatedTools: ['rental-yield-calculator', 'cap-rate-calculator', 'compound-interest-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 844,
+  component: 'real_estate/property-appreciation-calculator',
+};

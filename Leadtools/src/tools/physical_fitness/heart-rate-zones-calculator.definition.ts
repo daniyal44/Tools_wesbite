@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const heartRateZonesCalculatorDefinition: ToolDefinition = {
+  id: 'heart-rate-zones-calculator',
+  slug: 'heart-rate-zones-calculator',
+  name: 'Heart Rate Zones Calculator',
+  shortDescription: 'Calculate training heart-rate zones from age and resting heart rate.',
+  longDescription: 'Enter your age and optionally your resting heart rate to calculate maximum heart rate and five training zones using the standard percentage method or the Karvonen formula.',
+  category: 'physical_fitness',
+  icon: '/icons/physical_fitness/heart-rate-zones-calculator.svg',
+  keywords: ['heart rate zones calculator', 'target heart rate', 'karvonen formula', 'max heart rate calculator'],
+  searchableText: 'heart rate zones calculator age resting heart rate max karvonen fat burn cardio fitness',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Heart Rate Zones Calculator — Max HR & Training Zones | LEADTOOLS',
+    description: 'Calculate maximum heart rate and five training heart-rate zones from age and resting heart rate.',
+    keywords: ['heart rate zones calculator', 'target heart rate calculator'],
+  },
+  faq: [
+    { question: 'How is maximum heart rate estimated?', answer: 'The common estimate is 220 − age. It is a population average and can differ from a measured maximum by 10–12 beats per minute.' },
+    { question: 'What is the Karvonen formula?', answer: 'When resting heart rate is provided, target HR = resting HR + (max HR − resting HR) × intensity %. This personalises the zones.' },
+  ],
+  relatedTools: ['one-rep-max-calculator', 'running-pace-calculator', 'body-fat-navy-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 862,
+  component: 'physical_fitness/heart-rate-zones-calculator',
+};

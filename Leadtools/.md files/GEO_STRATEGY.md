@@ -34,5 +34,14 @@
 - Review the "What the site does not claim" list whenever a tool changes its
   processing mode.
 - 2026-12-18: `public/llms.txt` and `public/llms-full.txt` were synchronized to 245 tools / 23 active
-  categories. The expansion GEO playbook (entity consistency, sources, blog hierarchy) is in
-  [MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) §8–§9.
+  categories (later 273 / 30 after wave 1). The expansion GEO playbook (entity consistency, sources,
+  blog hierarchy) is in [MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) §8–§9.
+
+## Entity & keyword enrichment (2026-12-18)
+
+- Tool `WebApplication` JSON-LD now exposes `alternateName`, `applicationSubCategory`, `keywords`,
+  `about` Thing entities, `audience`, `isPartOf` (WebSite), `mainEntityOfPage` and `speakable`.
+- Every tool page and category hub has a unique, visible keyword/entity section so generative engines
+  can map the page to the right concepts without hidden text.
+- `npm run check:seo` audits unique titles/descriptions, keyword counts, FAQ coverage and category copy
+  on every build in CI.

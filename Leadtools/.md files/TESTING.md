@@ -14,6 +14,8 @@
 | `npm run check` | Typecheck + lint + catalogue + banned strings + tests |
 | `npm run verify:deploy` | Post-deploy route/redirect checks (existing script) |
 | `node scripts/audit-icons.mjs` | Read-only icon audit: `@/icons` paths, missing icon files, duplicate icon content hashes (added 2026-12-18) |
+| `npm run check:icons` | Fails on missing/duplicate/placeholder icons or legacy `@/icons` paths |
+| `npm run check:seo` | Per-page SEO/AEO/GEO audit: unique titles/descriptions, ≥3 keywords, ≥2 FAQs, related tools, category copy coverage |
 
 ## Unit tests
 

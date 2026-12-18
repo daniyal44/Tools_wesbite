@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const wavelengthFrequencyCalculatorDefinition: ToolDefinition = {
+  id: 'wavelength-frequency-calculator',
+  slug: 'wavelength-frequency-calculator',
+  name: 'Wavelength & Frequency Calculator',
+  shortDescription: 'Calculate wave frequency or wavelength from wave speed using f = v/λ.',
+  longDescription: 'Convert between wavelength, frequency and wave speed for any wave. Enter speed and wavelength to get frequency and period, or switch modes to solve for wavelength.',
+  category: 'physics',
+  icon: '/icons/physics/wavelength-frequency-calculator.svg',
+  keywords: ['wavelength calculator', 'frequency calculator', 'wave speed formula', 'f = v / lambda'],
+  searchableText: 'wavelength frequency calculator wave speed hertz period physics waves',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Wavelength & Frequency Calculator — f = v/λ | LEADTOOLS',
+    description: 'Calculate wave frequency, wavelength and period from wave speed. Free browser-based physics calculator.',
+    keywords: ['wavelength calculator', 'frequency calculator', 'wave calculator'],
+  },
+  faq: [
+    { question: 'What is the wave equation?', answer: 'Wave speed v = frequency f × wavelength λ. Therefore f = v / λ and λ = v / f.' },
+    { question: 'What is period?', answer: 'Period T is the time for one cycle and equals 1 / frequency, measured in seconds.' },
+  ],
+  relatedTools: ['kinetic-energy-calculator', 'ohms-law-calculator', 'tone-generator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 804,
+  component: 'physics/wavelength-frequency-calculator',
+};

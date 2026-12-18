@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const ohmsLawCalculatorDefinition: ToolDefinition = {
+  id: 'ohms-law-calculator',
+  slug: 'ohms-law-calculator',
+  name: "Ohm's Law Calculator",
+  shortDescription: 'Calculate current, power and voltage from resistance and voltage (V = IR).',
+  longDescription: 'Enter voltage and resistance to calculate current, power and the full V = I × R relationship. Useful for DC circuit checks and component sizing.',
+  category: 'electrical_engineer',
+  icon: '/icons/electrical_engineer/ohms-law-calculator.svg',
+  keywords: ["ohms law calculator", 'v = ir', 'current calculator', 'electrical power calculator'],
+  searchableText: "ohms law calculator voltage resistance current power watts volts amps dc circuit",
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: "Ohm's Law Calculator — V = IR | LEADTOOLS",
+    description: 'Calculate current, power and resistance relationships from voltage and resistance using V = I × R.',
+    keywords: ['ohms law calculator', 'voltage current resistance calculator'],
+  },
+  faq: [
+    { question: 'Which formulas are used?', answer: 'Current I = V ÷ R, power P = V × I, and power also equals V² ÷ R. All values assume a purely resistive DC circuit.' },
+    { question: 'What if resistance is zero?', answer: 'Division by zero is undefined; the calculator asks for a resistance greater than zero.' },
+  ],
+  relatedTools: ['voltage-divider-calculator', 'resistor-color-code-calculator', 'led-resistor-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 821,
+  component: 'electrical_engineer/ohms-law-calculator',
+};

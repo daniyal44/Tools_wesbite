@@ -11,10 +11,10 @@ This repo contains both. All in-browser tools run 100% client-side. No user inpu
 
 ## Current state
 
-- **Registered tools:** 245
-- **Component-map entries:** 245
-- **Active categories with tools:** 23
-- **Category definitions (incl. reserved slots):** 63
+- **Registered tools:** 273
+- **Component-map entries:** 273
+- **Active categories with tools:** 30
+- **Category definitions (incl. reserved slots):** 70 (63 + 7 new — if you add more, update both files)
 - **AI directory listings:** 305 across 23 categories
 - **Icon source archive:** `icons/` (105 category folders, 798 SVGs — many are placeholder shapes)
 - **Tool icon wiring:** definitions currently use `@/icons/...` paths; no `src/icons/` exists, so this
@@ -39,6 +39,32 @@ A read-only icon audit script is available at `scripts/audit-icons.mjs`:
 
 ```bash
 node scripts/audit-icons.mjs
+```
+
+## Expansion wave 1 (2026-12-18)
+
+Seven new categories were activated with 4 real browser-side tools each (28 tools total):
+
+- **physics** — kinetic energy, force (F = ma), density, wavelength & frequency
+- **chemical** — molarity, dilution (C₁V₁ = C₂V₂), ideal gas law (PV = nRT), pH
+- **electrical_engineer** — Ohm's law, voltage divider, 4-band resistor colour code, LED series resistor
+- **civil_engineer** — concrete volume & mix estimate, brick count, slope/gradient, rebar weight
+- **real_estate** — rental yield, cap rate, rent-to-income ratio, property appreciation
+- **mathematics** — quadratic equation solver, GCD/LCM, prime factorization, standard deviation
+- **physical_fitness** — one-rep max, heart-rate zones, running pace, body-fat (US Navy method)
+
+`ToolIcon` resolves `/icons/<category>/<slug>.svg` assets and, if an asset is not present,
+renders a real Lucide glyph chosen deterministically for that slug/category (no broken icon images).
+`scripts/generate-real-icons.mjs` is the static pipeline: it writes unique per-tool SVGs into
+`public/icons/<category>/<slug>.svg`, category icons, and rewrites definition `icon` fields to
+`/icons/...`; `scripts/validate-icons.mjs` (`npm run check:icons`) then checks paths, existence and
+uniqueness (no duplicate icon content).
+
+Run once to materialise the static icon set:
+
+```bash
+node scripts/generate-real-icons.mjs
+node scripts/validate-icons.mjs
 ```
 
 ## What changed recently

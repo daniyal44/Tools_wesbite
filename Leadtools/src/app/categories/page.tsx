@@ -10,7 +10,14 @@ import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
 export const metadata: Metadata = {
   title: `Tool Categories — Browse Utilities by Category | ${SITE_NAME}`,
   description:
-    `Explore online tool categories on ${SITE_NAME} including text utilities, developer formats, SEO generators, calculators, and converters.`,
+    `Explore online tool categories on ${SITE_NAME} including text utilities, developer formats, SEO generators, calculators, converters, science, engineering, real estate and fitness calculators.`,
+  keywords: [
+    'tool categories',
+    'online tool categories',
+    ...getActiveCategories().map((category) => category.name.toLowerCase()),
+    ...getActiveCategories().map((category) => `${category.name.toLowerCase()} tools`),
+  ],
+  robots: { index: true, follow: true },
   alternates: {
     canonical: '/categories',
   },
@@ -42,11 +49,29 @@ export default function CategoriesPage() {
     ],
   };
 
+  const itemListSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: `${SITE_NAME} Tool Categories`,
+    numberOfItems: getActiveCategories().length,
+    itemListElement: getActiveCategories().map((cat, index) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: cat.name,
+      description: cat.description,
+      url: absoluteUrl(`/tools/${cat.slug}`),
+    })),
+  };
+
   return (
     <div className="container mx-auto max-w-6xl px-4 py-8 sm:py-12 space-y-10">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(itemListSchema) }}
       />
       <div className="text-center max-w-3xl mx-auto space-y-4">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300">

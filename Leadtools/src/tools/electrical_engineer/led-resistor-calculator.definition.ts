@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const ledResistorCalculatorDefinition: ToolDefinition = {
+  id: 'led-resistor-calculator',
+  slug: 'led-resistor-calculator',
+  name: 'LED Resistor Calculator',
+  shortDescription: 'Calculate the series resistor needed for an LED from supply voltage and current.',
+  longDescription: 'Enter supply voltage, LED forward voltage and target current to calculate the current-limiting resistor value, power dissipation and nearest E12 resistor suggestions.',
+  category: 'electrical_engineer',
+  icon: '/icons/electrical_engineer/led-resistor-calculator.svg',
+  keywords: ['led resistor calculator', 'current limiting resistor', 'led circuit calculator', 'e12 resistor'],
+  searchableText: 'led resistor calculator current limiting series resistor supply voltage forward voltage e12 electronics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'LED Resistor Calculator — Current Limiting | LEADTOOLS',
+    description: 'Calculate the series resistor for an LED from supply voltage, forward voltage and current.',
+    keywords: ['led resistor calculator', 'current limiting resistor calculator'],
+  },
+  faq: [
+    { question: 'What formula is used?', answer: 'R = (Vsupply − Vforward) ÷ I, where current is in amperes. Power in the resistor is P = I² × R.' },
+    { question: 'Why show E12 values?', answer: 'E12 is a common ±10% resistor series. Choosing the next E12 value up gives slightly less LED current, which is safer for the LED.' },
+  ],
+  relatedTools: ['ohms-law-calculator', 'resistor-color-code-calculator', 'voltage-divider-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 824,
+  component: 'electrical_engineer/led-resistor-calculator',
+};

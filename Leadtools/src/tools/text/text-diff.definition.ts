@@ -22,6 +22,10 @@ export const textDiffDefinition: ToolDefinition = {
     title: 'Text Diff Checker | LEADTOOLS',
     description: 'Compare two texts side-by-side or inline to spot differences quickly.',
   },
+  faq: [
+    { question: 'How does the diff checker show differences?', answer: 'Added text is highlighted in one colour and removed text in another. You can view results inline or side-by-side.' },
+    { question: 'Is my text uploaded?', answer: 'No. Both texts are compared inside your browser tab.' },
+  ],
   relatedTools: ['word-counter', 'case-converter'],
   status: 'active',
   visibility: 'public',

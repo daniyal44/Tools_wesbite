@@ -14,7 +14,7 @@
 [![Privacy: 100% Client-Side](https://img.shields.io/badge/Privacy-100%25_Client--Side-10B981?style=for-the-badge)](SECURITY_AND_PRIVACY.md)
 
 <p align="center">
-  <b>A comprehensive, open-source browser utility ecosystem featuring 245 tools across 23 active categories.</b><br>
+  <b>A comprehensive, open-source browser utility ecosystem featuring 273 tools across 30 active categories.</b><br>
   Available as both a modern web app and an <b>open-source desktop application</b>.<br>
   Convert, calculate, generate, analyze, optimize, and create without uploading your files to third-party servers.
 </p>
@@ -47,7 +47,7 @@ The graph below visualizes how requests route from the client browser through th
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — snapshot 2026-12-18 (245 tools across 23 categories; see root README for live graph)
+%% Dynamic Codebase Graph — snapshot 2026-12-18 (273 tools across 30 categories; see root README for live graph)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -72,7 +72,7 @@ flowchart TB
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
 
-    subgraph ToolCategories["Active Tool Suites (245 In-Browser Tools, 23 Categories)"]
+    subgraph ToolCategories["Active Tool Suites (273 In-Browser Tools, 30 Categories)"]
         CAT_Image["🖼️ Image Suite (39 tools)"]
         CAT_Dev["💻 Developer Suite (30 tools)"]
         CAT_Calc["🧮 Calculator Suite (22 tools)"]
@@ -115,7 +115,7 @@ flowchart TB
 
 ---
 
-## 🗂️ Active Tool Categories (245 Built-in Tools)
+## 🗂️ Active Tool Categories (273 Built-in Tools)
 
 <!-- BEGIN_CATEGORY_TABLE -->
 | Category | Tool Count | Sample Tools | Directory |
@@ -143,12 +143,19 @@ flowchart TB
 | **WEBSITE_AUDITING** | 3 | `broken-link-checker`, `indexability-checker`, `redirect-checker`... | [`Leadtools/src/tools/website_auditing`](Leadtools/src/tools/website_auditing) |
 | **KEYWORD_RESEARCH** | 2 | `keyword-density-checker`, `keyword-idea-generator`... | [`Leadtools/src/tools/keyword_research`](Leadtools/src/tools/keyword_research) |
 | **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
-| **TOTAL** | **245** | *See live registry for exact executionMode per tool* | 23 Active Suites |
+| **PHYSICS** | 4 | `kinetic-energy-calculator`, `force-calculator`, `density-calculator`... | [`Leadtools/src/tools/physics`](Leadtools/src/tools/physics) |
+| **CHEMICAL** | 4 | `molarity-calculator`, `dilution-calculator`, `ph-calculator`... | [`Leadtools/src/tools/chemical`](Leadtools/src/tools/chemical) |
+| **ELECTRICAL_ENGINEER** | 4 | `ohms-law-calculator`, `voltage-divider-calculator`, `led-resistor-calculator`... | [`Leadtools/src/tools/electrical_engineer`](Leadtools/src/tools/electrical_engineer) |
+| **CIVIL_ENGINEER** | 4 | `concrete-volume-calculator`, `brick-calculator`, `slope-calculator`... | [`Leadtools/src/tools/civil_engineer`](Leadtools/src/tools/civil_engineer) |
+| **REAL_ESTATE** | 4 | `rental-yield-calculator`, `cap-rate-calculator`, `property-appreciation-calculator`... | [`Leadtools/src/tools/real_estate`](Leadtools/src/tools/real_estate) |
+| **MATHEMATICS** | 4 | `quadratic-equation-solver`, `gcd-lcm-calculator`, `standard-deviation-calculator`... | [`Leadtools/src/tools/mathematics`](Leadtools/src/tools/mathematics) |
+| **PHYSICAL_FITNESS** | 4 | `one-rep-max-calculator`, `heart-rate-zones-calculator`, `body-fat-navy-calculator`... | [`Leadtools/src/tools/physical_fitness`](Leadtools/src/tools/physical_fitness) |
+| **TOTAL** | **273** | *See live registry for exact executionMode per tool* | 30 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
 
-> **Source of truth (2026-12-18 audit):** `npm run check:catalog` in `Leadtools/`.
-> 245 tool definitions across 23 active categories. Each tool page states its `executionMode`
+> **Source of truth (2026-12-18 audit + wave 1):** `npm run check:catalog` in `Leadtools/`.
+> 273 tool definitions across 30 active categories. Each tool page states its `executionMode`
 > (client / hybrid / server / external-api / ai); do not assume every tool is 100% local.
 
 > 📖 **Browse the complete tools catalog with detailed descriptions in [TOOLS_DIRECTORY.md](TOOLS_DIRECTORY.md).**

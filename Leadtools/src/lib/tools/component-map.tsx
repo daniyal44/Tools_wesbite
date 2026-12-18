@@ -1059,6 +1059,120 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     ssr: false,
     loading: LoadingFallback,
   }),
+
+  // Expansion wave 1 (2026-12-18)
+  'kinetic-energy-calculator': dynamic(() => import('@/tools/physics/kinetic-energy-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'force-calculator': dynamic(() => import('@/tools/physics/force-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'density-calculator': dynamic(() => import('@/tools/physics/density-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'wavelength-frequency-calculator': dynamic(() => import('@/tools/physics/wavelength-frequency-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'molarity-calculator': dynamic(() => import('@/tools/chemical/molarity-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'dilution-calculator': dynamic(() => import('@/tools/chemical/dilution-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'ideal-gas-law-calculator': dynamic(() => import('@/tools/chemical/ideal-gas-law-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'ph-calculator': dynamic(() => import('@/tools/chemical/ph-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'ohms-law-calculator': dynamic(() => import('@/tools/electrical_engineer/ohms-law-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'voltage-divider-calculator': dynamic(() => import('@/tools/electrical_engineer/voltage-divider-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'resistor-color-code-calculator': dynamic(() => import('@/tools/electrical_engineer/resistor-color-code-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'led-resistor-calculator': dynamic(() => import('@/tools/electrical_engineer/led-resistor-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'concrete-volume-calculator': dynamic(() => import('@/tools/civil_engineer/concrete-volume-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'brick-calculator': dynamic(() => import('@/tools/civil_engineer/brick-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'slope-calculator': dynamic(() => import('@/tools/civil_engineer/slope-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'rebar-weight-calculator': dynamic(() => import('@/tools/civil_engineer/rebar-weight-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'rental-yield-calculator': dynamic(() => import('@/tools/real_estate/rental-yield-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'cap-rate-calculator': dynamic(() => import('@/tools/real_estate/cap-rate-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'rent-to-income-ratio-calculator': dynamic(() => import('@/tools/real_estate/rent-to-income-ratio-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'property-appreciation-calculator': dynamic(() => import('@/tools/real_estate/property-appreciation-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'quadratic-equation-solver': dynamic(() => import('@/tools/mathematics/quadratic-equation-solver'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'gcd-lcm-calculator': dynamic(() => import('@/tools/mathematics/gcd-lcm-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'prime-factorization-calculator': dynamic(() => import('@/tools/mathematics/prime-factorization-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'standard-deviation-calculator': dynamic(() => import('@/tools/mathematics/standard-deviation-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'one-rep-max-calculator': dynamic(() => import('@/tools/physical_fitness/one-rep-max-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'heart-rate-zones-calculator': dynamic(() => import('@/tools/physical_fitness/heart-rate-zones-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'running-pace-calculator': dynamic(() => import('@/tools/physical_fitness/running-pace-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'body-fat-navy-calculator': dynamic(() => import('@/tools/physical_fitness/body-fat-navy-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
 };
 
 

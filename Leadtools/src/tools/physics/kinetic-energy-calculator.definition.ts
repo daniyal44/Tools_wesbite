@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const kineticEnergyCalculatorDefinition: ToolDefinition = {
+  id: 'kinetic-energy-calculator',
+  slug: 'kinetic-energy-calculator',
+  name: 'Kinetic Energy Calculator',
+  shortDescription: 'Calculate kinetic energy from mass and velocity using KE = ½mv².',
+  longDescription: 'Find the kinetic energy of a moving object from its mass and velocity. Results are shown in joules and kilojoules with the worked formula.',
+  category: 'physics',
+  icon: '/icons/physics/kinetic-energy-calculator.svg',
+  keywords: ['kinetic energy calculator', 'ke formula', 'half mv squared', 'physics energy calculator'],
+  searchableText: 'kinetic energy calculator mass velocity joules formula physics mechanics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Kinetic Energy Calculator — KE = ½mv² | LEADTOOLS',
+    description: 'Calculate kinetic energy in joules from mass and velocity. Shows the formula and result in J and kJ.',
+    keywords: ['kinetic energy calculator', 'kinetic energy formula'],
+  },
+  faq: [
+    { question: 'What formula does this use?', answer: 'Kinetic energy KE = ½ × mass × velocity², with mass in kilograms and velocity in metres per second.' },
+    { question: 'What are the units?', answer: 'The result is in joules (J). One kilojoule (kJ) equals 1,000 J.' },
+  ],
+  relatedTools: ['force-calculator', 'density-calculator', 'wavelength-frequency-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 801,
+  component: 'physics/kinetic-energy-calculator',
+};

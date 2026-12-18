@@ -23,6 +23,10 @@ export const ogGeneratorDefinition: ToolDefinition = {
     description: 'Free tool to generate Open Graph and Twitter Card tags. Improve how your links look when shared on social media.',
     keywords: ['open graph generator', 'og tags', 'twitter card generator'],
   },
+  faq: [
+    { question: 'What are Open Graph tags?', answer: 'Open Graph meta tags (og:title, og:description, og:image and others) tell social platforms how to display a shared link.' },
+    { question: 'Are Twitter Card tags included?', answer: 'Yes. The generator also builds twitter:card, twitter:title, twitter:description and twitter:image tags.' },
+  ],
   relatedTools: ['meta-tag-generator'],
   status: 'active',
   visibility: 'public',

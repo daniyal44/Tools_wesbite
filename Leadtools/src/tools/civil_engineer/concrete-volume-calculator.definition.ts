@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const concreteVolumeCalculatorDefinition: ToolDefinition = {
+  id: 'concrete-volume-calculator',
+  slug: 'concrete-volume-calculator',
+  name: 'Concrete Volume Calculator',
+  shortDescription: 'Calculate concrete volume in m³ and estimate cement, sand and aggregate.',
+  longDescription: 'Enter slab length, width and thickness to calculate concrete volume, add wastage, and estimate cement bags, sand and aggregate for common nominal mix ratios.',
+  category: 'civil_engineer',
+  icon: '/icons/civil_engineer/concrete-volume-calculator.svg',
+  keywords: ['concrete volume calculator', 'concrete calculator', 'cement sand aggregate calculator', 'slab volume'],
+  searchableText: 'concrete volume calculator slab length width thickness cement bags sand aggregate mix ratio civil engineering',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Concrete Volume Calculator — Cement, Sand & Aggregate | LEADTOOLS',
+    description: 'Calculate concrete volume and estimate cement bags, sand and aggregate for common mix ratios.',
+    keywords: ['concrete volume calculator', 'concrete calculator'],
+  },
+  faq: [
+    { question: 'How is concrete volume calculated?', answer: 'For a rectangular slab, volume = length × width × thickness in metres, giving cubic metres (m³).' },
+    { question: 'How are material quantities estimated?', answer: 'The calculator uses the selected nominal mix ratio and standard dry-volume factor of 1.54. Actual site quantities vary — confirm with a structural engineer.' },
+  ],
+  relatedTools: ['brick-calculator', 'rebar-weight-calculator', 'slope-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 831,
+  component: 'civil_engineer/concrete-volume-calculator',
+};

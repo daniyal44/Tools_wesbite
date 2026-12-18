@@ -23,8 +23,8 @@ actually goes.
 
 | Area | Count | Notes |
 |---|---|---|
-| Interactive tools | 245 | Each has a working interface; verified by `npm run check:catalog` |
-| Categories with tools | 23 | Empty reserved categories are not public |
+| Interactive tools | 273 | Each has a working interface; verified by `npm run check:catalog` |
+| Categories with tools | 30 | Empty reserved categories are not public |
 | AI directory listings | 305 | Descriptions, pricing model, limitations, vendor link |
 | AI directory categories | 23 | |
 | Interface languages | 10 | Header/footer chrome, with RTL for Urdu and Arabic |
@@ -100,7 +100,7 @@ The graph below is generated from the tool definitions in `Leadtools/src/tools` 
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — Generated on 2026-12-18 (245 tools across 23 categories)
+%% Dynamic Codebase Graph — Generated on 2026-12-18 (273 tools across 30 categories)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -125,7 +125,7 @@ flowchart TB
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
 
-    subgraph ToolCategories["Active Tool Suites (245 In-Browser Tools)"]
+    subgraph ToolCategories["Active Tool Suites (273 In-Browser Tools)"]
         CAT_Image["🖼️ Image Suite (39 tools)"]
         CAT_Dev["💻 Developer Suite (30 tools)"]
         CAT_Calc["🧮 Calculator Suite (22 tools)"]
@@ -173,7 +173,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 <!-- BEGIN_COMMIT_ACTIVITY_GRAPH -->
 ![Real-time commit activity](docs/commit-activity-graph.svg)
 
-165 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
+166 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
 <!-- END_COMMIT_ACTIVITY_GRAPH -->
 
 ## Tool categories
@@ -196,7 +196,14 @@ Built from the real git history of this repository. The graph is redrawn on ever
 | **DATE-TIME** | 6 | `date-difference-calculator`, `timestamp-converter`, `timezone-converter`... | [`Leadtools/src/tools/date-time`](Leadtools/src/tools/date-time) |
 | **COLOR** | 5 | `color-contrast-checker`, `color-converter`, `color-generator`... | [`Leadtools/src/tools/color`](Leadtools/src/tools/color) |
 | **BUSINESS** | 4 | `price-estimator`, `resume-cv-builder`, `profit-loss-calculator`... | [`Leadtools/src/tools/business`](Leadtools/src/tools/business) |
+| **CHEMICAL** | 4 | `dilution-calculator`, `ideal-gas-law-calculator`, `molarity-calculator`... | [`Leadtools/src/tools/chemical`](Leadtools/src/tools/chemical) |
+| **CIVIL_ENGINEER** | 4 | `brick-calculator`, `concrete-volume-calculator`, `rebar-weight-calculator`... | [`Leadtools/src/tools/civil_engineer`](Leadtools/src/tools/civil_engineer) |
+| **ELECTRICAL_ENGINEER** | 4 | `led-resistor-calculator`, `ohms-law-calculator`, `resistor-color-code-calculator`... | [`Leadtools/src/tools/electrical_engineer`](Leadtools/src/tools/electrical_engineer) |
 | **MARKETING** | 4 | `utm-builder`, `bulk-email-generator`, `social-video-downloader-helper`... | [`Leadtools/src/tools/marketing`](Leadtools/src/tools/marketing) |
+| **MATHEMATICS** | 4 | `gcd-lcm-calculator`, `prime-factorization-calculator`, `quadratic-equation-solver`... | [`Leadtools/src/tools/mathematics`](Leadtools/src/tools/mathematics) |
+| **PHYSICAL_FITNESS** | 4 | `body-fat-navy-calculator`, `heart-rate-zones-calculator`, `one-rep-max-calculator`... | [`Leadtools/src/tools/physical_fitness`](Leadtools/src/tools/physical_fitness) |
+| **PHYSICS** | 4 | `density-calculator`, `force-calculator`, `kinetic-energy-calculator`... | [`Leadtools/src/tools/physics`](Leadtools/src/tools/physics) |
+| **REAL_ESTATE** | 4 | `cap-rate-calculator`, `property-appreciation-calculator`, `rent-to-income-ratio-calculator`... | [`Leadtools/src/tools/real_estate`](Leadtools/src/tools/real_estate) |
 | **TRANSLATION** | 4 | `arabic-diacritics-remover`, `language-detector`, `rtl-text-formatter`... | [`Leadtools/src/tools/translation`](Leadtools/src/tools/translation) |
 | **AEO_TOOLS** | 3 | `aeo-answer-readiness`, `aeo-faq-builder`, `direct-answer-snapshot`... | [`Leadtools/src/tools/aeo_tools`](Leadtools/src/tools/aeo_tools) |
 | **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`Leadtools/src/tools/education`](Leadtools/src/tools/education) |
@@ -204,7 +211,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 | **WEBSITE_AUDITING** | 3 | `broken-link-checker`, `indexability-checker`, `redirect-checker`... | [`Leadtools/src/tools/website_auditing`](Leadtools/src/tools/website_auditing) |
 | **KEYWORD_RESEARCH** | 2 | `keyword-density-checker`, `keyword-idea-generator`... | [`Leadtools/src/tools/keyword_research`](Leadtools/src/tools/keyword_research) |
 | **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
-| **TOTAL** | **245** | *Fully client-side & in-browser* | 23 Active Suites |
+| **TOTAL** | **273** | *Fully client-side & in-browser* | 30 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
 
@@ -298,6 +305,8 @@ npm run dev          # http://localhost:3000
 | `npm test` | Unit tests for language/Unicode logic |
 | `npm run check` | Typecheck, lint, catalogue, brand scan and tests |
 | `npm run check:catalog` | Registry and component-map integrity |
+| `npm run check:icons` | Icon path/existence/uniqueness validation |
+| `npm run check:seo` | Per-page SEO/AEO/GEO audit (titles, descriptions, keywords, FAQs, category copy) |
 | `npm run check:banned-strings` | Fail on retired brand/host references |
 | `npm run verify:sitemap` | Validate `/sitemap.xml` of a running server |
 | `npm run verify:deploy` | Post-deploy route, sitemap and redirect checks |

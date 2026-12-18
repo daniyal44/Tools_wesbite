@@ -16,6 +16,8 @@ import {
 } from "lucide-react";
 import { ToolDefinition, ToolFAQ } from "@/lib/tools/types";
 import { getToolById, getToolBySlug, getToolsByCategory } from "@/lib/tools/registry";
+import { categories } from "@/lib/tools/categories";
+import { buildToolKeywords, buildRelatedSearchTerms } from "@/lib/seo/tool-keywords";
 import { SITE_NAME, SITE_URL, SITE_LOGO, absoluteUrl, withBrand } from "@/lib/site";
 import { Card, CardContent } from "@/components/ui";
 import { ToolInteractiveBar } from "./tool-interactive-bar";
@@ -46,19 +48,57 @@ export function ToolPage({ tool, children }: ToolPageProps) {
 }
 
 function ToolPageInner({ tool, children }: ToolPageProps) {
+  const categoryDef = categories[tool.category];
+  const categoryName = categoryDef?.name ?? tool.category;
+  const toolKeywords = buildToolKeywords(tool);
+  const relatedSearchTerms = buildRelatedSearchTerms(tool);
+  const toolUrl = absoluteUrl(`/tools/${tool.category}/${tool.slug}`);
+  const altNames = [
+    tool.name,
+    `${tool.name} Online`,
+    `${tool.name} Tool`,
+    `${tool.name} Free`,
+  ].filter((v, i, arr) => arr.indexOf(v) === i);
+
   // Construct JSON-LD Structured Data for Google Rich Snippets & AI Search Crawlers
   const webAppSchema = {
     "@context": "https://schema.org",
     "@type": "WebApplication",
     "name": tool.name,
-    "url": absoluteUrl(`/tools/${tool.category}/${tool.slug}`),
+    "alternateName": altNames,
+    "url": toolUrl,
     "description": tool.shortDescription,
     "applicationCategory": "UtilitiesApplication",
+    "applicationSubCategory": categoryName,
     "operatingSystem": "Windows, macOS, Linux, Android, iOS (All modern web browsers)",
     "browserRequirements": "Requires JavaScript. Requires HTML5.",
     "softwareVersion": tool.version || "1.0",
     "inLanguage": "en",
     "isAccessibleForFree": true,
+    "keywords": toolKeywords.slice(0, 30).join(", "),
+    "about": [
+      { "@type": "Thing", "name": tool.name },
+      ...relatedSearchTerms.slice(0, 6).map((term) => ({ "@type": "Thing", "name": term })),
+    ],
+    "audience": {
+      "@type": "Audience",
+      "audienceType": "General web users, students, professionals, and small businesses",
+    },
+    "isPartOf": {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      "name": SITE_NAME,
+      "url": SITE_URL,
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": toolUrl,
+      "name": tool.name,
+    },
+    "speakable": {
+      "@type": "SpeakableSpecification",
+      "cssSelector": ["h1", ".quick-answer"],
+    },
     "author": {
       "@type": "Person",
       "name": "Muhammad Daniyal",
@@ -148,6 +188,13 @@ function ToolPageInner({ tool, children }: ToolPageProps) {
       productivity: 'input',
       marketing: 'text',
       ai: 'text',
+      physics: 'value',
+      chemical: 'value',
+      electrical_engineer: 'value',
+      civil_engineer: 'measurement',
+      real_estate: 'value',
+      mathematics: 'number',
+      physical_fitness: 'measurement',
     } as Partial<Record<ToolDefinition['category'], string>>)[tool.category] ?? 'input';
 
   const runsInBrowser = tool.executionMode === 'client';
@@ -448,7 +495,7 @@ function ToolPageInner({ tool, children }: ToolPageProps) {
         </div>
 
         {/* Featured Snippet Quick Answer Box */}
-        <div className="p-3.5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900/60 text-xs sm:text-sm text-blue-900 dark:text-blue-200 leading-relaxed">
+        <div className="quick-answer p-3.5 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-900/60 text-xs sm:text-sm text-blue-900 dark:text-blue-200 leading-relaxed">
           <span className="font-bold">Quick Answer:</span> {quickAnswer}
         </div>
 
@@ -603,6 +650,29 @@ function ToolPageInner({ tool, children }: ToolPageProps) {
           ))}
         </div>
       </section>
+
+      {/* Related search terms (AEO / semantic terms) */}
+      {relatedSearchTerms.length > 0 && (
+        <section className="space-y-3 pt-8 border-t border-gray-200 dark:border-gray-800">
+          <h2 className="text-xl font-bold text-gray-900 dark:text-gray-100">
+            Key Terms &amp; Related Searches for {tool.name}
+          </h2>
+          <p className="text-sm text-gray-600 dark:text-gray-400 leading-relaxed">
+            {tool.name} is part of the {categoryName} collection on {SITE_NAME}. People often search
+            for these related terms when looking for this tool:
+          </p>
+          <ul className="flex flex-wrap gap-2 list-none p-0 m-0">
+            {relatedSearchTerms.map((term) => (
+              <li
+                key={term}
+                className="px-3 py-1.5 rounded-lg border border-gray-200 dark:border-gray-800 bg-gray-50 dark:bg-gray-900 text-xs font-medium text-gray-700 dark:text-gray-300"
+              >
+                {term}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {/* Related Tools Grid (Always guaranteed 6 tools for unbroken spider crawl) */}
       {combinedRelated.length > 0 && (

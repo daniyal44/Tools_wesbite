@@ -23,6 +23,10 @@ export const passwordStrengthDefinition: ToolDefinition = {
     description: 'Free tool to test the strength and security of your passwords. Get instant feedback and crack time estimates. 100% secure, processed locally.',
     keywords: ['password strength checker', 'test password', 'password security tester'],
   },
+  faq: [
+    { question: 'Is my password sent to a server?', answer: 'No. Password strength analysis runs locally in your browser tab.' },
+    { question: 'What makes a password strong?', answer: 'Length and unpredictability matter most. The checker reports entropy, common-pattern weaknesses and estimated crack time, with practical suggestions.' },
+  ],
   relatedTools: ['password-generator'],
   status: 'active',
   visibility: 'public',

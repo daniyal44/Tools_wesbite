@@ -22,6 +22,10 @@ export const caseConverterDefinition: ToolDefinition = {
     title: 'Case Converter Tool | LEADTOOLS',
     description: 'Convert your text to UPPERCASE, lowercase, camelCase, snake_case, and more.',
   },
+  faq: [
+    { question: 'Which letter cases are supported?', answer: 'UPPERCASE, lowercase, Title Case, Sentence case, camelCase, snake_case and related formats are supported.' },
+    { question: 'Is my text saved?', answer: 'No. Conversion happens locally in your browser tab.' },
+  ],
   relatedTools: ['word-counter'],
   status: 'active',
   visibility: 'public',

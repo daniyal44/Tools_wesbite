@@ -65,6 +65,18 @@ sitemap does not guarantee indexing.
 
 The full per-tool keyword/intent, schema, AEO/GEO and blog hierarchy plan is in
 [MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) §8–§9. Current registry snapshot:
-245 tools across 23 active categories. Blog URLs (`/blog`, `/blog/<sub-blog>`,
+273 tools across 30 active categories. Blog URLs (`/blog`, `/blog/<sub-blog>`,
 `/blog/<sub-blog>/<article>`, `/blog/<sub-blog>/<article>/<sub-article>`) are planned; only
 authored, reviewed content may be published.
+
+### Per-page keyword coverage (implemented 2026-12-18)
+
+- Every tool page generates its keyword set via `src/lib/seo/tool-keywords.ts` (tool name variants,
+  online/free modifiers, guide/alternatives phrases, definition keywords, category terms) and uses it in
+  metadata and JSON-LD.
+- Every tool renders a visible "Key Terms & Related Searches" list — natural terms only, no hidden
+  text or keyword stuffing.
+- Every active category hub has unique intro copy, keyword chips and FAQ content from
+  `src/lib/seo/category-seo.ts`, plus `FAQPage` JSON-LD alongside `ItemList` and `BreadcrumbList`.
+- `npm run check:seo` (`scripts/audit-seo.mjs`) enforces unique titles/descriptions, ≥3 keywords,
+  ≥2 FAQs, ≥1 related tool and category SEO copy coverage in CI.

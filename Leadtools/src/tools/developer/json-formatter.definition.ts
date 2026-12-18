@@ -22,6 +22,10 @@ export const jsonFormatterDefinition: ToolDefinition = {
     title: 'JSON Formatter & Validator | LEADTOOLS',
     description: 'Format, beautify, minify, and validate your JSON data instantly.',
   },
+  faq: [
+    { question: 'Does this JSON formatter validate my data?', answer: 'Yes. Invalid JSON is reported with a line or syntax error, and valid JSON can be pretty-printed or minified.' },
+    { question: 'Is my JSON sent anywhere?', answer: 'No. Formatting and validation happen locally in the browser tab.' },
+  ],
   relatedTools: ['base64', 'jwt-decoder'],
   status: 'active',
   visibility: 'public',

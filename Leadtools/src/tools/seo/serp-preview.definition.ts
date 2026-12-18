@@ -23,6 +23,10 @@ export const serpPreviewDefinition: ToolDefinition = {
     description: 'Free tool to preview how your page will look in Google Search results. Check title and description truncation for desktop and mobile.',
     keywords: ['serp preview', 'google snippet preview'],
   },
+  faq: [
+    { question: 'Why do title and description length matter?', answer: 'Google truncates long titles and snippets. Previewing desktop and mobile lengths helps you keep important words visible.' },
+    { question: 'Is this an exact Google preview?', answer: 'No. It is a close simulation; Google can rewrite titles and descriptions based on the query.' },
+  ],
   relatedTools: ['meta-tag-generator'],
   status: 'active',
   visibility: 'public',

@@ -23,6 +23,10 @@ export const utmBuilderDefinition: ToolDefinition = {
     description: 'Free UTM link builder tool. Generate trackable campaign URLs for Google Analytics by adding UTM parameters like source, medium, and campaign.',
     keywords: ['utm builder', 'campaign url builder', 'google analytics url builder'],
   },
+  faq: [
+    { question: 'Which UTM parameters can I add?', answer: 'Source, medium, campaign, term and content — the standard parameters used by Google Analytics and most marketing platforms.' },
+    { question: 'Is the generated link tracked by this website?', answer: 'No. The builder only constructs the URL in your browser; tracking happens in whatever analytics tool you use.' },
+  ],
   relatedTools: ['qr-code-generator'],
   status: 'active',
   visibility: 'public',

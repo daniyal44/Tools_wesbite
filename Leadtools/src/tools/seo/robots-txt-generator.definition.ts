@@ -23,6 +23,10 @@ export const robotsTxtGeneratorDefinition: ToolDefinition = {
     description: 'Free tool to generate robots.txt file for your website. Control how search engines crawl and index your site pages.',
     keywords: ['robots.txt generator', 'create robots file', 'seo robots tool'],
   },
+  faq: [
+    { question: 'What does robots.txt do?', answer: 'robots.txt tells search crawlers which paths they may crawl and can declare your sitemap URL. It controls crawling, not guaranteed indexing.' },
+    { question: 'Does this tool test my live robots.txt?', answer: 'No. It builds a robots.txt file from the rules you enter; upload it to your site root to apply it.' },
+  ],
   relatedTools: ['meta-tag-generator', 'sitemap-generator'],
   status: 'active',
   visibility: 'public',

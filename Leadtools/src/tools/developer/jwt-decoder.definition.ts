@@ -22,6 +22,10 @@ export const jwtDecoderDefinition: ToolDefinition = {
     title: 'JWT Decoder | LEADTOOLS',
     description: 'Decode and inspect JSON Web Tokens locally in your browser.',
   },
+  faq: [
+    { question: 'Does decoding a JWT verify its signature?', answer: 'No. This tool decodes the header and payload so you can inspect claims; signature verification requires the secret or public key.' },
+    { question: 'Is my token stored?', answer: 'No. Decoding happens locally in your browser tab and tokens are not uploaded.' },
+  ],
   relatedTools: ['json-formatter', 'base64'],
   status: 'active',
   visibility: 'public',

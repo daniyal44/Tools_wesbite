@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const voltageDividerCalculatorDefinition: ToolDefinition = {
+  id: 'voltage-divider-calculator',
+  slug: 'voltage-divider-calculator',
+  name: 'Voltage Divider Calculator',
+  shortDescription: 'Calculate output voltage of a two-resistor voltage divider.',
+  longDescription: 'Enter input voltage and two resistor values to calculate the divided output voltage and the current through the series network.',
+  category: 'electrical_engineer',
+  icon: '/icons/electrical_engineer/voltage-divider-calculator.svg',
+  keywords: ['voltage divider calculator', 'resistor divider', 'vout calculator', 'electronics calculator'],
+  searchableText: 'voltage divider calculator resistor r1 r2 vin vout series circuit electronics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Voltage Divider Calculator — Vout Formula | LEADTOOLS',
+    description: 'Calculate output voltage and current for a two-resistor voltage divider.',
+    keywords: ['voltage divider calculator', 'vout calculator'],
+  },
+  faq: [
+    { question: 'What is the voltage divider formula?', answer: 'Vout = Vin × R2 ÷ (R1 + R2), where R2 is the resistor connected to ground.' },
+    { question: 'Does the load affect the output?', answer: 'Yes. A connected load forms a parallel resistance with R2 and lowers the output voltage; this calculator assumes no load.' },
+  ],
+  relatedTools: ['ohms-law-calculator', 'resistor-color-code-calculator', 'led-resistor-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 822,
+  component: 'electrical_engineer/voltage-divider-calculator',
+};

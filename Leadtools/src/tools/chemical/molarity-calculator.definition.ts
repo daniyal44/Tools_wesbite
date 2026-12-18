@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const molarityCalculatorDefinition: ToolDefinition = {
+  id: 'molarity-calculator',
+  slug: 'molarity-calculator',
+  name: 'Molarity Calculator',
+  shortDescription: 'Calculate solution molarity from solute mass, molar mass and volume.',
+  longDescription: 'Work out molarity (mol/L) from the mass of solute, its molar mass and the solution volume. Shows moles, molarity and a plain-language formula.',
+  category: 'chemical',
+  icon: '/icons/chemical/molarity-calculator.svg',
+  keywords: ['molarity calculator', 'molar concentration calculator', 'mol per litre', 'chemistry molarity'],
+  searchableText: 'molarity calculator molar concentration solute mass molar mass volume chemistry',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Molarity Calculator — M = mol/L | LEADTOOLS',
+    description: 'Calculate molarity from mass, molar mass and solution volume. Formula and step-by-step result shown.',
+    keywords: ['molarity calculator', 'molar concentration calculator'],
+  },
+  faq: [
+    { question: 'What is molarity?', answer: 'Molarity (M) is the number of moles of solute per litre of solution: M = moles ÷ volume in litres.' },
+    { question: 'How do I find moles from mass?', answer: 'Divide the mass in grams by the molar mass in g/mol: moles = mass ÷ molar mass.' },
+  ],
+  relatedTools: ['dilution-calculator', 'ph-calculator', 'ideal-gas-law-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 811,
+  component: 'chemical/molarity-calculator',
+};

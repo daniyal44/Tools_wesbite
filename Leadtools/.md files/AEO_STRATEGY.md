@@ -55,3 +55,8 @@ Per-page AEO rules for new tools and the blog hierarchy are in
 [MASTER_PROMPT_EXPANSION.md](./MASTER_PROMPT_EXPANSION.md) §8.4 and §9.4: answer-first
 paragraphs, visible FAQs matching `FAQPage`, concise `HowTo` steps, data tables and definitions,
 unique content per page.
+
+All 273 tool definitions now include at least two authored FAQ entries (17 legacy definitions were
+backfilled), and every active category hub renders an FAQ section with matching `FAQPage` JSON-LD.
+Tool JSON-LD adds `speakable` (`h1` and `.quick-answer`) and `about` entities, and each tool page
+shows a visible "Key Terms & Related Searches" list. `npm run check:seo` enforces these minimums.

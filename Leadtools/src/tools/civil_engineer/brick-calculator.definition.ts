@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const brickCalculatorDefinition: ToolDefinition = {
+  id: 'brick-calculator',
+  slug: 'brick-calculator',
+  name: 'Brick Calculator',
+  shortDescription: 'Estimate the number of bricks needed for a wall, including mortar joints and wastage.',
+  longDescription: 'Enter wall length and height along with brick dimensions and mortar joint thickness to estimate the number of bricks required for a single-skin wall.',
+  category: 'civil_engineer',
+  icon: '/icons/civil_engineer/brick-calculator.svg',
+  keywords: ['brick calculator', 'brick wall calculator', 'how many bricks', 'mortar joint brick count'],
+  searchableText: 'brick calculator wall length height brick size mortar joint wastage civil engineering masonry',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Brick Calculator — Estimate Bricks for a Wall | LEADTOOLS',
+    description: 'Estimate how many bricks a wall needs from wall size, brick dimensions, mortar joint and wastage.',
+    keywords: ['brick calculator', 'brick wall calculator'],
+  },
+  faq: [
+    { question: 'Does the calculator include mortar joints?', answer: 'Yes. Brick length and height are increased by the mortar joint thickness when calculating the face area of one brick module.' },
+    { question: 'Is this for a single-skin wall?', answer: 'Yes. For a double-skin (cavity) wall, double the result. Openings such as doors and windows are not deducted automatically.' },
+  ],
+  relatedTools: ['concrete-volume-calculator', 'rebar-weight-calculator', 'slope-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 832,
+  component: 'civil_engineer/brick-calculator',
+};

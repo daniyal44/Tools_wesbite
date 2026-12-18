@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const rebarWeightCalculatorDefinition: ToolDefinition = {
+  id: 'rebar-weight-calculator',
+  slug: 'rebar-weight-calculator',
+  name: 'Rebar Weight Calculator',
+  shortDescription: 'Estimate steel rebar weight from bar diameter, length and quantity.',
+  longDescription: 'Calculate the weight of steel reinforcing bars using the standard d²/162 kg per metre formula. Enter diameter in millimetres, length per bar and number of bars.',
+  category: 'civil_engineer',
+  icon: '/icons/civil_engineer/rebar-weight-calculator.svg',
+  keywords: ['rebar weight calculator', 'steel bar weight', 'reinforcement weight calculator', 'd2/162'],
+  searchableText: 'rebar weight calculator steel reinforcement bar diameter length quantity kg civil engineering',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Rebar Weight Calculator — Steel Bar Weight | LEADTOOLS',
+    description: 'Estimate steel rebar weight from diameter, length and number of bars using d² ÷ 162 kg/m.',
+    keywords: ['rebar weight calculator', 'steel bar weight calculator'],
+  },
+  faq: [
+    { question: 'What formula is used?', answer: 'Weight per metre ≈ d² ÷ 162 kg, where d is the bar diameter in millimetres. Total weight is multiplied by total bar length.' },
+    { question: 'Is the result exact?', answer: 'It is a standard estimation assuming steel density of about 7,850 kg/m³. Actual mill weights can differ slightly; check the supplier datasheet.' },
+  ],
+  relatedTools: ['concrete-volume-calculator', 'brick-calculator', 'slope-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 834,
+  component: 'civil_engineer/rebar-weight-calculator',
+};

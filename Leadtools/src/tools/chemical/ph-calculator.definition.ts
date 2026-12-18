@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const phCalculatorDefinition: ToolDefinition = {
+  id: 'ph-calculator',
+  slug: 'ph-calculator',
+  name: 'pH Calculator',
+  shortDescription: 'Calculate pH, pOH and [OH⁻] from hydrogen ion concentration.',
+  longDescription: 'Enter the hydrogen ion concentration in mol/L to calculate pH, pOH, hydroxide ion concentration and whether the solution is acidic, neutral or basic.',
+  category: 'chemical',
+  icon: '/icons/chemical/ph-calculator.svg',
+  keywords: ['ph calculator', 'poh calculator', 'hydrogen ion concentration', 'acidity calculator'],
+  searchableText: 'ph calculator poh hydrogen ion concentration acidity basic chemistry',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'pH Calculator — pH = −log₁₀[H⁺] | LEADTOOLS',
+    description: 'Calculate pH, pOH and hydroxide concentration from [H⁺] in mol/L.',
+    keywords: ['ph calculator', 'poh calculator'],
+  },
+  faq: [
+    { question: 'What is the pH formula?', answer: 'pH = −log₁₀[H⁺], where [H⁺] is the hydrogen ion concentration in mol/L. pOH = 14 − pH at 25 °C.' },
+    { question: 'What pH is neutral?', answer: 'At 25 °C a neutral aqueous solution has pH 7. Values below 7 are acidic and above 7 are basic.' },
+  ],
+  relatedTools: ['molarity-calculator', 'dilution-calculator', 'ideal-gas-law-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 814,
+  component: 'chemical/ph-calculator',
+};

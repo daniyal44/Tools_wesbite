@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const quadraticEquationSolverDefinition: ToolDefinition = {
+  id: 'quadratic-equation-solver',
+  slug: 'quadratic-equation-solver',
+  name: 'Quadratic Equation Solver',
+  shortDescription: 'Solve ax² + bx + c = 0 with real or complex roots and vertex.',
+  longDescription: 'Enter coefficients a, b and c to solve any quadratic equation. Shows the discriminant, real or complex roots, and the vertex coordinates.',
+  category: 'mathematics',
+  icon: '/icons/mathematics/quadratic-equation-solver.svg',
+  keywords: ['quadratic equation solver', 'quadratic formula calculator', 'roots calculator', 'discriminant calculator'],
+  searchableText: 'quadratic equation solver ax2 bx c roots discriminant vertex complex mathematics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Quadratic Equation Solver — Real & Complex Roots | LEADTOOLS',
+    description: 'Solve ax² + bx + c = 0 with discriminant, real or complex roots and vertex coordinates.',
+    keywords: ['quadratic equation solver', 'quadratic formula calculator'],
+  },
+  faq: [
+    { question: 'Which formula is used?', answer: 'The quadratic formula x = (−b ± √(b² − 4ac)) ÷ 2a for a ≠ 0.' },
+    { question: 'What if the discriminant is negative?', answer: 'The equation has no real roots, so the calculator returns a pair of complex conjugate roots.' },
+  ],
+  relatedTools: ['gcd-lcm-calculator', 'prime-factorization-calculator', 'standard-deviation-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 851,
+  component: 'mathematics/quadratic-equation-solver',
+};

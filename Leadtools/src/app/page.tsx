@@ -14,6 +14,21 @@ export const metadata: Metadata = {
   title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
   description:
     `${getAllTools().length} free online tools across ${getActiveCategories().length} categories. Convert, calculate, generate, and analyze in your browser, with no account required.`,
+  keywords: [
+    'free online tools',
+    'browser tools',
+    'online utilities',
+    'client-side tools',
+    'no signup tools',
+    ...getActiveCategories().map((category) => category.name.toLowerCase()),
+    'file converter',
+    'calculator online',
+    'seo tools',
+    'developer tools',
+    'pdf tools',
+    'image tools',
+  ],
+  robots: { index: true, follow: true },
   openGraph: {
     title: `${SITE_NAME} — Free Online Tools That Run in Your Browser`,
     description: `${getAllTools().length} free browser tools across ${getActiveCategories().length} categories. Most processing happens on your device, with no account and no queue.`,

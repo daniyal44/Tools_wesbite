@@ -43,6 +43,9 @@ jobs:
       - name: Catalogue integrity
         run: npm run check:catalog
 
+      - name: SEO / AEO / GEO audit
+        run: npm run check:seo
+
       - name: Retired brand / domain check
         run: npm run check:banned-strings
 

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const rentToIncomeRatioCalculatorDefinition: ToolDefinition = {
+  id: 'rent-to-income-ratio-calculator',
+  slug: 'rent-to-income-ratio-calculator',
+  name: 'Rent-to-Income Ratio Calculator',
+  shortDescription: 'Check how much of your monthly income rent takes up.',
+  longDescription: 'Enter monthly rent and gross monthly income to calculate your rent-to-income ratio. A common budgeting guideline is to keep rent near or below 30% of gross income.',
+  category: 'real_estate',
+  icon: '/icons/real_estate/rent-to-income-ratio-calculator.svg',
+  keywords: ['rent to income ratio', 'rent affordability calculator', 'rent percentage of income', 'rent budget calculator'],
+  searchableText: 'rent to income ratio calculator affordability monthly income budget real estate',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Rent-to-Income Ratio Calculator | LEADTOOLS',
+    description: 'Calculate the percentage of monthly income spent on rent and see a 30% budget comparison.',
+    keywords: ['rent to income ratio calculator', 'rent affordability calculator'],
+  },
+  faq: [
+    { question: 'How is rent-to-income ratio calculated?', answer: 'Divide monthly rent by gross monthly income and multiply by 100 to get the percentage.' },
+    { question: 'Is 30% a rule?', answer: 'It is a widely used budgeting guideline, not a hard rule. Lenders and landlords may apply different limits depending on location and circumstances.' },
+  ],
+  relatedTools: ['rental-yield-calculator', 'cap-rate-calculator', 'salary-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 843,
+  component: 'real_estate/rent-to-income-ratio-calculator',
+};

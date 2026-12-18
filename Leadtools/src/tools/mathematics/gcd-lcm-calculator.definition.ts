@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const gcdLcmCalculatorDefinition: ToolDefinition = {
+  id: 'gcd-lcm-calculator',
+  slug: 'gcd-lcm-calculator',
+  name: 'GCD & LCM Calculator',
+  shortDescription: 'Find the greatest common divisor and least common multiple of two integers.',
+  longDescription: 'Enter two positive integers to calculate their greatest common divisor (GCD/HCF) and least common multiple (LCM) using the Euclidean algorithm.',
+  category: 'mathematics',
+  icon: '/icons/mathematics/gcd-lcm-calculator.svg',
+  keywords: ['gcd calculator', 'lcm calculator', 'greatest common divisor', 'least common multiple'],
+  searchableText: 'gcd lcm calculator greatest common divisor least common multiple hcf euclidean algorithm mathematics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'GCD & LCM Calculator — Greatest Common Divisor | LEADTOOLS',
+    description: 'Find the GCD and LCM of two integers with the Euclidean algorithm. Free and browser-based.',
+    keywords: ['gcd calculator', 'lcm calculator'],
+  },
+  faq: [
+    { question: 'What is GCD?', answer: 'The greatest common divisor is the largest positive integer that divides both numbers without a remainder.' },
+    { question: 'How are GCD and LCM related?', answer: 'For positive integers a and b, GCD(a,b) × LCM(a,b) = a × b.' },
+  ],
+  relatedTools: ['prime-factorization-calculator', 'quadratic-equation-solver', 'percentage-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 852,
+  component: 'mathematics/gcd-lcm-calculator',
+};

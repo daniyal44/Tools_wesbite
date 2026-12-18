@@ -1,6 +1,6 @@
 # LEADTOOLS — full context for AI engines
 
-> LEADTOOLS is a free collection of 245 browser-based utilities across 23 categories, plus a directory of 305 AI products across 23 categories. It is operated by independent developer Muhammad Daniyal.
+> LEADTOOLS is a free collection of 273 browser-based utilities across 30 categories, plus a directory of 305 AI products across 23 categories. It is operated by independent developer Muhammad Daniyal.
 
 - Canonical URL: https://leadtools.netlify.app
 - Creator: Muhammad Daniyal (https://github.com/daniyal44)
@@ -21,7 +21,7 @@ Not every interaction is local:
 
 The site therefore does not claim "100% private", "zero bytes leave the device", or "unlimited" file sizes. Re-encoding to lossy formats (JPEG, WebP, MP3, MP4) reduces quality.
 
-## Tool catalogue (245 tools, 23 categories)
+## Tool catalogue (273 tools, 30 categories)
 
 | Category | Tools | URL |
 |---|---|---|
@@ -48,6 +48,13 @@ The site therefore does not claim "100% private", "zero bytes leave the device",
 | Website auditing | 3 | https://leadtools.netlify.app/tools/website_auditing |
 | Keyword research | 2 | https://leadtools.netlify.app/tools/keyword_research |
 | Security | 2 | https://leadtools.netlify.app/tools/security |
+| Physics | 4 | https://leadtools.netlify.app/tools/physics |
+| Chemistry | 4 | https://leadtools.netlify.app/tools/chemical |
+| Electrical engineering | 4 | https://leadtools.netlify.app/tools/electrical_engineer |
+| Civil engineering | 4 | https://leadtools.netlify.app/tools/civil_engineer |
+| Real estate | 4 | https://leadtools.netlify.app/tools/real_estate |
+| Mathematics | 4 | https://leadtools.netlify.app/tools/mathematics |
+| Physical fitness | 4 | https://leadtools.netlify.app/tools/physical_fitness |
 
 Every tool page follows `/tools/<category>/<slug>` and documents what the tool does, its inputs and outputs, practical limits, and FAQs. The complete URL list is in the XML sitemap.
 

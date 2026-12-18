@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const primeFactorizationCalculatorDefinition: ToolDefinition = {
+  id: 'prime-factorization-calculator',
+  slug: 'prime-factorization-calculator',
+  name: 'Prime Factorization Calculator',
+  shortDescription: 'Factor any positive integer into its prime factors.',
+  longDescription: 'Enter a positive whole number to get its prime factorization with exponents, plus a primality check.',
+  category: 'mathematics',
+  icon: '/icons/mathematics/prime-factorization-calculator.svg',
+  keywords: ['prime factorization calculator', 'prime factor calculator', 'factor integer', 'is prime checker'],
+  searchableText: 'prime factorization calculator factors integer prime number mathematics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Prime Factorization Calculator | LEADTOOLS',
+    description: 'Find the prime factorization of any positive integer with exponents and a prime check.',
+    keywords: ['prime factorization calculator', 'prime factor calculator'],
+  },
+  faq: [
+    { question: 'What is prime factorization?', answer: 'Writing a number as a product of prime numbers, for example 12 = 2² × 3.' },
+    { question: 'What is the largest input?', answer: 'The calculator accepts positive integers up to 1,000,000,000,000 (10¹²) using trial division up to the square root.' },
+  ],
+  relatedTools: ['gcd-lcm-calculator', 'quadratic-equation-solver', 'number-base-converter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 853,
+  component: 'mathematics/prime-factorization-calculator',
+};

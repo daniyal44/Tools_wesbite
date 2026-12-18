@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const oneRepMaxCalculatorDefinition: ToolDefinition = {
+  id: 'one-rep-max-calculator',
+  slug: 'one-rep-max-calculator',
+  name: 'One Rep Max (1RM) Calculator',
+  shortDescription: 'Estimate your one-rep maximum from weight lifted and reps performed.',
+  longDescription: 'Estimate your one-rep maximum (1RM) using the Epley and Brzycki formulas, with suggested training loads at common percentages.',
+  category: 'physical_fitness',
+  icon: '/icons/physical_fitness/one-rep-max-calculator.svg',
+  keywords: ['one rep max calculator', '1rm calculator', 'epley formula', 'brzycki formula', 'strength calculator'],
+  searchableText: 'one rep max 1rm calculator weight reps epley brzycki strength training gym fitness',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'One Rep Max Calculator — 1RM Epley & Brzycki | LEADTOOLS',
+    description: 'Estimate your one-rep max from weight and reps with training load percentages.',
+    keywords: ['one rep max calculator', '1rm calculator'],
+  },
+  faq: [
+    { question: 'Which formulas are used?', answer: 'Epley: 1RM = weight × (1 + reps ÷ 30). Brzycki: 1RM = weight × 36 ÷ (37 − reps). Estimates are most reliable for 1–10 reps.' },
+    { question: 'Are these estimates exact?', answer: 'No. They are population-based estimates. Individual strength endurance and technique affect the result; use a conservative approach when training.' },
+  ],
+  relatedTools: ['heart-rate-zones-calculator', 'body-fat-navy-calculator', 'running-pace-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 861,
+  component: 'physical_fitness/one-rep-max-calculator',
+};

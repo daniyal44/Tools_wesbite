@@ -22,6 +22,10 @@ export const wordCounterDefinition: ToolDefinition = {
     title: 'Word Counter Tool | LEADTOOLS',
     description: 'Count words, characters, sentences, and paragraphs in real-time.',
   },
+  faq: [
+    { question: 'What does the word counter measure?', answer: 'It counts words, characters, sentences and paragraphs, and estimates reading and speaking time in real time.' },
+    { question: 'Does my text leave my browser?', answer: 'No. Counting runs locally as you type.' },
+  ],
   relatedTools: ['case-converter', 'text-diff'],
   status: 'active',
   visibility: 'public',

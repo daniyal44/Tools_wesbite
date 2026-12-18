@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const rentalYieldCalculatorDefinition: ToolDefinition = {
+  id: 'rental-yield-calculator',
+  slug: 'rental-yield-calculator',
+  name: 'Rental Yield Calculator',
+  shortDescription: 'Calculate gross and net rental yield from property price, rent and expenses.',
+  longDescription: 'Enter the property price, monthly rent and optional annual expenses to calculate gross rental yield and net rental yield as percentages.',
+  category: 'real_estate',
+  icon: '/icons/real_estate/rental-yield-calculator.svg',
+  keywords: ['rental yield calculator', 'gross rental yield', 'net rental yield', 'property yield'],
+  searchableText: 'rental yield calculator property price monthly rent annual expenses gross net real estate',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Rental Yield Calculator — Gross & Net Yield | LEADTOOLS',
+    description: 'Calculate gross and net rental yield from property price, monthly rent and annual expenses.',
+    keywords: ['rental yield calculator', 'gross rental yield calculator'],
+  },
+  faq: [
+    { question: 'What is gross rental yield?', answer: 'Gross yield = (annual rent ÷ property price) × 100. It ignores running costs.' },
+    { question: 'What is net rental yield?', answer: 'Net yield = ((annual rent − annual expenses) ÷ property price) × 100. Expenses can include maintenance, taxes, insurance and management fees.' },
+  ],
+  relatedTools: ['cap-rate-calculator', 'rent-to-income-ratio-calculator', 'property-appreciation-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 841,
+  component: 'real_estate/rental-yield-calculator',
+};

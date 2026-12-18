@@ -23,6 +23,10 @@ export const uuidGeneratorDefinition: ToolDefinition = {
     description: 'Free online tool to generate v4 UUIDs (Universally Unique Identifiers). Generate multiple UUIDs in bulk and copy instantly.',
     keywords: ['uuid generator', 'guid generator', 'random uuid', 'bulk uuid'],
   },
+  faq: [
+    { question: 'What UUID version is generated?', answer: 'Version 4 random UUIDs, using the browser Web Crypto random source when available.' },
+    { question: 'Can I generate UUIDs in bulk?', answer: 'Yes. Choose how many UUIDs you need, then copy or download the list.' },
+  ],
   relatedTools: ['password-generator'],
   status: 'active',
   visibility: 'public',

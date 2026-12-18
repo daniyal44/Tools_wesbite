@@ -22,6 +22,10 @@ export const regexTesterDefinition: ToolDefinition = {
     title: 'Regex Tester & Matcher | LEADTOOLS',
     description: 'Test your regular expressions in real-time with syntax highlighting and match extraction.',
   },
+  faq: [
+    { question: 'Which regex flavours are supported?', answer: 'It uses the JavaScript RegExp engine in your browser, so patterns follow JavaScript regular expression syntax and flags.' },
+    { question: 'Can I see capture groups?', answer: 'Yes. Matches and captured groups are highlighted and extracted as you type.' },
+  ],
   relatedTools: ['text-diff'],
   status: 'active',
   visibility: 'public',

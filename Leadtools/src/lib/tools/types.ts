@@ -114,7 +114,14 @@ export type ToolCategory =
   | 'finance'
   | 'data_analysis'
   | 'cloud_infrastructure'
-  | 'ai_powered_utilities';
+  | 'ai_powered_utilities'
+  | 'physics'
+  | 'chemical'
+  | 'electrical_engineer'
+  | 'civil_engineer'
+  | 'real_estate'
+  | 'mathematics'
+  | 'physical_fitness';
 
 export interface CategoryDefinition {
   id: ToolCategory;

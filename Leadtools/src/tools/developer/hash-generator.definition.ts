@@ -22,6 +22,10 @@ export const hashGeneratorDefinition: ToolDefinition = {
     title: 'MD5 & SHA Hash Generator | LEADTOOLS',
     description: 'Generate MD5, SHA-256, and other common hashes instantly in your browser.',
   },
+  faq: [
+    { question: 'Which hash algorithms are available?', answer: 'The generator supports MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes depending on your browser Web Crypto support.' },
+    { question: 'Is hashing done locally?', answer: 'Yes. Hashing runs inside your browser tab; your input is not sent to an application server.' },
+  ],
   relatedTools: ['base64', 'jwt-decoder'],
   status: 'active',
   visibility: 'public',

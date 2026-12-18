@@ -11,7 +11,16 @@ import { SITE_NAME, SITE_LOGO, SITE_URL, absoluteUrl } from '@/lib/site';
 export const metadata: Metadata = {
   title: `All Tools Directory — Free Online Utilities | ${SITE_NAME}`,
   description:
-    clampDescription(`Browse all ${getAllTools().length} free browser-based tools on ${SITE_NAME} for text, development, SEO, calculations, conversions, and generation.`),
+    clampDescription(`Browse all ${getAllTools().length} free browser-based tools on ${SITE_NAME} for text, development, SEO, calculations, conversions, science, engineering, real estate and fitness.`),
+  keywords: [
+    'all tools',
+    'free online tools',
+    'browser tools',
+    'online utilities',
+    ...categoryList.map((category) => category.name.toLowerCase()),
+    ...categoryList.map((category) => `${category.name.toLowerCase()} tools`),
+  ],
+  robots: { index: true, follow: true },
   alternates: {
     canonical: '/tools',
   },

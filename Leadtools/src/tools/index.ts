@@ -64,5 +64,14 @@ import './data_analysis';
 import './cloud_infrastructure';
 import './ai_powered_utilities';
 
+// Expansion wave 1 (2026-12-18)
+import './physics';
+import './chemical';
+import './electrical_engineer';
+import './civil_engineer';
+import './real_estate';
+import './mathematics';
+import './physical_fitness';
+
 // Importing these modules automatically runs their registerTools calls
 // This file serves as the main entry point to ensure all tools are registered.

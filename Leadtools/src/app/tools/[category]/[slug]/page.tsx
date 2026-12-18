@@ -5,6 +5,7 @@ import { getAllTools, getToolBySlug } from '@/lib/tools/registry';
 import { ToolPage } from '@/components/tools/tool-page';
 import { ToolRenderer } from '@/components/tools/tool-renderer';
 import { clampDescription, clampTitle } from '@/lib/seo/meta';
+import { buildToolKeywords } from '@/lib/seo/tool-keywords';
 import { SITE_NAME, SITE_LOGO, absoluteUrl, withBrand } from '@/lib/site';
 
 interface PageProps {
@@ -40,16 +41,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const toolDesc = clampDescription(
     withBrand(tool.seo?.description || `${tool.shortDescription} Runs in your browser with no account required.`)
   );
-  const toolKeywords = [
-    ...(tool.seo?.keywords || tool.keywords || []),
-    'free online tool',
-    'client side tool',
-    'browser tool',
-    `${tool.category} utility`,
-    `free ${tool.name.toLowerCase()}`,
-    `${tool.name.toLowerCase()} no upload`,
-    `${tool.name.toLowerCase()} online`,
-  ];
+  const toolKeywords = buildToolKeywords(tool);
 
   return {
     title: toolTitle,
@@ -58,6 +50,16 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     authors: [{ name: 'Muhammad Daniyal', url: 'https://github.com/daniyal44' }],
     creator: 'Muhammad Daniyal',
     publisher: SITE_NAME,
+    robots: {
+      index: true,
+      follow: true,
+      googleBot: {
+        index: true,
+        follow: true,
+        'max-image-preview': 'large',
+        'max-snippet': -1,
+      },
+    },
     alternates: {
       canonical: fullCanonicalUrl,
     },

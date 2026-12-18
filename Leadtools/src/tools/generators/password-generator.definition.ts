@@ -23,6 +23,10 @@ export const passwordGeneratorDefinition: ToolDefinition = {
     description: 'Free tool to generate secure, strong, and random passwords. Processed entirely locally in your browser for maximum security.',
     keywords: ['secure password generator', 'strong password creator', 'random password'],
   },
+  faq: [
+    { question: 'Are generated passwords secure?', answer: 'The generator uses the browser Web Crypto random source when available and lets you choose length and character sets.' },
+    { question: 'Are passwords stored or transmitted?', answer: 'No. Passwords are generated locally in your browser tab and never sent to a server.' },
+  ],
   relatedTools: ['uuid-generator', 'password-strength'],
   status: 'active',
   visibility: 'public',

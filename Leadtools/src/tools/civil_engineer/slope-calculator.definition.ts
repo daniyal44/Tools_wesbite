@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const slopeCalculatorDefinition: ToolDefinition = {
+  id: 'slope-calculator',
+  slug: 'slope-calculator',
+  name: 'Slope & Gradient Calculator',
+  shortDescription: 'Calculate slope percentage, angle and ratio from rise and run.',
+  longDescription: 'Enter vertical rise and horizontal run to calculate slope as a percentage, an angle in degrees and a 1:x ratio. Useful for ramps, drainage and earthworks.',
+  category: 'civil_engineer',
+  icon: '/icons/civil_engineer/slope-calculator.svg',
+  keywords: ['slope calculator', 'gradient calculator', 'rise over run', 'ramp slope calculator'],
+  searchableText: 'slope gradient calculator rise run percentage angle ratio ramp drainage civil engineering',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Slope Calculator — Percentage, Angle & Ratio | LEADTOOLS',
+    description: 'Calculate slope percentage, angle in degrees and 1:x ratio from rise and run.',
+    keywords: ['slope calculator', 'gradient calculator'],
+  },
+  faq: [
+    { question: 'How is slope percentage calculated?', answer: 'Slope % = (rise ÷ run) × 100. A rise of 1 m over a 12 m run is an 8.33% slope.' },
+    { question: 'How is the angle found?', answer: 'The angle is arctan(rise ÷ run), converted from radians to degrees.' },
+  ],
+  relatedTools: ['concrete-volume-calculator', 'brick-calculator', 'rebar-weight-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 833,
+  component: 'civil_engineer/slope-calculator',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const standardDeviationCalculatorDefinition: ToolDefinition = {
+  id: 'standard-deviation-calculator',
+  slug: 'standard-deviation-calculator',
+  name: 'Standard Deviation Calculator',
+  shortDescription: 'Calculate mean, variance and population or sample standard deviation.',
+  longDescription: 'Paste a list of numbers separated by commas, spaces or new lines to calculate count, mean, median, variance and both population and sample standard deviation.',
+  category: 'mathematics',
+  icon: '/icons/mathematics/standard-deviation-calculator.svg',
+  keywords: ['standard deviation calculator', 'variance calculator', 'mean median calculator', 'statistics calculator'],
+  searchableText: 'standard deviation calculator variance mean median population sample statistics mathematics',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Standard Deviation Calculator — Mean & Variance | LEADTOOLS',
+    description: 'Calculate mean, median, variance and population or sample standard deviation from a list of numbers.',
+    keywords: ['standard deviation calculator', 'variance calculator'],
+  },
+  faq: [
+    { question: 'What is the difference between population and sample standard deviation?', answer: 'Population standard deviation divides by N; sample standard deviation divides by N − 1 (Bessel\'s correction) and is used when data is a sample of a larger population.' },
+    { question: 'How do I enter numbers?', answer: 'Separate numbers with commas, spaces or new lines. Non-numeric entries are ignored.' },
+  ],
+  relatedTools: ['average-calculator', 'percentage-calculator', 'gcd-lcm-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 854,
+  component: 'mathematics/standard-deviation-calculator',
+};

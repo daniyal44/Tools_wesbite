@@ -23,6 +23,10 @@ export const qrCodeGeneratorDefinition: ToolDefinition = {
     description: 'Generate customizable QR codes for URLs, text, and more. Change colors, size, and download as PNG for free.',
     keywords: ['qr code generator', 'custom qr code', 'free qr creator'],
   },
+  faq: [
+    { question: 'Do QR codes expire?', answer: 'No. This tool creates a static QR code that encodes your text or URL directly; it does not use a redirect service.' },
+    { question: 'Can I download the QR code?', answer: 'Yes. You can customise colours, size and error correction, then download the result as a PNG image.' },
+  ],
   relatedTools: ['url-shortener'],
   status: 'active',
   visibility: 'public',

@@ -23,6 +23,10 @@ export const metaTagGeneratorDefinition: ToolDefinition = {
     description: 'Free online tool to generate optimized meta tags for your website. Create title, description, robots, Open Graph, and Twitter Card tags easily.',
     keywords: ['meta tag generator', 'seo tags', 'html meta generator'],
   },
+  faq: [
+    { question: 'Which meta tags are generated?', answer: 'Title, description, keywords, robots, viewport, Open Graph and Twitter Card tags are included so you can paste them into your HTML head.' },
+    { question: 'Does the meta tag generator work without an account?', answer: 'Yes. The generator runs in your browser and lets you copy or download the HTML.' },
+  ],
   relatedTools: ['serp-preview', 'og-generator'],
   status: 'active',
   visibility: 'public',

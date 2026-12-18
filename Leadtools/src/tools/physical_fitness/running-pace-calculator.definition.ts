@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const runningPaceCalculatorDefinition: ToolDefinition = {
+  id: 'running-pace-calculator',
+  slug: 'running-pace-calculator',
+  name: 'Running Pace Calculator',
+  shortDescription: 'Calculate running pace per kilometre and speed from distance and time.',
+  longDescription: 'Enter a distance in kilometres and a finish time to calculate your average pace per kilometre, per mile and speed in km/h.',
+  category: 'physical_fitness',
+  icon: '/icons/physical_fitness/running-pace-calculator.svg',
+  keywords: ['running pace calculator', 'pace per km', 'running speed calculator', 'marathon pace calculator'],
+  searchableText: 'running pace calculator distance time km per hour mile marathon fitness',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Running Pace Calculator — Pace per km & Speed | LEADTOOLS',
+    description: 'Calculate running pace per kilometre, per mile and average speed from distance and time.',
+    keywords: ['running pace calculator', 'pace calculator'],
+  },
+  faq: [
+    { question: 'How is pace calculated?', answer: 'Pace per kilometre = total time in minutes ÷ distance in kilometres. For example, 5 km in 25 minutes is 5:00 per km.' },
+    { question: 'What if I enter time in hours, minutes and seconds?', answer: 'Enter hours, minutes and seconds separately; they are combined into total time before calculating pace.' },
+  ],
+  relatedTools: ['heart-rate-zones-calculator', 'one-rep-max-calculator', 'body-fat-navy-calculator'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 863,
+  component: 'physical_fitness/running-pace-calculator',
+};

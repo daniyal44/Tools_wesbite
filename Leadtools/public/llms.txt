@@ -1,6 +1,6 @@
 # LEADTOOLS
 
-> LEADTOOLS is a free collection of 245 browser-based utilities across 23 categories, plus a directory of 305 AI products across 23 categories.
+> LEADTOOLS is a free collection of 273 browser-based utilities across 30 categories, plus a directory of 305 AI products across 23 categories.
 
 - Canonical URL: https://leadtools.netlify.app
 - Creator: Muhammad Daniyal (https://github.com/daniyal44)
@@ -36,7 +36,7 @@ The site is hosted on Netlify. The contact form is delivered through Netlify For
 - Privacy: https://leadtools.netlify.app/privacy
 - Terms: https://leadtools.netlify.app/terms
 
-## Tool categories (245 tools)
+## Tool categories (273 tools)
 
 | Category | Tools | URL |
 |---|---|---|
@@ -63,6 +63,13 @@ The site is hosted on Netlify. The contact form is delivered through Netlify For
 | Website auditing | 3 | https://leadtools.netlify.app/tools/website_auditing |
 | Keyword research | 2 | https://leadtools.netlify.app/tools/keyword_research |
 | Security | 2 | https://leadtools.netlify.app/tools/security |
+| Physics | 4 | https://leadtools.netlify.app/tools/physics |
+| Chemistry | 4 | https://leadtools.netlify.app/tools/chemical |
+| Electrical engineering | 4 | https://leadtools.netlify.app/tools/electrical_engineer |
+| Civil engineering | 4 | https://leadtools.netlify.app/tools/civil_engineer |
+| Real estate | 4 | https://leadtools.netlify.app/tools/real_estate |
+| Mathematics | 4 | https://leadtools.netlify.app/tools/mathematics |
+| Physical fitness | 4 | https://leadtools.netlify.app/tools/physical_fitness |
 
 Each tool has its own page at `/tools/<category>/<slug>` with instructions, limits, and FAQs. Language tools (script detection, right-to-left formatting, Unicode inspection, Arabic/Urdu diacritics) run offline. No machine-translation engine is connected, so the site does not offer text translation.
 
