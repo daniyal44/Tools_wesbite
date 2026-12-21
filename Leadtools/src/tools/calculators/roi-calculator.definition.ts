@@ -23,7 +23,8 @@ export const roiCalculatorDefinition: ToolDefinition = {
     description: 'Calculate Return on Investment, net profit, and annualized ROI.',
   },
   faq: [
-    { question: 'What is ROI?', answer: 'Return on Investment (ROI) is a performance measure used to evaluate the efficiency of an investment.' }
+    { question: 'What is ROI?', answer: 'Return on Investment (ROI) is a performance measure used to evaluate the efficiency of an investment.' },
+    { question: 'How is ROI calculated?', answer: 'ROI equals (gain minus cost) divided by cost, multiplied by 100. Use the same currency for both values.' }
   ],
   relatedTools: ['profit-margin-calculator', 'percentage-calculator'],
   status: 'active',

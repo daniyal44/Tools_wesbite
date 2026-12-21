@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+/* eslint-disable @typescript-eslint/no-require-imports */
 /**
  * Update all tool definition files to use SVG icon paths instead of Lucide icon names.
  * Maps category-based SVG paths: @/icons/{category}/{tool-slug}.svg

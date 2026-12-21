@@ -23,7 +23,8 @@ export const timestampConverterDefinition: ToolDefinition = {
     description: 'Convert Unix timestamps to dates and vice versa. Supports UTC, local time, ISO 8601 formats.',
   },
   faq: [
-    { question: 'What is a Unix timestamp?', answer: 'A Unix timestamp represents the number of seconds (or milliseconds) that have elapsed since January 1, 1970 (midnight UTC/GMT), not counting leap seconds.' }
+    { question: 'What is a Unix timestamp?', answer: 'A Unix timestamp represents the number of seconds (or milliseconds) that have elapsed since January 1, 1970 (midnight UTC/GMT), not counting leap seconds.' },
+    { question: 'Are timestamps in seconds or milliseconds?', answer: 'Both exist. Unix seconds have 10 digits, while millisecond timestamps have 13 digits. Check the length to tell them apart.' }
   ],
   relatedTools: ['unit-converter', 'data-size-converter'],
   status: 'active',

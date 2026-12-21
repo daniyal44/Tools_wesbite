@@ -23,7 +23,8 @@ export const profitMarginCalculatorDefinition: ToolDefinition = {
     description: 'Calculate gross margin, markup percentage, and profit amount based on cost and selling price.',
   },
   faq: [
-    { question: 'What is the difference between margin and markup?', answer: 'Margin is profit expressed as a percentage of revenue (selling price). Markup is profit expressed as a percentage of cost.' }
+    { question: 'What is the difference between margin and markup?', answer: 'Margin is profit expressed as a percentage of revenue (selling price). Markup is profit expressed as a percentage of cost.' },
+    { question: 'How do I calculate profit margin?', answer: 'Divide profit by revenue and multiply by 100. For example, a 20% margin means 20 cents of profit per dollar of sales.' }
   ],
   relatedTools: ['roi-calculator', 'percentage-calculator'],
   status: 'active',

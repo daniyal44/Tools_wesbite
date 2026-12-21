@@ -1,6 +1,7 @@
 import { NextResponse } from 'next/server';
 import '@/tools';
 import { getAllTools } from '@/lib/tools/registry';
+import { getSubBlogs, getArticles, getSubArticles } from '@/lib/blog';
 import { SITE_NAME, SITE_URL, absoluteUrl } from '@/lib/site';
 
 export async function GET() {
@@ -8,7 +9,7 @@ export async function GET() {
   const tools = getAllTools();
   const buildDate = new Date().toUTCString();
 
-  const items = tools
+  const toolItems = tools
     .map((t) => {
       const url = absoluteUrl(`/tools/${t.category}/${t.slug}`);
       const title = escapeXml(t.name);
@@ -25,6 +26,42 @@ export async function GET() {
     </item>`;
     })
     .join('\n');
+
+  // Blog articles and sub-articles
+  const blogItems: string[] = [];
+  try {
+    const subBlogs = await getSubBlogs();
+    for (const sb of subBlogs) {
+      const articles = await getArticles(sb.slug);
+      for (const art of articles) {
+        const url = absoluteUrl(`/blog/${sb.slug}/${art.slug}`);
+        blogItems.push(`    <item>
+      <title>${escapeXml(art.title)}</title>
+      <link>${url}</link>
+      <guid isPermaLink="true">${url}</guid>
+      <description>${escapeXml(art.description)}</description>
+      <category>${escapeXml(sb.slug)}</category>
+      <pubDate>${new Date(art.publishedAt).toUTCString()}</pubDate>
+    </item>`);
+        const subs = await getSubArticles(sb.slug, art.slug);
+        for (const sub of subs) {
+          const subUrl = absoluteUrl(`/blog/${sb.slug}/${art.slug}/${sub.slug}`);
+          blogItems.push(`    <item>
+      <title>${escapeXml(sub.title)}</title>
+      <link>${subUrl}</link>
+      <guid isPermaLink="true">${subUrl}</guid>
+      <description>${escapeXml(sub.description)}</description>
+      <category>${escapeXml(sb.slug)}</category>
+      <pubDate>${new Date(sub.publishedAt).toUTCString()}</pubDate>
+    </item>`);
+        }
+      }
+    }
+  } catch {
+    // ignore
+  }
+
+  const items = [toolItems, ...blogItems].join('\n');
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">

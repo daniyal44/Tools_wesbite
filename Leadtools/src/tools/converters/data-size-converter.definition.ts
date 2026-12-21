@@ -23,7 +23,8 @@ export const dataSizeConverterDefinition: ToolDefinition = {
     description: 'Convert between bits, bytes, KB, MB, GB, TB, and PB. Supports both SI (decimal) and IEC (binary) standards.',
   },
   faq: [
-    { question: 'What is the difference between decimal (SI) and binary (IEC)?', answer: 'Decimal (SI) uses base-10 where 1 KB = 1000 Bytes. Binary (IEC) uses base-2 where 1 KiB = 1024 Bytes. Storage manufacturers often use decimal, while operating systems often use binary.' }
+    { question: 'What is the difference between decimal (SI) and binary (IEC)?', answer: 'Decimal (SI) uses base-10 where 1 KB = 1000 Bytes. Binary (IEC) uses base-2 where 1 KiB = 1024 Bytes. Storage manufacturers often use decimal, while operating systems often use binary.' },
+    { question: 'Why does my drive show less space than advertised?', answer: 'Drive makers use decimal units while your OS reports binary units, so the same capacity shows a smaller number in binary.' }
   ],
   relatedTools: ['unit-converter'],
   status: 'active',

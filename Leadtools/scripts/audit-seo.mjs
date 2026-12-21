@@ -36,11 +36,33 @@ function field(source, name) {
   return new RegExp(`\\b${name}:\\s*['"]([^'"]+)['"]`).exec(source)?.[1];
 }
 
+function extractArrayBody(source, arrayName) {
+  const re = new RegExp(`\\b${arrayName}:\\s*\\[`);
+  const m = re.exec(source);
+  if (!m) return null;
+  let i = m.index + m[0].length;
+  let depth = 1;
+  let quote = null;
+  let body = '';
+  while (i < source.length && depth > 0) {
+    const ch = source[i];
+    if (quote) {
+      body += ch;
+      if (ch === quote && source[i - 1] !== '\\') quote = null;
+    } else {
+      if (ch === '"' || ch === "'" || ch === '`') quote = ch;
+      else if (ch === '[') depth++;
+      else if (ch === ']') { depth--; if (depth === 0) break; }
+      if (depth > 0) body += ch;
+    }
+    i++;
+  }
+  return body;
+}
+
 function countArrayItems(source, arrayName) {
-  const re = new RegExp(`\\b${arrayName}:\\s*\\[([\\s\\S]*?)\\]`, 'm');
-  const match = re.exec(source);
-  if (!match) return 0;
-  const body = match[1];
+  const body = extractArrayBody(source, arrayName);
+  if (body === null) return 0;
   // count top-level { ... } objects or quoted strings
   const objects = (body.match(/\{/g) || []).length;
   if (objects > 0) return objects;
