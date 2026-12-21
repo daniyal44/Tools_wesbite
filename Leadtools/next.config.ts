@@ -50,14 +50,8 @@ const nextConfig: NextConfig = {
         destination: "/ai-tools/tool/:slug",
         permanent: true,
       },
-      {
-        // The /blog hub only listed auto-generated review stubs and duplicated
-        // /ai-tools. Individual /blog/:slug URLs are still resolved by the
-        // route handler so the ~280 discovery links do not become 404s.
-        source: "/blog",
-        destination: "/ai-tools",
-        permanent: true,
-      },
+      // /blog is now a live blog hub (src/app/blog/page.tsx); legacy /blog/:slug
+      // URLs are still resolved by the route handler at src/app/blog/[slug]/route.ts.
     ];
   },
 };

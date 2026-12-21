@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import '@/tools';
+import { getSubBlogs, getArticles, getSubArticles } from '@/lib/blog';
 import { getAllTools } from '@/lib/tools/registry';
 import { getActiveCategories } from '@/lib/tools/categories';
 import { AI_CATEGORIES } from '@/lib/ai-directory/categories';
@@ -16,11 +17,10 @@ import { SITE_URL } from '@/lib/site';
  * Re-add real per-URL modification dates if and when content changes are
  * tracked.
  *
- * Retired /articles/*, /blog/* and /ai-tools/article/* URLs must never be
- * listed here: they redirect. /blog is retired (it only listed generated
- * review stubs); individual retired /blog/:slug URLs 308 to the AI profile.
+ * Retired /articles/* and /ai-tools/article/* URLs must never be listed here: they redirect.
+ * /blog is now a live blog hub with sub-blogs, articles and sub-articles.
  */
-export default function sitemap(): MetadataRoute.Sitemap {
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = SITE_URL;
 
   // ── 1️⃣ Static platform pages ─────────────────────────────
@@ -84,12 +84,33 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.6,
     }));
 
-  // ── 6️⃣ Compose final sitemap ─────────────────────────────
+  // ── 6️⃣ Blog pages (hub + sub-blogs + articles + sub-articles) ──
+  const blogPages: MetadataRoute.Sitemap = []
+  try {
+    const subBlogs = await getSubBlogs()
+    blogPages.push({ url: `${baseUrl}/blog`, changeFrequency: 'weekly', priority: 0.8 })
+    for (const sb of subBlogs) {
+      blogPages.push({ url: `${baseUrl}/blog/${sb.slug}`, changeFrequency: 'weekly', priority: 0.75 })
+      const articles = await getArticles(sb.slug)
+      for (const art of articles) {
+        blogPages.push({ url: `${baseUrl}/blog/${sb.slug}/${art.slug}`, changeFrequency: 'monthly', priority: 0.7 })
+        const subs = await getSubArticles(sb.slug, art.slug)
+        for (const sub of subs) {
+          blogPages.push({ url: `${baseUrl}/blog/${sb.slug}/${art.slug}/${sub.slug}`, changeFrequency: 'monthly', priority: 0.65 })
+        }
+      }
+    }
+  } catch {
+    // Blog content unavailable at build time; skip.
+  }
+
+  // ── 7️⃣ Compose final sitemap ─────────────────────────────
   return [
     ...staticPages,
     ...categoryPages,
     ...aiCategoryPages,
     ...toolPages,
     ...aiToolPages,
+    ...blogPages,
   ];
 }
