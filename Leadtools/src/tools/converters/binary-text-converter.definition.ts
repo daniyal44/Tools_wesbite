@@ -7,7 +7,7 @@ export const binaryTextConverterDefinition: ToolDefinition = {
   shortDescription: 'Convert plain text to 8-bit binary code (0s and 1s) and decode binary back to English text.',
   longDescription: 'Seamless bi-directional conversion between human-readable UTF-8/ASCII text and 8-bit binary computer code. Toggle space separation between bytes, inspect individual character bytes, and copy converted code instantly.',
   category: 'converters',
-  icon: '@/icons/converters/binary-text-converter.svg',
+  icon: '/icons/converters/binary-text-converter.svg',
   keywords: ['binary to text', 'text to binary', 'binary translator', 'binary decoder', 'binary code generator', 'it-tools alternative'],
   searchableText: 'binary to text converter text to binary 8 bit ascii code translate decode 010101',
   version: '1.0.0',

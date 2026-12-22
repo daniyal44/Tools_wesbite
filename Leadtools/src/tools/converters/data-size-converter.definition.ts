@@ -7,7 +7,7 @@ export const dataSizeConverterDefinition: ToolDefinition = {
   shortDescription: 'Convert between bytes, KB, MB, GB, TB, and more.',
   longDescription: 'Easily convert computer data sizes between bits, bytes, Kilobytes, Megabytes, Gigabytes, Terabytes, and Petabytes. Supports both decimal (SI: 1000) and binary (IEC: 1024) standards.',
   category: 'converters',
-  icon: '@/icons/converters/data-size-converter.svg',
+  icon: '/icons/converters/data-size-converter.svg',
   keywords: ['data', 'size', 'converter', 'byte', 'kb', 'mb', 'gb', 'tb', 'binary', 'decimal'],
   searchableText: 'data size converter byte bit kilobyte megabyte gigabyte terabyte petabyte binary decimal',
   version: '1.0.0',

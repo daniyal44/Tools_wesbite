@@ -7,7 +7,7 @@ export const alarmClockTimerDefinition: ToolDefinition = {
   shortDescription: 'Free browser alarm clock with custom chimes, countdown focus timer, and precision split stopwatch.',
   longDescription: 'Manage your focus and schedule with a versatile web-based digital clock. Set custom alarms with synthetic audio chimes, run productivity countdown timers with quick presets, and measure lap times with a millisecond precision stopwatch.',
   category: 'date-time',
-  icon: '@/icons/date-time/alarm-clock-timer.svg',
+  icon: '/icons/date-time/alarm-clock-timer.svg',
   keywords: ['online alarm clock', 'countdown timer', 'stopwatch online', 'alarm tool', 'web timer', 'lap timer'],
   searchableText: 'online alarm clock countdown timer stopwatch web timer chime audio split laps focus productivity free',
   version: '1.0.0',

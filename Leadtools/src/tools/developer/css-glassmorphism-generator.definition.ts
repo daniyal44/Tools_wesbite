@@ -7,7 +7,7 @@ export const cssGlassmorphismGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate modern frosted glass CSS UI effects with backdrop-blur and border transparency.',
   longDescription: 'Design trendy frosted glass UI elements. Adjust backdrop blur intensity, background transparency, saturation boost, and border highlights in real time against vibrant multi-colored gradient backgrounds. Copy pure CSS in one click.',
   category: 'developer',
-  icon: '@/icons/developer/css-glassmorphism-generator.svg',
+  icon: '/icons/developer/css-glassmorphism-generator.svg',
   keywords: ['glassmorphism generator', 'frosted glass css', 'backdrop blur css', 'glass ui generator', 'it-tools alternative'],
   searchableText: 'css glassmorphism generator create frosted glass backdrop blur transparency border glass ui',
   version: '1.0.0',

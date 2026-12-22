@@ -7,7 +7,7 @@ export const videoTrimmerDefinition: ToolDefinition = {
   shortDescription: 'Cut and trim video clips online directly in your browser with interactive start/end scrubbers.',
   longDescription: 'Easily slice and extract video highlights from MP4, WebM, and MOV files. Select custom start and end timestamps, preview the trimmed region in real time, and download the exported clip with 100% private client-side processing.',
   category: 'video',
-  icon: '@/icons/video/video-trimmer.svg',
+  icon: '/icons/video/video-trimmer.svg',
   keywords: ['video trimmer', 'cut video online', 'trim video without upload', 'free video cutter', 'split video clip'],
   searchableText: 'video trimmer cut video slice video clip mp4 webm start end timestamp timeline preview client side no upload',
   version: '1.0.0',

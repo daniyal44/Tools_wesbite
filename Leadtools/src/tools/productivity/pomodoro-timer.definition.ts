@@ -8,7 +8,7 @@ export const pomodoroTimerDefinition: ToolDefinition = {
   longDescription:
     'A clean, distraction-free Pomodoro timer to boost focus and beat procrastination. Work in focused intervals (default 25 minutes) separated by short breaks, with a longer break after a set number of rounds. Durations are fully customizable, a soft chime signals each phase change, the tab title shows your countdown, and the drift-free timer stays accurate even in a background tab — all running privately in your browser.',
   category: 'productivity',
-  icon: '@/icons/productivity/pomodoro-timer.svg',
+  icon: '/icons/productivity/pomodoro-timer.svg',
   keywords: ['pomodoro timer', 'focus timer', 'productivity timer', 'study timer', 'work timer', 'tomato timer', 'pomodoro technique', '25 minute timer'],
   searchableText: 'pomodoro timer focus productivity study work break cycle technique 25 minute tomato',
   version: '1.0.0',

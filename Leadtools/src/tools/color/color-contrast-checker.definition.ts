@@ -8,7 +8,7 @@ export const colorContrastCheckerDefinition: ToolDefinition = {
   longDescription:
     'Check whether your text and background colors meet WCAG 2.1 accessibility contrast requirements. Enter any two hex colors (or pick them visually) to get the exact contrast ratio and instant pass/fail results for AA and AAA levels at both normal and large text sizes, with a live preview of the color pairing. Essential for accessible, readable web design — computed entirely in your browser.',
   category: 'color',
-  icon: '@/icons/color/color-contrast-checker.svg',
+  icon: '/icons/color/color-contrast-checker.svg',
   keywords: ['color contrast checker', 'wcag contrast', 'accessibility contrast', 'contrast ratio', 'aa aaa contrast', 'a11y color', 'text contrast'],
   searchableText: 'color contrast checker wcag accessibility ratio aa aaa text background a11y readable',
   version: '1.0.0',

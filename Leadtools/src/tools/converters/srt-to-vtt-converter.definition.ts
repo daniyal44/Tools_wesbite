@@ -7,7 +7,7 @@ export const srtToVttConverterDefinition: ToolDefinition = {
   shortDescription: 'Convert video subtitle files between SubRip (.srt) and WebVTT (.vtt) formats online.',
   longDescription: 'Easily convert subtitle caption files for HTML5 video players, YouTube, and Vimeo. Converts SubRip comma timestamps (00:01:20,500) to WebVTT period timestamps (00:01:20.500) and vice versa with automatic WEBVTT header management and file download.',
   category: 'converters',
-  icon: '@/icons/converters/srt-to-vtt-converter.svg',
+  icon: '/icons/converters/srt-to-vtt-converter.svg',
   keywords: ['srt to vtt', 'vtt to srt', 'subtitle converter', 'webvtt converter', 'caption converter', 'it-tools alternative'],
   searchableText: 'srt to vtt converter subtitle captions webvtt video timestamp vtt to srt download',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const urlCleanerDefinition: ToolDefinition = {
   shortDescription: 'Remove UTM tags, tracking parameters, fbclid, and click IDs from web links.',
   longDescription: 'Clean and sanitize messy, cluttered web URLs. Instantly strips tracking queries and spy parameters including utm_source, utm_medium, utm_campaign, utm_content, utm_term, fbclid, gclid, mc_eid, igshid, msclkid, ref, and affiliate tokens. Supports batch cleaning of multiple links simultaneously, canonical URL normalization, and privacy protection.',
   category: 'seo',
-  icon: '@/icons/seo/url-cleaner.svg',
+  icon: '/icons/seo/url-cleaner.svg',
   keywords: ['url cleaner', 'remove utm parameters', 'clean url online', 'strip tracking tokens', 'fbclid remover', 'gclid cleaner', 'privacy url normalizer'],
   searchableText: 'url cleaner remove utm tracking fbclid gclid parameters affiliate strip clean sanitize link privacy batch',
   version: '1.0.0',

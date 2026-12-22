@@ -7,7 +7,7 @@ export const youtubeSummarizerDefinition: ToolDefinition = {
   shortDescription: 'Summarize YouTube video transcripts and notes into structured key takeaways and action items.',
   longDescription: 'Turn long YouTube videos and transcript notes into concise executive summaries, actionable key bullet points, and practical action checklists. Works 100% client-side with complete privacy.',
   category: 'ai',
-  icon: '@/icons/ai/youtube-summarizer.svg',
+  icon: '/icons/ai/youtube-summarizer.svg',
   keywords: ['youtube summarizer', 'video summary generator', 'youtube transcript summarizer', 'video notes maker', 'free youtube ai summary'],
   searchableText: 'youtube video summarizer transcript summary notes takeaways action items ai markdown client side free private',
   version: '1.0.0',

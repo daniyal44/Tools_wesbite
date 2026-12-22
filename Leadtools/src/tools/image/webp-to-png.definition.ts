@@ -8,7 +8,7 @@ export const webpToPngDefinition: ToolDefinition = {
   longDescription:
     'Convert WebP images into universally supported PNG files while preserving transparency. Perfect when an app or platform does not accept WebP. Batch conversion is supported and everything runs locally in your browser.',
   category: 'image',
-  icon: '@/icons/image/webp-to-png.svg',
+  icon: '/icons/image/webp-to-png.svg',
   keywords: ['webp to png', 'convert webp to png', 'image converter', 'webp decoder', 'batch webp to png'],
   searchableText: 'webp to png converter image convert transparency batch compatibility',
   version: '1.0.0',

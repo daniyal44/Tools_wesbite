@@ -8,7 +8,7 @@ export const countdownTimerDefinition: ToolDefinition = {
   longDescription:
     'Count down to any event — a product launch, holiday, birthday, deadline, or the New Year. Pick a target date and time (or use a quick preset) and watch a live days / hours / minutes / seconds countdown update every second. Once the moment arrives, it flips to show the time elapsed since. Runs entirely in your browser with no sign-up.',
   category: 'date-time',
-  icon: '@/icons/date-time/countdown-timer.svg',
+  icon: '/icons/date-time/countdown-timer.svg',
   keywords: ['countdown timer', 'event countdown', 'days until', 'countdown clock', 'new year countdown', 'time until', 'date countdown'],
   searchableText: 'countdown timer event days until clock new year deadline birthday time until date',
   version: '1.0.0',

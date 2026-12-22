@@ -8,7 +8,7 @@ export const bulkTextCaseConverterDefinition: ToolDefinition = {
   longDescription:
     'Convert text case in bulk for free. Paste a column of names, headlines, keywords or code identifiers and transform every line simultaneously — uppercase, lowercase, title case, sentence case, camelCase, snake_case, kebab-case or CONSTANT_CASE. Lines can be deduplicated, trimmed and sorted before export, and the result can be copied or downloaded as a .txt file. Everything runs locally in your browser.',
   category: 'text',
-  icon: '@/icons/text/bulk-text-case-converter.svg',
+  icon: '/icons/text/bulk-text-case-converter.svg',
   keywords: [
     'bulk text case converter',
     'batch case converter',

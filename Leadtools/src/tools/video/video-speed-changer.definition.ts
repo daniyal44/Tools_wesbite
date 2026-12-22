@@ -7,7 +7,7 @@ export const videoSpeedChangerDefinition: ToolDefinition = {
   shortDescription: 'Speed up or slow down videos from 0.25x to 4x playback rates with pure client-side processing.',
   longDescription: 'Change video speed online to make slow-motion clips or timelapse fast-forward videos. Supports 0.25x to 4x playback rates with pure client-side processing and instant export.',
   category: 'video',
-  icon: '@/icons/video/video-speed-changer.svg',
+  icon: '/icons/video/video-speed-changer.svg',
   keywords: ['video speed changer', 'speed up video online', 'slow motion video', 'ezgif speed', 'timelapse maker'],
   searchableText: 'video speed changer slow motion fast motion 2x speed 0.5x speed timelapse mp4 webm ezgif',
   version: '1.0.0',

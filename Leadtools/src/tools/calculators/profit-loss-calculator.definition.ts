@@ -7,7 +7,7 @@ export const profitLossCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate net profit margin, operating profit, and break-even sales unit volume for businesses.',
   longDescription: 'Comprehensive business financial planning calculator. Computes gross profit, operating margin, EBITDA, net profit, and break-even unit threshold with interactive waterfall revenue allocation breakdowns.',
   category: 'business',
-  icon: '@/icons/calculators/profit-loss-calculator.svg',
+  icon: '/icons/business/profit-loss-calculator.svg',
   keywords: ['profit and loss calculator', 'p&l calculator', 'break even calculator', 'net profit margin', 'operating margin', 'business profit calculator'],
   searchableText: 'profit and loss calculator pnl break even analysis cogs operating expenses ebitda net profit margin revenue business financials',
   version: '1.0.0',

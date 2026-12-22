@@ -8,7 +8,7 @@ export const cssClampGeneratorDefinition: ToolDefinition = {
   longDescription:
     'Create fluid, responsive typography without media queries. Set your minimum and maximum viewport widths and font sizes, and this tool generates the exact CSS clamp() value that scales linearly between them. Includes a live preview that resizes with your own browser window and shows the computed size at each breakpoint. Great for modern, maintainable responsive design — generated entirely in your browser.',
   category: 'developer',
-  icon: '@/icons/developer/css-clamp-generator.svg',
+  icon: '/icons/developer/css-clamp-generator.svg',
   keywords: ['css clamp generator', 'fluid typography', 'responsive font size', 'clamp calculator', 'fluid type scale', 'css vw font', 'responsive type'],
   searchableText: 'css clamp generator fluid typography responsive font size viewport vw rem calculator type scale',
   version: '1.0.0',

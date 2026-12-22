@@ -7,7 +7,7 @@ export const compoundInterestCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate investment growth, future value, and compounding interest with monthly contributions.',
   longDescription: 'Forecast the exponential growth of your wealth and investment portfolio over time. See the power of compound interest with regular monthly deposits, adjustable compounding intervals, and annual accumulation schedules.',
   category: 'calculators',
-  icon: '@/icons/calculators/compound-interest-calculator.svg',
+  icon: '/icons/calculators/compound-interest-calculator.svg',
   keywords: ['compound interest calculator', 'investment calculator', 'future value', 'wealth growth', 'daily compounding', 'calcprotool'],
   searchableText: 'compound interest calculator calculate investment growth future value monthly contribution wealth',
   version: '1.0.0',

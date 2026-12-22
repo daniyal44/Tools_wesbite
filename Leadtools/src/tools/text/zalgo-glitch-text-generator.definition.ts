@@ -7,7 +7,7 @@ export const zalgoGlitchTextGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate eerie glitch, corrupted, and cursed Zalgo text with chaos controls.',
   longDescription: 'Corrupt words into terrifying, creepy, and glitchy Zalgo text using stacked Unicode combining diacritical marks. Features customizable corruption height, chaos intensity sliders, and toggles for glitching above, through, and below letters for Discord, gaming bios, and horror roleplay.',
   category: 'text',
-  icon: '@/icons/text/zalgo-glitch-text-generator.svg',
+  icon: '/icons/text/zalgo-glitch-text-generator.svg',
   keywords: ['zalgo text generator', 'glitch text generator', 'cursed text', 'corrupted text', 'creepy font generator', 'scary text', 'void text'],
   searchableText: 'zalgo text generator glitch cursed corrupted creepy scary diacritics unicode void chaos horror discord steam bio',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const aeoAnswerReadinessDefinition: ToolDefinition = {
   shortDescription: 'Score how well a drafted answer is set up to be used as a direct, citation-ready response.',
   longDescription: 'Paste a draft answer and the tool evaluates how clearly it states the answer, how compact it is, whether it defines the main terms, and whether it stays on topic. The read is based on the text you provide, so it is a drafting aid for answer-style content rather than a prediction of any search engine or AI system.',
   category: 'aeo_tools',
-  icon: '@/icons/aeo_tools/aeo-answer-readiness.svg',
+  icon: '/icons/aeo_tools/aeo-answer-readiness.svg',
   keywords: ['aeo answer readiness', 'answer engine optimization checker', 'direct answer scorer', 'voice search answer draft'],
   searchableText: 'aeo answer readiness checker answer engine optimization direct answer scorer voice search answer draft answer optimization',
   version: '1.0.0',

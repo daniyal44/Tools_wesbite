@@ -7,7 +7,7 @@ export const cssFlexboxPlaygroundDefinition: ToolDefinition = {
   shortDescription: 'Interactive visual flexbox playground with real-time CSS and Tailwind code generation.',
   longDescription: 'Master and prototype CSS flexbox layouts visually. Configure flex-direction, justify-content, align-items, flex-wrap, gaps, and individual item flex-grow properties with interactive previews and export both Vanilla CSS and Tailwind classes.',
   category: 'developer',
-  icon: '@/icons/developer/css-flexbox-playground.svg',
+  icon: '/icons/developer/css-flexbox-playground.svg',
   keywords: ['css flexbox', 'flexbox playground', 'flex generator', 'css layout tool', 'tailwind flexbox', 'justify-content', 'align-items'],
   searchableText: 'css flexbox playground generator visual flex direction justify content align items flex wrap gap tailwind classes',
   version: '1.0.0',

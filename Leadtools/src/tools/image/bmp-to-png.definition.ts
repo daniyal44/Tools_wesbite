@@ -7,7 +7,7 @@ export const bmpToPngDefinition: ToolDefinition = {
   shortDescription: 'Convert bitmap BMP images into compressed PNG format with transparency preservation.',
   longDescription: 'Convert uncompressed Windows Bitmap (BMP) images into high-compression, web-friendly PNG format. Drastically reduce file sizes while preserving original pixel clarity with 100% private in-browser processing.',
   category: 'image',
-  icon: '@/icons/image/bmp-to-png.svg',
+  icon: '/icons/image/bmp-to-png.svg',
   keywords: ['bmp to png', 'ezgif bmp to png', 'convert bmp to png', 'bitmap to png', 'free bmp converter'],
   searchableText: 'bmp to png convert bitmap to png images offline fast client side free ezgif',
   version: '1.0.0',

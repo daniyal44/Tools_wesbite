@@ -8,7 +8,7 @@ export const rtlTextFormatterDefinition: ToolDefinition = {
   longDescription:
     'Add right-to-left marks, isolate Latin words and numbers, and wrap text in an RTL embedding so phone numbers, URLs and parentheses stay in the right place. Useful for plain-text email, chat fields, subtitles and CMS forms that cannot set a direction attribute. The output can show every invisible mark so you can verify it.',
   category: 'translation',
-  icon: '@/icons/translation/rtl-text-formatter.svg',
+  icon: '/icons/translation/rtl-text-formatter.svg',
   keywords: ['rtl text', 'right to left formatter', 'bidi marks', 'arabic text direction', 'urdu text formatter'],
   searchableText: 'rtl right to left formatter arabic urdu hebrew bidi unicode marks rlm lri embedding text direction',
   version: '1.0.0',

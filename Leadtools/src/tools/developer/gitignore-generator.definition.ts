@@ -8,7 +8,7 @@ export const gitignoreGeneratorDefinition: ToolDefinition = {
   longDescription:
     'Select the stacks and tools your project uses to produce a commented .gitignore file covering dependencies, build output, caches, editor folders, operating-system files and environment secrets. Every rule is printed in the output so you can delete anything your repository needs to track, then copy or download the file.',
   category: 'developer',
-  icon: '@/icons/developer/gitignore-generator.svg',
+  icon: '/icons/developer/gitignore-generator.svg',
   keywords: ['gitignore generator', 'create gitignore', 'node gitignore', 'python gitignore', 'git ignore file'],
   searchableText: 'gitignore generator create ignore file node nextjs python java go rust dotnet editors secrets os',
   version: '1.0.0',

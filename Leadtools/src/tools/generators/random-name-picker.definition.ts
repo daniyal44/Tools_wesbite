@@ -8,7 +8,7 @@ export const randomNamePickerDefinition: ToolDefinition = {
   longDescription:
     'Add any list of names or options and spin the wheel to pick a fair random winner. The wheel uses the browser cryptographic random number generator, shows a history of past winners, and can remove the winner automatically for giveaways, classroom picks, team selections, or games. Everything runs in your browser.',
   category: 'generators',
-  icon: '@/icons/generators/random-name-picker.svg',
+  icon: '/icons/generators/random-name-picker.svg',
   keywords: ['random name picker', 'wheel of names', 'name picker', 'wheel spinner', 'random picker', 'pick a random name', 'giveaway picker'],
   searchableText:
     'random name picker wheel of names spinner pick a name giveaway winner classroom selector choose random from list',

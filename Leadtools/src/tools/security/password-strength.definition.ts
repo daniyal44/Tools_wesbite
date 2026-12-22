@@ -7,7 +7,7 @@ export const passwordStrengthDefinition: ToolDefinition = {
   shortDescription: 'Test the strength and security of your passwords.',
   longDescription: 'Analyze your password for strength and vulnerability. Get instant feedback on entropy, complexity, crack time estimates, and actionable tips for improvement. All analysis is performed locally in your browser for maximum security.',
   category: 'security',
-  icon: '@/icons/security/password-strength.svg',
+  icon: '/icons/security/password-strength.svg',
   keywords: ['password strength', 'password checker', 'security test', 'entropy calculator'],
   searchableText: 'test password strength checker security entropy crack time estimates locally browser',
   version: '1.0.0',

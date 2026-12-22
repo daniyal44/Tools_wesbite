@@ -7,7 +7,7 @@ export const colorPaletteExtractorDefinition: ToolDefinition = {
   shortDescription: 'Extract dominant color palettes and hex codes from any photo or graphic.',
   longDescription: 'Extract beautiful color palettes directly from your images using client-side Canvas pixel quantization. Identifies dominant, accent, and complementary shades with exact HEX, RGB, and percentage dominance. Copy single hex codes or export the entire palette as CSS variables, Tailwind tokens, or JSON. Private and secure: image files stay local in your browser.',
   category: 'color',
-  icon: '@/icons/color/color-palette-extractor.svg',
+  icon: '/icons/color/color-palette-extractor.svg',
   keywords: ['color palette extractor', 'extract colors from image', 'image color picker', 'palette generator from photo', 'dominant color finder', 'photo to color palette'],
   searchableText: 'color palette extractor extract colors image photo dominant hex rgb css variables tailwind tokens swatch canvas',
   version: '1.0.0',

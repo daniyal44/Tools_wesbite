@@ -246,7 +246,7 @@ const EXPLICIT = {
   'protect-pdf': 'shield-check',
   'pdf-metadata-editor': 'file-cog',
   'compress-pdf': 'minimize-2',
-  'text-to-pdf': 'file-text',
+  'text-to-pdf': 'file-output',
   'word-counter': 'whole-word',
   'case-converter': 'case-sensitive',
   'text-diff': 'file-diff',
@@ -817,14 +817,20 @@ async function nodesToSvg(iconName, nodes) {
   return `<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="${STROKE}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-icon="${iconName}">\n${inner}\n</svg>\n`;
 }
 
-async function readLucideSvg(name) {
+async function readLucideSvg(name, depth = 0, originalName = name) {
+  if (depth > 5) throw new Error(`Too many re-exports for lucide icon "${name}"`);
   const file = path.join(LUCIDE_DIR, `${name}.mjs`);
   const source = await readFile(file, 'utf8');
+  // Some icons are aliases that re-export another icon file. Preserve the
+  // originally requested name so distinct aliases do not collapse into
+  // identical SVG content (which would trip the unique-icon validation).
+  const reexport = /export\s*\{\s*default\s*\}\s*from\s*['"]\.\/([^'"]+)\.mjs['"]/.exec(source);
+  if (reexport) return readLucideSvg(reexport[1], depth + 1, originalName);
   const match = /const __iconData = (\{[\s\S]*?\});\s*\n/.exec(source);
   if (!match) throw new Error(`Could not parse lucide icon data for "${name}"`);
   const data = new Function(`return (${match[1]});`)();
   if (!data || !Array.isArray(data.node)) throw new Error(`Invalid lucide icon data for "${name}"`);
-  return nodesToSvg(name, data.node);
+  return nodesToSvg(originalName, data.node);
 }
 
 async function main() {
@@ -856,6 +862,8 @@ async function main() {
       reservedIcons.add(preferred);
     }
   }
+  // Reserve explicit icons up front so later (non-reserved) tools never steal them.
+  for (const iconName of reservedIcons) used.add(iconName);
 
   const pickUnused = (candidates) => {
     for (const name of candidates) {

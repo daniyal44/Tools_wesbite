@@ -7,7 +7,7 @@ export const cssBorderRadiusGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Design organic blob shapes and 8-point fancy border-radius curves with interactive sliders.',
   longDescription: 'Interactive 8-point CSS border-radius and blob shape generator. Adjust horizontal and vertical radius percentage axes, test morphing animations, pick gradients, and copy production-ready CSS border-radius properties.',
   category: 'developer',
-  icon: '@/icons/developer/css-border-radius-generator.svg',
+  icon: '/icons/developer/css-border-radius-generator.svg',
   keywords: ['css border radius', 'blob generator', '8 point border radius', 'css shape generator', 'organic shapes', 'fancy border radius'],
   searchableText: 'css border radius generator blob organic 8-point horizontal vertical morphing animation curve shape modern frontend',
   version: '1.0.0',

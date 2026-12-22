@@ -7,7 +7,7 @@ export const dateDifferenceCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate exact days, weeks, months, and business days between any two dates.',
   longDescription: 'Find the exact span of time between two dates. Calculate total calendar days, working business days (excluding weekends), full weeks, months, and hours. Perfect for project deadlines, contract durations, and countdowns.',
   category: 'date-time',
-  icon: '@/icons/calculators/date-difference-calculator.svg',
+  icon: '/icons/date-time/date-difference-calculator.svg',
   keywords: ['date difference calculator', 'days between dates', 'business days calculator', 'work days calculator', 'time between dates', 'calcprotool alternative'],
   searchableText: 'date difference calculator calculate days between two dates business work days weeks duration',
   version: '1.0.0',

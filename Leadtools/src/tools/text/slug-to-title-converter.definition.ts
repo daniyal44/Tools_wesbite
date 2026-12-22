@@ -7,7 +7,7 @@ export const slugToTitleConverterDefinition: ToolDefinition = {
   shortDescription: 'Convert URL slugs, snake_case, and kebab-case into clean, grammatical titles.',
   longDescription: 'Turn hyphenated URL slugs, file names, snake_case identifiers, and camelCase strings into clean AP Title Case, Chicago Title Case, sentence case, and start case. Corrects articles, prepositions, and acronyms automatically.',
   category: 'text',
-  icon: '@/icons/text/slug-to-title-converter.svg',
+  icon: '/icons/text/slug-to-title-converter.svg',
   keywords: ['slug to title', 'kebab case to title', 'url to heading', 'title case converter', 'slug decoder'],
   searchableText: 'slug to title converter kebab case snake case camel case ap title case headline url file name client side free',
   version: '1.0.0',

@@ -8,7 +8,7 @@ export const passportPhotoMakerDefinition: ToolDefinition = {
   longDescription:
     'Make a passport or visa size photo from any picture. Choose a preset for India, US, Schengen/UK, UAE, or China, adjust the zoom and position, and download a correctly sized JPEG at 300 DPI pixel dimensions. The crop runs only in your browser, so your photo is never uploaded. Always check the current photo rules of the office or embassy that will receive the photo.',
   category: 'image',
-  icon: '@/icons/image/passport-photo-maker.svg',
+  icon: '/icons/image/passport-photo-maker.svg',
   keywords: ['passport photo maker', 'passport size photo', 'visa photo maker', 'passport photo online', '35x45 photo', '2x2 photo'],
   searchableText: 'passport photo maker size photo visa crop resize india us schengen uk uae china 35x45 2x2 online',
   version: '1.0.0',

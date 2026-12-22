@@ -7,7 +7,7 @@ export const cropVideoDefinition: ToolDefinition = {
   shortDescription: 'Crop video aspect ratios to 1:1, 16:9, 9:16 (TikTok / Reels), 4:3, or custom bounding box.',
   longDescription: 'Crop MP4, WebM, and MOV video clips online. Select popular social media aspect ratios (1:1 Instagram, 9:16 TikTok/Reels, 16:9 YouTube) or specify custom dimensions with 100% private in-browser processing.',
   category: 'video',
-  icon: '@/icons/video/crop-video.svg',
+  icon: '/icons/video/crop-video.svg',
   keywords: ['crop video', 'ezgif crop video', 'crop mp4', 'crop video online', 'resize video dimensions', 'tiktok video crop'],
   searchableText: 'crop video ezgif aspect ratio 1:1 9:16 16:9 tiktok instagram reels mp4 webm client side free',
   version: '1.0.0',

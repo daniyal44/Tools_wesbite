@@ -7,7 +7,7 @@ export const aiSqlRegexGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Convert plain English requirements into production SQL queries and regular expression patterns.',
   longDescription: 'Turn plain natural language instructions into optimized SQL queries (PostgreSQL, MySQL, SQLite) with JOINs, aggregations, and window functions, or generate regex expressions with syntax explanations and matching flags.',
   category: 'ai',
-  icon: '@/icons/ai/ai-sql-regex-generator.svg',
+  icon: '/icons/ai/ai-sql-regex-generator.svg',
   keywords: ['ai sql generator', 'text to sql', 'regex ai generator', 'plain english to sql', 'regex builder'],
   searchableText: 'ai sql regex generator text to sql natural language postgresql mysql sqlite regular expressions flags tokens client side',
   version: '1.0.0',

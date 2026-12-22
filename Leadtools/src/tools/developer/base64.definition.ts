@@ -7,7 +7,7 @@ export const base64Definition: ToolDefinition = {
   shortDescription: 'Encode and decode Base64 strings.',
   longDescription: 'Easily convert text to Base64 format and vice versa. Supports URL-safe Base64 encoding.',
   category: 'developer',
-  icon: '@/icons/developer/base64.svg',
+  icon: '/icons/developer/base64.svg',
   keywords: ['base64', 'encoder', 'decoder', 'url safe'],
   searchableText: 'base64 encoder decoder encode decode text url safe',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const imageCropperDefinition: ToolDefinition = {
   shortDescription: 'Crop images online using HTML5 canvas with square, 16:9, and custom aspect ratios.',
   longDescription: 'Crop JPG, PNG, and WebP images directly inside your browser. Select preset aspect ratios like 1:1 Square (Instagram / Profile avatar), 16:9 Landscape, 4:3, or Freeform crop with pixel dimensions and download the cropped image without uploading files to remote servers.',
   category: 'image',
-  icon: '@/icons/image/image-cropper.svg',
+  icon: '/icons/image/image-cropper.svg',
   keywords: ['image cropper', 'crop image online', 'photo cropper', 'square crop', 'avatar cropper', 'squoosh alternative', 'tinywow alternative'],
   searchableText: 'image cropper crop photo canvas aspect ratio square 16:9 4:3 avatar cut image',
   version: '1.0.0',

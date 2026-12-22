@@ -7,7 +7,7 @@ export const redirectCheckerDefinition: ToolDefinition = {
   shortDescription: 'Follow a URL through its redirects and show the final destination, status codes, and chain length.',
   longDescription: 'Enter a URL and inspect the redirect path it takes, if any. The tool reports each step, the HTTP status, and the final URL so you can spot redirect chains, wrong canonical targets, and mismatched www or trailing-slash variants. Requests go to the live URLs you enter, so only check links you expect to inspect.',
   category: 'website_auditing',
-  icon: '@/icons/website_auditing/redirect-checker.svg',
+  icon: '/icons/website_auditing/redirect-checker.svg',
   keywords: ['redirect checker', 'http redirect trace', 'redirect chain inspector', 'url redirect test'],
   searchableText: 'redirect checker http redirect trace redirect chain inspector url redirect test final destination',
   version: '1.0.0',

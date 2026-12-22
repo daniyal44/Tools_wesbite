@@ -7,7 +7,7 @@ export const aiPromptGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Engineer photorealistic prompts for Midjourney v6, DALL-E 3, Stable Diffusion, Flux, and ChatGPT.',
   longDescription: 'Craft studio-grade generative prompts with instant artistic styles, lighting models, camera lens presets, aspect ratios, and render parameters. Perfect for Midjourney, Flux.1, DALL-E 3, and Stable Diffusion.',
   category: 'ai',
-  icon: '@/icons/ai/ai-prompt-generator.svg',
+  icon: '/icons/ai/ai-prompt-generator.svg',
   keywords: ['ai prompt generator', 'midjourney prompt builder', 'flux prompt maker', 'dall e 3 prompt generator', 'stable diffusion prompt generator'],
   searchableText: 'ai prompt generator midjourney styler prompt engineering photorealistic flux dall-e 3 camera lens lighting aspect ratio render engine',
   version: '1.0.0',

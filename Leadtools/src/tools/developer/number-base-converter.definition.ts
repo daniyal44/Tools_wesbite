@@ -8,7 +8,7 @@ export const numberBaseConverterDefinition: ToolDefinition = {
   longDescription:
     'Instantly convert integers between binary (base 2), octal (base 8), decimal (base 10), hexadecimal (base 16), and any custom base from 2 to 36. Handles arbitrarily large whole numbers with exact BigInt precision, accepts 0x / 0b / 0o prefixes, and lets you copy any result with one click — all processed privately in your browser.',
   category: 'developer',
-  icon: '@/icons/developer/number-base-converter.svg',
+  icon: '/icons/developer/number-base-converter.svg',
   keywords: ['number base converter', 'binary', 'octal', 'decimal', 'hexadecimal', 'hex', 'radix', 'base 2', 'base 16', 'bin to hex', 'dec to bin'],
   searchableText: 'number base converter binary octal decimal hexadecimal hex radix base conversion bigint',
   version: '1.0.0',

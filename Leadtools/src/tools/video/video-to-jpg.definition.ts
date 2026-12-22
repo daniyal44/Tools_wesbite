@@ -7,7 +7,7 @@ export const videoToJpgDefinition: ToolDefinition = {
   shortDescription: 'Convert MP4, WebM, and MOV video clips into high-quality JPEG photos with custom frame rates and ZIP download.',
   longDescription: 'Turn videos into sharp JPG pictures in your browser. Extract individual scenes, high-resolution action snapshots, or batch extract image sequences at custom frame intervals (0.1s to 10s). Includes interactive timeline, JPG quality control (50%-100%), and 1-click batch ZIP download with 100% client-side privacy.',
   category: 'video',
-  icon: '@/icons/video/video-to-jpg.svg',
+  icon: '/icons/video/video-to-jpg.svg',
   keywords: ['video to jpg', 'video to jpeg', 'convert video to jpg', 'extract jpg from video', 'mp4 to jpg', 'webm to jpg', 'save video as pictures'],
   searchableText: 'video to jpg convert video to jpeg mp4 to jpg webm mov extract pictures frames snapshot client side zip download',
   version: '1.0.0',

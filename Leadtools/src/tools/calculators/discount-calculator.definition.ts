@@ -7,7 +7,7 @@ export const discountCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate sale savings, promo code discounts, and final price with tax.',
   longDescription: 'Find out exactly how much you save on clearance sales, Black Friday promos, and retail purchases. Enter original price, percentage off, extra promo coupons, and optional sales tax to see your total money saved and final price.',
   category: 'calculators',
-  icon: '@/icons/calculators/discount-calculator.svg',
+  icon: '/icons/calculators/discount-calculator.svg',
   keywords: ['discount calculator', 'sale price calculator', 'percentage off calculator', 'promo code savings', 'markdown calculator', 'calcprotool alternative'],
   searchableText: 'discount calculator calculate sale price percentage off promo coupon savings markdown',
   version: '1.0.0',

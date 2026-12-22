@@ -7,7 +7,7 @@ export const wordCounterDefinition: ToolDefinition = {
   shortDescription: 'Count words, characters, sentences, and more.',
   longDescription: 'Real-time word, character, sentence, and paragraph counting with reading and speaking time estimates.',
   category: 'text',
-  icon: '@/icons/text/word-counter.svg',
+  icon: '/icons/text/word-counter.svg',
   keywords: ['word count', 'character count', 'reading time'],
   searchableText: 'word counter character counter reading time',
   version: '1.0.0',

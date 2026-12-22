@@ -8,7 +8,7 @@ export const headingStructureAnalyzerDefinition: ToolDefinition = {
   longDescription:
     'Paste page HTML or Markdown and get a heading outline with per-level counts. The analyzer flags a missing or duplicated H1, skipped heading levels, empty headings, repeated heading text and overly long headings — the structural issues that make a page harder for screen readers and crawlers to follow. Parsing happens in your browser.',
   category: 'seo',
-  icon: '@/icons/seo/heading-structure-analyzer.svg',
+  icon: '/icons/seo/heading-structure-analyzer.svg',
   keywords: ['heading analyzer', 'h1 checker', 'heading structure', 'heading hierarchy checker', 'seo heading audit'],
   searchableText: 'heading structure analyzer h1 h2 h3 hierarchy outline skipped levels accessibility seo html markdown',
   version: '1.0.0',

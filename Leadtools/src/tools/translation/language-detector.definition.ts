@@ -8,7 +8,7 @@ export const languageDetectorDefinition: ToolDefinition = {
   longDescription:
     'Paste text in Arabic, Urdu, Hindi, Chinese, Japanese, English, Spanish, French, German, Portuguese and more to get an estimated language with the writing systems and word signals behind it. Detection runs entirely in this browser tab using Unicode scripts and language-specific function words.',
   category: 'translation',
-  icon: '@/icons/translation/language-detector.svg',
+  icon: '/icons/translation/language-detector.svg',
   keywords: ['language detector', 'detect language', 'what language is this', 'script detector', 'urdu arabic detector'],
   searchableText: 'language detector identify language script unicode arabic urdu hindi chinese japanese spanish french german portuguese offline',
   version: '1.0.0',

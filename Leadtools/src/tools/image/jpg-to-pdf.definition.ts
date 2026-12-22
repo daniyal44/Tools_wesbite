@@ -7,7 +7,7 @@ export const jpgToPdfDefinition: ToolDefinition = {
   shortDescription: 'Convert JPG / JPEG photos into high-quality PDF documents with custom page sizing.',
   longDescription: 'Convert single or multiple JPG images into a single printable PDF document online. Set page margins, orientation (Portrait/Landscape), and A4 / Letter page sizing with zero server uploads.',
   category: 'image',
-  icon: '@/icons/image/jpg-to-pdf.svg',
+  icon: '/icons/image/jpg-to-pdf.svg',
   keywords: ['jpg to pdf', 'ezgif jpg to pdf', 'convert jpg to pdf', 'jpeg to pdf', 'images to pdf online', 'combine jpg to pdf'],
   searchableText: 'jpg to pdf convert jpeg to pdf combine multiple photos document a4 letter client side free ezgif',
   version: '1.0.0',

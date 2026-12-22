@@ -7,7 +7,7 @@ export const resumeCvBuilderDefinition: ToolDefinition = {
   shortDescription: 'Build professional ATS-friendly resumes and CVs with instant Letter/A4 live preview and PDF/DOC export.',
   longDescription: 'Design job-winning resumes and curriculum vitae in minutes. Features clean ATS-compliant typography, itemized experience timelines, education credentials, skill pills, 1-click browser Print/PDF export, and Microsoft Word .doc file downloads with 100% private client-side processing.',
   category: 'business',
-  icon: '@/icons/business/resume-cv-builder.svg',
+  icon: '/icons/business/resume-cv-builder.svg',
   keywords: ['resume builder', 'cv maker', 'free resume to pdf', 'resume builder docx', 'ats resume creator', 'curriculum vitae builder'],
   searchableText: 'resume builder cv maker curriculum vitae pdf doc word ats friendly experience education job application free private',
   version: '1.0.0',

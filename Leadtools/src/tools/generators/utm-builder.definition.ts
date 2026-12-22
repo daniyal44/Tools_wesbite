@@ -7,7 +7,7 @@ export const utmBuilderDefinition: ToolDefinition = {
   shortDescription: 'Generate trackable URLs with UTM parameters.',
   longDescription: 'Create campaign URLs with UTM parameters to track your marketing campaigns in Google Analytics. Add source, medium, campaign, term, and content parameters instantly.',
   category: 'marketing',
-  icon: '@/icons/generators/utm-builder.svg',
+  icon: '/icons/marketing/utm-builder.svg',
   keywords: ['utm builder', 'url builder', 'campaign tracking', 'google analytics utm'],
   searchableText: 'utm link builder generator url tracking google analytics campaign source medium',
   version: '1.0.0',

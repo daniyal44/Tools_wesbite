@@ -8,7 +8,7 @@ export const webpToIcoDefinition: ToolDefinition = {
   longDescription:
     'Convert a WebP image into a Windows .ico file containing multiple sizes (16–256 px). Perfect for turning a modern WebP logo into a favicon or app icon. Choose which resolutions to include and download instantly — processed entirely in your browser.',
   category: 'image',
-  icon: '@/icons/image/webp-to-ico.svg',
+  icon: '/icons/image/webp-to-ico.svg',
   keywords: ['webp to ico', 'convert webp to ico', 'favicon generator', 'ico converter', 'windows icon'],
   searchableText: 'webp to ico converter favicon windows icon multi resolution',
   version: '1.0.0',

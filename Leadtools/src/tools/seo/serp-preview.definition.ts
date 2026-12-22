@@ -7,7 +7,7 @@ export const serpPreviewDefinition: ToolDefinition = {
   shortDescription: 'Preview how your page looks in Google Search results.',
   longDescription: 'Visualize your web page appearance in Google SERPs on desktop and mobile. Check title and description lengths with character counters and truncation simulation.',
   category: 'seo',
-  icon: '@/icons/seo/serp-preview.svg',
+  icon: '/icons/seo/serp-preview.svg',
   keywords: ['serp preview', 'google search preview', 'seo title check'],
   searchableText: 'preview google search results serp title description length truncation check',
   version: '1.0.0',

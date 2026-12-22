@@ -7,7 +7,7 @@ export const cryptoProfitCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate cryptocurrency returns, net profit/loss, ROI %, and exchange fees.',
   longDescription: 'Accurately determine investment gains and losses for Bitcoin, Ethereum, and altcoin trades. Input initial investment amount or coin units, buy price, sell target, and exchange maker/taker fees to see net dollar payout, percentage ROI, total fees, and exact breakeven exit prices.',
   category: 'calculators',
-  icon: '@/icons/calculators/crypto-profit-calculator.svg',
+  icon: '/icons/calculators/crypto-profit-calculator.svg',
   keywords: ['crypto profit calculator', 'bitcoin profit calculator', 'crypto roi calculator', 'crypto fee calculator', 'cryptocurrency exit price', 'breakeven calculator'],
   searchableText: 'crypto profit calculator bitcoin ethereum solana investment return roi trading fees maker taker breakeven sell target payout net profit loss',
   version: '1.0.0',

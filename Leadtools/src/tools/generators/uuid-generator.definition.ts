@@ -7,7 +7,7 @@ export const uuidGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate universally unique identifiers (UUIDs).',
   longDescription: 'Generate random v4 UUIDs for your databases, programming needs, or any scenario requiring unique identifiers. Bulk generate up to 100 UUIDs instantly.',
   category: 'generators',
-  icon: '@/icons/generators/uuid-generator.svg',
+  icon: '/icons/generators/uuid-generator.svg',
   keywords: ['uuid generator', 'guid generator', 'v4 uuid', 'unique identifier'],
   searchableText: 'generate uuid guid universally unique identifier v4 random bulk creator string',
   version: '1.0.0',

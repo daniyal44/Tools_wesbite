@@ -7,7 +7,7 @@ export const imageComparatorDefinition: ToolDefinition = {
   shortDescription: 'Compare two images side-by-side or with an interactive draggable split slider.',
   longDescription: 'Rival to VsPic. Compare edits, color grading, image compressions, and AI enhancements with an interactive before/after split slider divider, side-by-side comparison, or pixel difference blend mode. 100% private in-browser comparison.',
   category: 'image',
-  icon: '@/icons/image/image-comparator.svg',
+  icon: '/icons/image/image-comparator.svg',
   keywords: ['image comparator', 'before after slider', 'compare images', 'image comparison tool', 'vspic alternative', 'side by side image viewer'],
   searchableText: 'image comparator before after slider compare images vspic split slider side by side difference pixel comparison',
   version: '1.0.0',

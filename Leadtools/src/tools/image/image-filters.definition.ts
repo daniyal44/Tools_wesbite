@@ -7,7 +7,7 @@ export const imageFiltersDefinition: ToolDefinition = {
   shortDescription: 'Apply brightness, contrast, grayscale, sepia, invert, and blur filters with live preview.',
   longDescription: 'Turn regular photos into dramatic visuals with client-side Canvas image effects. Adjust Brightness, Contrast, Grayscale, Sepia, Hue Rotation, Invert Colors, and Blur. Compare before-and-after in real time and download full-resolution filtered PNGs.',
   category: 'image',
-  icon: '@/icons/image/image-filters.svg',
+  icon: '/icons/image/image-filters.svg',
   keywords: ['image filters', 'photo filter online', 'invert colors', 'grayscale image', 'sepia filter', 'photo studio', 'photopea alternative', 'vspic alternative'],
   searchableText: 'image filters photo effects brightness contrast grayscale sepia invert blur hue canvas download',
   version: '1.0.0',

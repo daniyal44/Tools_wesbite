@@ -8,7 +8,7 @@ export const jpgToIcoDefinition: ToolDefinition = {
   longDescription:
     'Convert a JPG (JPEG) image into a Windows .ico file with multiple embedded resolutions (16–256 px). Great for creating favicons and app icons from a photo or logo. Select the sizes you need and download — all processed in your browser.',
   category: 'image',
-  icon: '@/icons/image/jpg-to-ico.svg',
+  icon: '/icons/image/jpg-to-ico.svg',
   keywords: ['jpg to ico', 'jpeg to ico', 'convert jpg to ico', 'favicon generator', 'ico converter'],
   searchableText: 'jpg jpeg to ico converter favicon windows icon multi resolution',
   version: '1.0.0',

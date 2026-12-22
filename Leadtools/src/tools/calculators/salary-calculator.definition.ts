@@ -7,7 +7,7 @@ export const salaryCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Convert hourly wage to annual salary, monthly, bi-weekly, and take-home pay.',
   longDescription: 'Seamlessly convert between hourly pay and yearly salary. Factor in work hours per week, unpaid weeks off, and tax deduction estimates to view net take-home earnings across all pay periods.',
   category: 'calculators',
-  icon: '@/icons/calculators/salary-calculator.svg',
+  icon: '/icons/calculators/salary-calculator.svg',
   keywords: ['salary calculator', 'hourly to salary', 'wage calculator', 'take home pay calculator', 'annual income calculator', 'calcprotool alternative'],
   searchableText: 'salary calculator hourly to annual salary wage take home pay biweekly monthly income',
   version: '1.0.0',

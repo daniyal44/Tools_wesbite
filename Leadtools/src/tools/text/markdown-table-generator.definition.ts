@@ -7,7 +7,7 @@ export const markdownTableGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Interactive visual spreadsheet editor to generate clean Markdown and HTML tables.',
   longDescription: 'Design Markdown tables without worrying about tedious pipe syntax and spacing. Add, remove, and reorder rows and columns, configure text alignment (left, center, right), edit cell contents directly, and copy production-ready Markdown and HTML table code.',
   category: 'text',
-  icon: '@/icons/text/markdown-table-generator.svg',
+  icon: '/icons/text/markdown-table-generator.svg',
   keywords: ['markdown table generator', 'md table', 'github markdown table', 'table to markdown', 'it-tools alternative'],
   searchableText: 'markdown table generator visual spreadsheet rows columns align pipes html table export',
   version: '1.0.0',

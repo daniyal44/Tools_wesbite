@@ -7,7 +7,7 @@ export const tdeeCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate Total Daily Energy Expenditure (TDEE), BMR, and cutting/bulking calories.',
   longDescription: 'Find your exact daily maintenance calories using the scientifically proven Mifflin-St Jeor equation. View target calories and macronutrient splits for weight loss, maintenance, or muscle building based on your activity level.',
   category: 'calculators',
-  icon: '@/icons/calculators/tdee-calculator.svg',
+  icon: '/icons/calculators/tdee-calculator.svg',
   keywords: ['tdee calculator', 'bmr calculator', 'calorie calculator', 'daily calorie burn', 'cutting calories', 'calcprotool alternative'],
   searchableText: 'tdee calculator calculate total daily energy expenditure bmr calories cutting bulking maintenance',
   version: '1.0.0',

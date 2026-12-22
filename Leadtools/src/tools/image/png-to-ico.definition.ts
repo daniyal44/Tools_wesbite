@@ -8,7 +8,7 @@ export const pngToIcoDefinition: ToolDefinition = {
   longDescription:
     'Convert a PNG image into a true Windows .ico file containing multiple resolutions (16, 32, 48, 64, 128 and 256 px). Ideal for website favicons and desktop app icons. Choose exactly which sizes to embed — all generated locally in your browser.',
   category: 'image',
-  icon: '@/icons/image/png-to-ico.svg',
+  icon: '/icons/image/png-to-ico.svg',
   keywords: ['png to ico', 'convert png to ico', 'favicon generator', 'ico converter', 'windows icon'],
   searchableText: 'png to ico converter favicon windows icon multi resolution 16 32 48 256',
   version: '1.0.0',

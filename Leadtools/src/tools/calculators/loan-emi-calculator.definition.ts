@@ -7,7 +7,7 @@ export const loanEmiCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate monthly loan EMI payments, total interest, and annual amortization schedule.',
   longDescription: 'Plan your home, car, or personal loan with precision. Calculate your exact monthly Equated Monthly Installment (EMI), compare total interest payable against the principal, and inspect a full year-by-year amortization breakdown.',
   category: 'calculators',
-  icon: '@/icons/calculators/loan-emi-calculator.svg',
+  icon: '/icons/calculators/loan-emi-calculator.svg',
   keywords: ['loan emi calculator', 'mortgage calculator', 'monthly payment', 'amortization schedule', 'interest calculator', 'calcprotool alternative'],
   searchableText: 'loan emi calculator calculate monthly mortgage payment total interest amortization schedule',
   version: '1.0.0',

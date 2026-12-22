@@ -7,7 +7,7 @@ export const hashtagGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate trending hashtags for Instagram, TikTok, LinkedIn, and YouTube by topic with limit counters.',
   longDescription: 'Boost organic social reach and discovery with high-ranking hashtags. Features niche categories across Tech, Business, Marketing, Fitness, and Photography, plus an automatic 30-tag Instagram limit tracker and 1-click clipboard formatting.',
   category: 'seo',
-  icon: '@/icons/seo/hashtag-generator.svg',
+  icon: '/icons/seo/hashtag-generator.svg',
   keywords: ['hashtag generator', 'instagram hashtags', 'trending hashtags', 'tiktok hashtags', 'seo hashtags', 'best hashtags for likes'],
   searchableText: 'hashtag generator hashtags instagram tiktok linkedin youtube social media tags niche trending seo tags copy paste',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const htmlToMarkdownDefinition: ToolDefinition = {
   shortDescription: 'Convert HTML code into clean, well-formatted Markdown in real time.',
   longDescription: 'Fast, client-side HTML to Markdown converter supporting headings, lists, tables, links, code blocks, images, and blockquotes. Clean up messy web markup into readable GitHub-flavored Markdown instantly.',
   category: 'converters',
-  icon: '@/icons/converters/html-to-markdown.svg',
+  icon: '/icons/converters/html-to-markdown.svg',
   keywords: ['html to markdown', 'convert html to md', 'html markdown converter', 'web to markdown', 'gfm markdown table'],
   searchableText: 'html to markdown converter html2md gfm github flavored markdown table code block client side free',
   version: '1.0.0',

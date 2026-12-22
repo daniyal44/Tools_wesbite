@@ -7,7 +7,7 @@ export const cutVideoDefinition: ToolDefinition = {
   shortDescription: 'Cut and trim video clips online by specifying exact start and end times in seconds.',
   longDescription: 'Cut MP4, WebM, and MOV video clips with millisecond precision online. Set start and end cut points with visual timeline preview and download trimmed clips with zero server uploads.',
   category: 'video',
-  icon: '@/icons/video/cut-video.svg',
+  icon: '/icons/video/cut-video.svg',
   keywords: ['cut video', 'ezgif cut video', 'online video cutter', 'cut mp4 online', 'video trimmer', 'cut video start end time'],
   searchableText: 'cut video online video cutter trim mp4 webm start end timestamp clip ezgif free',
   version: '1.0.0',

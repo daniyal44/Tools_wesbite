@@ -7,7 +7,7 @@ export const tipCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate restaurant tips and easily split bills evenly among friends.',
   longDescription: 'Easily calculate dining gratuity, total check amounts, and per-person split payments. Includes common tip percentage presets (15%, 18%, 20%, 25%), custom tip percentage sliders, and round-up options.',
   category: 'calculators',
-  icon: '@/icons/calculators/tip-calculator.svg',
+  icon: '/icons/calculators/tip-calculator.svg',
   keywords: ['tip calculator', 'split bill calculator', 'gratuity calculator', 'restaurant bill split', 'tip percentage', 'calcprotool alternative'],
   searchableText: 'tip calculator calculate gratuity restaurant bill split check per person tip percent',
   version: '1.0.0',

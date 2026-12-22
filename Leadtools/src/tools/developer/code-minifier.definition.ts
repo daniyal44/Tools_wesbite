@@ -7,7 +7,7 @@ export const codeMinifierDefinition: ToolDefinition = {
   shortDescription: 'Minify HTML, CSS, JavaScript, and JSON code by stripping unnecessary whitespace and comments.',
   longDescription: 'Compress your code assets for faster web page load times. Strips comments, redundant indentation, and blank lines from HTML, CSS, JavaScript, and JSON payloads. Compare original vs. compressed byte sizes and calculate exact bandwidth savings.',
   category: 'developer',
-  icon: '@/icons/developer/code-minifier.svg',
+  icon: '/icons/developer/code-minifier.svg',
   keywords: ['code minifier', 'css minifier', 'html minifier', 'js minifier', 'json minifier', 'it-tools alternative'],
   searchableText: 'code minifier minify compress html css javascript json strip whitespace comments size savings',
   version: '1.0.0',

@@ -8,7 +8,7 @@ export const findReplaceDefinition: ToolDefinition = {
   longDescription:
     'A fast online find-and-replace tool for any block of text. Replace every occurrence at once with live match counts, toggle case-sensitive matching, limit to whole words, or switch on full regular-expression mode for advanced patterns and capture-group replacements. Invalid regex is handled gracefully, and everything runs locally in your browser — your text is never uploaded.',
   category: 'text',
-  icon: '@/icons/text/find-replace.svg',
+  icon: '/icons/text/find-replace.svg',
   keywords: ['find and replace', 'replace text', 'search and replace', 'bulk replace', 'regex replace', 'text replacer', 'find replace online'],
   searchableText: 'find and replace text search replace regex bulk case sensitive whole word online',
   version: '1.0.0',

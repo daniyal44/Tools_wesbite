@@ -7,7 +7,7 @@ export const curlToFetchConverterDefinition: ToolDefinition = {
   shortDescription: 'Convert raw cURL commands instantly into JavaScript Fetch, Axios, Python Requests, and Go HTTP client code.',
   longDescription: 'A fast, client-side cURL command converter. Paste cURL requests from browser DevTools, Postman, or API documentation and instantly generate production-ready JavaScript Fetch, Axios, Python Requests, and Go net/http code with full header and payload parsing.',
   category: 'developer',
-  icon: '@/icons/developer/curl-to-fetch-converter.svg',
+  icon: '/icons/developer/curl-to-fetch-converter.svg',
   keywords: ['curl to fetch', 'curl to axios', 'curl to python', 'convert curl', 'curl parser', 'fetch generator', 'api client code'],
   searchableText: 'curl to fetch converter axios python requests go net http parse headers bearer token json payload devtools api',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const rot13EncoderDefinition: ToolDefinition = {
   shortDescription: 'Encode and decode text using ROT13 or custom Caesar shift ciphers.',
   longDescription: 'Obfuscate text and solve puzzles using ROT13 and Caesar ciphers. Features customizable rotation shifts (1 through 25, default 13), preserves casing and punctuation, and offers instant reciprocal decoding.',
   category: 'converters',
-  icon: '@/icons/converters/rot13-encoder.svg',
+  icon: '/icons/converters/rot13-encoder.svg',
   keywords: ['rot13', 'caesar cipher', 'rot13 decoder', 'text obfuscation', 'caesar shift', 'it-tools alternative'],
   searchableText: 'rot13 encoder decode caesar cipher shift text obfuscate letter rotation',
   version: '1.0.0',

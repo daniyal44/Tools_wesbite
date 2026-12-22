@@ -7,7 +7,7 @@ export const aiFaqSchemaGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate high-intent FAQs with Google-compliant JSON-LD FAQPage structured data.',
   longDescription: 'Create high-converting, search-engine-optimized Frequently Asked Questions with automatic Google FAQPage JSON-LD structured data schema markup. Boost search snippet visibility, rich snippets, and user conversion directly in your browser with zero server latency.',
   category: 'ai',
-  icon: '@/icons/ai/ai-faq-schema-generator.svg',
+  icon: '/icons/ai/ai-faq-schema-generator.svg',
   keywords: ['ai faq schema generator', 'faqpage json ld', 'google rich snippets', 'faq generator', 'structured data generator'],
   searchableText: 'ai faq schema generator faqpage json ld schema rich snippets google serp seo questions answers client side free',
   version: '1.0.0',

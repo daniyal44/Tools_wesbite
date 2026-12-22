@@ -7,7 +7,7 @@ export const morseCodeTranslatorDefinition: ToolDefinition = {
   shortDescription: 'Translate text to Morse code and Morse to text with real-time sound audio playback.',
   longDescription: 'Complete two-way Morse code encoder and decoder conforming to International Morse Code standards. Convert letters, digits, and punctuation into dots (·) and dashes (-), or decode raw Morse strings back to readable English. Features live Web Audio sound playback with customizable WPM (words per minute) speed and frequency pitch, flashing visual beacon light, copy buttons, and full international Morse alphabet reference chart.',
   category: 'converters',
-  icon: '@/icons/converters/morse-code-translator.svg',
+  icon: '/icons/converters/morse-code-translator.svg',
   keywords: ['morse code translator', 'morse code audio', 'text to morse code', 'morse to text', 'morse code sound generator', 'international morse code', 'sos morse code'],
   searchableText: 'morse code translator text to morse decode encode sound audio player telegraph dit dah dots dashes international radio',
   version: '1.0.0',

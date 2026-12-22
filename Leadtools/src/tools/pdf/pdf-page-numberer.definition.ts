@@ -7,7 +7,7 @@ export const pdfPageNumbererDefinition: ToolDefinition = {
   shortDescription: 'Insert custom page numbers into PDF documents with position, margin, and format controls.',
   longDescription: 'Easily stamp page numbers onto multi-page PDF documents directly in your browser. Choose position (Bottom Center, Bottom Right, Top Right), numbering format ("Page X of Y", "X/Y", or simple numbers), custom starting number, font size, and text color with 100% client-side privacy.',
   category: 'pdf',
-  icon: '@/icons/pdf/pdf-page-numberer.svg',
+  icon: '/icons/pdf/pdf-page-numberer.svg',
   keywords: ['add page numbers to pdf', 'pdf page numberer', 'number pdf pages free', 'paginate pdf', 'insert page numbers pdf online'],
   searchableText: 'add page numbers to pdf paginate number pdf pages bottom center right header footer pdf-lib client side',
   version: '1.0.0',

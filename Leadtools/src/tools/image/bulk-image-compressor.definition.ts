@@ -8,7 +8,7 @@ export const bulkImageCompressorDefinition: ToolDefinition = {
   longDescription:
     'Batch compress images online for free without losing visible quality. Select multiple JPG, PNG or WebP files, choose a compression quality or a maximum dimension, optionally convert to WebP for the smallest file size, then download every compressed image with a per-file size comparison and total savings summary. Compression is performed entirely in your browser — no uploads, no accounts, no watermarks.',
   category: 'image',
-  icon: '@/icons/image/bulk-image-compressor.svg',
+  icon: '/icons/image/bulk-image-compressor.svg',
   keywords: [
     'bulk image compressor',
     'compress multiple images',

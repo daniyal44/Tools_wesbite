@@ -7,7 +7,7 @@ export const chmodCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate Linux / Unix chmod file permissions in numeric (octal) and symbolic notation.',
   longDescription: 'Easily calculate and decode Linux file and directory permissions. Toggle Read (4), Write (2), and Execute (1) checkboxes for Owner, Group, and Public, or type an octal number (e.g. 755, 644) to instantly generate terminal chmod commands.',
   category: 'developer',
-  icon: '@/icons/developer/chmod-calculator.svg',
+  icon: '/icons/developer/chmod-calculator.svg',
   keywords: ['chmod calculator', 'linux permissions', 'octal permissions', 'chmod 755', 'chmod 644', 'it-tools alternative'],
   searchableText: 'chmod calculator calculate linux unix file permissions octal 755 644 symbolic read write execute',
   version: '1.0.0',

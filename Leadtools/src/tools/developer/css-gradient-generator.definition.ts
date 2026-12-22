@@ -7,7 +7,7 @@ export const cssGradientGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate beautiful CSS linear and radial gradients with customizable color stops and angle controls.',
   longDescription: 'Design smooth background gradients visually. Adjust gradient angle, add unlimited color stops, customize color stops with hex/rgba pickers, toggle between linear and radial styles, and copy production-ready CSS background code in one click.',
   category: 'developer',
-  icon: '@/icons/developer/css-gradient-generator.svg',
+  icon: '/icons/developer/css-gradient-generator.svg',
   keywords: ['css gradient generator', 'linear gradient', 'radial gradient', 'css background generator', 'color gradient', 'it-tools alternative'],
   searchableText: 'css gradient generator create linear radial color stops angle background css',
   version: '1.0.0',

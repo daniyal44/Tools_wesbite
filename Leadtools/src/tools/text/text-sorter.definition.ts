@@ -8,7 +8,7 @@ export const textSorterDefinition: ToolDefinition = {
   longDescription:
     'Sort any list of lines instantly — alphabetically (A→Z or Z→A), numerically, by line length, in reverse, or shuffled into a random order. Combine with case-insensitive matching, whitespace trimming, empty-line removal, and optional duplicate removal to clean and order lists in one step. Everything runs locally in your browser and the result is one click from your clipboard.',
   category: 'text',
-  icon: '@/icons/text/text-sorter.svg',
+  icon: '/icons/text/text-sorter.svg',
   keywords: ['sort text', 'sort lines', 'alphabetical order', 'sort list', 'line sorter', 'shuffle lines', 'sort numbers', 'order lines'],
   searchableText: 'sort text lines alphabetical numerical length reverse shuffle list order randomize',
   version: '1.0.0',

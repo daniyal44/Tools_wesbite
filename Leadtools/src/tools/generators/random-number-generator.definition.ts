@@ -8,7 +8,7 @@ export const randomNumberGeneratorDefinition: ToolDefinition = {
   longDescription:
     'Generate truly random numbers within any range you choose. Pick a minimum and maximum, how many numbers you need (up to 10,000), and the number of decimal places, then optionally require all values to be unique or sort them ascending. Perfect for raffles, sampling, test data, and games. Numbers are produced with your browser’s cryptographically secure generator using bias-free rejection sampling.',
   category: 'generators',
-  icon: '@/icons/generators/random-number-generator.svg',
+  icon: '/icons/generators/random-number-generator.svg',
   keywords: ['random number generator', 'random number', 'rng', 'number picker', 'random integer', 'raffle', 'random decimal', 'pick a number'],
   searchableText: 'random number generator rng integer decimal unique range raffle picker crypto secure',
   version: '1.0.0',

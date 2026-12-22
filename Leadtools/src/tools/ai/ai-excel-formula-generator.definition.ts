@@ -7,7 +7,7 @@ export const aiExcelFormulaGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Convert plain English instructions into Excel and Google Sheets formulas with explanations.',
   longDescription: 'Translate natural language requests into complex Excel and Google Sheets formulas (XLOOKUP, INDEX-MATCH, SUMIFS, REGEXEXTRACT, nested IF). Includes reverse mode: paste any confusing formula to receive an instant plain English step-by-step logic breakdown.',
   category: 'ai',
-  icon: '@/icons/ai/ai-excel-formula-generator.svg',
+  icon: '/icons/ai/ai-excel-formula-generator.svg',
   keywords: ['ai excel formula generator', 'google sheets formula ai', 'plain english to excel', 'excel formula explainer', 'xlookup generator'],
   searchableText: 'ai excel formula generator google sheets copilot vlookup xlookup index match sumifs nested if formula explainer data analysis client side free',
   version: '1.0.0',

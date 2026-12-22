@@ -7,7 +7,7 @@ export const geoEntityPromptTesterDefinition: ToolDefinition = {
   shortDescription: 'Check how clearly a page or draft defines its main entity and related entities for AI-visible content.',
   longDescription: 'Paste a page excerpt or draft and the tool extracts the main entity candidates it finds in the text and checks whether the page states what the entity is, what kind of thing it is, and what context it belongs to. The read is taken from the text you provide, so it is a content-planning aid rather than a live indexing or citation report.',
   category: 'geo_tools',
-  icon: '@/icons/geo_tools/geo-entity-prompt-tester.svg',
+  icon: '/icons/geo_tools/geo-entity-prompt-tester.svg',
   keywords: ['geo entity prompt tester', 'generative engine optimization entity check', 'entity clarity audit', 'ai search entity review'],
   searchableText: 'geo entity prompt tester generative engine optimization entity clarity audit ai search entity review entity definition check',
   version: '1.0.0',

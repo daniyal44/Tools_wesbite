@@ -7,7 +7,7 @@ export const inflationCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate how inflation erodes purchasing power over time with year-by-year breakdowns.',
   longDescription: 'Understand how annual inflation impacts your savings and purchasing power over time. Enter an initial amount, annual inflation rate, and time horizon in years to calculate future equivalent costs, loss of purchasing power, cumulative inflation, and year-by-year compounding projections.',
   category: 'calculators',
-  icon: '@/icons/calculators/inflation-calculator.svg',
+  icon: '/icons/calculators/inflation-calculator.svg',
   keywords: ['inflation calculator', 'purchasing power calculator', 'future value of money', 'cpi calculator', 'cost of living inflation', 'compounding inflation'],
   searchableText: 'inflation calculator purchasing power future value money cpi cost of living erosion compounding annual rate year breakdown timeline finance',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const aiBusinessNameGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate brandable company names, domain ideas, catchy taglines, and value propositions.',
   longDescription: 'Find the perfect name for your startup, SaaS app, or eCommerce store. Generates brandable names across 5 naming styles (Modern Tech, Compound Word, Evocative, Short Abstract, Playful), available domain patterns, positioning taglines, and elevator pitches.',
   category: 'ai',
-  icon: '@/icons/ai/ai-business-name-generator.svg',
+  icon: '/icons/ai/ai-business-name-generator.svg',
   keywords: ['ai business name generator', 'startup name maker', 'domain name generator', 'brand name idea', 'company name generator free'],
   searchableText: 'ai business name generator startup brand domain names catchy taglines elevator pitch value proposition branding client side',
   version: '1.0.0',

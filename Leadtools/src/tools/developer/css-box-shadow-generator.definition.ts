@@ -7,7 +7,7 @@ export const cssBoxShadowGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Visually create and customize soft, realistic CSS box-shadows with real-time controls.',
   longDescription: 'Craft smooth CSS box shadows with live visual feedback. Adjust horizontal and vertical offsets, blur radius, spread radius, shadow color, opacity, and inset toggle. Copy ready-to-use CSS snippets for modern UI design.',
   category: 'developer',
-  icon: '@/icons/developer/css-box-shadow-generator.svg',
+  icon: '/icons/developer/css-box-shadow-generator.svg',
   keywords: ['css box shadow generator', 'box shadow css', 'drop shadow generator', 'elevation shadow', 'it-tools alternative'],
   searchableText: 'css box shadow generator create drop shadow blur spread offset inset css',
   version: '1.0.0',

@@ -8,7 +8,7 @@ export const xmlFormatterDefinition: ToolDefinition = {
   longDescription:
     'Format messy or minified XML into clean, indented markup, or compress it down to a single line. Choose 2-space, 4-space, or tab indentation. A live well-formedness check uses the browser’s native parser to flag mismatched tags and malformed syntax, showing the parser error inline. Perfect for debugging API responses, config files, SVG, RSS, and sitemaps. Nothing is uploaded — all processing is client-side.',
   category: 'developer',
-  icon: '@/icons/developer/xml-formatter.svg',
+  icon: '/icons/developer/xml-formatter.svg',
   keywords: ['xml formatter', 'xml beautifier', 'xml validator', 'format xml', 'minify xml', 'xml pretty print', 'xml prettifier'],
   searchableText: 'xml formatter beautifier validator pretty print minify indent format well-formed parser svg rss sitemap',
   version: '1.0.0',

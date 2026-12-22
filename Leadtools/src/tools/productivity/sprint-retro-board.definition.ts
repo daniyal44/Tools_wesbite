@@ -7,7 +7,7 @@ export const sprintRetroBoardDefinition: ToolDefinition = {
   shortDescription: 'Collaborate and organize agile sprint retrospectives with voting, categories, and report exports.',
   longDescription: 'Direct alternative to Reetro.io! Host agile sprint retrospectives without signing up or paying subscriptions. Features four distinct retrospective columns: "What Went Well" (Mad/Sad/Glad or Start/Stop/Continue), "What Needs Improvement", "Action Items & Owners", and "Team Kudos & Shoutouts". Supports card upvoting, filtering, local storage persistence, and one-click export to Markdown, CSV, or formatted JSON for Jira and Slack.',
   category: 'productivity',
-  icon: '@/icons/productivity/sprint-retro-board.svg',
+  icon: '/icons/productivity/sprint-retro-board.svg',
   keywords: ['sprint retro board', 'reetro alternative', 'agile retrospective tool', 'scrum retro board', 'sprint review board', 'what went well tool', 'free retro board'],
   searchableText: 'sprint retro board reetro agile scrum retrospective what went well what went wrong action items kudos voting export markdown jira slack',
   version: '1.0.0',

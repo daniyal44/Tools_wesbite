@@ -7,7 +7,7 @@ export const readabilityCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate Flesch Reading Ease, Flesch-Kincaid Grade Level, and reading metrics.',
   longDescription: 'Assess the clarity and reading level of your essays, articles, and copy. Calculates the Flesch Reading Ease score, Flesch-Kincaid Grade Level, average sentence length, syllable count, and estimated reading time.',
   category: 'text',
-  icon: '@/icons/text/readability-calculator.svg',
+  icon: '/icons/text/readability-calculator.svg',
   keywords: ['readability calculator', 'flesch kincaid score', 'reading grade level', 'readability test', 'content clarity', 'it-tools alternative'],
   searchableText: 'readability score calculator flesch kincaid grade level ease syllables sentences words reading time',
   version: '1.0.0',

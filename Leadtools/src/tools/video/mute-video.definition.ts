@@ -7,7 +7,7 @@ export const muteVideoDefinition: ToolDefinition = {
   shortDescription: 'Remove audio from videos to create silent clips, or extract the audio track directly.',
   longDescription: 'Remove audio from videos to create silent clips, or extract the audio track directly from video. Pure client-side processing with zero server uploads.',
   category: 'video',
-  icon: '@/icons/video/mute-video.svg',
+  icon: '/icons/video/mute-video.svg',
   keywords: ['mute video', 'ezgif mute', 'remove audio from video', 'extract audio from video', 'silent video', 'video to audio', 'strip sound'],
   searchableText: 'mute video strip audio remove sound extract audio wav silent video ezgif mp4 webm free',
   version: '1.0.0',

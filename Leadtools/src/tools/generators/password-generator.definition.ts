@@ -7,7 +7,7 @@ export const passwordGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate secure, random passwords.',
   longDescription: 'Create highly secure, random passwords using cryptographically secure algorithms. Customize length and character types, and evaluate password entropy.',
   category: 'generators',
-  icon: '@/icons/generators/password-generator.svg',
+  icon: '/icons/generators/password-generator.svg',
   keywords: ['password generator', 'secure password', 'random string', 'strong password'],
   searchableText: 'generate secure random passwords cryptographically safe string maker',
   version: '1.0.0',

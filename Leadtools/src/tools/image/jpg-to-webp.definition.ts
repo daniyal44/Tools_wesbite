@@ -8,7 +8,7 @@ export const jpgToWebpDefinition: ToolDefinition = {
   longDescription:
     'Convert JPG (JPEG) photos into efficient WebP images to shrink file size and speed up your website. Includes batch conversion and an adjustable quality slider. All processing happens locally in your browser — your photos are never uploaded.',
   category: 'image',
-  icon: '@/icons/image/jpg-to-webp.svg',
+  icon: '/icons/image/jpg-to-webp.svg',
   keywords: ['jpg to webp', 'jpeg to webp', 'convert jpg to webp', 'webp converter', 'optimize images'],
   searchableText: 'jpg jpeg to webp converter optimize image batch quality web performance',
   version: '1.0.0',

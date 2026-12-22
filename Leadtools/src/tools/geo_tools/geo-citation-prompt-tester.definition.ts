@@ -7,7 +7,7 @@ export const geoCitationPromptTesterDefinition: ToolDefinition = {
   shortDescription: 'Test how well a draft answer invites a citation by being specific, sourced, and easy to quote.',
   longDescription: 'Paste a draft answer and a proposed source note, then the tool reviews whether the text reads like something a reader or a system could cite: specific claims, a clear source line, and a concise attributed statement. The review is based on the text you enter, so it is a drafting aid for citation-friendly writing, not a citation predictor.',
   category: 'geo_tools',
-  icon: '@/icons/geo_tools/geo-citation-prompt-tester.svg',
+  icon: '/icons/geo_tools/geo-citation-prompt-tester.svg',
   keywords: ['geo citation prompt tester', 'citation-friendly draft', 'attribution prompt tester', 'generative engine citation review'],
   searchableText: 'geo citation prompt tester citation-friendly draft attribution prompt tester generative engine citation review quote-ready answer',
   version: '1.0.0',

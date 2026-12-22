@@ -8,7 +8,7 @@ export const bulkImageResizerDefinition: ToolDefinition = {
   longDescription:
     'Batch resize multiple images online for free. Drop in JPG, PNG, WebP, AVIF, GIF or BMP files, set a target width and height (or fit-inside a maximum dimension), keep the aspect ratio locked, pick the output format and quality, then download every resized image with one click. All resizing happens inside your browser, so your photos are never uploaded to a server.',
   category: 'image',
-  icon: '@/icons/image/bulk-image-resizer.svg',
+  icon: '/icons/image/bulk-image-resizer.svg',
   keywords: [
     'bulk image resizer',
     'batch resize images',

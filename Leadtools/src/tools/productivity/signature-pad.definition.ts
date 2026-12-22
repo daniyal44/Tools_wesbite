@@ -7,7 +7,7 @@ export const signaturePadDefinition: ToolDefinition = {
   shortDescription: 'Smooth online canvas to draw digital signatures with custom pen stroke width, colors, and transparent PNG download.',
   longDescription: 'Create clean, legally-valid electronic signatures for documents, PDFs, and contracts. Features smooth bezier curve rendering, multiple pen ink colors, adjustable stroke width, and 1-click transparent PNG export.',
   category: 'productivity',
-  icon: '@/icons/productivity/signature-pad.svg',
+  icon: '/icons/productivity/signature-pad.svg',
   keywords: ['signature pad', 'digital signature maker', 'draw signature online', 'create electronic signature', 'signature transparent png'],
   searchableText: 'signature pad digital signature draw signature e-signature electronic signature transparent png sign pdf document contract',
   version: '1.0.0',

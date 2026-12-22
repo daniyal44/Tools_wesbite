@@ -7,7 +7,7 @@ export const unitConverterDefinition: ToolDefinition = {
   shortDescription: 'Comprehensive unit converter for length, weight, temperature, and more.',
   longDescription: 'A versatile universal unit converter that supports length, weight/mass, temperature, area, volume, speed, data size, time, pressure, and energy. Converts in real-time with high precision.',
   category: 'converters',
-  icon: '@/icons/converters/unit-converter.svg',
+  icon: '/icons/converters/unit-converter.svg',
   keywords: ['unit', 'converter', 'metric', 'imperial', 'length', 'weight', 'temperature', 'volume', 'speed'],
   searchableText: 'unit converter convert metric imperial length weight mass temperature area volume speed data time pressure energy',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const aiSocialHookGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate high-CTR hooks, Twitter/X threads, LinkedIn thought-leadership, and TikTok intros.',
   longDescription: 'Capture audience attention in the first 2 seconds. Generates 6 proven psychological hook variations (Curiosity Gap, Contrarian, Step-by-Step, Story-Driven, Pain-Point, Stat-Shock), full post bodies, and virality potential ratings.',
   category: 'ai',
-  icon: '@/icons/ai/ai-social-hook-generator.svg',
+  icon: '/icons/ai/ai-social-hook-generator.svg',
   keywords: ['ai social hook generator', 'viral hook generator', 'twitter hook maker', 'linkedin post generator', 'tiktok hook generator'],
   searchableText: 'ai social hook generator viral hooks twitter x threads linkedin posts curiosity gap contrarian high ctr social media marketing client side',
   version: '1.0.0',

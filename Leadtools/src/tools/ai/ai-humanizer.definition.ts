@@ -9,7 +9,7 @@ export const aiHumanizerDefinition: ToolDefinition = {
   longDescription:
     'A writing revision aid for drafts produced by AI assistants or by you. It replaces overused phrases, varies sentence length, and adjusts tone so the text reads more naturally. It is an editing assistant, not a detector-bypass service: it does not guarantee any result from AI-detection tools, plagiarism checkers, or academic review.',
   category: 'ai',
-  icon: '@/icons/ai/ai-humanizer.svg',
+  icon: '/icons/ai/ai-humanizer.svg',
   keywords: [
     'ai writing editor',
     'clarity editor',

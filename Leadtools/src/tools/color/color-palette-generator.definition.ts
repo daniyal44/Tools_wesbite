@@ -7,7 +7,7 @@ export const colorPaletteGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate harmonic color schemes with HEX, RGB, HSL codes and contrast scores.',
   longDescription: 'Create cohesive, aesthetic color palettes based on classic color harmony theory (Analogous, Complementary, Triadic, Tetradic, Monochromatic, Split-Complementary). Export color schemes as CSS variables, Tailwind tokens, JSON, or SVG swatches with WCAG readability scores.',
   category: 'color',
-  icon: '@/icons/color/color-palette-generator.svg',
+  icon: '/icons/color/color-palette-generator.svg',
   keywords: ['color palette generator', 'color harmony', 'complementary colors', 'triadic palette', 'css color palette'],
   searchableText: 'color palette generator color harmony analogous complementary triadic tetradic monochromatic hex rgb hsl css tailwind client side free',
   version: '1.0.0',

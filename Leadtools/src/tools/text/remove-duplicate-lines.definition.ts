@@ -8,7 +8,7 @@ export const removeDuplicateLinesDefinition: ToolDefinition = {
   longDescription:
     'Clean any list by removing duplicate lines instantly. Toggle case-insensitive matching, trim surrounding whitespace, drop empty lines, choose whether to keep the first or last occurrence of each duplicate, and optionally sort the result A→Z. Live counts show how many lines went in, how many unique remain, and how many were removed — all processed privately in your browser.',
   category: 'text',
-  icon: '@/icons/text/remove-duplicate-lines.svg',
+  icon: '/icons/text/remove-duplicate-lines.svg',
   keywords: ['remove duplicate lines', 'deduplicate', 'dedupe', 'unique lines', 'delete duplicates', 'list cleaner', 'remove repeated lines'],
   searchableText: 'remove duplicate lines deduplicate dedupe unique list cleaner repeated lines sort trim',
   version: '1.0.0',

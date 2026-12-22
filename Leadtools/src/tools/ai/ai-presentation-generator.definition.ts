@@ -7,7 +7,7 @@ export const aiPresentationGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate comprehensive multi-slide presentation decks with talking points and speaker notes.',
   longDescription: 'Create professional presentation outlines, slide-by-slide bullet points, visual layout recommendations, and executive speaker notes instantly from any topic. Ideal for pitch decks, sales proposals, webinars, and educational lectures.',
   category: 'ai',
-  icon: '@/icons/ai/ai-presentation-generator.svg',
+  icon: '/icons/ai/ai-presentation-generator.svg',
   keywords: ['ai presentation generator', 'pitch deck outline', 'slide deck generator', 'powerpoint ai', 'google slides outliner'],
   searchableText: 'ai presentation generator pitch deck slide outliner powerpoint google slides speaker notes investor deck webinar sales lecture client side free',
   version: '1.0.0',

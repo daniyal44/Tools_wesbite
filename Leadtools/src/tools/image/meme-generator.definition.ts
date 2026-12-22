@@ -7,7 +7,7 @@ export const memeGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Create funny memes online with custom top and bottom text, font styles, and templates.',
   longDescription: 'Design viral memes in seconds. Upload any photo or start with preset blank meme templates. Add customized Top and Bottom captions with classic bold Impact typography, white fill, black stroke borders, and download high-resolution meme images without watermarks.',
   category: 'image',
-  icon: '@/icons/image/meme-generator.svg',
+  icon: '/icons/image/meme-generator.svg',
   keywords: ['meme generator', 'make meme', 'meme creator', 'caption generator', 'impact font meme', 'craiyon alternative', 'bored humans alternative'],
   searchableText: 'meme generator create memes custom top bottom text impact font template funny photo download',
   version: '1.0.0',

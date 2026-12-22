@@ -7,7 +7,7 @@ export const imageToDataUriDefinition: ToolDefinition = {
   shortDescription: 'Convert images to Base64 Data URI strings for inline embedding in HTML and CSS.',
   longDescription: 'Convert images into Base64 Data URI strings for inline embedding in HTML and CSS documents. Generates ready-to-use HTML img tags, CSS background snippets, and raw base64 data.',
   category: 'image',
-  icon: '@/icons/image/image-to-datauri.svg',
+  icon: '/icons/image/image-to-datauri.svg',
   keywords: ['image to data uri', 'ezgif data uri', 'image to base64', 'png to base64', 'css background data uri', 'html data uri'],
   searchableText: 'image to data uri base64 inline img src html css background embed ezgif convert',
   version: '1.0.0',

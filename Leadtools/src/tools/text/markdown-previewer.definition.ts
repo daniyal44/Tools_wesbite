@@ -8,7 +8,7 @@ export const markdownPreviewerDefinition: ToolDefinition = {
   longDescription:
     'A fast, private Markdown previewer. Type Markdown on the left and watch the formatted result update instantly on the right — headings, bold, italic, inline code, fenced code blocks, links, ordered and unordered lists, blockquotes, and horizontal rules. Raw HTML in your source is escaped, so the preview is safe to use with untrusted text. Copy the generated HTML with one click. Everything runs locally; your content is never uploaded.',
   category: 'text',
-  icon: '@/icons/text/markdown-previewer.svg',
+  icon: '/icons/text/markdown-previewer.svg',
   keywords: ['markdown previewer', 'markdown preview', 'markdown to html', 'md viewer', 'markdown editor', 'live markdown', 'markdown render'],
   searchableText: 'markdown previewer preview to html live editor viewer render md headings bold italic code lists',
   version: '1.0.0',

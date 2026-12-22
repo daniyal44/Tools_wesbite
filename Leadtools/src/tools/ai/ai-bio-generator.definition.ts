@@ -7,7 +7,7 @@ export const aiBioGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate high-impact personal bios tailored to platform character limits.',
   longDescription: 'Craft polished, memorable social media and professional bios for Twitter/X (160 chars), LinkedIn headline & summary, GitHub developer profiles, and Instagram. Supports authority, minimalist, creative, and casual tones with character count verification.',
   category: 'ai',
-  icon: '@/icons/ai/ai-bio-generator.svg',
+  icon: '/icons/ai/ai-bio-generator.svg',
   keywords: ['ai bio generator', 'linkedin bio generator', 'twitter bio generator', 'github profile bio', 'social media bio creator'],
   searchableText: 'ai bio generator linkedin headline twitter bio x bio github profile bio instagram bio character limit personal branding client side free',
   version: '1.0.0',

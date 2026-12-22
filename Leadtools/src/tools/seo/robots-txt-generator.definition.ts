@@ -7,7 +7,7 @@ export const robotsTxtGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate robots.txt files for search engine crawlers.',
   longDescription: 'Create proper robots.txt files easily. Add allow and disallow rules for specific user agents, set crawl delays, and include your sitemap URL.',
   category: 'seo',
-  icon: '@/icons/seo/robots-txt-generator.svg',
+  icon: '/icons/seo/robots-txt-generator.svg',
   keywords: ['robots.txt', 'crawler control', 'seo bot file', 'search engine robots'],
   searchableText: 'generate robots txt file search engine crawlers bots allow disallow rules sitemap',
   version: '1.0.0',

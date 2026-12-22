@@ -7,7 +7,7 @@ export const aspectRatioCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate dimensions and scale images, videos, and screens across standard aspect ratios.',
   longDescription: 'Calculate missing width or height while maintaining perfect proportions. Supports standard aspect ratios (16:9 Widescreen, 4:3 Standard, 1:1 Square, 9:16 Mobile Story, 21:9 Ultrawide) and common resolution presets (1080p, 4K, 720p, Instagram, YouTube).',
   category: 'image',
-  icon: '@/icons/image/aspect-ratio-calculator.svg',
+  icon: '/icons/image/aspect-ratio-calculator.svg',
   keywords: ['aspect ratio calculator', '16:9 calculator', 'image dimension calculator', 'screen ratio', 'video aspect ratio', 'calcprotool alternative'],
   searchableText: 'aspect ratio calculator calculate width height 16:9 4:3 1:1 9:16 21:9 scale dimensions pixels',
   version: '1.0.0',

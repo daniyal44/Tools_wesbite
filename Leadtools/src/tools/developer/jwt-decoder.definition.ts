@@ -7,7 +7,7 @@ export const jwtDecoderDefinition: ToolDefinition = {
   shortDescription: 'Decode JSON Web Tokens and view claims.',
   longDescription: 'Securely decode JWTs in your browser. View header, payload, and signature components along with human-readable timestamps.',
   category: 'developer',
-  icon: '@/icons/developer/jwt-decoder.svg',
+  icon: '/icons/developer/jwt-decoder.svg',
   keywords: ['jwt', 'decoder', 'json web token', 'claims'],
   searchableText: 'jwt decoder json web token claims parse',
   version: '1.0.0',

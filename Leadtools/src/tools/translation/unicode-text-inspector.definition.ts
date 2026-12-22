@@ -8,7 +8,7 @@ export const unicodeTextInspectorDefinition: ToolDefinition = {
   longDescription:
     'Break any text into characters and see the exact code point, decimal value, UTF-8 byte length, script and Unicode general category for each one. Summaries cover grapheme count, code points, UTF-16 units, UTF-8 bytes, scripts present and NFC normalisation, which makes it useful for debugging emoji, combining marks, zero-width characters and multilingual strings.',
   category: 'translation',
-  icon: '@/icons/translation/unicode-text-inspector.svg',
+  icon: '/icons/translation/unicode-text-inspector.svg',
   keywords: ['unicode inspector', 'character code points', 'utf-8 bytes', 'grapheme counter', 'unicode lookup'],
   searchableText: 'unicode inspector character codepoint utf-8 utf-16 grapheme script category combining mark zero width',
   version: '1.0.0',

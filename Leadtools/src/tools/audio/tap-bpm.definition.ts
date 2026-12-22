@@ -7,7 +7,7 @@ export const tapBpmDefinition: ToolDefinition = {
   shortDescription: 'Calculate beats per minute (BPM) by tapping any key or clicking in rhythm.',
   longDescription: 'Accurately measure the tempo of any song, beat, or performance by tapping with your mouse, touch screen, or keyboard spacebar. Calculates real-time average BPM, instantaneous tempo, beat intervals in milliseconds, and standard classical tempo markings (Adagio, Andante, Allegro, Presto). Includes optional audible click feedback.',
   category: 'audio',
-  icon: '@/icons/audio/tap-bpm.svg',
+  icon: '/icons/audio/tap-bpm.svg',
   keywords: ['tap bpm', 'bpm counter', 'tempo counter', 'beats per minute', 'music tempo calculator', 'dj bpm finder', 'tap tempo'],
   searchableText: 'tap bpm tempo counter beats per minute calculate tempo dj music producer audio rhythm spacebar',
   version: '1.0.0',

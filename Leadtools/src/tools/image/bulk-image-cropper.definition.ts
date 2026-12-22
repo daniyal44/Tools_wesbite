@@ -8,7 +8,7 @@ export const bulkImageCropperDefinition: ToolDefinition = {
   longDescription:
     'Batch crop images online for free. Add multiple photos, pick a preset aspect ratio (1:1, 4:5, 9:16, 16:9 or 3:2) or enter a custom pixel size, and every image is centre-cropped to that shape without stretching. Choose JPG, PNG or WebP output, tune quality, and download the whole cropped batch in one click. All cropping happens locally in your browser.',
   category: 'image',
-  icon: '@/icons/image/bulk-image-cropper.svg',
+  icon: '/icons/image/bulk-image-cropper.svg',
   keywords: [
     'bulk image cropper',
     'batch crop images',

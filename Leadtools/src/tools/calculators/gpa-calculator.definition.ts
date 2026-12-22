@@ -7,7 +7,7 @@ export const gpaCalculatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate semester and cumulative Grade Point Average (GPA) on standard 4.0 scale.',
   longDescription: 'Easily calculate your semester or cumulative GPA across multiple courses. Assign letter grades and credit hours, view total quality points, and calculate the exact grades needed to boost your college or high school GPA.',
   category: 'education',
-  icon: '@/icons/calculators/gpa-calculator.svg',
+  icon: '/icons/education/gpa-calculator.svg',
   keywords: ['gpa calculator', 'college gpa', 'high school gpa', 'grade point average', 'cumulative gpa', 'calcprotool alternative'],
   searchableText: 'gpa calculator calculate college high school grade point average credits 4.0 scale',
   version: '1.0.0',

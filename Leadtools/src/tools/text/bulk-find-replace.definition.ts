@@ -8,7 +8,7 @@ export const bulkFindReplaceDefinition: ToolDefinition = {
   longDescription:
     'Bulk find and replace across long documents, CSV exports, code files or lists in one pass. Add multiple find-and-replace pairs, enable case sensitivity, whole-word matching or regular expressions, then copy or download the result. Handy for renaming variables, cleaning data, swapping links and standardising copy. Processing is local, so pasted text never leaves your browser.',
   category: 'text',
-  icon: '@/icons/text/bulk-find-replace.svg',
+  icon: '/icons/text/bulk-find-replace.svg',
   keywords: [
     'bulk find and replace',
     'find and replace multiple words',

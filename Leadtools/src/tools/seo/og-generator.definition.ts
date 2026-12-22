@@ -7,7 +7,7 @@ export const ogGeneratorDefinition: ToolDefinition = {
   shortDescription: 'Generate Open Graph and Twitter Card tags.',
   longDescription: 'Create perfect Open Graph and Twitter Card meta tags to ensure your links look great when shared on social media platforms like Facebook, Twitter, LinkedIn, and Discord.',
   category: 'seo',
-  icon: '@/icons/seo/og-generator.svg',
+  icon: '/icons/seo/og-generator.svg',
   keywords: ['open graph', 'og tags', 'twitter cards', 'social media tags'],
   searchableText: 'generate open graph twitter card meta tags social media facebook linkedin discord',
   version: '1.0.0',

@@ -7,7 +7,7 @@ export const priceEstimatorDefinition: ToolDefinition = {
   shortDescription: 'Calculate project costs, freelance rates, profit margins, and generate tiered client price quotes.',
   longDescription: 'Take the guesswork out of pricing. Estimate labor costs, materials, overhead, and contingency risk buffers to compute economy, standard, and premium price tiers with a copy-ready client proposal.',
   category: 'business',
-  icon: '@/icons/business/price-estimator.svg',
+  icon: '/icons/business/price-estimator.svg',
   keywords: ['price estimator', 'project cost calculator', 'freelance quote generator', 'price guess tool', 'pricing proposal generator'],
   searchableText: 'price estimator project cost calculator freelance rate pricing quotes proposals profit margin contingency client free',
   version: '1.0.0',

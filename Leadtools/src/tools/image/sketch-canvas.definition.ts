@@ -7,7 +7,7 @@ export const sketchCanvasDefinition: ToolDefinition = {
   shortDescription: 'Freehand sketching canvas and digital signature pad with transparent PNG export.',
   longDescription: 'Draw diagrams, sketch quick concepts, or create transparent digital signatures directly in your browser. Features responsive brush sizing, color palettes, undo/redo history, and high-res PNG export. The lightweight Excalidraw alternative.',
   category: 'image',
-  icon: '@/icons/image/sketch-canvas.svg',
+  icon: '/icons/image/sketch-canvas.svg',
   keywords: ['sketch canvas', 'signature pad', 'draw online', 'excalidraw alternative', 'digital signature', 'transparent signature png'],
   searchableText: 'sketch canvas drawing signature pad excalidraw digital signature draw online png transparent',
   version: '1.0.0',

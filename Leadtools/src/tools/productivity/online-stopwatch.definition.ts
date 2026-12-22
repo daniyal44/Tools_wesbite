@@ -8,7 +8,7 @@ export const onlineStopwatchDefinition: ToolDefinition = {
   longDescription:
     'A precise online stopwatch for workouts, cooking, study sessions, or timing tasks. Record unlimited laps, see each split time and the total time, and control it from the keyboard with the space bar. The stopwatch uses real clock time, so it keeps counting when you switch tabs. It runs entirely in the browser and does not use a server.',
   category: 'productivity',
-  icon: '@/icons/productivity/online-stopwatch.svg',
+  icon: '/icons/productivity/online-stopwatch.svg',
   keywords: ['online stopwatch', 'stopwatch', 'lap timer', 'stopwatch with laps', 'timer stopwatch'],
   searchableText: 'online stopwatch timer lap splits time start pause reset millisecond timer stopwatch',
   version: '1.0.0',

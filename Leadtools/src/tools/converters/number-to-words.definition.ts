@@ -8,7 +8,7 @@ export const numberToWordsDefinition: ToolDefinition = {
   longDescription:
     'Convert numbers into written English words. Supports whole numbers up to the quintillions, negative numbers, and decimals (spoken digit by digit after "point"). A currency mode writes amounts as dollars and cents — ideal for cheques, invoices, and legal documents. Everything is computed locally in your browser with no rounding surprises.',
   category: 'converters',
-  icon: '@/icons/text/number-to-words.svg',
+  icon: '/icons/converters/number-to-words.svg',
   keywords: ['number to words', 'spell number', 'number in words', 'amount in words', 'number to text', 'currency to words', 'cheque amount words'],
   searchableText: 'number to words spell out numbers english text currency dollars cents cheque invoice amount in words',
   version: '1.0.0',

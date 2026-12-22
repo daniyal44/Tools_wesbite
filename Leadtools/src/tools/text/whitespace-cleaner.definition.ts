@@ -8,7 +8,7 @@ export const whitespaceCleanerDefinition: ToolDefinition = {
   longDescription:
     'Clean up messy text in one place: trim each line, collapse runs of spaces into one, convert tabs to spaces, collapse or remove blank lines, and optionally join everything into a single line. Live character counts show exactly how much whitespace you stripped. Perfect for tidying copied-and-pasted content, logs, and documents — processed entirely in your browser.',
   category: 'text',
-  icon: '@/icons/text/whitespace-cleaner.svg',
+  icon: '/icons/text/whitespace-cleaner.svg',
   keywords: ['whitespace cleaner', 'remove extra spaces', 'remove blank lines', 'remove line breaks', 'trim text', 'clean text', 'tabs to spaces', 'collapse spaces'],
   searchableText: 'whitespace cleaner remove extra spaces blank lines line breaks trim clean text tabs collapse',
   version: '1.0.0',

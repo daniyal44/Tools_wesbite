@@ -8,7 +8,7 @@ export const imageToPdfDefinition: ToolDefinition = {
   longDescription:
     'Turn one or many images (JPG, PNG, WebP and more) into a single PDF document, one image per page. Reorder pages by drag-free up/down controls, choose A4, US Letter or fit-to-image page sizes, set margins and output quality. The PDF is generated entirely in your browser with no uploads.',
   category: 'image',
-  icon: '@/icons/image/image-to-pdf.svg',
+  icon: '/icons/image/image-to-pdf.svg',
   keywords: ['image to pdf', 'jpg to pdf', 'png to pdf', 'photos to pdf', 'combine images pdf'],
   searchableText: 'image to pdf converter jpg png webp combine photos document a4 letter pages',
   version: '1.0.0',

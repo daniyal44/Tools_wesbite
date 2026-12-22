@@ -8,7 +8,7 @@ export const sipCalculatorDefinition: ToolDefinition = {
   longDescription:
     'Calculate how much a Systematic Investment Plan (SIP) could grow over time. Enter a monthly investment, an expected annual return, and a period in years. Add an optional yearly step-up to increase your contribution each year. See total invested, estimated returns, and maturity value, with a simple visual split. This is an estimate, not investment advice; it runs fully in your browser.',
   category: 'calculators',
-  icon: '@/icons/calculators/sip-calculator.svg',
+  icon: '/icons/calculators/sip-calculator.svg',
   keywords: ['sip calculator', 'step up sip calculator', 'mutual fund sip calculator', 'investment calculator', 'sip return calculator', 'monthly investment calculator'],
   searchableText: 'sip calculator systematic investment plan mutual fund step up monthly investment returns maturity estimate',
   version: '1.0.0',
