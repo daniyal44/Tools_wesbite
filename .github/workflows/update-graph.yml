@@ -21,7 +21,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
 
       - name: Generate Updated Codebase Graph & Documentation
         run: |
@@ -32,5 +32,8 @@ jobs:
         run: |
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git add ARCHITECTURE.md README.md docs/commit-activity-graph.svg Leadtools/docs/tools/
+          git add README.md
+          [ -f ARCHITECTURE.md ] && git add ARCHITECTURE.md
+          [ -f docs/commit-activity-graph.svg ] && git add docs/commit-activity-graph.svg
+          [ -d Leadtools/docs/tools ] && git add Leadtools/docs/tools/
           git diff --quiet && git diff --staged --quiet || (git commit -m "docs(graph): auto-update codebase architecture graph & tool metrics [skip ci]" && git push)

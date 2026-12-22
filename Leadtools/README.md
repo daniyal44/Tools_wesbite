@@ -11,9 +11,9 @@ This repo contains both. All in-browser tools run 100% client-side. No user inpu
 
 ## Current state
 
-- **Registered tools:** 273
-- **Component-map entries:** 273
-- **Active categories with tools:** 30
+- **Registered tools:** 353
+- **Component-map entries:** 353
+- **Active categories with tools:** 100
 - **Category definitions (incl. reserved slots):** 70 (63 + 7 new — if you add more, update both files)
 - **AI directory listings:** 305 across 23 categories
 - **Icon source archive:** `icons/` (105 category folders, 798 SVGs — many are placeholder shapes)

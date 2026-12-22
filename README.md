@@ -23,8 +23,8 @@ actually goes.
 
 | Area | Count | Notes |
 |---|---|---|
-| Interactive tools | 273 | Each has a working interface; verified by `npm run check:catalog` |
-| Categories with tools | 30 | Empty reserved categories are not public |
+| Interactive tools | 353 | Each has a working interface; verified by `npm run check:catalog` |
+| Categories with tools | 100 | Empty reserved categories are not public |
 | AI directory listings | 305 | Descriptions, pricing model, limitations, vendor link |
 | AI directory categories | 23 | |
 | Interface languages | 10 | Header/footer chrome, with RTL for Urdu and Arabic |
