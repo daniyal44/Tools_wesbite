@@ -13,7 +13,6 @@
 [[plugins]]
   package = "@netlify/plugin-nextjs"
 
-",
 # WebAssembly Multi-Threading & Cross-Origin Isolation Headers
 [[headers]]
   for = "/*"
