@@ -75,6 +75,10 @@
 # Cloudflare cache purge plugin - purges Cloudflare edge cache after deploy
 # Requires CLOUDFLARE_API_TOKEN and CLOUDFLARE_ZONE_ID environment variables
 # Set these in Netlify Site settings > Build & deploy > Environment if needed
+# If not configured, the plugin will skip the purge
 [[plugins]]
   package = "netlify-purge-cloudflare-on-deploy"
+  [plugins.inputs]
+    zoneId = ""
+    apiToken = ""
 
