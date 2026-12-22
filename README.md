@@ -100,7 +100,7 @@ The graph below is generated from the tool definitions in `Leadtools/src/tools` 
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — Generated on 2026-12-21 (273 tools across 30 categories)
+%% Dynamic Codebase Graph — Generated on 2026-12-22 (273 tools across 30 categories)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -173,7 +173,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 <!-- BEGIN_COMMIT_ACTIVITY_GRAPH -->
 ![Real-time commit activity](docs/commit-activity-graph.svg)
 
-167 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
+161 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
 <!-- END_COMMIT_ACTIVITY_GRAPH -->
 
 ## Tool categories
