@@ -8,6 +8,10 @@
 [build.environment]
   NODE_VERSION = "22"
   NPM_FLAGS = "--legacy-peer-deps"
+  # Cloudflare credentials (empty = plugin skips cache purge)
+  CLOUDFLARE_API_TOKEN = ""
+  CLOUDFLARE_ZONE_ID = ""
+  CLOUDFLARE_PURGE_TOKEN = ""
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
