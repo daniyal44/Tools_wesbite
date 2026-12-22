@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const facebook_toolsStarterDefinition: ToolDefinition = {
+  id: 'facebook-tools-starter',
+  slug: 'facebook-tools-starter',
+  name: 'Facebook Tools Starter',
+  shortDescription: 'A starter utility for facebook tools.',
+  longDescription: 'A starter utility for facebook tools. More tools will be added to this category soon.',
+  category: 'facebook_tools',
+  icon: '/icons/facebook_tools/facebook-tools-starter.svg',
+  keywords: ['facebook tools', 'facebook-tools'],
+  searchableText: 'facebook tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Facebook Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for facebook tools.',
+    keywords: ['facebook tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 955,
+  component: 'facebook_tools/facebook-tools-starter',
+};

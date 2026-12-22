@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const mouse_toolsStarterDefinition: ToolDefinition = {
+  id: 'mouse-tools-starter',
+  slug: 'mouse-tools-starter',
+  name: 'Mouse Tools Starter',
+  shortDescription: 'A starter utility for mouse tools.',
+  longDescription: 'A starter utility for mouse tools. More tools will be added to this category soon.',
+  category: 'mouse_tools',
+  icon: '/icons/mouse_tools/mouse-tools-starter.svg',
+  keywords: ['mouse tools', 'mouse-tools'],
+  searchableText: 'mouse tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Mouse Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for mouse tools.',
+    keywords: ['mouse tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 925,
+  component: 'mouse_tools/mouse-tools-starter',
+};

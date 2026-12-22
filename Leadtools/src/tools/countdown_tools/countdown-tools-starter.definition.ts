@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const countdown_toolsStarterDefinition: ToolDefinition = {
+  id: 'countdown-tools-starter',
+  slug: 'countdown-tools-starter',
+  name: 'Countdown Tools Starter',
+  shortDescription: 'A starter utility for countdown tools.',
+  longDescription: 'A starter utility for countdown tools. More tools will be added to this category soon.',
+  category: 'countdown_tools',
+  icon: '/icons/countdown_tools/countdown-tools-starter.svg',
+  keywords: ['countdown tools', 'countdown-tools'],
+  searchableText: 'countdown tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Countdown Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for countdown tools.',
+    keywords: ['countdown tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 918,
+  component: 'countdown_tools/countdown-tools-starter',
+};

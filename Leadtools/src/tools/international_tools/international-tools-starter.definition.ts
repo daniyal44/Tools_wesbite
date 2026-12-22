@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const international_toolsStarterDefinition: ToolDefinition = {
+  id: 'international-tools-starter',
+  slug: 'international-tools-starter',
+  name: 'International Tools Starter',
+  shortDescription: 'A starter utility for international tools.',
+  longDescription: 'A starter utility for international tools. More tools will be added to this category soon.',
+  category: 'international_tools',
+  icon: '/icons/international_tools/international-tools-starter.svg',
+  keywords: ['international tools', 'international-tools'],
+  searchableText: 'international tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'International Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for international tools.',
+    keywords: ['international tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 927,
+  component: 'international_tools/international-tools-starter',
+};

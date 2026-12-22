@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const master_toolsStarterDefinition: ToolDefinition = {
+  id: 'master-tools-starter',
+  slug: 'master-tools-starter',
+  name: 'Master Tools Starter',
+  shortDescription: 'A starter utility for master tools.',
+  longDescription: 'A starter utility for master tools. More tools will be added to this category soon.',
+  category: 'master_tools',
+  icon: '/icons/master_tools/master-tools-starter.svg',
+  keywords: ['master tools', 'master-tools'],
+  searchableText: 'master tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Master Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for master tools.',
+    keywords: ['master tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 932,
+  component: 'master_tools/master-tools-starter',
+};

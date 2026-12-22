@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const handfree_toolsStarterDefinition: ToolDefinition = {
+  id: 'handfree-tools-starter',
+  slug: 'handfree-tools-starter',
+  name: 'Handfree Tools Starter',
+  shortDescription: 'A starter utility for handfree tools.',
+  longDescription: 'A starter utility for handfree tools. More tools will be added to this category soon.',
+  category: 'handfree_tools',
+  icon: '/icons/handfree_tools/handfree-tools-starter.svg',
+  keywords: ['handfree tools', 'handfree-tools'],
+  searchableText: 'handfree tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Handfree Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for handfree tools.',
+    keywords: ['handfree tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 941,
+  component: 'handfree_tools/handfree-tools-starter',
+};

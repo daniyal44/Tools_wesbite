@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const smoking_toolsStarterDefinition: ToolDefinition = {
+  id: 'smoking-tools-starter',
+  slug: 'smoking-tools-starter',
+  name: 'Smoking Tools Starter',
+  shortDescription: 'A starter utility for smoking tools.',
+  longDescription: 'A starter utility for smoking tools. More tools will be added to this category soon.',
+  category: 'smoking_tools',
+  icon: '/icons/smoking_tools/smoking-tools-starter.svg',
+  keywords: ['smoking tools', 'smoking-tools'],
+  searchableText: 'smoking tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Smoking Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for smoking tools.',
+    keywords: ['smoking tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 944,
+  component: 'smoking_tools/smoking-tools-starter',
+};

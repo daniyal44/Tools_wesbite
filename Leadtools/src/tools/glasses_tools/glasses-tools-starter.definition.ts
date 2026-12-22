@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const glasses_toolsStarterDefinition: ToolDefinition = {
+  id: 'glasses-tools-starter',
+  slug: 'glasses-tools-starter',
+  name: 'Glasses Tools Starter',
+  shortDescription: 'A starter utility for glasses tools.',
+  longDescription: 'A starter utility for glasses tools. More tools will be added to this category soon.',
+  category: 'glasses_tools',
+  icon: '/icons/glasses_tools/glasses-tools-starter.svg',
+  keywords: ['glasses tools', 'glasses-tools'],
+  searchableText: 'glasses tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Glasses Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for glasses tools.',
+    keywords: ['glasses tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 951,
+  component: 'glasses_tools/glasses-tools-starter',
+};

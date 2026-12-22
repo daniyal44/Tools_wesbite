@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const emoji_toolsStarterDefinition: ToolDefinition = {
+  id: 'emoji-tools-starter',
+  slug: 'emoji-tools-starter',
+  name: 'Emoji Tools Starter',
+  shortDescription: 'A starter utility for emoji tools.',
+  longDescription: 'A starter utility for emoji tools. More tools will be added to this category soon.',
+  category: 'emoji_tools',
+  icon: '/icons/emoji_tools/emoji-tools-starter.svg',
+  keywords: ['emoji tools', 'emoji-tools'],
+  searchableText: 'emoji tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Emoji Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for emoji tools.',
+    keywords: ['emoji tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 950,
+  component: 'emoji_tools/emoji-tools-starter',
+};

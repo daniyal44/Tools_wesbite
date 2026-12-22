@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const hanging_toolsStarterDefinition: ToolDefinition = {
+  id: 'hanging-tools-starter',
+  slug: 'hanging-tools-starter',
+  name: 'Hanging Tools Starter',
+  shortDescription: 'A starter utility for hanging tools.',
+  longDescription: 'A starter utility for hanging tools. More tools will be added to this category soon.',
+  category: 'hanging_tools',
+  icon: '/icons/hanging_tools/hanging-tools-starter.svg',
+  keywords: ['hanging tools', 'hanging-tools'],
+  searchableText: 'hanging tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Hanging Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for hanging tools.',
+    keywords: ['hanging tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 903,
+  component: 'hanging_tools/hanging-tools-starter',
+};

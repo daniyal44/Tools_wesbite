@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const finding_anything_toolsStarterDefinition: ToolDefinition = {
+  id: 'finding-anything-tools-starter',
+  slug: 'finding-anything-tools-starter',
+  name: 'Finding Anything Tools Starter',
+  shortDescription: 'A starter utility for finding anything tools.',
+  longDescription: 'A starter utility for finding anything tools. More tools will be added to this category soon.',
+  category: 'finding_anything_tools',
+  icon: '/icons/finding_anything_tools/finding-anything-tools-starter.svg',
+  keywords: ['finding anything tools', 'finding-anything-tools'],
+  searchableText: 'finding anything tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Finding Anything Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for finding anything tools.',
+    keywords: ['finding anything tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 969,
+  component: 'finding_anything_tools/finding-anything-tools-starter',
+};

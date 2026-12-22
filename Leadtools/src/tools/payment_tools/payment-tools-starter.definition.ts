@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const payment_toolsStarterDefinition: ToolDefinition = {
+  id: 'payment-tools-starter',
+  slug: 'payment-tools-starter',
+  name: 'Payment Tools Starter',
+  shortDescription: 'A starter utility for payment tools.',
+  longDescription: 'A starter utility for payment tools. More tools will be added to this category soon.',
+  category: 'payment_tools',
+  icon: '/icons/payment_tools/payment-tools-starter.svg',
+  keywords: ['payment tools', 'payment-tools'],
+  searchableText: 'payment tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Payment Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for payment tools.',
+    keywords: ['payment tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 911,
+  component: 'payment_tools/payment-tools-starter',
+};

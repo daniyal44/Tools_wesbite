@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const youtube_toolsStarterDefinition: ToolDefinition = {
+  id: 'youtube-tools-starter',
+  slug: 'youtube-tools-starter',
+  name: 'YouTube Tools Starter',
+  shortDescription: 'A starter utility for youtube tools.',
+  longDescription: 'A starter utility for youtube tools. More tools will be added to this category soon.',
+  category: 'youtube_tools',
+  icon: '/icons/youtube_tools/youtube-tools-starter.svg',
+  keywords: ['youtube tools', 'youtube-tools'],
+  searchableText: 'youtube tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'YouTube Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for youtube tools.',
+    keywords: ['youtube tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 956,
+  component: 'youtube_tools/youtube-tools-starter',
+};

@@ -534,6 +534,46 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     ssr: false,
     loading: LoadingFallback,
   }),
+  'cricket-run-rate-calculator': dynamic(() => import('@/tools/cricket_tools/cricket-run-rate-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'football-goal-difference-calculator': dynamic(() => import('@/tools/football_tools/football-goal-difference-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'swimming-pace-calculator': dynamic(() => import('@/tools/swimming_tools/swimming-pace-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'wall-paint-calculator': dynamic(() => import('@/tools/paint_tools/wall-paint-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'mouse-dpi-calculator': dynamic(() => import('@/tools/mouse_tools/mouse-dpi-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'online-notepad': dynamic(() => import('@/tools/notes_tools/online-notepad'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'temperature-converter': dynamic(() => import('@/tools/weather_tools/temperature-converter'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'payment-processing-fee-calculator': dynamic(() => import('@/tools/payment_tools/payment-processing-fee-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'playlist-duration-calculator': dynamic(() => import('@/tools/music_tools/playlist-duration-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'encryption-key-length-calculator': dynamic(() => import('@/tools/keys_tools/encryption-key-length-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
   'coin-flip': dynamic(() => import('@/tools/productivity/coin-flip'), {
     ssr: false,
     loading: LoadingFallback,
@@ -1170,6 +1210,355 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     loading: LoadingFallback,
   }),
   'body-fat-navy-calculator': dynamic(() => import('@/tools/physical_fitness/body-fat-navy-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'advanced-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'ai-latest-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'anime-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'bag-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'basic-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'beach-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'beauty-parlor-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'beginner-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'body-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'campfire-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'candy-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'cartoon-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'clothing-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'coin-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'countdown-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'cricket-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'emoji-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'extension-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'eyes-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'facebook-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'finding-anything-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'fire-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'football-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'gaming-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'glasses-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'handfree-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'hanging-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'hotpot-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'instagram-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'intermediate-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'international-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'internet-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'keys-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'light-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'map-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'master-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'match-making-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'media-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'mobile-accessory-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'mobile-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'motor-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'mouse-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'music-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'name-suggest-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'ninja-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'notes-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'paint-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'payment-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'pinterest-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'plumber-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'professional-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'reddit-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'reels-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'screen-recording-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'seat-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'skincare-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'smoking-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'sports-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'sticker-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'swimming-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'system-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'thinking-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'toss-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'tower-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'vending-machine-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'view-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'wallet-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'watching-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'weather-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+
+  'youtube-tools-starter': dynamic(() => import('@/tools/_placeholder'), {
     ssr: false,
     loading: LoadingFallback,
   }),

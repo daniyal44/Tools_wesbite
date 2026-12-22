@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const media_toolsStarterDefinition: ToolDefinition = {
+  id: 'media-tools-starter',
+  slug: 'media-tools-starter',
+  name: 'Media Tools Starter',
+  shortDescription: 'A starter utility for media tools.',
+  longDescription: 'A starter utility for media tools. More tools will be added to this category soon.',
+  category: 'media_tools',
+  icon: '/icons/media_tools/media-tools-starter.svg',
+  keywords: ['media tools', 'media-tools'],
+  searchableText: 'media tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Media Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for media tools.',
+    keywords: ['media tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 935,
+  component: 'media_tools/media-tools-starter',
+};

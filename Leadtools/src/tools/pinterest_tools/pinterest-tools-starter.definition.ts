@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const pinterest_toolsStarterDefinition: ToolDefinition = {
+  id: 'pinterest-tools-starter',
+  slug: 'pinterest-tools-starter',
+  name: 'Pinterest Tools Starter',
+  shortDescription: 'A starter utility for pinterest tools.',
+  longDescription: 'A starter utility for pinterest tools. More tools will be added to this category soon.',
+  category: 'pinterest_tools',
+  icon: '/icons/pinterest_tools/pinterest-tools-starter.svg',
+  keywords: ['pinterest tools', 'pinterest-tools'],
+  searchableText: 'pinterest tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Pinterest Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for pinterest tools.',
+    keywords: ['pinterest tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 958,
+  component: 'pinterest_tools/pinterest-tools-starter',
+};

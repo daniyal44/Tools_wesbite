@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const football_toolsStarterDefinition: ToolDefinition = {
+  id: 'football-tools-starter',
+  slug: 'football-tools-starter',
+  name: 'Football Tools Starter',
+  shortDescription: 'A starter utility for football tools.',
+  longDescription: 'A starter utility for football tools. More tools will be added to this category soon.',
+  category: 'football_tools',
+  icon: '/icons/football_tools/football-tools-starter.svg',
+  keywords: ['football tools', 'football-tools'],
+  searchableText: 'football tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Football Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for football tools.',
+    keywords: ['football tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 908,
+  component: 'football_tools/football-tools-starter',
+};

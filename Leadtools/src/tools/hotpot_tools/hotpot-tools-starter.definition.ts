@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const hotpot_toolsStarterDefinition: ToolDefinition = {
+  id: 'hotpot-tools-starter',
+  slug: 'hotpot-tools-starter',
+  name: 'Hotpot Tools Starter',
+  shortDescription: 'A starter utility for hotpot tools.',
+  longDescription: 'A starter utility for hotpot tools. More tools will be added to this category soon.',
+  category: 'hotpot_tools',
+  icon: '/icons/hotpot_tools/hotpot-tools-starter.svg',
+  keywords: ['hotpot tools', 'hotpot-tools'],
+  searchableText: 'hotpot tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Hotpot Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for hotpot tools.',
+    keywords: ['hotpot tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 942,
+  component: 'hotpot_tools/hotpot-tools-starter',
+};

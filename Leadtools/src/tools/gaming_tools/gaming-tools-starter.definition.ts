@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const gaming_toolsStarterDefinition: ToolDefinition = {
+  id: 'gaming-tools-starter',
+  slug: 'gaming-tools-starter',
+  name: 'Gaming Tools Starter',
+  shortDescription: 'A starter utility for gaming tools.',
+  longDescription: 'A starter utility for gaming tools. More tools will be added to this category soon.',
+  category: 'gaming_tools',
+  icon: '/icons/gaming_tools/gaming-tools-starter.svg',
+  keywords: ['gaming tools', 'gaming-tools'],
+  searchableText: 'gaming tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Gaming Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for gaming tools.',
+    keywords: ['gaming tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 919,
+  component: 'gaming_tools/gaming-tools-starter',
+};

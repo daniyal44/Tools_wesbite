@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const extension_toolsStarterDefinition: ToolDefinition = {
+  id: 'extension-tools-starter',
+  slug: 'extension-tools-starter',
+  name: 'Extension Tools Starter',
+  shortDescription: 'A starter utility for extension tools.',
+  longDescription: 'A starter utility for extension tools. More tools will be added to this category soon.',
+  category: 'extension_tools',
+  icon: '/icons/extension_tools/extension-tools-starter.svg',
+  keywords: ['extension tools', 'extension-tools'],
+  searchableText: 'extension tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Extension Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for extension tools.',
+    keywords: ['extension tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 916,
+  component: 'extension_tools/extension-tools-starter',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const coin_toolsStarterDefinition: ToolDefinition = {
+  id: 'coin-tools-starter',
+  slug: 'coin-tools-starter',
+  name: 'Coin Tools Starter',
+  shortDescription: 'A starter utility for coin tools.',
+  longDescription: 'A starter utility for coin tools. More tools will be added to this category soon.',
+  category: 'coin_tools',
+  icon: '/icons/coin_tools/coin-tools-starter.svg',
+  keywords: ['coin tools', 'coin-tools'],
+  searchableText: 'coin tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Coin Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for coin tools.',
+    keywords: ['coin tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 961,
+  component: 'coin_tools/coin-tools-starter',
+};

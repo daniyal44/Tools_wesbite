@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const cartoon_toolsStarterDefinition: ToolDefinition = {
+  id: 'cartoon-tools-starter',
+  slug: 'cartoon-tools-starter',
+  name: 'Cartoon Tools Starter',
+  shortDescription: 'A starter utility for cartoon tools.',
+  longDescription: 'A starter utility for cartoon tools. More tools will be added to this category soon.',
+  category: 'cartoon_tools',
+  icon: '/icons/cartoon_tools/cartoon-tools-starter.svg',
+  keywords: ['cartoon tools', 'cartoon-tools'],
+  searchableText: 'cartoon tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Cartoon Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for cartoon tools.',
+    keywords: ['cartoon tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 937,
+  component: 'cartoon_tools/cartoon-tools-starter',
+};

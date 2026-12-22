@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const skincare_toolsStarterDefinition: ToolDefinition = {
+  id: 'skincare-tools-starter',
+  slug: 'skincare-tools-starter',
+  name: 'Skincare Tools Starter',
+  shortDescription: 'A starter utility for skincare tools.',
+  longDescription: 'A starter utility for skincare tools. More tools will be added to this category soon.',
+  category: 'skincare_tools',
+  icon: '/icons/skincare_tools/skincare-tools-starter.svg',
+  keywords: ['skincare tools', 'skincare-tools'],
+  searchableText: 'skincare tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Skincare Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for skincare tools.',
+    keywords: ['skincare tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 948,
+  component: 'skincare_tools/skincare-tools-starter',
+};

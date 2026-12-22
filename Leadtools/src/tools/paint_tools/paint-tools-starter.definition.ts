@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const paint_toolsStarterDefinition: ToolDefinition = {
+  id: 'paint-tools-starter',
+  slug: 'paint-tools-starter',
+  name: 'Paint Tools Starter',
+  shortDescription: 'A starter utility for paint tools.',
+  longDescription: 'A starter utility for paint tools. More tools will be added to this category soon.',
+  category: 'paint_tools',
+  icon: '/icons/paint_tools/paint-tools-starter.svg',
+  keywords: ['paint tools', 'paint-tools'],
+  searchableText: 'paint tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Paint Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for paint tools.',
+    keywords: ['paint tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 914,
+  component: 'paint_tools/paint-tools-starter',
+};

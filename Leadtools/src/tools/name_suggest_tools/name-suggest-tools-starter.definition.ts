@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const name_suggest_toolsStarterDefinition: ToolDefinition = {
+  id: 'name-suggest-tools-starter',
+  slug: 'name-suggest-tools-starter',
+  name: 'Name Suggest Tools Starter',
+  shortDescription: 'A starter utility for name suggest tools.',
+  longDescription: 'A starter utility for name suggest tools. More tools will be added to this category soon.',
+  category: 'name_suggest_tools',
+  icon: '/icons/name_suggest_tools/name-suggest-tools-starter.svg',
+  keywords: ['name suggest tools', 'name-suggest-tools'],
+  searchableText: 'name suggest tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Name Suggest Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for name suggest tools.',
+    keywords: ['name suggest tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 943,
+  component: 'name_suggest_tools/name-suggest-tools-starter',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const basic_toolsStarterDefinition: ToolDefinition = {
+  id: 'basic-tools-starter',
+  slug: 'basic-tools-starter',
+  name: 'Basic Tools Starter',
+  shortDescription: 'A starter utility for basic tools.',
+  longDescription: 'A starter utility for basic tools. More tools will be added to this category soon.',
+  category: 'basic_tools',
+  icon: '/icons/basic_tools/basic-tools-starter.svg',
+  keywords: ['basic tools', 'basic-tools'],
+  searchableText: 'basic tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Basic Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for basic tools.',
+    keywords: ['basic tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 963,
+  component: 'basic_tools/basic-tools-starter',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const bag_toolsStarterDefinition: ToolDefinition = {
+  id: 'bag-tools-starter',
+  slug: 'bag-tools-starter',
+  name: 'Bag Tools Starter',
+  shortDescription: 'A starter utility for bag tools.',
+  longDescription: 'A starter utility for bag tools. More tools will be added to this category soon.',
+  category: 'bag_tools',
+  icon: '/icons/bag_tools/bag-tools-starter.svg',
+  keywords: ['bag tools', 'bag-tools'],
+  searchableText: 'bag tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Bag Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for bag tools.',
+    keywords: ['bag tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 912,
+  component: 'bag_tools/bag-tools-starter',
+};

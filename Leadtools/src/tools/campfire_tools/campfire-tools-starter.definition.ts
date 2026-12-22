@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const campfire_toolsStarterDefinition: ToolDefinition = {
+  id: 'campfire-tools-starter',
+  slug: 'campfire-tools-starter',
+  name: 'Campfire Tools Starter',
+  shortDescription: 'A starter utility for campfire tools.',
+  longDescription: 'A starter utility for campfire tools. More tools will be added to this category soon.',
+  category: 'campfire_tools',
+  icon: '/icons/campfire_tools/campfire-tools-starter.svg',
+  keywords: ['campfire tools', 'campfire-tools'],
+  searchableText: 'campfire tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Campfire Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for campfire tools.',
+    keywords: ['campfire tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 946,
+  component: 'campfire_tools/campfire-tools-starter',
+};

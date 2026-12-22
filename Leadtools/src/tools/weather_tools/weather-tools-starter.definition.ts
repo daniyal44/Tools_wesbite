@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const weather_toolsStarterDefinition: ToolDefinition = {
+  id: 'weather-tools-starter',
+  slug: 'weather-tools-starter',
+  name: 'Weather Tools Starter',
+  shortDescription: 'A starter utility for weather tools.',
+  longDescription: 'A starter utility for weather tools. More tools will be added to this category soon.',
+  category: 'weather_tools',
+  icon: '/icons/weather_tools/weather-tools-starter.svg',
+  keywords: ['weather tools', 'weather-tools'],
+  searchableText: 'weather tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Weather Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for weather tools.',
+    keywords: ['weather tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 953,
+  component: 'weather_tools/weather-tools-starter',
+};

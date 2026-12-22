@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const fire_toolsStarterDefinition: ToolDefinition = {
+  id: 'fire-tools-starter',
+  slug: 'fire-tools-starter',
+  name: 'Fire Tools Starter',
+  shortDescription: 'A starter utility for fire tools.',
+  longDescription: 'A starter utility for fire tools. More tools will be added to this category soon.',
+  category: 'fire_tools',
+  icon: '/icons/fire_tools/fire-tools-starter.svg',
+  keywords: ['fire tools', 'fire-tools'],
+  searchableText: 'fire tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Fire Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for fire tools.',
+    keywords: ['fire tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 945,
+  component: 'fire_tools/fire-tools-starter',
+};

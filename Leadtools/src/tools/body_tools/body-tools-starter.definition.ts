@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const body_toolsStarterDefinition: ToolDefinition = {
+  id: 'body-tools-starter',
+  slug: 'body-tools-starter',
+  name: 'Body Tools Starter',
+  shortDescription: 'A starter utility for body tools.',
+  longDescription: 'A starter utility for body tools. More tools will be added to this category soon.',
+  category: 'body_tools',
+  icon: '/icons/body_tools/body-tools-starter.svg',
+  keywords: ['body tools', 'body-tools'],
+  searchableText: 'body tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Body Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for body tools.',
+    keywords: ['body tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 933,
+  component: 'body_tools/body-tools-starter',
+};

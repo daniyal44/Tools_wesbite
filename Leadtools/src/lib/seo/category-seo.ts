@@ -280,6 +280,566 @@ export const CATEGORY_SEO: Record<string, CategorySeoEntry> = {
       { question: 'How accurate is the body fat estimate?', answer: 'The US Navy method is an estimate with typical error of a few percentage points; it is not a clinical measurement.' },
     ],
   },
+  beauty_parlor_tools: {
+    intro: 'Starter category for beauty parlor tools: explore the available tools and guides in this section.',
+    keywords: ['beauty parlor tools', 'beauty parlor tools tools', 'free beauty parlor tools tools'],
+    faqs: [
+      { question: 'What is Beauty Parlor Tools?', answer: 'Beauty Parlor Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  thinking_tools: {
+    intro: 'Starter category for thinking tools: explore the available tools and guides in this section.',
+    keywords: ['thinking tools', 'thinking tools tools', 'free thinking tools tools'],
+    faqs: [
+      { question: 'What is Thinking Tools?', answer: 'Thinking Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  plumber_tools: {
+    intro: 'Starter category for plumber tools: explore the available tools and guides in this section.',
+    keywords: ['plumber tools', 'plumber tools tools', 'free plumber tools tools'],
+    faqs: [
+      { question: 'What is Plumber Tools?', answer: 'Plumber Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  hanging_tools: {
+    intro: 'Starter category for hanging tools: explore the available tools and guides in this section.',
+    keywords: ['hanging tools', 'hanging tools tools', 'free hanging tools tools'],
+    faqs: [
+      { question: 'What is Hanging Tools?', answer: 'Hanging Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  mobile_tools: {
+    intro: 'Starter category for mobile tools: explore the available tools and guides in this section.',
+    keywords: ['mobile tools', 'mobile tools tools', 'free mobile tools tools'],
+    faqs: [
+      { question: 'What is Mobile Tools?', answer: 'Mobile Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  mobile_accessory_tools: {
+    intro: 'Starter category for mobile accessory tools: explore the available tools and guides in this section.',
+    keywords: ['mobile accessory tools', 'mobile accessory tools tools', 'free mobile accessory tools tools'],
+    faqs: [
+      { question: 'What is Mobile Accessory Tools?', answer: 'Mobile Accessory Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  clothing_tools: {
+    intro: 'Starter category for clothing tools: explore the available tools and guides in this section.',
+    keywords: ['clothing tools', 'clothing tools tools', 'free clothing tools tools'],
+    faqs: [
+      { question: 'What is Clothing Tools?', answer: 'Clothing Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  cricket_tools: {
+    intro: 'Starter category for cricket tools: explore the available tools and guides in this section.',
+    keywords: ['cricket tools', 'cricket tools tools', 'free cricket tools tools'],
+    faqs: [
+      { question: 'What is Cricket Tools?', answer: 'Cricket Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  football_tools: {
+    intro: 'Starter category for football tools: explore the available tools and guides in this section.',
+    keywords: ['football tools', 'football tools tools', 'free football tools tools'],
+    faqs: [
+      { question: 'What is Football Tools?', answer: 'Football Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  sports_tools: {
+    intro: 'Starter category for sports tools: explore the available tools and guides in this section.',
+    keywords: ['sports tools', 'sports tools tools', 'free sports tools tools'],
+    faqs: [
+      { question: 'What is Sports Tools?', answer: 'Sports Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  swimming_tools: {
+    intro: 'Starter category for swimming tools: explore the available tools and guides in this section.',
+    keywords: ['swimming tools', 'swimming tools tools', 'free swimming tools tools'],
+    faqs: [
+      { question: 'What is Swimming Tools?', answer: 'Swimming Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  payment_tools: {
+    intro: 'Starter category for payment tools: explore the available tools and guides in this section.',
+    keywords: ['payment tools', 'payment tools tools', 'free payment tools tools'],
+    faqs: [
+      { question: 'What is Payment Tools?', answer: 'Payment Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  bag_tools: {
+    intro: 'Starter category for bag tools: explore the available tools and guides in this section.',
+    keywords: ['bag tools', 'bag tools tools', 'free bag tools tools'],
+    faqs: [
+      { question: 'What is Bag Tools?', answer: 'Bag Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  seat_tools: {
+    intro: 'Starter category for seat tools: explore the available tools and guides in this section.',
+    keywords: ['seat tools', 'seat tools tools', 'free seat tools tools'],
+    faqs: [
+      { question: 'What is Seat Tools?', answer: 'Seat Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  paint_tools: {
+    intro: 'Starter category for paint tools: explore the available tools and guides in this section.',
+    keywords: ['paint tools', 'paint tools tools', 'free paint tools tools'],
+    faqs: [
+      { question: 'What is Paint Tools?', answer: 'Paint Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  light_tools: {
+    intro: 'Starter category for light tools: explore the available tools and guides in this section.',
+    keywords: ['light tools', 'light tools tools', 'free light tools tools'],
+    faqs: [
+      { question: 'What is Light Tools?', answer: 'Light Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  extension_tools: {
+    intro: 'Starter category for extension tools: explore the available tools and guides in this section.',
+    keywords: ['extension tools', 'extension tools tools', 'free extension tools tools'],
+    faqs: [
+      { question: 'What is Extension Tools?', answer: 'Extension Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  watching_tools: {
+    intro: 'Starter category for watching tools: explore the available tools and guides in this section.',
+    keywords: ['watching tools', 'watching tools tools', 'free watching tools tools'],
+    faqs: [
+      { question: 'What is Watching Tools?', answer: 'Watching Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  countdown_tools: {
+    intro: 'Starter category for countdown tools: explore the available tools and guides in this section.',
+    keywords: ['countdown tools', 'countdown tools tools', 'free countdown tools tools'],
+    faqs: [
+      { question: 'What is Countdown Tools?', answer: 'Countdown Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  gaming_tools: {
+    intro: 'Starter category for gaming tools: explore the available tools and guides in this section.',
+    keywords: ['gaming tools', 'gaming tools tools', 'free gaming tools tools'],
+    faqs: [
+      { question: 'What is Gaming Tools?', answer: 'Gaming Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  screen_recording_tools: {
+    intro: 'Starter category for screen recording tools: explore the available tools and guides in this section.',
+    keywords: ['screen recording tools', 'screen recording tools tools', 'free screen recording tools tools'],
+    faqs: [
+      { question: 'What is Screen Recording Tools?', answer: 'Screen Recording Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  notes_tools: {
+    intro: 'Starter category for notes tools: explore the available tools and guides in this section.',
+    keywords: ['notes tools', 'notes tools tools', 'free notes tools tools'],
+    faqs: [
+      { question: 'What is Notes Tools?', answer: 'Notes Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  wallet_tools: {
+    intro: 'Starter category for wallet tools: explore the available tools and guides in this section.',
+    keywords: ['wallet tools', 'wallet tools tools', 'free wallet tools tools'],
+    faqs: [
+      { question: 'What is Wallet Tools?', answer: 'Wallet Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  music_tools: {
+    intro: 'Starter category for music tools: explore the available tools and guides in this section.',
+    keywords: ['music tools', 'music tools tools', 'free music tools tools'],
+    faqs: [
+      { question: 'What is Music Tools?', answer: 'Music Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  map_tools: {
+    intro: 'Starter category for map tools: explore the available tools and guides in this section.',
+    keywords: ['map tools', 'map tools tools', 'free map tools tools'],
+    faqs: [
+      { question: 'What is Map Tools?', answer: 'Map Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  mouse_tools: {
+    intro: 'Starter category for mouse tools: explore the available tools and guides in this section.',
+    keywords: ['mouse tools', 'mouse tools tools', 'free mouse tools tools'],
+    faqs: [
+      { question: 'What is Mouse Tools?', answer: 'Mouse Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  system_tools: {
+    intro: 'Starter category for system tools: explore the available tools and guides in this section.',
+    keywords: ['system tools', 'system tools tools', 'free system tools tools'],
+    faqs: [
+      { question: 'What is System Tools?', answer: 'System Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  international_tools: {
+    intro: 'Starter category for international tools: explore the available tools and guides in this section.',
+    keywords: ['international tools', 'international tools tools', 'free international tools tools'],
+    faqs: [
+      { question: 'What is International Tools?', answer: 'International Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  keys_tools: {
+    intro: 'Starter category for keys tools: explore the available tools and guides in this section.',
+    keywords: ['keys tools', 'keys tools tools', 'free keys tools tools'],
+    faqs: [
+      { question: 'What is Keys Tools?', answer: 'Keys Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  internet_tools: {
+    intro: 'Starter category for internet tools: explore the available tools and guides in this section.',
+    keywords: ['internet tools', 'internet tools tools', 'free internet tools tools'],
+    faqs: [
+      { question: 'What is Internet Tools?', answer: 'Internet Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  ai_latest_tools: {
+    intro: 'Starter category for ai latest tools: explore the available tools and guides in this section.',
+    keywords: ['ai latest tools', 'ai latest tools tools', 'free ai latest tools tools'],
+    faqs: [
+      { question: 'What is Ai Latest Tools?', answer: 'Ai Latest Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  tower_tools: {
+    intro: 'Starter category for tower tools: explore the available tools and guides in this section.',
+    keywords: ['tower tools', 'tower tools tools', 'free tower tools tools'],
+    faqs: [
+      { question: 'What is Tower Tools?', answer: 'Tower Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  master_tools: {
+    intro: 'Starter category for master tools: explore the available tools and guides in this section.',
+    keywords: ['master tools', 'master tools tools', 'free master tools tools'],
+    faqs: [
+      { question: 'What is Master Tools?', answer: 'Master Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  body_tools: {
+    intro: 'Starter category for body tools: explore the available tools and guides in this section.',
+    keywords: ['body tools', 'body tools tools', 'free body tools tools'],
+    faqs: [
+      { question: 'What is Body Tools?', answer: 'Body Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  view_tools: {
+    intro: 'Starter category for view tools: explore the available tools and guides in this section.',
+    keywords: ['view tools', 'view tools tools', 'free view tools tools'],
+    faqs: [
+      { question: 'What is View Tools?', answer: 'View Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  media_tools: {
+    intro: 'Starter category for media tools: explore the available tools and guides in this section.',
+    keywords: ['media tools', 'media tools tools', 'free media tools tools'],
+    faqs: [
+      { question: 'What is Media Tools?', answer: 'Media Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  anime_tools: {
+    intro: 'Starter category for anime tools: explore the available tools and guides in this section.',
+    keywords: ['anime tools', 'anime tools tools', 'free anime tools tools'],
+    faqs: [
+      { question: 'What is Anime Tools?', answer: 'Anime Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  cartoon_tools: {
+    intro: 'Starter category for cartoon tools: explore the available tools and guides in this section.',
+    keywords: ['cartoon tools', 'cartoon tools tools', 'free cartoon tools tools'],
+    faqs: [
+      { question: 'What is Cartoon Tools?', answer: 'Cartoon Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  sticker_tools: {
+    intro: 'Starter category for sticker tools: explore the available tools and guides in this section.',
+    keywords: ['sticker tools', 'sticker tools tools', 'free sticker tools tools'],
+    faqs: [
+      { question: 'What is Sticker Tools?', answer: 'Sticker Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  candy_tools: {
+    intro: 'Starter category for candy tools: explore the available tools and guides in this section.',
+    keywords: ['candy tools', 'candy tools tools', 'free candy tools tools'],
+    faqs: [
+      { question: 'What is Candy Tools?', answer: 'Candy Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  vending_machine_tools: {
+    intro: 'Starter category for vending machine tools: explore the available tools and guides in this section.',
+    keywords: ['vending machine tools', 'vending machine tools tools', 'free vending machine tools tools'],
+    faqs: [
+      { question: 'What is Vending Machine Tools?', answer: 'Vending Machine Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  handfree_tools: {
+    intro: 'Starter category for handfree tools: explore the available tools and guides in this section.',
+    keywords: ['handfree tools', 'handfree tools tools', 'free handfree tools tools'],
+    faqs: [
+      { question: 'What is Handfree Tools?', answer: 'Handfree Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  hotpot_tools: {
+    intro: 'Starter category for hotpot tools: explore the available tools and guides in this section.',
+    keywords: ['hotpot tools', 'hotpot tools tools', 'free hotpot tools tools'],
+    faqs: [
+      { question: 'What is Hotpot Tools?', answer: 'Hotpot Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  name_suggest_tools: {
+    intro: 'Starter category for name suggest tools: explore the available tools and guides in this section.',
+    keywords: ['name suggest tools', 'name suggest tools tools', 'free name suggest tools tools'],
+    faqs: [
+      { question: 'What is Name Suggest Tools?', answer: 'Name Suggest Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  smoking_tools: {
+    intro: 'Starter category for smoking tools: explore the available tools and guides in this section.',
+    keywords: ['smoking tools', 'smoking tools tools', 'free smoking tools tools'],
+    faqs: [
+      { question: 'What is Smoking Tools?', answer: 'Smoking Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  fire_tools: {
+    intro: 'Starter category for fire tools: explore the available tools and guides in this section.',
+    keywords: ['fire tools', 'fire tools tools', 'free fire tools tools'],
+    faqs: [
+      { question: 'What is Fire Tools?', answer: 'Fire Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  campfire_tools: {
+    intro: 'Starter category for campfire tools: explore the available tools and guides in this section.',
+    keywords: ['campfire tools', 'campfire tools tools', 'free campfire tools tools'],
+    faqs: [
+      { question: 'What is Campfire Tools?', answer: 'Campfire Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  beach_tools: {
+    intro: 'Starter category for beach tools: explore the available tools and guides in this section.',
+    keywords: ['beach tools', 'beach tools tools', 'free beach tools tools'],
+    faqs: [
+      { question: 'What is Beach Tools?', answer: 'Beach Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  skincare_tools: {
+    intro: 'Starter category for skincare tools: explore the available tools and guides in this section.',
+    keywords: ['skincare tools', 'skincare tools tools', 'free skincare tools tools'],
+    faqs: [
+      { question: 'What is Skincare Tools?', answer: 'Skincare Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  motor_tools: {
+    intro: 'Starter category for motor tools: explore the available tools and guides in this section.',
+    keywords: ['motor tools', 'motor tools tools', 'free motor tools tools'],
+    faqs: [
+      { question: 'What is Motor Tools?', answer: 'Motor Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  emoji_tools: {
+    intro: 'Starter category for emoji tools: explore the available tools and guides in this section.',
+    keywords: ['emoji tools', 'emoji tools tools', 'free emoji tools tools'],
+    faqs: [
+      { question: 'What is Emoji Tools?', answer: 'Emoji Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  glasses_tools: {
+    intro: 'Starter category for glasses tools: explore the available tools and guides in this section.',
+    keywords: ['glasses tools', 'glasses tools tools', 'free glasses tools tools'],
+    faqs: [
+      { question: 'What is Glasses Tools?', answer: 'Glasses Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  eyes_tools: {
+    intro: 'Starter category for eyes tools: explore the available tools and guides in this section.',
+    keywords: ['eyes tools', 'eyes tools tools', 'free eyes tools tools'],
+    faqs: [
+      { question: 'What is Eyes Tools?', answer: 'Eyes Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  weather_tools: {
+    intro: 'Starter category for weather tools: explore the available tools and guides in this section.',
+    keywords: ['weather tools', 'weather tools tools', 'free weather tools tools'],
+    faqs: [
+      { question: 'What is Weather Tools?', answer: 'Weather Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  reels_tools: {
+    intro: 'Starter category for reels tools: explore the available tools and guides in this section.',
+    keywords: ['reels tools', 'reels tools tools', 'free reels tools tools'],
+    faqs: [
+      { question: 'What is Reels Tools?', answer: 'Reels Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  facebook_tools: {
+    intro: 'Starter category for facebook tools: explore the available tools and guides in this section.',
+    keywords: ['facebook tools', 'facebook tools tools', 'free facebook tools tools'],
+    faqs: [
+      { question: 'What is Facebook Tools?', answer: 'Facebook Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  youtube_tools: {
+    intro: 'Starter category for youtube tools: explore the available tools and guides in this section.',
+    keywords: ['youtube tools', 'youtube tools tools', 'free youtube tools tools'],
+    faqs: [
+      { question: 'What is Youtube Tools?', answer: 'Youtube Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  instagram_tools: {
+    intro: 'Starter category for instagram tools: explore the available tools and guides in this section.',
+    keywords: ['instagram tools', 'instagram tools tools', 'free instagram tools tools'],
+    faqs: [
+      { question: 'What is Instagram Tools?', answer: 'Instagram Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  pinterest_tools: {
+    intro: 'Starter category for pinterest tools: explore the available tools and guides in this section.',
+    keywords: ['pinterest tools', 'pinterest tools tools', 'free pinterest tools tools'],
+    faqs: [
+      { question: 'What is Pinterest Tools?', answer: 'Pinterest Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  reddit_tools: {
+    intro: 'Starter category for reddit tools: explore the available tools and guides in this section.',
+    keywords: ['reddit tools', 'reddit tools tools', 'free reddit tools tools'],
+    faqs: [
+      { question: 'What is Reddit Tools?', answer: 'Reddit Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  toss_tools: {
+    intro: 'Starter category for toss tools: explore the available tools and guides in this section.',
+    keywords: ['toss tools', 'toss tools tools', 'free toss tools tools'],
+    faqs: [
+      { question: 'What is Toss Tools?', answer: 'Toss Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  coin_tools: {
+    intro: 'Starter category for coin tools: explore the available tools and guides in this section.',
+    keywords: ['coin tools', 'coin tools tools', 'free coin tools tools'],
+    faqs: [
+      { question: 'What is Coin Tools?', answer: 'Coin Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  match_making_tools: {
+    intro: 'Starter category for match making tools: explore the available tools and guides in this section.',
+    keywords: ['match making tools', 'match making tools tools', 'free match making tools tools'],
+    faqs: [
+      { question: 'What is Match Making Tools?', answer: 'Match Making Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  basic_tools: {
+    intro: 'Starter category for basic tools: explore the available tools and guides in this section.',
+    keywords: ['basic tools', 'basic tools tools', 'free basic tools tools'],
+    faqs: [
+      { question: 'What is Basic Tools?', answer: 'Basic Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  advanced_tools: {
+    intro: 'Starter category for advanced tools: explore the available tools and guides in this section.',
+    keywords: ['advanced tools', 'advanced tools tools', 'free advanced tools tools'],
+    faqs: [
+      { question: 'What is Advanced Tools?', answer: 'Advanced Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  beginner_tools: {
+    intro: 'Starter category for beginner tools: explore the available tools and guides in this section.',
+    keywords: ['beginner tools', 'beginner tools tools', 'free beginner tools tools'],
+    faqs: [
+      { question: 'What is Beginner Tools?', answer: 'Beginner Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  intermediate_tools: {
+    intro: 'Starter category for intermediate tools: explore the available tools and guides in this section.',
+    keywords: ['intermediate tools', 'intermediate tools tools', 'free intermediate tools tools'],
+    faqs: [
+      { question: 'What is Intermediate Tools?', answer: 'Intermediate Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  professional_tools: {
+    intro: 'Starter category for professional tools: explore the available tools and guides in this section.',
+    keywords: ['professional tools', 'professional tools tools', 'free professional tools tools'],
+    faqs: [
+      { question: 'What is Professional Tools?', answer: 'Professional Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  ninja_tools: {
+    intro: 'Starter category for ninja tools: explore the available tools and guides in this section.',
+    keywords: ['ninja tools', 'ninja tools tools', 'free ninja tools tools'],
+    faqs: [
+      { question: 'What is Ninja Tools?', answer: 'Ninja Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
+  finding_anything_tools: {
+    intro: 'Starter category for finding anything tools: explore the available tools and guides in this section.',
+    keywords: ['finding anything tools', 'finding anything tools tools', 'free finding anything tools tools'],
+    faqs: [
+      { question: 'What is Finding Anything Tools?', answer: 'Finding Anything Tools is a category of starter tools on LEADTOOLS.' },
+      { question: 'Are these tools free?', answer: 'Yes, all tools are free and run in your browser.' },
+    ],
+  },
 };
 
 export function getCategorySeo(slug: string): CategorySeoEntry | undefined {

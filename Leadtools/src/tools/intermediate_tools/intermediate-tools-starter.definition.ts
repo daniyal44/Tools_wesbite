@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const intermediate_toolsStarterDefinition: ToolDefinition = {
+  id: 'intermediate-tools-starter',
+  slug: 'intermediate-tools-starter',
+  name: 'Intermediate Tools Starter',
+  shortDescription: 'A starter utility for intermediate tools.',
+  longDescription: 'A starter utility for intermediate tools. More tools will be added to this category soon.',
+  category: 'intermediate_tools',
+  icon: '/icons/intermediate_tools/intermediate-tools-starter.svg',
+  keywords: ['intermediate tools', 'intermediate-tools'],
+  searchableText: 'intermediate tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Intermediate Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for intermediate tools.',
+    keywords: ['intermediate tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 966,
+  component: 'intermediate_tools/intermediate-tools-starter',
+};

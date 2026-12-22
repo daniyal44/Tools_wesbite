@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const mobile_accessory_toolsStarterDefinition: ToolDefinition = {
+  id: 'mobile-accessory-tools-starter',
+  slug: 'mobile-accessory-tools-starter',
+  name: 'Mobile Accessory Tools Starter',
+  shortDescription: 'A starter utility for mobile accessory tools.',
+  longDescription: 'A starter utility for mobile accessory tools. More tools will be added to this category soon.',
+  category: 'mobile_accessory_tools',
+  icon: '/icons/mobile_accessory_tools/mobile-accessory-tools-starter.svg',
+  keywords: ['mobile accessory tools', 'mobile-accessory-tools'],
+  searchableText: 'mobile accessory tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Mobile Accessory Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for mobile accessory tools.',
+    keywords: ['mobile accessory tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 905,
+  component: 'mobile_accessory_tools/mobile-accessory-tools-starter',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const plumber_toolsStarterDefinition: ToolDefinition = {
+  id: 'plumber-tools-starter',
+  slug: 'plumber-tools-starter',
+  name: 'Plumber Tools Starter',
+  shortDescription: 'A starter utility for plumber tools.',
+  longDescription: 'A starter utility for plumber tools. More tools will be added to this category soon.',
+  category: 'plumber_tools',
+  icon: '/icons/plumber_tools/plumber-tools-starter.svg',
+  keywords: ['plumber tools', 'plumber-tools'],
+  searchableText: 'plumber tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Plumber Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for plumber tools.',
+    keywords: ['plumber tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 902,
+  component: 'plumber_tools/plumber-tools-starter',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const eyes_toolsStarterDefinition: ToolDefinition = {
+  id: 'eyes-tools-starter',
+  slug: 'eyes-tools-starter',
+  name: 'Eyes Tools Starter',
+  shortDescription: 'A starter utility for eyes tools.',
+  longDescription: 'A starter utility for eyes tools. More tools will be added to this category soon.',
+  category: 'eyes_tools',
+  icon: '/icons/eyes_tools/eyes-tools-starter.svg',
+  keywords: ['eyes tools', 'eyes-tools'],
+  searchableText: 'eyes tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Eyes Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for eyes tools.',
+    keywords: ['eyes tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 952,
+  component: 'eyes_tools/eyes-tools-starter',
+};

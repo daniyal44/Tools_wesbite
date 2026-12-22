@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const swimming_toolsStarterDefinition: ToolDefinition = {
+  id: 'swimming-tools-starter',
+  slug: 'swimming-tools-starter',
+  name: 'Swimming Tools Starter',
+  shortDescription: 'A starter utility for swimming tools.',
+  longDescription: 'A starter utility for swimming tools. More tools will be added to this category soon.',
+  category: 'swimming_tools',
+  icon: '/icons/swimming_tools/swimming-tools-starter.svg',
+  keywords: ['swimming tools', 'swimming-tools'],
+  searchableText: 'swimming tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Swimming Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for swimming tools.',
+    keywords: ['swimming tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 910,
+  component: 'swimming_tools/swimming-tools-starter',
+};

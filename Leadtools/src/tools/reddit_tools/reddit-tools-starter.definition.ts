@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const reddit_toolsStarterDefinition: ToolDefinition = {
+  id: 'reddit-tools-starter',
+  slug: 'reddit-tools-starter',
+  name: 'Reddit Tools Starter',
+  shortDescription: 'A starter utility for reddit tools.',
+  longDescription: 'A starter utility for reddit tools. More tools will be added to this category soon.',
+  category: 'reddit_tools',
+  icon: '/icons/reddit_tools/reddit-tools-starter.svg',
+  keywords: ['reddit tools', 'reddit-tools'],
+  searchableText: 'reddit tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Reddit Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for reddit tools.',
+    keywords: ['reddit tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 959,
+  component: 'reddit_tools/reddit-tools-starter',
+};

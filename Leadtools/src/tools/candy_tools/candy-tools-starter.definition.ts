@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const candy_toolsStarterDefinition: ToolDefinition = {
+  id: 'candy-tools-starter',
+  slug: 'candy-tools-starter',
+  name: 'Candy Tools Starter',
+  shortDescription: 'A starter utility for candy tools.',
+  longDescription: 'A starter utility for candy tools. More tools will be added to this category soon.',
+  category: 'candy_tools',
+  icon: '/icons/candy_tools/candy-tools-starter.svg',
+  keywords: ['candy tools', 'candy-tools'],
+  searchableText: 'candy tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Candy Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for candy tools.',
+    keywords: ['candy tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 939,
+  component: 'candy_tools/candy-tools-starter',
+};

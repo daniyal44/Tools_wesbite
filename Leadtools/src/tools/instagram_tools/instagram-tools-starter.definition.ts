@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const instagram_toolsStarterDefinition: ToolDefinition = {
+  id: 'instagram-tools-starter',
+  slug: 'instagram-tools-starter',
+  name: 'Instagram Tools Starter',
+  shortDescription: 'A starter utility for instagram tools.',
+  longDescription: 'A starter utility for instagram tools. More tools will be added to this category soon.',
+  category: 'instagram_tools',
+  icon: '/icons/instagram_tools/instagram-tools-starter.svg',
+  keywords: ['instagram tools', 'instagram-tools'],
+  searchableText: 'instagram tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Instagram Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for instagram tools.',
+    keywords: ['instagram tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 957,
+  component: 'instagram_tools/instagram-tools-starter',
+};

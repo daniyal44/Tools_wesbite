@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const beauty_parlor_toolsStarterDefinition: ToolDefinition = {
+  id: 'beauty-parlor-tools-starter',
+  slug: 'beauty-parlor-tools-starter',
+  name: 'Beauty Parlor Tools Starter',
+  shortDescription: 'A starter utility for beauty parlor tools.',
+  longDescription: 'A starter utility for beauty parlor tools. More tools will be added to this category soon.',
+  category: 'beauty_parlor_tools',
+  icon: '/icons/beauty_parlor_tools/beauty-parlor-tools-starter.svg',
+  keywords: ['beauty parlor tools', 'beauty-parlor-tools'],
+  searchableText: 'beauty parlor tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Beauty Parlor Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for beauty parlor tools.',
+    keywords: ['beauty parlor tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 900,
+  component: 'beauty_parlor_tools/beauty-parlor-tools-starter',
+};

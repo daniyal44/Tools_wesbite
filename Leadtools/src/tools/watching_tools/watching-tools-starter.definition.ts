@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const watching_toolsStarterDefinition: ToolDefinition = {
+  id: 'watching-tools-starter',
+  slug: 'watching-tools-starter',
+  name: 'Watching Tools Starter',
+  shortDescription: 'A starter utility for watching tools.',
+  longDescription: 'A starter utility for watching tools. More tools will be added to this category soon.',
+  category: 'watching_tools',
+  icon: '/icons/watching_tools/watching-tools-starter.svg',
+  keywords: ['watching tools', 'watching-tools'],
+  searchableText: 'watching tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Watching Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for watching tools.',
+    keywords: ['watching tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 917,
+  component: 'watching_tools/watching-tools-starter',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const screen_recording_toolsStarterDefinition: ToolDefinition = {
+  id: 'screen-recording-tools-starter',
+  slug: 'screen-recording-tools-starter',
+  name: 'Screen Recording Tools Starter',
+  shortDescription: 'A starter utility for screen recording tools.',
+  longDescription: 'A starter utility for screen recording tools. More tools will be added to this category soon.',
+  category: 'screen_recording_tools',
+  icon: '/icons/screen_recording_tools/screen-recording-tools-starter.svg',
+  keywords: ['screen recording tools', 'screen-recording-tools'],
+  searchableText: 'screen recording tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Screen Recording Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for screen recording tools.',
+    keywords: ['screen recording tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 920,
+  component: 'screen_recording_tools/screen-recording-tools-starter',
+};

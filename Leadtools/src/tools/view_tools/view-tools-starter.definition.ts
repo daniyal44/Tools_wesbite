@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const view_toolsStarterDefinition: ToolDefinition = {
+  id: 'view-tools-starter',
+  slug: 'view-tools-starter',
+  name: 'View Tools Starter',
+  shortDescription: 'A starter utility for view tools.',
+  longDescription: 'A starter utility for view tools. More tools will be added to this category soon.',
+  category: 'view_tools',
+  icon: '/icons/view_tools/view-tools-starter.svg',
+  keywords: ['view tools', 'view-tools'],
+  searchableText: 'view tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'View Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for view tools.',
+    keywords: ['view tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 934,
+  component: 'view_tools/view-tools-starter',
+};

@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const beach_toolsStarterDefinition: ToolDefinition = {
+  id: 'beach-tools-starter',
+  slug: 'beach-tools-starter',
+  name: 'Beach Tools Starter',
+  shortDescription: 'A starter utility for beach tools.',
+  longDescription: 'A starter utility for beach tools. More tools will be added to this category soon.',
+  category: 'beach_tools',
+  icon: '/icons/beach_tools/beach-tools-starter.svg',
+  keywords: ['beach tools', 'beach-tools'],
+  searchableText: 'beach tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Beach Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for beach tools.',
+    keywords: ['beach tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 947,
+  component: 'beach_tools/beach-tools-starter',
+};

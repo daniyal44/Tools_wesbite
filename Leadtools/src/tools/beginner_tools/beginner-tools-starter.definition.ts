@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const beginner_toolsStarterDefinition: ToolDefinition = {
+  id: 'beginner-tools-starter',
+  slug: 'beginner-tools-starter',
+  name: 'Beginner Tools Starter',
+  shortDescription: 'A starter utility for beginner tools.',
+  longDescription: 'A starter utility for beginner tools. More tools will be added to this category soon.',
+  category: 'beginner_tools',
+  icon: '/icons/beginner_tools/beginner-tools-starter.svg',
+  keywords: ['beginner tools', 'beginner-tools'],
+  searchableText: 'beginner tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Beginner Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for beginner tools.',
+    keywords: ['beginner tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 965,
+  component: 'beginner_tools/beginner-tools-starter',
+};

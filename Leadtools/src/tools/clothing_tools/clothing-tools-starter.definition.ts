@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const clothing_toolsStarterDefinition: ToolDefinition = {
+  id: 'clothing-tools-starter',
+  slug: 'clothing-tools-starter',
+  name: 'Clothing Tools Starter',
+  shortDescription: 'A starter utility for clothing tools.',
+  longDescription: 'A starter utility for clothing tools. More tools will be added to this category soon.',
+  category: 'clothing_tools',
+  icon: '/icons/clothing_tools/clothing-tools-starter.svg',
+  keywords: ['clothing tools', 'clothing-tools'],
+  searchableText: 'clothing tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Clothing Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for clothing tools.',
+    keywords: ['clothing tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 906,
+  component: 'clothing_tools/clothing-tools-starter',
+};

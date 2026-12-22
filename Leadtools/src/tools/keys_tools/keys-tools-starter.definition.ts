@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const keys_toolsStarterDefinition: ToolDefinition = {
+  id: 'keys-tools-starter',
+  slug: 'keys-tools-starter',
+  name: 'Keys Tools Starter',
+  shortDescription: 'A starter utility for keys tools.',
+  longDescription: 'A starter utility for keys tools. More tools will be added to this category soon.',
+  category: 'keys_tools',
+  icon: '/icons/keys_tools/keys-tools-starter.svg',
+  keywords: ['keys tools', 'keys-tools'],
+  searchableText: 'keys tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Keys Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for keys tools.',
+    keywords: ['keys tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 928,
+  component: 'keys_tools/keys-tools-starter',
+};

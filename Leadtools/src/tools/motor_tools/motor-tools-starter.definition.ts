@@ -1,0 +1,35 @@
+import { ToolDefinition } from '@/lib/tools/types';
+
+export const motor_toolsStarterDefinition: ToolDefinition = {
+  id: 'motor-tools-starter',
+  slug: 'motor-tools-starter',
+  name: 'Motor Tools Starter',
+  shortDescription: 'A starter utility for motor tools.',
+  longDescription: 'A starter utility for motor tools. More tools will be added to this category soon.',
+  category: 'motor_tools',
+  icon: '/icons/motor_tools/motor-tools-starter.svg',
+  keywords: ['motor tools', 'motor-tools'],
+  searchableText: 'motor tools starter utility tools',
+  version: '1.0.0',
+  executionMode: 'client',
+  requiresAuth: false,
+  requiresUpload: false,
+  supportsBatch: false,
+  supportsDownload: false,
+  supportsShare: false,
+  supportsCopy: true,
+  seo: {
+    title: 'Motor Tools Starter - Free Tool | LEADTOOLS',
+    description: 'A starter utility for motor tools.',
+    keywords: ['motor tools'],
+  },
+  faq: [
+    { question: 'What is this tool?', answer: 'A starter utility for this category.' },
+    { question: 'Is it free to use?', answer: 'Yes, it runs in your browser with no account required.' },
+  ],
+  relatedTools: ['word-counter'],
+  status: 'active',
+  visibility: 'public',
+  sortOrder: 949,
+  component: 'motor_tools/motor-tools-starter',
+};
