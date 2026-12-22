@@ -100,7 +100,7 @@ The graph below is generated from the tool definitions in `Leadtools/src/tools` 
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — Generated on 2026-12-22 (273 tools across 30 categories)
+%% Dynamic Codebase Graph — Generated on 2026-12-22 (353 tools across 100 categories)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -125,7 +125,7 @@ flowchart TB
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
 
-    subgraph ToolCategories["Active Tool Suites (273 In-Browser Tools)"]
+    subgraph ToolCategories["Active Tool Suites (353 In-Browser Tools)"]
         CAT_Image["🖼️ Image Suite (39 tools)"]
         CAT_Dev["💻 Developer Suite (30 tools)"]
         CAT_Calc["🧮 Calculator Suite (22 tools)"]
@@ -209,9 +209,79 @@ Built from the real git history of this repository. The graph is redrawn on ever
 | **EDUCATION** | 3 | `gpa-calculator`, `assignment-writing-helper`, `handwriting-generator`... | [`Leadtools/src/tools/education`](Leadtools/src/tools/education) |
 | **GEO_TOOLS** | 3 | `ai-search-readiness-checklist`, `geo-citation-prompt-tester`, `geo-entity-prompt-tester`... | [`Leadtools/src/tools/geo_tools`](Leadtools/src/tools/geo_tools) |
 | **WEBSITE_AUDITING** | 3 | `broken-link-checker`, `indexability-checker`, `redirect-checker`... | [`Leadtools/src/tools/website_auditing`](Leadtools/src/tools/website_auditing) |
+| **CRICKET_TOOLS** | 2 | `cricket-run-rate-calculator`, `cricket-tools-starter`... | [`Leadtools/src/tools/cricket_tools`](Leadtools/src/tools/cricket_tools) |
+| **FOOTBALL_TOOLS** | 2 | `football-goal-difference-calculator`, `football-tools-starter`... | [`Leadtools/src/tools/football_tools`](Leadtools/src/tools/football_tools) |
+| **KEYS_TOOLS** | 2 | `encryption-key-length-calculator`, `keys-tools-starter`... | [`Leadtools/src/tools/keys_tools`](Leadtools/src/tools/keys_tools) |
 | **KEYWORD_RESEARCH** | 2 | `keyword-density-checker`, `keyword-idea-generator`... | [`Leadtools/src/tools/keyword_research`](Leadtools/src/tools/keyword_research) |
+| **MOUSE_TOOLS** | 2 | `mouse-dpi-calculator`, `mouse-tools-starter`... | [`Leadtools/src/tools/mouse_tools`](Leadtools/src/tools/mouse_tools) |
+| **MUSIC_TOOLS** | 2 | `music-tools-starter`, `playlist-duration-calculator`... | [`Leadtools/src/tools/music_tools`](Leadtools/src/tools/music_tools) |
+| **NOTES_TOOLS** | 2 | `notes-tools-starter`, `online-notepad`... | [`Leadtools/src/tools/notes_tools`](Leadtools/src/tools/notes_tools) |
+| **PAINT_TOOLS** | 2 | `paint-tools-starter`, `wall-paint-calculator`... | [`Leadtools/src/tools/paint_tools`](Leadtools/src/tools/paint_tools) |
+| **PAYMENT_TOOLS** | 2 | `payment-processing-fee-calculator`, `payment-tools-starter`... | [`Leadtools/src/tools/payment_tools`](Leadtools/src/tools/payment_tools) |
 | **SECURITY** | 2 | `hmac-generator`, `password-strength`... | [`Leadtools/src/tools/security`](Leadtools/src/tools/security) |
-| **TOTAL** | **273** | *Fully client-side & in-browser* | 30 Active Suites |
+| **SWIMMING_TOOLS** | 2 | `swimming-pace-calculator`, `swimming-tools-starter`... | [`Leadtools/src/tools/swimming_tools`](Leadtools/src/tools/swimming_tools) |
+| **WEATHER_TOOLS** | 2 | `temperature-converter`, `weather-tools-starter`... | [`Leadtools/src/tools/weather_tools`](Leadtools/src/tools/weather_tools) |
+| **ADVANCED_TOOLS** | 1 | `advanced-tools-starter`... | [`Leadtools/src/tools/advanced_tools`](Leadtools/src/tools/advanced_tools) |
+| **AI_LATEST_TOOLS** | 1 | `ai-latest-tools-starter`... | [`Leadtools/src/tools/ai_latest_tools`](Leadtools/src/tools/ai_latest_tools) |
+| **ANIME_TOOLS** | 1 | `anime-tools-starter`... | [`Leadtools/src/tools/anime_tools`](Leadtools/src/tools/anime_tools) |
+| **BAG_TOOLS** | 1 | `bag-tools-starter`... | [`Leadtools/src/tools/bag_tools`](Leadtools/src/tools/bag_tools) |
+| **BASIC_TOOLS** | 1 | `basic-tools-starter`... | [`Leadtools/src/tools/basic_tools`](Leadtools/src/tools/basic_tools) |
+| **BEACH_TOOLS** | 1 | `beach-tools-starter`... | [`Leadtools/src/tools/beach_tools`](Leadtools/src/tools/beach_tools) |
+| **BEAUTY_PARLOR_TOOLS** | 1 | `beauty-parlor-tools-starter`... | [`Leadtools/src/tools/beauty_parlor_tools`](Leadtools/src/tools/beauty_parlor_tools) |
+| **BEGINNER_TOOLS** | 1 | `beginner-tools-starter`... | [`Leadtools/src/tools/beginner_tools`](Leadtools/src/tools/beginner_tools) |
+| **BODY_TOOLS** | 1 | `body-tools-starter`... | [`Leadtools/src/tools/body_tools`](Leadtools/src/tools/body_tools) |
+| **CAMPFIRE_TOOLS** | 1 | `campfire-tools-starter`... | [`Leadtools/src/tools/campfire_tools`](Leadtools/src/tools/campfire_tools) |
+| **CANDY_TOOLS** | 1 | `candy-tools-starter`... | [`Leadtools/src/tools/candy_tools`](Leadtools/src/tools/candy_tools) |
+| **CARTOON_TOOLS** | 1 | `cartoon-tools-starter`... | [`Leadtools/src/tools/cartoon_tools`](Leadtools/src/tools/cartoon_tools) |
+| **CLOTHING_TOOLS** | 1 | `clothing-tools-starter`... | [`Leadtools/src/tools/clothing_tools`](Leadtools/src/tools/clothing_tools) |
+| **COIN_TOOLS** | 1 | `coin-tools-starter`... | [`Leadtools/src/tools/coin_tools`](Leadtools/src/tools/coin_tools) |
+| **COUNTDOWN_TOOLS** | 1 | `countdown-tools-starter`... | [`Leadtools/src/tools/countdown_tools`](Leadtools/src/tools/countdown_tools) |
+| **EMOJI_TOOLS** | 1 | `emoji-tools-starter`... | [`Leadtools/src/tools/emoji_tools`](Leadtools/src/tools/emoji_tools) |
+| **EXTENSION_TOOLS** | 1 | `extension-tools-starter`... | [`Leadtools/src/tools/extension_tools`](Leadtools/src/tools/extension_tools) |
+| **EYES_TOOLS** | 1 | `eyes-tools-starter`... | [`Leadtools/src/tools/eyes_tools`](Leadtools/src/tools/eyes_tools) |
+| **FACEBOOK_TOOLS** | 1 | `facebook-tools-starter`... | [`Leadtools/src/tools/facebook_tools`](Leadtools/src/tools/facebook_tools) |
+| **FINDING_ANYTHING_TOOLS** | 1 | `finding-anything-tools-starter`... | [`Leadtools/src/tools/finding_anything_tools`](Leadtools/src/tools/finding_anything_tools) |
+| **FIRE_TOOLS** | 1 | `fire-tools-starter`... | [`Leadtools/src/tools/fire_tools`](Leadtools/src/tools/fire_tools) |
+| **GAMING_TOOLS** | 1 | `gaming-tools-starter`... | [`Leadtools/src/tools/gaming_tools`](Leadtools/src/tools/gaming_tools) |
+| **GLASSES_TOOLS** | 1 | `glasses-tools-starter`... | [`Leadtools/src/tools/glasses_tools`](Leadtools/src/tools/glasses_tools) |
+| **HANDFREE_TOOLS** | 1 | `handfree-tools-starter`... | [`Leadtools/src/tools/handfree_tools`](Leadtools/src/tools/handfree_tools) |
+| **HANGING_TOOLS** | 1 | `hanging-tools-starter`... | [`Leadtools/src/tools/hanging_tools`](Leadtools/src/tools/hanging_tools) |
+| **HOTPOT_TOOLS** | 1 | `hotpot-tools-starter`... | [`Leadtools/src/tools/hotpot_tools`](Leadtools/src/tools/hotpot_tools) |
+| **INSTAGRAM_TOOLS** | 1 | `instagram-tools-starter`... | [`Leadtools/src/tools/instagram_tools`](Leadtools/src/tools/instagram_tools) |
+| **INTERMEDIATE_TOOLS** | 1 | `intermediate-tools-starter`... | [`Leadtools/src/tools/intermediate_tools`](Leadtools/src/tools/intermediate_tools) |
+| **INTERNATIONAL_TOOLS** | 1 | `international-tools-starter`... | [`Leadtools/src/tools/international_tools`](Leadtools/src/tools/international_tools) |
+| **INTERNET_TOOLS** | 1 | `internet-tools-starter`... | [`Leadtools/src/tools/internet_tools`](Leadtools/src/tools/internet_tools) |
+| **LIGHT_TOOLS** | 1 | `light-tools-starter`... | [`Leadtools/src/tools/light_tools`](Leadtools/src/tools/light_tools) |
+| **MAP_TOOLS** | 1 | `map-tools-starter`... | [`Leadtools/src/tools/map_tools`](Leadtools/src/tools/map_tools) |
+| **MASTER_TOOLS** | 1 | `master-tools-starter`... | [`Leadtools/src/tools/master_tools`](Leadtools/src/tools/master_tools) |
+| **MATCH_MAKING_TOOLS** | 1 | `match-making-tools-starter`... | [`Leadtools/src/tools/match_making_tools`](Leadtools/src/tools/match_making_tools) |
+| **MEDIA_TOOLS** | 1 | `media-tools-starter`... | [`Leadtools/src/tools/media_tools`](Leadtools/src/tools/media_tools) |
+| **MOBILE_ACCESSORY_TOOLS** | 1 | `mobile-accessory-tools-starter`... | [`Leadtools/src/tools/mobile_accessory_tools`](Leadtools/src/tools/mobile_accessory_tools) |
+| **MOBILE_TOOLS** | 1 | `mobile-tools-starter`... | [`Leadtools/src/tools/mobile_tools`](Leadtools/src/tools/mobile_tools) |
+| **MOTOR_TOOLS** | 1 | `motor-tools-starter`... | [`Leadtools/src/tools/motor_tools`](Leadtools/src/tools/motor_tools) |
+| **NAME_SUGGEST_TOOLS** | 1 | `name-suggest-tools-starter`... | [`Leadtools/src/tools/name_suggest_tools`](Leadtools/src/tools/name_suggest_tools) |
+| **NINJA_TOOLS** | 1 | `ninja-tools-starter`... | [`Leadtools/src/tools/ninja_tools`](Leadtools/src/tools/ninja_tools) |
+| **PINTEREST_TOOLS** | 1 | `pinterest-tools-starter`... | [`Leadtools/src/tools/pinterest_tools`](Leadtools/src/tools/pinterest_tools) |
+| **PLUMBER_TOOLS** | 1 | `plumber-tools-starter`... | [`Leadtools/src/tools/plumber_tools`](Leadtools/src/tools/plumber_tools) |
+| **PROFESSIONAL_TOOLS** | 1 | `professional-tools-starter`... | [`Leadtools/src/tools/professional_tools`](Leadtools/src/tools/professional_tools) |
+| **REDDIT_TOOLS** | 1 | `reddit-tools-starter`... | [`Leadtools/src/tools/reddit_tools`](Leadtools/src/tools/reddit_tools) |
+| **REELS_TOOLS** | 1 | `reels-tools-starter`... | [`Leadtools/src/tools/reels_tools`](Leadtools/src/tools/reels_tools) |
+| **SCREEN_RECORDING_TOOLS** | 1 | `screen-recording-tools-starter`... | [`Leadtools/src/tools/screen_recording_tools`](Leadtools/src/tools/screen_recording_tools) |
+| **SEAT_TOOLS** | 1 | `seat-tools-starter`... | [`Leadtools/src/tools/seat_tools`](Leadtools/src/tools/seat_tools) |
+| **SKINCARE_TOOLS** | 1 | `skincare-tools-starter`... | [`Leadtools/src/tools/skincare_tools`](Leadtools/src/tools/skincare_tools) |
+| **SMOKING_TOOLS** | 1 | `smoking-tools-starter`... | [`Leadtools/src/tools/smoking_tools`](Leadtools/src/tools/smoking_tools) |
+| **SPORTS_TOOLS** | 1 | `sports-tools-starter`... | [`Leadtools/src/tools/sports_tools`](Leadtools/src/tools/sports_tools) |
+| **STICKER_TOOLS** | 1 | `sticker-tools-starter`... | [`Leadtools/src/tools/sticker_tools`](Leadtools/src/tools/sticker_tools) |
+| **SYSTEM_TOOLS** | 1 | `system-tools-starter`... | [`Leadtools/src/tools/system_tools`](Leadtools/src/tools/system_tools) |
+| **THINKING_TOOLS** | 1 | `thinking-tools-starter`... | [`Leadtools/src/tools/thinking_tools`](Leadtools/src/tools/thinking_tools) |
+| **TOSS_TOOLS** | 1 | `toss-tools-starter`... | [`Leadtools/src/tools/toss_tools`](Leadtools/src/tools/toss_tools) |
+| **TOWER_TOOLS** | 1 | `tower-tools-starter`... | [`Leadtools/src/tools/tower_tools`](Leadtools/src/tools/tower_tools) |
+| **VENDING_MACHINE_TOOLS** | 1 | `vending-machine-tools-starter`... | [`Leadtools/src/tools/vending_machine_tools`](Leadtools/src/tools/vending_machine_tools) |
+| **VIEW_TOOLS** | 1 | `view-tools-starter`... | [`Leadtools/src/tools/view_tools`](Leadtools/src/tools/view_tools) |
+| **WALLET_TOOLS** | 1 | `wallet-tools-starter`... | [`Leadtools/src/tools/wallet_tools`](Leadtools/src/tools/wallet_tools) |
+| **WATCHING_TOOLS** | 1 | `watching-tools-starter`... | [`Leadtools/src/tools/watching_tools`](Leadtools/src/tools/watching_tools) |
+| **YOUTUBE_TOOLS** | 1 | `youtube-tools-starter`... | [`Leadtools/src/tools/youtube_tools`](Leadtools/src/tools/youtube_tools) |
+| **TOTAL** | **353** | *Fully client-side & in-browser* | 100 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
 
