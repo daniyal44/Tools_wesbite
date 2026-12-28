@@ -28,6 +28,9 @@ import { cssBorderRadiusGeneratorDefinition } from './css-border-radius-generato
 import { cssFlexboxPlaygroundDefinition } from './css-flexbox-playground.definition';
 import { gitignoreGeneratorDefinition } from './gitignore-generator.definition';
 import { httpHeaderAnalyzerDefinition } from './http-header-analyzer.definition';
+import { codeQualityCheckerDefinition } from './code-quality-checker.definition';
+import { readmeGeneratorDefinition } from './readme-generator.definition';
+import { skillsMdGeneratorDefinition } from './skills-md-generator.definition';
 import { userAgentParserDefinition } from './user-agent-parser.definition';
 import { registerTools } from '@/lib/tools/registry';
 
@@ -63,6 +66,9 @@ export const developerTools = [
   gitignoreGeneratorDefinition,
   httpHeaderAnalyzerDefinition,
   userAgentParserDefinition,
+  codeQualityCheckerDefinition,
+  readmeGeneratorDefinition,
+  skillsMdGeneratorDefinition,
 ];
 
 registerTools(developerTools);
@@ -99,5 +105,8 @@ export {
   gitignoreGeneratorDefinition,
   httpHeaderAnalyzerDefinition,
   userAgentParserDefinition,
+  codeQualityCheckerDefinition,
+  readmeGeneratorDefinition,
+  skillsMdGeneratorDefinition,
 };
 

@@ -3,6 +3,9 @@
 import React, { useState, useMemo } from 'react';
 import { Copy, Check } from 'lucide-react';
 import { copyToClipboard } from '@/lib/utils';
+import { convertTemperature } from '@/lib/conversion/engine';
+
+type Unit = 'Celsius' | 'Fahrenheit' | 'Kelvin';
 
 export default function TemperatureConverter() {
   const [value, setValue] = useState('25');
@@ -12,12 +15,12 @@ export default function TemperatureConverter() {
   const result = useMemo(() => {
     const v = parseFloat(value);
     if (!Number.isFinite(v)) return null;
-    let c = v;
-    if (from === 'F') c = (v - 32) * 5 / 9;
-    else if (from === 'K') c = v - 273.15;
-    const f = c * 9 / 5 + 32;
-    const k = c + 273.15;
-    return { c, f, k };
+    const fromUnit: Unit = from === 'F' ? 'Fahrenheit' : from === 'K' ? 'Kelvin' : 'Celsius';
+    return {
+      c: convertTemperature(v, fromUnit, 'Celsius'),
+      f: convertTemperature(v, fromUnit, 'Fahrenheit'),
+      k: convertTemperature(v, fromUnit, 'Kelvin'),
+    };
   }, [value, from]);
 
   const handleCopy = async () => {
@@ -40,11 +43,11 @@ export default function TemperatureConverter() {
           </div>
           <div>
             <label className="block text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400 mb-1">From</label>
-            <select value={from} onChange={(e) => setFrom(e.target.value)}
+            <select value={from} onChange={(e) => setFrom(e.target.value as Unit)}
               className="w-full rounded-xl border border-gray-300 dark:border-gray-700 bg-gray-50 dark:bg-gray-800 p-3 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500/20">
-              <option value="C">Celsius (°C)</option>
-              <option value="F">Fahrenheit (°F)</option>
-              <option value="K">Kelvin (K)</option>
+              <option value="Celsius">Celsius (°C)</option>
+              <option value="Fahrenheit">Fahrenheit (°F)</option>
+              <option value="Kelvin">Kelvin (K)</option>
             </select>
           </div>
         </div>

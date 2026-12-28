@@ -1,6 +1,6 @@
 # Tool Reference Index
 
-Auto-generated catalog of **353** tools. One file per tool lives in
+Auto-generated catalog of **361** tools. One file per tool lives in
 `docs/tools/<category>/<slug>.md`. Regenerate with `node scripts/generate-tool-docs.mjs`.
 
 ## advanced_tools (1)
@@ -13,7 +13,7 @@ Auto-generated catalog of **353** tools. One file per tool lives in
 - [AEO FAQ Builder](aeo_tools/aeo-faq-builder.md) — Turn a draft answer into a clean FAQ-style question and answer pair with a recommended focus phrase.
 - [Direct Answer Snapshot](aeo_tools/direct-answer-snapshot.md) — Build a concise answer blurb you can use as a reference snippet for how you would phrase the core answer.
 
-## ai (17)
+## ai (19)
 
 - [AI Article & Blog Outline Generator](ai/ai-article-writer.md) — Generate comprehensive blog post outlines, high-CTR headlines, and structured draft frameworks.
 - [AI Profile Bio Generator (LinkedIn, X, GitHub)](ai/ai-bio-generator.md) — Generate high-impact personal bios tailored to platform character limits.
@@ -31,6 +31,8 @@ Auto-generated catalog of **353** tools. One file per tool lives in
 - [AI Story & Creative Narrative Generator](ai/ai-story-generator.md) — Generate original story outlines, multi-layered characters, plot twists, and opening chapters.
 - [GEO & AEO Optimizer (AI Search Visibility)](ai/geo-aeo-optimizer.md) — Audit and optimize articles and content for ChatGPT Search, Perplexity AI, Claude, and Google AI Overviews.
 - [AI Prompt Optimizer & Studio (ChatGPT & Midjourney)](ai/prompt-enhancer.md) — Engineer elite prompts for ChatGPT, Claude, Midjourney, and DALL-E with personas and constraints.
+- [Prompt Injection Tester (Defensive)](ai/prompt-injection-tester.md) — Heuristically scan text for prompt-injection patterns and defensive recommendations.
+- [Prompt Quality Checker](ai/prompt-quality-checker.md) — Heuristically check a prompt for action, context, constraints, format and specifics before you send it.
 - [YouTube Video Summarizer & Note Taker](ai/youtube-summarizer.md) — Summarize YouTube video transcripts and notes into structured key takeaways and action items.
 
 ## ai_latest_tools (1)
@@ -83,7 +85,7 @@ Auto-generated catalog of **353** tools. One file per tool lives in
 - [Profit and Loss (P&L) & Break-Even Calculator](business/profit-loss-calculator.md) — Calculate net profit margin, operating profit, and break-even sales unit volume for businesses.
 - [Free Resume & CV Builder (Print to PDF & Word DOC)](business/resume-cv-builder.md) — Build professional ATS-friendly resumes and CVs with instant Letter/A4 live preview and PDF/DOC export.
 
-## calculators (22)
+## calculators (25)
 
 - [Age & Birthday Countdown Calculator](calculators/age-calculator.md) — Calculate exact age in years, months, days, hours, and minutes, plus next birthday countdown.
 - [Average Calculator](calculators/average-calculator.md) — Calculate mean, median, mode, range, variance, and standard deviation from a list of numbers.
@@ -93,9 +95,11 @@ Auto-generated catalog of **353** tools. One file per tool lives in
 - [Dice Roller & Coin Flipper](calculators/dice-roller.md) — Virtual polyhedral 3D dice roller (d4, d6, d8, d10, d12, d20, d100) and heads or tails coin flipper.
 - [Discount & Sale Price Calculator](calculators/discount-calculator.md) — Calculate sale savings, promo code discounts, and final price with tax.
 - [Fuel Cost & Trip Mileage Calculator](calculators/fuel-cost-calculator.md) — Calculate total gas cost, fuel volume needed, and passenger cost splits for road trips.
+- [Fuel Tank Capacity Calculator](calculators/fuel-tank-calculator.md) — Calculate fuel tank capacity in litres, cubic metres and gallons for rectangular and cylindrical tanks.
 - [GST Calculator (Inclusive & Exclusive)](calculators/gst-calculator.md) — Calculate GST, CGST, SGST, and IGST for inclusive or exclusive prices with common tax slabs.
 - [Inflation & Purchasing Power Calculator](calculators/inflation-calculator.md) — Calculate how inflation erodes purchasing power over time with year-by-year breakdowns.
 - [Loan EMI Calculator](calculators/loan-emi-calculator.md) — Calculate monthly loan EMI payments, total interest, and annual amortization schedule.
+- [Paint Quantity Calculator](calculators/paint-calculator.md) — Calculate paint litres for walls and ceilings, including openings, coats, coverage and wastage.
 - [Percentage Calculator](calculators/percentage-calculator.md) — Calculate percentages, percentage change, and percentage of a number.
 - [Pregnancy Due Date Calculator](calculators/pregnancy-due-date-calculator.md) — Estimate your due date from your last period or conception date, with current week and trimester.
 - [Profit Margin Calculator](calculators/profit-margin-calculator.md) — Calculate gross margin, markup, and profit amount.
@@ -106,6 +110,7 @@ Auto-generated catalog of **353** tools. One file per tool lives in
 - [SIP Calculator with Step-Up](calculators/sip-calculator.md) — Estimate the future value of a monthly SIP investment with optional annual step-up.
 - [Steps to Miles & Kilometers Calculator](calculators/steps-to-distance.md) — Convert walking steps to miles, kilometers, calories burned, and estimated walking time.
 - [TDEE & Calorie Burn Calculator](calculators/tdee-calculator.md) — Calculate Total Daily Energy Expenditure (TDEE), BMR, and cutting/bulking calories.
+- [Tile Quantity Calculator](calculators/tile-calculator.md) — Calculate how many tiles you need for a floor or wall, including wastage and rounding up.
 - [Tip & Bill Split Calculator](calculators/tip-calculator.md) — Calculate restaurant tips and easily split bills evenly among friends.
 
 ## campfire_tools (1)
@@ -182,11 +187,12 @@ Auto-generated catalog of **353** tools. One file per tool lives in
 - [Timestamp Converter](date-time/timestamp-converter.md) — Convert between Unix timestamps and human-readable dates.
 - [Time Zone Converter & Meeting Planner](date-time/timezone-converter.md) — Interactive world clock and 24-hour time scrubber to convert timezones and plan global meetings.
 
-## developer (30)
+## developer (33)
 
 - [Base64 Encoder/Decoder](developer/base64.md) — Encode and decode Base64 strings.
 - [Chmod Permissions Calculator](developer/chmod-calculator.md) — Calculate Linux / Unix chmod file permissions in numeric (octal) and symbolic notation.
 - [Code Minifier (HTML, CSS, JS, JSON)](developer/code-minifier.md) — Minify HTML, CSS, JavaScript, and JSON code by stripping unnecessary whitespace and comments.
+- [Code Quality Checker](developer/code-quality-checker.md) — Heuristically check pasted code for trailing whitespace, long lines, TODOs, empty blocks and debug logs.
 - [Code to Image Generator](developer/code-to-image.md) — Generate beautiful syntax-highlighted code images for Twitter, blog posts, and slides.
 - [Cron Expression Generator & Explainer](developer/cron-generator.md) — Build, validate, and understand crontab schedules with human-readable English translations.
 - [CSS Border Radius & Blob Generator](developer/css-border-radius-generator.md) — Design organic blob shapes and 8-point fancy border-radius curves with interactive sliders.
@@ -207,7 +213,9 @@ Auto-generated catalog of **353** tools. One file per tool lives in
 - [JWT Decoder](developer/jwt-decoder.md) — Decode JSON Web Tokens and view claims.
 - [JavaScript KeyCode & Keyboard Event Inspector](developer/keycode-inspector.md) — Press any key to inspect event.key, event.code, event.keyCode, and modifier flags.
 - [Number Base Converter](developer/number-base-converter.md) — Convert numbers between binary, octal, decimal, hexadecimal, and any base (2–36).
+- [README Generator](developer/readme-generator.md) — Generate a clean README markdown draft from a name, description, features, install/usage and license.
 - [Regex Tester](developer/regex-tester.md) — Test and debug regular expressions.
+- [Skills.md Generator](developer/skills-md-generator.md) — Generate a Skills.md draft with frontmatter, instructions, constraints and examples.
 - [SQL Formatter & Beautifier](developer/sql-formatter.md) — Format, indent, and beautify messy SQL queries with uppercase keyword styling.
 - [IPv4 CIDR Subnet Calculator](developer/subnet-calculator.md) — Calculate network ranges, broadcast IP, netmask, wildcard, and usable host capacity from any CIDR.
 - [URL Encoder / Decoder & Query Parser](developer/url-encoder.md) — Encode, decode URLs and query parameters with real-time parameter breakdown.

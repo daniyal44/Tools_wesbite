@@ -38,6 +38,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/terms`, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${baseUrl}/badges`, changeFrequency: 'monthly', priority: 0.4 },
     { url: `${baseUrl}/activity`, changeFrequency: 'daily', priority: 0.4 },
+    { url: `${baseUrl}/applications/rice-management`, changeFrequency: 'weekly', priority: 0.8 },
+    { url: `${baseUrl}/applications/diesel-management`, changeFrequency: 'weekly', priority: 0.8 },
   ];
 
   // ── 2️⃣ Tools category hub pages ───────────────────────────

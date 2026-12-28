@@ -16,6 +16,8 @@ import { aiEmailSubjectLineGeneratorDefinition } from './ai-email-subject-line-g
 import { aiBioGeneratorDefinition } from './ai-bio-generator.definition';
 import { aiExcelFormulaGeneratorDefinition } from './ai-excel-formula-generator.definition';
 import { aiFaqSchemaGeneratorDefinition } from './ai-faq-schema-generator.definition';
+import { promptQualityCheckerDefinition } from './prompt-quality-checker.definition';
+import { promptInjectionTesterDefinition } from './prompt-injection-tester.definition';
 
 export const aiTools: ToolDefinition[] = [
   aiPromptGeneratorDefinition,
@@ -34,6 +36,8 @@ export const aiTools: ToolDefinition[] = [
   aiBioGeneratorDefinition,
   aiExcelFormulaGeneratorDefinition,
   aiFaqSchemaGeneratorDefinition,
+  promptQualityCheckerDefinition,
+  promptInjectionTesterDefinition,
 ];
 
 registerTools(aiTools);
@@ -55,4 +59,6 @@ export {
   aiBioGeneratorDefinition,
   aiExcelFormulaGeneratorDefinition,
   aiFaqSchemaGeneratorDefinition,
+  promptQualityCheckerDefinition,
+  promptInjectionTesterDefinition,
 };

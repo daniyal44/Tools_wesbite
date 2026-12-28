@@ -149,6 +149,18 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     loading: LoadingFallback,
   }),
   'bmi-calculator': dynamic(() => import('@/tools/calculators/bmi-calculator'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'fuel-tank-calculator': dynamic(() => import('@/tools/calculators/fuel-tank-calculator'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+'paint-calculator': dynamic(() => import('@/tools/calculators/paint-calculator'), {
+    ssr: false,
+    loading: LoadingFallback,
+  }),
+  'tile-calculator': dynamic(() => import('@/tools/calculators/tile-calculator'), {
     ssr: false,
     loading: LoadingFallback,
   }),
@@ -253,9 +265,21 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     loading: LoadingFallback,
   }),
   'code-minifier': dynamic(() => import('@/tools/developer/code-minifier'), {
-    ssr: false,
-    loading: LoadingFallback,
-  }),
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'code-quality-checker': dynamic(() => import('@/tools/developer/code-quality-checker'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'readme-generator': dynamic(() => import('@/tools/developer/readme-generator'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'skills-md-generator': dynamic(() => import('@/tools/developer/skills-md-generator'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
 
   // Generators
   'password-generator': dynamic(() => import('@/tools/generators/password-generator'), {
@@ -673,9 +697,17 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
   }),
   // AI tools
   'ai-prompt-generator': dynamic(() => import('@/tools/ai/ai-prompt-generator'), {
-    ssr: false,
-    loading: LoadingFallback,
-  }),
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'prompt-quality-checker': dynamic(() => import('@/tools/ai/prompt-quality-checker'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'prompt-injection-tester': dynamic(() => import('@/tools/ai/prompt-injection-tester'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
   'ai-humanizer': dynamic(() => import('@/tools/ai/ai-humanizer'), {
     ssr: false,
     loading: LoadingFallback,

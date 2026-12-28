@@ -16,6 +16,9 @@ import { ageCalculatorDefinition } from './age-calculator.definition';
 import { discountCalculatorDefinition } from './discount-calculator.definition';
 import { tipCalculatorDefinition } from './tip-calculator.definition';
 import { bmiCalculatorDefinition } from './bmi-calculator.definition';
+import { fuelTankCalculatorDefinition } from './fuel-tank-calculator.definition';
+import { paintCalculatorDefinition } from './paint-calculator.definition';
+import { tileCalculatorDefinition } from './tile-calculator.definition';
 import { stepsToDistanceDefinition } from './steps-to-distance.definition';
 import { profitLossCalculatorDefinition } from './profit-loss-calculator.definition';
 import { averageCalculatorDefinition } from './average-calculator.definition';
@@ -51,6 +54,9 @@ export const calculatorTools = [
   gstCalculatorDefinition,
   sipCalculatorDefinition,
   pregnancyDueDateCalculatorDefinition,
+  fuelTankCalculatorDefinition,
+  paintCalculatorDefinition,
+  tileCalculatorDefinition,
 ];
 
 registerTools(calculatorTools);
@@ -81,5 +87,8 @@ export {
   gstCalculatorDefinition,
   sipCalculatorDefinition,
   pregnancyDueDateCalculatorDefinition,
+  fuelTankCalculatorDefinition,
+  paintCalculatorDefinition,
+  tileCalculatorDefinition,
 };
 

@@ -72,6 +72,8 @@ export function Footer({ toolCount, aiToolCount }: { toolCount: number; aiToolCo
               <li><Link href="/tools/security" className="hover:text-blue-600 dark:hover:text-blue-400">Security &amp; Hash Utilities</Link></li>
               <li><Link href="/tools/business" className="hover:text-blue-600 dark:hover:text-blue-400">Business &amp; Resume Builder</Link></li>
               <li><Link href="/tools/marketing" className="hover:text-blue-600 dark:hover:text-blue-400">Marketing &amp; Outreach</Link></li>
+              <li><Link href="/applications/rice-management" className="hover:text-blue-600 dark:hover:text-blue-400">Rice Management</Link></li>
+              <li><Link href="/applications/diesel-management" className="hover:text-blue-600 dark:hover:text-blue-400">Diesel Management</Link></li>
               <li><Link href="/ai-tools" className="font-bold text-indigo-600 hover:underline dark:text-indigo-400 flex items-center gap-1"><span>{t.footer.aiDirectory}</span></Link></li>
               <li><Link href="/tools/ai" className="hover:text-blue-600 dark:hover:text-blue-400">Built-in AI Utilities</Link></li>
               <li><Link href="/tools/translation" className="hover:text-blue-600 dark:hover:text-blue-400">Language &amp; Text Direction</Link></li>

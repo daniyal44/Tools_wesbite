@@ -11,8 +11,8 @@ This repo contains both. All in-browser tools run 100% client-side. No user inpu
 
 ## Current state
 
-- **Registered tools:** 353
-- **Component-map entries:** 353
+- **Registered tools:** 361
+- **Component-map entries:** 361
 - **Active categories with tools:** 100
 - **Category definitions (incl. reserved slots):** 70 (63 + 7 new — if you add more, update both files)
 - **AI directory listings:** 305 across 23 categories
