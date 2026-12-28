@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `robots-txt-generator` → `src/tools/seo/robots-txt-generator.tsx` |
 | Definition | `src/tools/seo/robots-txt-generator.definition.ts` |
-| Icon key | `Bot` |
+| Icon key | `/icons/seo/robots-txt-generator.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Create proper robots.txt files easily. Add allow and disallow rules for specific
 ## Target keywords
 
 `robots.txt` · `crawler control` · `seo bot file` · `search engine robots`
+
+## FAQ
+
+**What does robots.txt do?**
+
+robots.txt tells search crawlers which paths they may crawl and can declare your sitemap URL. It controls crawling, not guaranteed indexing.
+
+**Does this tool test my live robots.txt?**
+
+No. It builds a robots.txt file from the rules you enter; upload it to your site root to apply it.
 
 ## Related tools
 

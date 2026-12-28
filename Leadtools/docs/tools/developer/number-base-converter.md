@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `number-base-converter` → `src/tools/developer/number-base-converter.tsx` |
 | Definition | `src/tools/developer/number-base-converter.definition.ts` |
-| Icon key | `binary` |
+| Icon key | `/icons/developer/number-base-converter.svg` |
 
 ## Capabilities
 

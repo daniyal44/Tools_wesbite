@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-qr-generator` → `src/tools/generators/bulk-qr-generator.tsx` |
 | Definition | `src/tools/generators/bulk-qr-generator.definition.ts` |
-| Icon key | `qr-code` |
+| Icon key | `/icons/generators/bulk-qr-generator.svg` |
 
 ## Capabilities
 

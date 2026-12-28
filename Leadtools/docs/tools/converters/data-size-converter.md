@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `data-size-converter` → `src/tools/converters/data-size-converter.tsx` |
 | Definition | `src/tools/converters/data-size-converter.definition.ts` |
-| Icon key | `hard-drive` |
+| Icon key | `/icons/converters/data-size-converter.svg` |
 
 ## Capabilities
 
@@ -34,6 +34,10 @@ Easily convert computer data sizes between bits, bytes, Kilobytes, Megabytes, Gi
 **What is the difference between decimal (SI) and binary (IEC)?**
 
 Decimal (SI) uses base-10 where 1 KB = 1000 Bytes. Binary (IEC) uses base-2 where 1 KiB = 1024 Bytes. Storage manufacturers often use decimal, while operating systems often use binary.
+
+**Why does my drive show less space than advertised?**
+
+Drive makers use decimal units while your OS reports binary units, so the same capacity shows a smaller number in binary.
 
 ## Related tools
 

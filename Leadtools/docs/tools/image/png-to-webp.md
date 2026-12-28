@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `png-to-webp` → `src/tools/image/png-to-webp.tsx` |
 | Definition | `src/tools/image/png-to-webp.definition.ts` |
-| Icon key | `file-image` |
+| Icon key | `/icons/image/png-to-webp.svg` |
 
 ## Capabilities
 

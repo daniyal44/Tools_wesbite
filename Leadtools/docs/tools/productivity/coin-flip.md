@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `coin-flip` → `src/tools/productivity/coin-flip.tsx` |
 | Definition | `src/tools/productivity/coin-flip.definition.ts` |
-| Icon key | `circle-dot` |
+| Icon key | `/icons/productivity/coin-flip.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `protect-pdf` → `src/tools/pdf/protect-pdf.tsx` |
 | Definition | `src/tools/pdf/protect-pdf.definition.ts` |
-| Icon key | `lock` |
+| Icon key | `/icons/pdf/protect-pdf.svg` |
 
 ## Capabilities
 

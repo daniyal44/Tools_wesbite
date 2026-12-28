@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `pdf-merge-split` → `src/tools/pdf/pdf-merge-split.tsx` |
 | Definition | `src/tools/pdf/pdf-merge-split.definition.ts` |
-| Icon key | `layers` |
+| Icon key | `/icons/pdf/pdf-merge-split.svg` |
 
 ## Capabilities
 

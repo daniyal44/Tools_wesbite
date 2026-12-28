@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `discount-calculator` → `src/tools/calculators/discount-calculator.tsx` |
 | Definition | `src/tools/calculators/discount-calculator.definition.ts` |
-| Icon key | `tag` |
+| Icon key | `/icons/calculators/discount-calculator.svg` |
 
 ## Capabilities
 

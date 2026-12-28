@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/color/color-palette-extractor` → `src/tools/color/src/tools/color/color-palette-extractor.tsx` |
 | Definition | `src/tools/color/color-palette-extractor.definition.ts` |
-| Icon key | `palette` |
+| Icon key | `/icons/color/color-palette-extractor.svg` |
 
 ## Capabilities
 

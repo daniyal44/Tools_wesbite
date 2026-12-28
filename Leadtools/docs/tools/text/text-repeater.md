@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text-repeater` → `src/tools/text/text-repeater.tsx` |
 | Definition | `src/tools/text/text-repeater.definition.ts` |
-| Icon key | `type` |
+| Icon key | `/icons/text/text-repeater.svg` |
 
 ## Capabilities
 

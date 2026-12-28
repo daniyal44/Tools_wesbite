@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-image-converter` → `src/tools/image/bulk-image-converter.tsx` |
 | Definition | `src/tools/image/bulk-image-converter.definition.ts` |
-| Icon key | `layers` |
+| Icon key | `/icons/image/bulk-image-converter.svg` |
 
 ## Capabilities
 

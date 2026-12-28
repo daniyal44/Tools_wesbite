@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `mp4-to-mp3` → `src/tools/video/mp4-to-mp3.tsx` |
 | Definition | `src/tools/video/mp4-to-mp3.definition.ts` |
-| Icon key | `music` |
+| Icon key | `/icons/video/mp4-to-mp3.svg` |
 
 ## Capabilities
 

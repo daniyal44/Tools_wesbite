@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `direct-answer-snapshot` → `src/tools/aeo_tools/direct-answer-snapshot.tsx` |
 | Definition | `src/tools/aeo_tools/direct-answer-snapshot.definition.ts` |
-| Icon key | `Memo` |
+| Icon key | `/icons/aeo_tools/direct-answer-snapshot.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/regex-tester` → `src/tools/developer/developer/regex-tester.tsx` |
 | Definition | `src/tools/developer/regex-tester.definition.ts` |
-| Icon key | `Search` |
+| Icon key | `/icons/developer/regex-tester.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Real-time regex matching, highlighting, and extraction. Test your patterns again
 ## Target keywords
 
 `regex` · `regular expression` · `regex tester` · `regex match`
+
+## FAQ
+
+**Which regex flavours are supported?**
+
+It uses the JavaScript RegExp engine in your browser, so patterns follow JavaScript regular expression syntax and flags.
+
+**Can I see capture groups?**
+
+Yes. Matches and captured groups are highlighted and extracted as you type.
 
 ## Related tools
 

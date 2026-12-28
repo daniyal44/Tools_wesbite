@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `meme-generator` → `src/tools/image/meme-generator.tsx` |
 | Definition | `src/tools/image/meme-generator.definition.ts` |
-| Icon key | `smile` |
+| Icon key | `/icons/image/meme-generator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `video-quality-checker` → `src/tools/video/video-quality-checker.tsx` |
 | Definition | `src/tools/video/video-quality-checker.definition.ts` |
-| Icon key | `info` |
+| Icon key | `/icons/video/video-quality-checker.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `calculators/pregnancy-due-date-calculator` → `src/tools/calculators/calculators/pregnancy-due-date-calculator.tsx` |
 | Definition | `src/tools/calculators/pregnancy-due-date-calculator.definition.ts` |
-| Icon key | `calendar` |
+| Icon key | `/icons/calculators/pregnancy-due-date-calculator.svg` |
 
 ## Capabilities
 

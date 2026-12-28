@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/audio/metronome` → `src/tools/audio/src/tools/audio/metronome.tsx` |
 | Definition | `src/tools/audio/metronome.definition.ts` |
-| Icon key | `music` |
+| Icon key | `/icons/audio/metronome.svg` |
 
 ## Capabilities
 

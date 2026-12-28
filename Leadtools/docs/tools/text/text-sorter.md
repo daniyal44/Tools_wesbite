@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text-sorter` → `src/tools/text/text-sorter.tsx` |
 | Definition | `src/tools/text/text-sorter.definition.ts` |
-| Icon key | `arrow-down-az` |
+| Icon key | `/icons/text/text-sorter.svg` |
 
 ## Capabilities
 

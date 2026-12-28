@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `scientific-calculator` → `src/tools/calculators/scientific-calculator.tsx` |
 | Definition | `src/tools/calculators/scientific-calculator.definition.ts` |
-| Icon key | `calculator` |
+| Icon key | `/icons/calculators/scientific-calculator.svg` |
 
 ## Capabilities
 

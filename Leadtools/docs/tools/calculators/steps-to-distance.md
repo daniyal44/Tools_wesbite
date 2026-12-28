@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `steps-to-distance` → `src/tools/calculators/steps-to-distance.tsx` |
 | Definition | `src/tools/calculators/steps-to-distance.definition.ts` |
-| Icon key | `calculator` |
+| Icon key | `/icons/calculators/steps-to-distance.svg` |
 
 ## Capabilities
 

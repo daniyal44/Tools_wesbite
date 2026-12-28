@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/productivity/sprint-retro-board` → `src/tools/productivity/src/tools/productivity/sprint-retro-board.tsx` |
 | Definition | `src/tools/productivity/sprint-retro-board.definition.ts` |
-| Icon key | `columns` |
+| Icon key | `/icons/productivity/sprint-retro-board.svg` |
 
 ## Capabilities
 

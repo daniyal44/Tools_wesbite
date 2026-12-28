@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `css-neumorphism-generator` → `src/tools/developer/css-neumorphism-generator.tsx` |
 | Definition | `src/tools/developer/css-neumorphism-generator.definition.ts` |
-| Icon key | `layers` |
+| Icon key | `/icons/developer/css-neumorphism-generator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `resume-cv-builder` → `src/tools/business/resume-cv-builder.tsx` |
 | Definition | `src/tools/business/resume-cv-builder.definition.ts` |
-| Icon key | `user` |
+| Icon key | `/icons/business/resume-cv-builder.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text/case-converter` → `src/tools/text/text/case-converter.tsx` |
 | Definition | `src/tools/text/case-converter.definition.ts` |
-| Icon key | `Type` |
+| Icon key | `/icons/text/case-converter.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Easily convert text to uppercase, lowercase, title case, camelCase, snake_case, 
 ## Target keywords
 
 `case converter` · `uppercase` · `lowercase` · `camelcase`
+
+## FAQ
+
+**Which letter cases are supported?**
+
+UPPERCASE, lowercase, Title Case, Sentence case, camelCase, snake_case and related formats are supported.
+
+**Is my text saved?**
+
+No. Conversion happens locally in your browser tab.
 
 ## Related tools
 

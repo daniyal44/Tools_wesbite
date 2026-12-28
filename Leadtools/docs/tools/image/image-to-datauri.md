@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-to-datauri` → `src/tools/image/image-to-datauri.tsx` |
 | Definition | `src/tools/image/image-to-datauri.definition.ts` |
-| Icon key | `code` |
+| Icon key | `/icons/image/image-to-datauri.svg` |
 
 ## Capabilities
 

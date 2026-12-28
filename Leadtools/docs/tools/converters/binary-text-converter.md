@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `binary-text-converter` → `src/tools/converters/binary-text-converter.tsx` |
 | Definition | `src/tools/converters/binary-text-converter.definition.ts` |
-| Icon key | `binary` |
+| Icon key | `/icons/converters/binary-text-converter.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `roman-numeral-converter` → `src/tools/converters/roman-numeral-converter.tsx` |
 | Definition | `src/tools/converters/roman-numeral-converter.definition.ts` |
-| Icon key | `type` |
+| Icon key | `/icons/converters/roman-numeral-converter.svg` |
 
 ## Capabilities
 

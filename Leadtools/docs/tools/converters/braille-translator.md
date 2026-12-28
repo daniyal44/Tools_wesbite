@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `converters/braille-translator` → `src/tools/converters/converters/braille-translator.tsx` |
 | Definition | `src/tools/converters/braille-translator.definition.ts` |
-| Icon key | `languages` |
+| Icon key | `/icons/converters/braille-translator.svg` |
 
 ## Capabilities
 

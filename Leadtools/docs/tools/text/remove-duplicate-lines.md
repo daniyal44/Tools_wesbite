@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `remove-duplicate-lines` → `src/tools/text/remove-duplicate-lines.tsx` |
 | Definition | `src/tools/text/remove-duplicate-lines.definition.ts` |
-| Icon key | `filter` |
+| Icon key | `/icons/text/remove-duplicate-lines.svg` |
 
 ## Capabilities
 

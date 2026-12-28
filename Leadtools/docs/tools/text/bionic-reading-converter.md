@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bionic-reading-converter` → `src/tools/text/bionic-reading-converter.tsx` |
 | Definition | `src/tools/text/bionic-reading-converter.definition.ts` |
-| Icon key | `book-open` |
+| Icon key | `/icons/text/bionic-reading-converter.svg` |
 
 ## Capabilities
 

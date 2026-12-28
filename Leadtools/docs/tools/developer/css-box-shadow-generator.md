@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `css-box-shadow-generator` → `src/tools/developer/css-box-shadow-generator.tsx` |
 | Definition | `src/tools/developer/css-box-shadow-generator.definition.ts` |
-| Icon key | `layers` |
+| Icon key | `/icons/developer/css-box-shadow-generator.svg` |
 
 ## Capabilities
 

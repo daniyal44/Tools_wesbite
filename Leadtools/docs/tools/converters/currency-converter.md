@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `currency-converter` → `src/tools/converters/currency-converter.tsx` |
 | Definition | `src/tools/converters/currency-converter.definition.ts` |
-| Icon key | `arrow-right-left` |
+| Icon key | `/icons/converters/currency-converter.svg` |
 
 ## Capabilities
 

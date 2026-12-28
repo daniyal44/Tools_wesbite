@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `profit-loss-calculator` → `src/tools/business/profit-loss-calculator.tsx` |
 | Definition | `src/tools/calculators/profit-loss-calculator.definition.ts` |
-| Icon key | `calculator` |
+| Icon key | `/icons/business/profit-loss-calculator.svg` |
 
 ## Capabilities
 

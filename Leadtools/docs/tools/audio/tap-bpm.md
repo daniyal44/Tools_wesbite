@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/audio/tap-bpm` → `src/tools/audio/src/tools/audio/tap-bpm.tsx` |
 | Definition | `src/tools/audio/tap-bpm.definition.ts` |
-| Icon key | `music` |
+| Icon key | `/icons/audio/tap-bpm.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `video-speed-changer` → `src/tools/video/video-speed-changer.tsx` |
 | Definition | `src/tools/video/video-speed-changer.definition.ts` |
-| Icon key | `gauge` |
+| Icon key | `/icons/video/video-speed-changer.svg` |
 
 ## Capabilities
 

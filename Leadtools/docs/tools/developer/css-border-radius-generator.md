@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `css-border-radius-generator` → `src/tools/developer/css-border-radius-generator.tsx` |
 | Definition | `src/tools/developer/css-border-radius-generator.definition.ts` |
-| Icon key | `box` |
+| Icon key | `/icons/developer/css-border-radius-generator.svg` |
 
 ## Capabilities
 

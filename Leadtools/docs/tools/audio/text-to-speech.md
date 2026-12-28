@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text-to-speech` → `src/tools/audio/text-to-speech.tsx` |
 | Definition | `src/tools/audio/text-to-speech.definition.ts` |
-| Icon key | `mic` |
+| Icon key | `/icons/audio/text-to-speech.svg` |
 
 ## Capabilities
 

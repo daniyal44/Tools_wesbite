@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bmp-to-png` → `src/tools/image/bmp-to-png.tsx` |
 | Definition | `src/tools/image/bmp-to-png.definition.ts` |
-| Icon key | `file-image` |
+| Icon key | `/icons/image/bmp-to-png.svg` |
 
 ## Capabilities
 

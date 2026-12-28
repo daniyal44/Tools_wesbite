@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `og-generator` → `src/tools/seo/og-generator.tsx` |
 | Definition | `src/tools/seo/og-generator.definition.ts` |
-| Icon key | `Share2` |
+| Icon key | `/icons/seo/og-generator.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Create perfect Open Graph and Twitter Card meta tags to ensure your links look g
 ## Target keywords
 
 `open graph` · `og tags` · `twitter cards` · `social media tags`
+
+## FAQ
+
+**What are Open Graph tags?**
+
+Open Graph meta tags (og:title, og:description, og:image and others) tell social platforms how to display a shared link.
+
+**Are Twitter Card tags included?**
+
+Yes. The generator also builds twitter:card, twitter:title, twitter:description and twitter:image tags.
 
 ## Related tools
 

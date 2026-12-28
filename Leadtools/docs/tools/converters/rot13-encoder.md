@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `rot13-encoder` → `src/tools/converters/rot13-encoder.tsx` |
 | Definition | `src/tools/converters/rot13-encoder.definition.ts` |
-| Icon key | `shield` |
+| Icon key | `/icons/converters/rot13-encoder.svg` |
 
 ## Capabilities
 

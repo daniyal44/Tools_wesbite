@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text/text-diff` → `src/tools/text/text/text-diff.tsx` |
 | Definition | `src/tools/text/text-diff.definition.ts` |
-| Icon key | `GitPullRequest` |
+| Icon key | `/icons/text/text-diff.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ A text comparison tool that highlights additions, deletions, and unchanged text.
 ## Target keywords
 
 `diff` · `compare text` · `text difference` · `diff checker`
+
+## FAQ
+
+**How does the diff checker show differences?**
+
+Added text is highlighted in one colour and removed text in another. You can view results inline or side-by-side.
+
+**Is my text uploaded?**
+
+No. Both texts are compared inside your browser tab.
 
 ## Related tools
 

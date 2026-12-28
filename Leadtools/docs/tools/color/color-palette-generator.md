@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `color-palette-generator` → `src/tools/color/color-palette-generator.tsx` |
 | Definition | `src/tools/color/color-palette-generator.definition.ts` |
-| Icon key | `palette` |
+| Icon key | `/icons/color/color-palette-generator.svg` |
 
 ## Capabilities
 

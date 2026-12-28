@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-humanizer` → `src/tools/ai/ai-humanizer.tsx` |
 | Definition | `src/tools/ai/ai-humanizer.definition.ts` |
-| Icon key | `user-check` |
+| Icon key | `/icons/ai/ai-humanizer.svg` |
 
 ## Capabilities
 

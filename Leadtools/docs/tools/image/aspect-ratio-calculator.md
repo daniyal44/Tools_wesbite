@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `aspect-ratio-calculator` → `src/tools/image/aspect-ratio-calculator.tsx` |
 | Definition | `src/tools/image/aspect-ratio-calculator.definition.ts` |
-| Icon key | `aspect-ratio` |
+| Icon key | `/icons/image/aspect-ratio-calculator.svg` |
 
 ## Capabilities
 

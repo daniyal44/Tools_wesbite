@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/audio/piano-chords` → `src/tools/audio/src/tools/audio/piano-chords.tsx` |
 | Definition | `src/tools/audio/piano-chords.definition.ts` |
-| Icon key | `music` |
+| Icon key | `/icons/audio/piano-chords.svg` |
 
 ## Capabilities
 

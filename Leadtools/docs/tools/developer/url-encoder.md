@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `url-encoder` → `src/tools/developer/url-encoder.tsx` |
 | Definition | `src/tools/developer/url-encoder.definition.ts` |
-| Icon key | `link-2` |
+| Icon key | `/icons/developer/url-encoder.svg` |
 
 ## Capabilities
 

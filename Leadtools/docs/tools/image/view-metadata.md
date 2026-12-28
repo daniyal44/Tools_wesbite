@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `view-metadata` → `src/tools/image/view-metadata.tsx` |
 | Definition | `src/tools/image/view-metadata.definition.ts` |
-| Icon key | `info` |
+| Icon key | `/icons/image/view-metadata.svg` |
 
 ## Capabilities
 

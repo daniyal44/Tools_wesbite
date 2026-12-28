@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `broken-link-checker` → `src/tools/website_auditing/broken-link-checker.tsx` |
 | Definition | `src/tools/website_auditing/broken-link-checker.definition.ts` |
-| Icon key | `Link` |
+| Icon key | `/icons/website_auditing/broken-link-checker.svg` |
 
 ## Capabilities
 

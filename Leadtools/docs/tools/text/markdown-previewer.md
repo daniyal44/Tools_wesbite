@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `markdown-previewer` → `src/tools/text/markdown-previewer.tsx` |
 | Definition | `src/tools/text/markdown-previewer.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/text/markdown-previewer.svg` |
 
 ## Capabilities
 

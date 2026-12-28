@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `dice-roller` → `src/tools/calculators/dice-roller.tsx` |
 | Definition | `src/tools/calculators/dice-roller.definition.ts` |
-| Icon key | `dices` |
+| Icon key | `/icons/calculators/dice-roller.svg` |
 
 ## Capabilities
 

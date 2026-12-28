@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `slug-generator` → `src/tools/text/slug-generator.tsx` |
 | Definition | `src/tools/text/slug-generator.definition.ts` |
-| Icon key | `link` |
+| Icon key | `/icons/text/slug-generator.svg` |
 
 ## Capabilities
 

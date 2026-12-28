@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `youtube-summarizer` → `src/tools/ai/youtube-summarizer.tsx` |
 | Definition | `src/tools/ai/youtube-summarizer.definition.ts` |
-| Icon key | `youtube` |
+| Icon key | `/icons/ai/youtube-summarizer.svg` |
 
 ## Capabilities
 

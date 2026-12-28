@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-background-remover` → `src/tools/image/image-background-remover.tsx` |
 | Definition | `src/tools/image/image-background-remover.definition.ts` |
-| Icon key | `sparkles` |
+| Icon key | `/icons/image/image-background-remover.svg` |
 
 ## Capabilities
 

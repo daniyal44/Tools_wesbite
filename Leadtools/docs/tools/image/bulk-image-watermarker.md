@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-image-watermarker` → `src/tools/image/bulk-image-watermarker.tsx` |
 | Definition | `src/tools/image/bulk-image-watermarker.definition.ts` |
-| Icon key | `image` |
+| Icon key | `/icons/image/bulk-image-watermarker.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `code-to-image` → `src/tools/developer/code-to-image.tsx` |
 | Definition | `src/tools/developer/code-to-image.definition.ts` |
-| Icon key | `code-2` |
+| Icon key | `/icons/developer/code-to-image.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `keyword-density-checker` → `src/tools/keyword_research/keyword-density-checker.tsx` |
 | Definition | `src/tools/keyword_research/keyword-density-checker.definition.ts` |
-| Icon key | `Type` |
+| Icon key | `/icons/keyword_research/keyword-density-checker.svg` |
 
 ## Capabilities
 

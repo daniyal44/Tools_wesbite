@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text/remove-line-breaks` → `src/tools/text/text/remove-line-breaks.tsx` |
 | Definition | `src/tools/text/remove-line-breaks.definition.ts` |
-| Icon key | `corner-down-left` |
+| Icon key | `/icons/text/remove-line-breaks.svg` |
 
 ## Capabilities
 

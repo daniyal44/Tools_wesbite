@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `aeo-answer-readiness` → `src/tools/aeo_tools/aeo-answer-readiness.tsx` |
 | Definition | `src/tools/aeo_tools/aeo-answer-readiness.definition.ts` |
-| Icon key | `MessageSquare` |
+| Icon key | `/icons/aeo_tools/aeo-answer-readiness.svg` |
 
 ## Capabilities
 

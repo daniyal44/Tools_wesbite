@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `readability-calculator` → `src/tools/text/readability-calculator.tsx` |
 | Definition | `src/tools/text/readability-calculator.definition.ts` |
-| Icon key | `book-open` |
+| Icon key | `/icons/text/readability-calculator.svg` |
 
 ## Capabilities
 

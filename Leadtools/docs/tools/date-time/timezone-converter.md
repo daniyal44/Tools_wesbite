@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `timezone-converter` → `src/tools/date-time/timezone-converter.tsx` |
 | Definition | `src/tools/converters/timezone-converter.definition.ts` |
-| Icon key | `clock` |
+| Icon key | `/icons/date-time/timezone-converter.svg` |
 
 ## Capabilities
 

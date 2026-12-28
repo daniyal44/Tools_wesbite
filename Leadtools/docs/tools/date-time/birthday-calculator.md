@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `birthday-calculator` → `src/tools/date-time/birthday-calculator.tsx` |
 | Definition | `src/tools/date-time/birthday-calculator.definition.ts` |
-| Icon key | `cake` |
+| Icon key | `/icons/date-time/birthday-calculator.svg` |
 
 ## Capabilities
 

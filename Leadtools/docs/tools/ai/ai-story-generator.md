@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-story-generator` → `src/tools/ai/ai-story-generator.tsx` |
 | Definition | `src/tools/ai/ai-story-generator.definition.ts` |
-| Icon key | `book-open` |
+| Icon key | `/icons/ai/ai-story-generator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `csv-json-converter` → `src/tools/developer/csv-json-converter.tsx` |
 | Definition | `src/tools/developer/csv-json-converter.definition.ts` |
-| Icon key | `arrow-right-left` |
+| Icon key | `/icons/developer/csv-json-converter.svg` |
 
 ## Capabilities
 

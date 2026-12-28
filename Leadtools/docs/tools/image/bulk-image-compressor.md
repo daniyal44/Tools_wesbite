@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-image-compressor` → `src/tools/image/bulk-image-compressor.tsx` |
 | Definition | `src/tools/image/bulk-image-compressor.definition.ts` |
-| Icon key | `minimize` |
+| Icon key | `/icons/image/bulk-image-compressor.svg` |
 
 ## Capabilities
 

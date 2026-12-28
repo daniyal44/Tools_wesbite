@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `translation/unicode-text-inspector` → `src/tools/translation/translation/unicode-text-inspector.tsx` |
 | Definition | `src/tools/translation/unicode-text-inspector.definition.ts` |
-| Icon key | `binary` |
+| Icon key | `/icons/translation/unicode-text-inspector.svg` |
 
 ## Capabilities
 

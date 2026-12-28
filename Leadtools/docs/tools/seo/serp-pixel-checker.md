@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/seo/serp-pixel-checker` → `src/tools/seo/src/tools/seo/serp-pixel-checker.tsx` |
 | Definition | `src/tools/seo/serp-pixel-checker.definition.ts` |
-| Icon key | `monitor` |
+| Icon key | `/icons/seo/serp-pixel-checker.svg` |
 
 ## Capabilities
 

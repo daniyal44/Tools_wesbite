@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `audio-trimmer` → `src/tools/audio/audio-trimmer.tsx` |
 | Definition | `src/tools/audio/audio-trimmer.definition.ts` |
-| Icon key | `scissors` |
+| Icon key | `/icons/audio/audio-trimmer.svg` |
 
 ## Capabilities
 

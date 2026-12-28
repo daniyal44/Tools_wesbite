@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-size-checker` → `src/tools/image/image-size-checker.tsx` |
 | Definition | `src/tools/image/image-size-checker.definition.ts` |
-| Icon key | `ruler` |
+| Icon key | `/icons/image/image-size-checker.svg` |
 
 ## Capabilities
 

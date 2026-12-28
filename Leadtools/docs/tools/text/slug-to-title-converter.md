@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `slug-to-title-converter` → `src/tools/text/slug-to-title-converter.tsx` |
 | Definition | `src/tools/text/slug-to-title-converter.definition.ts` |
-| Icon key | `type` |
+| Icon key | `/icons/text/slug-to-title-converter.svg` |
 
 ## Capabilities
 

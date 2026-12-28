@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/audio/tone-generator` → `src/tools/audio/src/tools/audio/tone-generator.tsx` |
 | Definition | `src/tools/audio/tone-generator.definition.ts` |
-| Icon key | `activity` |
+| Icon key | `/icons/audio/tone-generator.svg` |
 
 ## Capabilities
 

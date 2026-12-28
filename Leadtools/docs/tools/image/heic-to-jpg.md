@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `heic-to-jpg` → `src/tools/image/heic-to-jpg.tsx` |
 | Definition | `src/tools/image/heic-to-jpg.definition.ts` |
-| Icon key | `smartphone` |
+| Icon key | `/icons/image/heic-to-jpg.svg` |
 
 ## Capabilities
 

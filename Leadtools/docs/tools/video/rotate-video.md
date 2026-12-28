@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `rotate-video` → `src/tools/video/rotate-video.tsx` |
 | Definition | `src/tools/video/rotate-video.definition.ts` |
-| Icon key | `rotate-cw` |
+| Icon key | `/icons/video/rotate-video.svg` |
 
 ## Capabilities
 

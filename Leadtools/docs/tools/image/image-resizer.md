@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-resizer` → `src/tools/image/image-resizer.tsx` |
 | Definition | `src/tools/image/image-resizer.definition.ts` |
-| Icon key | `ruler` |
+| Icon key | `/icons/image/image-resizer.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `video-trimmer` → `src/tools/video/video-trimmer.tsx` |
 | Definition | `src/tools/video/video-trimmer.definition.ts` |
-| Icon key | `scissors` |
+| Icon key | `/icons/video/video-trimmer.svg` |
 
 ## Capabilities
 

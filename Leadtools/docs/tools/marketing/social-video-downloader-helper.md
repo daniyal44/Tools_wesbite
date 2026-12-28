@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `social-video-downloader-helper` → `src/tools/marketing/social-video-downloader-helper.tsx` |
 | Definition | `src/tools/marketing/social-video-downloader-helper.definition.ts` |
-| Icon key | `video` |
+| Icon key | `/icons/marketing/social-video-downloader-helper.svg` |
 
 ## Capabilities
 

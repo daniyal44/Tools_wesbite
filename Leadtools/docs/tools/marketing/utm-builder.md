@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `utm-builder` → `src/tools/marketing/utm-builder.tsx` |
 | Definition | `src/tools/generators/utm-builder.definition.ts` |
-| Icon key | `Link` |
+| Icon key | `/icons/marketing/utm-builder.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Create campaign URLs with UTM parameters to track your marketing campaigns in Go
 ## Target keywords
 
 `utm builder` · `url builder` · `campaign tracking` · `google analytics utm`
+
+## FAQ
+
+**Which UTM parameters can I add?**
+
+Source, medium, campaign, term and content — the standard parameters used by Google Analytics and most marketing platforms.
+
+**Is the generated link tracked by this website?**
+
+No. The builder only constructs the URL in your browser; tracking happens in whatever analytics tool you use.
 
 ## Related tools
 

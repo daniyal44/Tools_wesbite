@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-code-assistant` → `src/tools/ai/ai-code-assistant.tsx` |
 | Definition | `src/tools/ai/ai-code-assistant.definition.ts` |
-| Icon key | `code-2` |
+| Icon key | `/icons/ai/ai-code-assistant.svg` |
 
 ## Capabilities
 

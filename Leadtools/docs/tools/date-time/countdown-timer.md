@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `countdown-timer` → `src/tools/date-time/countdown-timer.tsx` |
 | Definition | `src/tools/date-time/countdown-timer.definition.ts` |
-| Icon key | `calendar-clock` |
+| Icon key | `/icons/date-time/countdown-timer.svg` |
 
 ## Capabilities
 

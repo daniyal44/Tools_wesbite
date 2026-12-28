@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `stylish-text-generator` → `src/tools/text/stylish-text-generator.tsx` |
 | Definition | `src/tools/text/stylish-text-generator.definition.ts` |
-| Icon key | `sparkles` |
+| Icon key | `/icons/text/stylish-text-generator.svg` |
 
 ## Capabilities
 

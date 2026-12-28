@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/http-header-analyzer` → `src/tools/developer/developer/http-header-analyzer.tsx` |
 | Definition | `src/tools/developer/http-header-analyzer.definition.ts` |
-| Icon key | `server-cog` |
+| Icon key | `/icons/developer/http-header-analyzer.svg` |
 
 ## Capabilities
 

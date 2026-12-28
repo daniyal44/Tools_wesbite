@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/productivity/stl-viewer` → `src/tools/productivity/src/tools/productivity/stl-viewer.tsx` |
 | Definition | `src/tools/productivity/stl-viewer.definition.ts` |
-| Icon key | `box` |
+| Icon key | `/icons/productivity/stl-viewer.svg` |
 
 ## Capabilities
 

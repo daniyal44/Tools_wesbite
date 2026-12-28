@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `pdf-metadata-editor` → `src/tools/pdf/pdf-metadata-editor.tsx` |
 | Definition | `src/tools/pdf/pdf-metadata-editor.definition.ts` |
-| Icon key | `file-cog` |
+| Icon key | `/icons/pdf/pdf-metadata-editor.svg` |
 
 ## Capabilities
 

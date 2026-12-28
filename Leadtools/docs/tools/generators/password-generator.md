@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `password-generator` → `src/tools/generators/password-generator.tsx` |
 | Definition | `src/tools/generators/password-generator.definition.ts` |
-| Icon key | `Key` |
+| Icon key | `/icons/generators/password-generator.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Create highly secure, random passwords using cryptographically secure algorithms
 ## Target keywords
 
 `password generator` · `secure password` · `random string` · `strong password`
+
+## FAQ
+
+**Are generated passwords secure?**
+
+The generator uses the browser Web Crypto random source when available and lets you choose length and character sets.
+
+**Are passwords stored or transmitted?**
+
+No. Passwords are generated locally in your browser tab and never sent to a server.
 
 ## Related tools
 

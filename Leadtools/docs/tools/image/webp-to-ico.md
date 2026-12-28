@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `webp-to-ico` → `src/tools/image/webp-to-ico.tsx` |
 | Definition | `src/tools/image/webp-to-ico.definition.ts` |
-| Icon key | `image` |
+| Icon key | `/icons/image/webp-to-ico.svg` |
 
 ## Capabilities
 

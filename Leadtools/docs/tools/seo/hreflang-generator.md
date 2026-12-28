@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/seo/hreflang-generator` → `src/tools/seo/src/tools/seo/hreflang-generator.tsx` |
 | Definition | `src/tools/seo/hreflang-generator.definition.ts` |
-| Icon key | `globe` |
+| Icon key | `/icons/seo/hreflang-generator.svg` |
 
 ## Capabilities
 

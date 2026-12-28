@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-prompt-generator` → `src/tools/ai/ai-prompt-generator.tsx` |
 | Definition | `src/tools/ai/ai-prompt-generator.definition.ts` |
-| Icon key | `sparkles` |
+| Icon key | `/icons/ai/ai-prompt-generator.svg` |
 
 ## Capabilities
 

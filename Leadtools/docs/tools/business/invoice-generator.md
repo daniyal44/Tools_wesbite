@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `invoice-generator` → `src/tools/business/invoice-generator.tsx` |
 | Definition | `src/tools/productivity/invoice-generator.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/business/invoice-generator.svg` |
 
 ## Capabilities
 

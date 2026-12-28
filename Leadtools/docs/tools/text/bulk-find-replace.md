@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-find-replace` → `src/tools/text/bulk-find-replace.tsx` |
 | Definition | `src/tools/text/bulk-find-replace.definition.ts` |
-| Icon key | `text` |
+| Icon key | `/icons/text/bulk-find-replace.svg` |
 
 ## Capabilities
 

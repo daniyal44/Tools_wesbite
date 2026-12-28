@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `css-clamp-generator` → `src/tools/developer/css-clamp-generator.tsx` |
 | Definition | `src/tools/developer/css-clamp-generator.definition.ts` |
-| Icon key | `type` |
+| Icon key | `/icons/developer/css-clamp-generator.svg` |
 
 ## Capabilities
 

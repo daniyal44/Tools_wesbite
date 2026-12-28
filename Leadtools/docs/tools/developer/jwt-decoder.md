@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/jwt-decoder` → `src/tools/developer/developer/jwt-decoder.tsx` |
 | Definition | `src/tools/developer/jwt-decoder.definition.ts` |
-| Icon key | `Shield` |
+| Icon key | `/icons/developer/jwt-decoder.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Securely decode JWTs in your browser. View header, payload, and signature compon
 ## Target keywords
 
 `jwt` · `decoder` · `json web token` · `claims`
+
+## FAQ
+
+**Does decoding a JWT verify its signature?**
+
+No. This tool decodes the header and payload so you can inspect claims; signature verification requires the secret or public key.
+
+**Is my token stored?**
+
+No. Decoding happens locally in your browser tab and tokens are not uploaded.
 
 ## Related tools
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `video-to-gif` → `src/tools/video/video-to-gif.tsx` |
 | Definition | `src/tools/video/video-to-gif.definition.ts` |
-| Icon key | `film` |
+| Icon key | `/icons/video/video-to-gif.svg` |
 
 ## Capabilities
 

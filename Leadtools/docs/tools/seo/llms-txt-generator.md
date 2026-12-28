@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `seo/llms-txt-generator` → `src/tools/seo/seo/llms-txt-generator.tsx` |
 | Definition | `src/tools/seo/llms-txt-generator.definition.ts` |
-| Icon key | `file-code` |
+| Icon key | `/icons/seo/llms-txt-generator.svg` |
 
 ## Capabilities
 

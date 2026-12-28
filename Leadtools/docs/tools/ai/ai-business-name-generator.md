@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-business-name-generator` → `src/tools/ai/ai-business-name-generator.tsx` |
 | Definition | `src/tools/ai/ai-business-name-generator.definition.ts` |
-| Icon key | `briefcase` |
+| Icon key | `/icons/ai/ai-business-name-generator.svg` |
 
 ## Capabilities
 

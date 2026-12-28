@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `timestamp-converter` → `src/tools/date-time/timestamp-converter.tsx` |
 | Definition | `src/tools/converters/timestamp-converter.definition.ts` |
-| Icon key | `clock` |
+| Icon key | `/icons/date-time/timestamp-converter.svg` |
 
 ## Capabilities
 
@@ -34,6 +34,10 @@ Easily convert Unix timestamps (seconds or milliseconds) to human-readable dates
 **What is a Unix timestamp?**
 
 A Unix timestamp represents the number of seconds (or milliseconds) that have elapsed since January 1, 1970 (midnight UTC/GMT), not counting leap seconds.
+
+**Are timestamps in seconds or milliseconds?**
+
+Both exist. Unix seconds have 10 digits, while millisecond timestamps have 13 digits. Check the length to tell them apart.
 
 ## Related tools
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `upside-down-text-generator` → `src/tools/text/upside-down-text-generator.tsx` |
 | Definition | `src/tools/text/upside-down-text-generator.definition.ts` |
-| Icon key | `arrow-down-az` |
+| Icon key | `/icons/text/upside-down-text-generator.svg` |
 
 ## Capabilities
 

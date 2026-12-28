@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-email-subject-line-generator` → `src/tools/ai/ai-email-subject-line-generator.tsx` |
 | Definition | `src/tools/ai/ai-email-subject-line-generator.definition.ts` |
-| Icon key | `mail` |
+| Icon key | `/icons/ai/ai-email-subject-line-generator.svg` |
 
 ## Capabilities
 

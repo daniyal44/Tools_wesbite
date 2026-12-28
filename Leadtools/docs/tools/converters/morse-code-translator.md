@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/converters/morse-code-translator` → `src/tools/converters/src/tools/converters/morse-code-translator.tsx` |
 | Definition | `src/tools/converters/morse-code-translator.definition.ts` |
-| Icon key | `radio` |
+| Icon key | `/icons/converters/morse-code-translator.svg` |
 
 ## Capabilities
 

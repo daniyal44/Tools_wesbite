@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `hmac-generator` → `src/tools/security/hmac-generator.tsx` |
 | Definition | `src/tools/security/hmac-generator.definition.ts` |
-| Icon key | `shield-alert` |
+| Icon key | `/icons/security/hmac-generator.svg` |
 
 ## Capabilities
 

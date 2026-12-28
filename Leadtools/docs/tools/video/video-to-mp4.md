@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `video-to-mp4` → `src/tools/video/video-to-mp4.tsx` |
 | Definition | `src/tools/video/video-to-mp4.definition.ts` |
-| Icon key | `video` |
+| Icon key | `/icons/video/video-to-mp4.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ascii-art-generator` → `src/tools/image/ascii-art-generator.tsx` |
 | Definition | `src/tools/image/ascii-art-generator.definition.ts` |
-| Icon key | `terminal` |
+| Icon key | `/icons/image/ascii-art-generator.svg` |
 
 ## Capabilities
 

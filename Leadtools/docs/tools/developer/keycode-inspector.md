@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `keycode-inspector` → `src/tools/developer/keycode-inspector.tsx` |
 | Definition | `src/tools/developer/keycode-inspector.definition.ts` |
-| Icon key | `keyboard` |
+| Icon key | `/icons/developer/keycode-inspector.svg` |
 
 ## Capabilities
 

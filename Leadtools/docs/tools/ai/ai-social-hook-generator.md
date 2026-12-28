@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-social-hook-generator` → `src/tools/ai/ai-social-hook-generator.tsx` |
 | Definition | `src/tools/ai/ai-social-hook-generator.definition.ts` |
-| Icon key | `megaphone` |
+| Icon key | `/icons/ai/ai-social-hook-generator.svg` |
 
 ## Capabilities
 

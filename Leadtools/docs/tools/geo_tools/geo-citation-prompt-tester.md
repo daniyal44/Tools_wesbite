@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `geo-citation-prompt-tester` → `src/tools/geo_tools/geo-citation-prompt-tester.tsx` |
 | Definition | `src/tools/geo_tools/geo-citation-prompt-tester.definition.ts` |
-| Icon key | `Quote` |
+| Icon key | `/icons/geo_tools/geo-citation-prompt-tester.svg` |
 
 ## Capabilities
 

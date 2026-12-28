@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `productivity/typing-speed-test` → `src/tools/productivity/productivity/typing-speed-test.tsx` |
 | Definition | `src/tools/productivity/typing-speed-test.definition.ts` |
-| Icon key | `keyboard` |
+| Icon key | `/icons/productivity/typing-speed-test.svg` |
 
 ## Capabilities
 

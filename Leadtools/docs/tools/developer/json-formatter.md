@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/json-formatter` → `src/tools/developer/developer/json-formatter.tsx` |
 | Definition | `src/tools/developer/json-formatter.definition.ts` |
-| Icon key | `Code` |
+| Icon key | `/icons/developer/json-formatter.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ A versatile JSON formatter and validator with syntax highlighting, minification,
 ## Target keywords
 
 `json` · `json formatter` · `json validator` · `json minifier`
+
+## FAQ
+
+**Does this JSON formatter validate my data?**
+
+Yes. Invalid JSON is reported with a line or syntax error, and valid JSON can be pretty-printed or minified.
+
+**Is my JSON sent anywhere?**
+
+No. Formatting and validation happen locally in the browser tab.
 
 ## Related tools
 

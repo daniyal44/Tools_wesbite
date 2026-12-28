@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `zalgo-glitch-text-generator` → `src/tools/text/zalgo-glitch-text-generator.tsx` |
 | Definition | `src/tools/text/zalgo-glitch-text-generator.definition.ts` |
-| Icon key | `flame` |
+| Icon key | `/icons/text/zalgo-glitch-text-generator.svg` |
 
 ## Capabilities
 

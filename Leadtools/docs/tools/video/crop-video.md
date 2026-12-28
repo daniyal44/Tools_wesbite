@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `crop-video` → `src/tools/video/crop-video.tsx` |
 | Definition | `src/tools/video/crop-video.definition.ts` |
-| Icon key | `crop` |
+| Icon key | `/icons/video/crop-video.svg` |
 
 ## Capabilities
 

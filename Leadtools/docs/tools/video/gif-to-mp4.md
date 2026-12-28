@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `gif-to-mp4` → `src/tools/video/gif-to-mp4.tsx` |
 | Definition | `src/tools/video/gif-to-mp4.definition.ts` |
-| Icon key | `film` |
+| Icon key | `/icons/video/gif-to-mp4.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `markdown-table-generator` → `src/tools/text/markdown-table-generator.tsx` |
 | Definition | `src/tools/text/markdown-table-generator.definition.ts` |
-| Icon key | `table` |
+| Icon key | `/icons/text/markdown-table-generator.svg` |
 
 ## Capabilities
 

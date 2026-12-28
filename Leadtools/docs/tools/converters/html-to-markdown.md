@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `html-to-markdown` → `src/tools/converters/html-to-markdown.tsx` |
 | Definition | `src/tools/converters/html-to-markdown.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/converters/html-to-markdown.svg` |
 
 ## Capabilities
 

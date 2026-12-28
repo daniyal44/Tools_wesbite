@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `date-difference-calculator` → `src/tools/date-time/date-difference-calculator.tsx` |
 | Definition | `src/tools/calculators/date-difference-calculator.definition.ts` |
-| Icon key | `calendar` |
+| Icon key | `/icons/date-time/date-difference-calculator.svg` |
 
 ## Capabilities
 

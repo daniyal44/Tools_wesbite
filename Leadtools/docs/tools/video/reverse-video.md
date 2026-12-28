@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `reverse-video` → `src/tools/video/reverse-video.tsx` |
 | Definition | `src/tools/video/reverse-video.definition.ts` |
-| Icon key | `history` |
+| Icon key | `/icons/video/reverse-video.svg` |
 
 ## Capabilities
 

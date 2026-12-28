@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/pdf/pdf-rotator` → `src/tools/pdf/src/tools/pdf/pdf-rotator.tsx` |
 | Definition | `src/tools/pdf/pdf-rotator.definition.ts` |
-| Icon key | `rotate-cw` |
+| Icon key | `/icons/pdf/pdf-rotator.svg` |
 
 ## Capabilities
 

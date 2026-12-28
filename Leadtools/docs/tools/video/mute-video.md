@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `mute-video` → `src/tools/video/mute-video.tsx` |
 | Definition | `src/tools/video/mute-video.definition.ts` |
-| Icon key | `volume-x` |
+| Icon key | `/icons/video/mute-video.svg` |
 
 ## Capabilities
 

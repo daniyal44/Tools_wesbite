@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `productivity/online-stopwatch` → `src/tools/productivity/productivity/online-stopwatch.tsx` |
 | Definition | `src/tools/productivity/online-stopwatch.definition.ts` |
-| Icon key | `timer` |
+| Icon key | `/icons/productivity/online-stopwatch.svg` |
 
 ## Capabilities
 

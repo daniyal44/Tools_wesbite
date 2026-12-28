@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-cropper` → `src/tools/image/image-cropper.tsx` |
 | Definition | `src/tools/image/image-cropper.definition.ts` |
-| Icon key | `crop` |
+| Icon key | `/icons/image/image-cropper.svg` |
 
 ## Capabilities
 

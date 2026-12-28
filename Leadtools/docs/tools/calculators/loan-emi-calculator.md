@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `loan-emi-calculator` → `src/tools/calculators/loan-emi-calculator.tsx` |
 | Definition | `src/tools/calculators/loan-emi-calculator.definition.ts` |
-| Icon key | `calculator` |
+| Icon key | `/icons/calculators/loan-emi-calculator.svg` |
 
 ## Capabilities
 

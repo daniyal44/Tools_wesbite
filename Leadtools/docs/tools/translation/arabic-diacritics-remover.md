@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `translation/arabic-diacritics-remover` → `src/tools/translation/translation/arabic-diacritics-remover.tsx` |
 | Definition | `src/tools/translation/arabic-diacritics-remover.definition.ts` |
-| Icon key | `eraser` |
+| Icon key | `/icons/translation/arabic-diacritics-remover.svg` |
 
 ## Capabilities
 

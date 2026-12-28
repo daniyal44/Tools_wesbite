@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-compressor` → `src/tools/image/image-compressor.tsx` |
 | Definition | `src/tools/image/image-compressor.definition.ts` |
-| Icon key | `image` |
+| Icon key | `/icons/image/image-compressor.svg` |
 
 ## Capabilities
 

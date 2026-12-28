@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-image-cropper` → `src/tools/image/bulk-image-cropper.tsx` |
 | Definition | `src/tools/image/bulk-image-cropper.definition.ts` |
-| Icon key | `image` |
+| Icon key | `/icons/image/bulk-image-cropper.svg` |
 
 ## Capabilities
 

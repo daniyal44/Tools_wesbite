@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-comparator` → `src/tools/image/image-comparator.tsx` |
 | Definition | `src/tools/image/image-comparator.definition.ts` |
-| Icon key | `layers` |
+| Icon key | `/icons/image/image-comparator.svg` |
 
 ## Capabilities
 

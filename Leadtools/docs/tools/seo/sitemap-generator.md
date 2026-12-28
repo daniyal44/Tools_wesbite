@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/seo/sitemap-generator` → `src/tools/seo/src/tools/seo/sitemap-generator.tsx` |
 | Definition | `src/tools/seo/sitemap-generator.definition.ts` |
-| Icon key | `network` |
+| Icon key | `/icons/seo/sitemap-generator.svg` |
 
 ## Capabilities
 

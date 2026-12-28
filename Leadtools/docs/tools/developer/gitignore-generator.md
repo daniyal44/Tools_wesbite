@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/gitignore-generator` → `src/tools/developer/developer/gitignore-generator.tsx` |
 | Definition | `src/tools/developer/gitignore-generator.definition.ts` |
-| Icon key | `file-x-2` |
+| Icon key | `/icons/developer/gitignore-generator.svg` |
 
 ## Capabilities
 

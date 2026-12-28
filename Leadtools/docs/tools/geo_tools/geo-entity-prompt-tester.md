@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `geo-entity-prompt-tester` → `src/tools/geo_tools/geo-entity-prompt-tester.tsx` |
 | Definition | `src/tools/geo_tools/geo-entity-prompt-tester.definition.ts` |
-| Icon key | `CircleHelp` |
+| Icon key | `/icons/geo_tools/geo-entity-prompt-tester.svg` |
 
 ## Capabilities
 

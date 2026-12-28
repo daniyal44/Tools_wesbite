@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `prompt-enhancer` → `src/tools/ai/prompt-enhancer.tsx` |
 | Definition | `src/tools/developer/prompt-enhancer.definition.ts` |
-| Icon key | `sparkles` |
+| Icon key | `/icons/ai/prompt-enhancer.svg` |
 
 ## Capabilities
 

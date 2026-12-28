@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `png-to-jpg` → `src/tools/image/png-to-jpg.tsx` |
 | Definition | `src/tools/image/png-to-jpg.definition.ts` |
-| Icon key | `file-image` |
+| Icon key | `/icons/image/png-to-jpg.svg` |
 
 ## Capabilities
 

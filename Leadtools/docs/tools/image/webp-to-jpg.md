@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `webp-to-jpg` → `src/tools/image/webp-to-jpg.tsx` |
 | Definition | `src/tools/image/webp-to-jpg.definition.ts` |
-| Icon key | `file-image` |
+| Icon key | `/icons/image/webp-to-jpg.svg` |
 
 ## Capabilities
 

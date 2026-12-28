@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-content-detector` → `src/tools/ai/ai-content-detector.tsx` |
 | Definition | `src/tools/ai/ai-content-detector.definition.ts` |
-| Icon key | `shield-alert` |
+| Icon key | `/icons/ai/ai-content-detector.svg` |
 
 ## Capabilities
 

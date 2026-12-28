@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `handwriting-generator` → `src/tools/education/handwriting-generator.tsx` |
 | Definition | `src/tools/education/handwriting-generator.definition.ts` |
-| Icon key | `edit-3` |
+| Icon key | `/icons/education/handwriting-generator.svg` |
 
 ## Capabilities
 

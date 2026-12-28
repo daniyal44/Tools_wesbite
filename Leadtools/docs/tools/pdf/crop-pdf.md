@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `crop-pdf` → `src/tools/pdf/crop-pdf.tsx` |
 | Definition | `src/tools/pdf/crop-pdf.definition.ts` |
-| Icon key | `crop` |
+| Icon key | `/icons/pdf/crop-pdf.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `css-glassmorphism-generator` → `src/tools/developer/css-glassmorphism-generator.tsx` |
 | Definition | `src/tools/developer/css-glassmorphism-generator.definition.ts` |
-| Icon key | `sparkles` |
+| Icon key | `/icons/developer/css-glassmorphism-generator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-to-pdf` → `src/tools/image/image-to-pdf.tsx` |
 | Definition | `src/tools/image/image-to-pdf.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/image/image-to-pdf.svg` |
 
 ## Capabilities
 

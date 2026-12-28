@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `translation/rtl-text-formatter` → `src/tools/translation/translation/rtl-text-formatter.tsx` |
 | Definition | `src/tools/translation/rtl-text-formatter.definition.ts` |
-| Icon key | `languages` |
+| Icon key | `/icons/translation/rtl-text-formatter.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `pomodoro-timer` → `src/tools/productivity/pomodoro-timer.tsx` |
 | Definition | `src/tools/productivity/pomodoro-timer.definition.ts` |
-| Icon key | `timer` |
+| Icon key | `/icons/productivity/pomodoro-timer.svg` |
 
 ## Capabilities
 

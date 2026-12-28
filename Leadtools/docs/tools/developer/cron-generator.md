@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `cron-generator` → `src/tools/developer/cron-generator.tsx` |
 | Definition | `src/tools/developer/cron-generator.definition.ts` |
-| Icon key | `clock` |
+| Icon key | `/icons/developer/cron-generator.svg` |
 
 ## Capabilities
 

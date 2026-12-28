@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `calculators/sip-calculator` → `src/tools/calculators/calculators/sip-calculator.tsx` |
 | Definition | `src/tools/calculators/sip-calculator.definition.ts` |
-| Icon key | `trending-up` |
+| Icon key | `/icons/calculators/sip-calculator.svg` |
 
 ## Capabilities
 

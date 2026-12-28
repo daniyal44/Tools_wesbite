@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `redirect-checker` → `src/tools/website_auditing/redirect-checker.tsx` |
 | Definition | `src/tools/website_auditing/redirect-checker.definition.ts` |
-| Icon key | `RefreshCw` |
+| Icon key | `/icons/website_auditing/redirect-checker.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `yaml-json-converter` → `src/tools/developer/yaml-json-converter.tsx` |
 | Definition | `src/tools/developer/yaml-json-converter.definition.ts` |
-| Icon key | `file-code` |
+| Icon key | `/icons/developer/yaml-json-converter.svg` |
 
 ## Capabilities
 

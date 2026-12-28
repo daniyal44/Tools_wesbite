@@ -12,7 +12,7 @@
 | Version | 2.0.0 |
 | Component | `video-to-frames` → `src/tools/video/video-to-frames.tsx` |
 | Definition | `src/tools/video/video-to-frames.definition.ts` |
-| Icon key | `film` |
+| Icon key | `/icons/video/video-to-frames.svg` |
 
 ## Capabilities
 

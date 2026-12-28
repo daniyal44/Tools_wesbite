@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-excel-formula-generator` → `src/tools/ai/ai-excel-formula-generator.tsx` |
 | Definition | `src/tools/ai/ai-excel-formula-generator.definition.ts` |
-| Icon key | `table` |
+| Icon key | `/icons/ai/ai-excel-formula-generator.svg` |
 
 ## Capabilities
 

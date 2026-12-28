@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-rename` → `src/tools/productivity/bulk-rename.tsx` |
 | Definition | `src/tools/productivity/bulk-rename.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/productivity/bulk-rename.svg` |
 
 ## Capabilities
 

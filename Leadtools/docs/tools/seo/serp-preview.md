@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `serp-preview` → `src/tools/seo/serp-preview.tsx` |
 | Definition | `src/tools/seo/serp-preview.definition.ts` |
-| Icon key | `Search` |
+| Icon key | `/icons/seo/serp-preview.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Visualize your web page appearance in Google SERPs on desktop and mobile. Check 
 ## Target keywords
 
 `serp preview` · `google search preview` · `seo title check`
+
+## FAQ
+
+**Why do title and description length matter?**
+
+Google truncates long titles and snippets. Previewing desktop and mobile lengths helps you keep important words visible.
+
+**Is this an exact Google preview?**
+
+No. It is a close simulation; Google can rewrite titles and descriptions based on the query.
 
 ## Related tools
 

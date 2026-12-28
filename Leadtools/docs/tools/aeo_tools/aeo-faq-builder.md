@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `aeo-faq-builder` → `src/tools/aeo_tools/aeo-faq-builder.tsx` |
 | Definition | `src/tools/aeo_tools/aeo-faq-builder.definition.ts` |
-| Icon key | `HelpCircle` |
+| Icon key | `/icons/aeo_tools/aeo-faq-builder.svg` |
 
 ## Capabilities
 

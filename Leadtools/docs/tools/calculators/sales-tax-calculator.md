@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `sales-tax-calculator` → `src/tools/calculators/sales-tax-calculator.tsx` |
 | Definition | `src/tools/calculators/sales-tax-calculator.definition.ts` |
-| Icon key | `receipt` |
+| Icon key | `/icons/calculators/sales-tax-calculator.svg` |
 
 ## Capabilities
 

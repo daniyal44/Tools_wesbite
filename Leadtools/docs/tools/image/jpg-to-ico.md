@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `jpg-to-ico` → `src/tools/image/jpg-to-ico.tsx` |
 | Definition | `src/tools/image/jpg-to-ico.definition.ts` |
-| Icon key | `image` |
+| Icon key | `/icons/image/jpg-to-ico.svg` |
 
 ## Capabilities
 

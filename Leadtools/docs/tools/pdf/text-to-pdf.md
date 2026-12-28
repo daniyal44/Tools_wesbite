@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `pdf/text-to-pdf` → `src/tools/pdf/pdf/text-to-pdf.tsx` |
 | Definition | `src/tools/pdf/text-to-pdf.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/pdf/text-to-pdf.svg` |
 
 ## Capabilities
 

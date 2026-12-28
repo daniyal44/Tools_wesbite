@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `password-strength` → `src/tools/security/password-strength.tsx` |
 | Definition | `src/tools/security/password-strength.definition.ts` |
-| Icon key | `ShieldCheck` |
+| Icon key | `/icons/security/password-strength.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Analyze your password for strength and vulnerability. Get instant feedback on en
 ## Target keywords
 
 `password strength` · `password checker` · `security test` · `entropy calculator`
+
+## FAQ
+
+**Is my password sent to a server?**
+
+No. Password strength analysis runs locally in your browser tab.
+
+**What makes a password strong?**
+
+Length and unpredictability matter most. The checker reports entropy, common-pattern weaknesses and estimated crack time, with practical suggestions.
 
 ## Related tools
 

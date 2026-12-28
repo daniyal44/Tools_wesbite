@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image/passport-photo-maker` → `src/tools/image/image/passport-photo-maker.tsx` |
 | Definition | `src/tools/image/passport-photo-maker.definition.ts` |
-| Icon key | `camera` |
+| Icon key | `/icons/image/passport-photo-maker.svg` |
 
 ## Capabilities
 

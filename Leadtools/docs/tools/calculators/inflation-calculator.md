@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `inflation-calculator` → `src/tools/calculators/inflation-calculator.tsx` |
 | Definition | `src/tools/calculators/inflation-calculator.definition.ts` |
-| Icon key | `trending-down` |
+| Icon key | `/icons/calculators/inflation-calculator.svg` |
 
 ## Capabilities
 

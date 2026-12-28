@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/seo/twitter-card-preview` → `src/tools/seo/src/tools/seo/twitter-card-preview.tsx` |
 | Definition | `src/tools/seo/twitter-card-preview.definition.ts` |
-| Icon key | `share-2` |
+| Icon key | `/icons/seo/twitter-card-preview.svg` |
 
 ## Capabilities
 

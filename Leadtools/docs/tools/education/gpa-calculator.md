@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `gpa-calculator` → `src/tools/education/gpa-calculator.tsx` |
 | Definition | `src/tools/calculators/gpa-calculator.definition.ts` |
-| Icon key | `graduation-cap` |
+| Icon key | `/icons/education/gpa-calculator.svg` |
 
 ## Capabilities
 

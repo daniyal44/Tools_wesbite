@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `seo/heading-structure-analyzer` → `src/tools/seo/seo/heading-structure-analyzer.tsx` |
 | Definition | `src/tools/seo/heading-structure-analyzer.definition.ts` |
-| Icon key | `list-tree` |
+| Icon key | `/icons/seo/heading-structure-analyzer.svg` |
 
 ## Capabilities
 

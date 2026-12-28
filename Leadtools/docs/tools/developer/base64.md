@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/base64` → `src/tools/developer/developer/base64.tsx` |
 | Definition | `src/tools/developer/base64.definition.ts` |
-| Icon key | `Hash` |
+| Icon key | `/icons/developer/base64.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,20 @@ Easily convert text to Base64 format and vice versa. Supports URL-safe Base64 en
 ## Target keywords
 
 `base64` · `encoder` · `decoder` · `url safe`
+
+## FAQ
+
+**What is Base64 encoding?**
+
+Base64 represents binary or text data using 64 printable characters so it can be stored or transmitted in text-only contexts.
+
+**Is my input uploaded?**
+
+No. Encoding and decoding run locally in your browser tab.
+
+**Does it support URL-safe Base64?**
+
+Yes. URL-safe encoding replaces + and / with - and _ for use in URLs and filenames.
 
 ## Related tools
 

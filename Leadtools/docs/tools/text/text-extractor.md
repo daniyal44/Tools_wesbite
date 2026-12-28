@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text-extractor` → `src/tools/text/text-extractor.tsx` |
 | Definition | `src/tools/text/text-extractor.definition.ts` |
-| Icon key | `filter` |
+| Icon key | `/icons/text/text-extractor.svg` |
 
 ## Capabilities
 

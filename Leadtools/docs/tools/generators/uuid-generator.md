@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `uuid-generator` → `src/tools/generators/uuid-generator.tsx` |
 | Definition | `src/tools/generators/uuid-generator.definition.ts` |
-| Icon key | `Fingerprint` |
+| Icon key | `/icons/generators/uuid-generator.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Generate random v4 UUIDs for your databases, programming needs, or any scenario 
 ## Target keywords
 
 `uuid generator` · `guid generator` · `v4 uuid` · `unique identifier`
+
+## FAQ
+
+**What UUID version is generated?**
+
+Version 4 random UUIDs, using the browser Web Crypto random source when available.
+
+**Can I generate UUIDs in bulk?**
+
+Yes. Choose how many UUIDs you need, then copy or download the list.
 
 ## Related tools
 

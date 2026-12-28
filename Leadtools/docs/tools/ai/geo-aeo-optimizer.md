@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `geo-aeo-optimizer` → `src/tools/ai/geo-aeo-optimizer.tsx` |
 | Definition | `src/tools/ai/geo-aeo-optimizer.definition.ts` |
-| Icon key | `bot` |
+| Icon key | `/icons/ai/geo-aeo-optimizer.svg` |
 
 ## Capabilities
 

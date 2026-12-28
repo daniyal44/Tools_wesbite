@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/pdf/pdf-watermark` → `src/tools/pdf/src/tools/pdf/pdf-watermark.tsx` |
 | Definition | `src/tools/pdf/pdf-watermark.definition.ts` |
-| Icon key | `stamp` |
+| Icon key | `/icons/pdf/pdf-watermark.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `pdf-page-numberer` → `src/tools/pdf/pdf-page-numberer.tsx` |
 | Definition | `src/tools/pdf/pdf-page-numberer.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/pdf/pdf-page-numberer.svg` |
 
 ## Capabilities
 

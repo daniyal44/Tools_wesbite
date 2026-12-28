@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-sql-regex-generator` → `src/tools/ai/ai-sql-regex-generator.tsx` |
 | Definition | `src/tools/ai/ai-sql-regex-generator.definition.ts` |
-| Icon key | `database` |
+| Icon key | `/icons/ai/ai-sql-regex-generator.svg` |
 
 ## Capabilities
 

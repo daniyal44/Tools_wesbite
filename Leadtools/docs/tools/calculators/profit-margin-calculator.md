@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `profit-margin-calculator` → `src/tools/calculators/profit-margin-calculator.tsx` |
 | Definition | `src/tools/calculators/profit-margin-calculator.definition.ts` |
-| Icon key | `pie-chart` |
+| Icon key | `/icons/calculators/profit-margin-calculator.svg` |
 
 ## Capabilities
 
@@ -34,6 +34,10 @@ Easily calculate your business profit margins. Input your cost and selling price
 **What is the difference between margin and markup?**
 
 Margin is profit expressed as a percentage of revenue (selling price). Markup is profit expressed as a percentage of cost.
+
+**How do I calculate profit margin?**
+
+Divide profit by revenue and multiply by 100. For example, a 20% margin means 20 cents of profit per dollar of sales.
 
 ## Related tools
 

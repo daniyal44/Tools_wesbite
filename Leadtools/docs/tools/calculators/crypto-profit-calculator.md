@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `crypto-profit-calculator` → `src/tools/calculators/crypto-profit-calculator.tsx` |
 | Definition | `src/tools/calculators/crypto-profit-calculator.definition.ts` |
-| Icon key | `trending-up` |
+| Icon key | `/icons/calculators/crypto-profit-calculator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `screen-recorder` → `src/tools/video/screen-recorder.tsx` |
 | Definition | `src/tools/video/screen-recorder.definition.ts` |
-| Icon key | `monitor-play` |
+| Icon key | `/icons/video/screen-recorder.svg` |
 
 ## Capabilities
 

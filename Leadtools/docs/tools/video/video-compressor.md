@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `video-compressor` → `src/tools/video/video-compressor.tsx` |
 | Definition | `src/tools/video/video-compressor.definition.ts` |
-| Icon key | `film` |
+| Icon key | `/icons/video/video-compressor.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-combiner` → `src/tools/image/image-combiner.tsx` |
 | Definition | `src/tools/image/image-combiner.definition.ts` |
-| Icon key | `layers` |
+| Icon key | `/icons/image/image-combiner.svg` |
 
 ## Capabilities
 

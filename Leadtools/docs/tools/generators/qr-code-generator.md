@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `qr-code-generator` → `src/tools/generators/qr-code-generator.tsx` |
 | Definition | `src/tools/generators/qr-code-generator.definition.ts` |
-| Icon key | `QrCode` |
+| Icon key | `/icons/generators/qr-code-generator.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Create quick response (QR) codes for your links, text, emails, or phone numbers.
 ## Target keywords
 
 `qr code` · `qrcode generator` · `2d barcode` · `create qr`
+
+## FAQ
+
+**Do QR codes expire?**
+
+No. This tool creates a static QR code that encodes your text or URL directly; it does not use a redirect service.
+
+**Can I download the QR code?**
+
+Yes. You can customise colours, size and error correction, then download the result as a PNG image.
 
 ## Related tools
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `gif-maker` → `src/tools/image/gif-maker.tsx` |
 | Definition | `src/tools/image/gif-maker.definition.ts` |
-| Icon key | `film` |
+| Icon key | `/icons/image/gif-maker.svg` |
 
 ## Capabilities
 

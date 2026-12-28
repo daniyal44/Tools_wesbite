@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `audio-speed-changer` → `src/tools/audio/audio-speed-changer.tsx` |
 | Definition | `src/tools/audio/audio-speed-changer.definition.ts` |
-| Icon key | `fast-forward` |
+| Icon key | `/icons/audio/audio-speed-changer.svg` |
 
 ## Capabilities
 

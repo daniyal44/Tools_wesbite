@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `sql-formatter` → `src/tools/developer/sql-formatter.tsx` |
 | Definition | `src/tools/developer/sql-formatter.definition.ts` |
-| Icon key | `database` |
+| Icon key | `/icons/developer/sql-formatter.svg` |
 
 ## Capabilities
 

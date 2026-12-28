@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `age-calculator` → `src/tools/calculators/age-calculator.tsx` |
 | Definition | `src/tools/calculators/age-calculator.definition.ts` |
-| Icon key | `cake` |
+| Icon key | `/icons/calculators/age-calculator.svg` |
 
 ## Capabilities
 

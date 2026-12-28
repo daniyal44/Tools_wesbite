@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `keyword-density-analyzer` → `src/tools/seo/keyword-density-analyzer.tsx` |
 | Definition | `src/tools/seo/keyword-density-analyzer.definition.ts` |
-| Icon key | `bar-chart-2` |
+| Icon key | `/icons/seo/keyword-density-analyzer.svg` |
 
 ## Capabilities
 

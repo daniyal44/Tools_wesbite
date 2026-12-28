@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `tdee-calculator` → `src/tools/calculators/tdee-calculator.tsx` |
 | Definition | `src/tools/calculators/tdee-calculator.definition.ts` |
-| Icon key | `flame` |
+| Icon key | `/icons/calculators/tdee-calculator.svg` |
 
 ## Capabilities
 

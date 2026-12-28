@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-text-case-converter` → `src/tools/text/bulk-text-case-converter.tsx` |
 | Definition | `src/tools/text/bulk-text-case-converter.definition.ts` |
-| Icon key | `type` |
+| Icon key | `/icons/text/bulk-text-case-converter.svg` |
 
 ## Capabilities
 

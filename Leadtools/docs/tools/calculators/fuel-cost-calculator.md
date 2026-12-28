@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `fuel-cost-calculator` → `src/tools/calculators/fuel-cost-calculator.tsx` |
 | Definition | `src/tools/calculators/fuel-cost-calculator.definition.ts` |
-| Icon key | `fuel` |
+| Icon key | `/icons/calculators/fuel-cost-calculator.svg` |
 
 ## Capabilities
 

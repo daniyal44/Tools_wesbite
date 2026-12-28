@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/seo/url-cleaner` → `src/tools/seo/src/tools/seo/url-cleaner.tsx` |
 | Definition | `src/tools/seo/url-cleaner.definition.ts` |
-| Icon key | `link-2` |
+| Icon key | `/icons/seo/url-cleaner.svg` |
 
 ## Capabilities
 

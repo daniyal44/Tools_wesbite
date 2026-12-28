@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `salary-calculator` → `src/tools/calculators/salary-calculator.tsx` |
 | Definition | `src/tools/calculators/salary-calculator.definition.ts` |
-| Icon key | `banknote` |
+| Icon key | `/icons/calculators/salary-calculator.svg` |
 
 ## Capabilities
 

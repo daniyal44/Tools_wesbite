@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `json-to-typescript` → `src/tools/developer/json-to-typescript.tsx` |
 | Definition | `src/tools/developer/json-to-typescript.definition.ts` |
-| Icon key | `file-code` |
+| Icon key | `/icons/developer/json-to-typescript.svg` |
 
 ## Capabilities
 

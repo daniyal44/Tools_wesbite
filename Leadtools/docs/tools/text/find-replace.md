@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `find-replace` → `src/tools/text/find-replace.tsx` |
 | Definition | `src/tools/text/find-replace.definition.ts` |
-| Icon key | `replace` |
+| Icon key | `/icons/text/find-replace.svg` |
 
 ## Capabilities
 

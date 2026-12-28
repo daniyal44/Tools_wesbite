@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/user-agent-parser` → `src/tools/developer/developer/user-agent-parser.tsx` |
 | Definition | `src/tools/developer/user-agent-parser.definition.ts` |
-| Icon key | `bot` |
+| Icon key | `/icons/developer/user-agent-parser.svg` |
 
 ## Capabilities
 

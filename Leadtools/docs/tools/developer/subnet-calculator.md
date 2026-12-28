@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `subnet-calculator` → `src/tools/developer/subnet-calculator.tsx` |
 | Definition | `src/tools/developer/subnet-calculator.definition.ts` |
-| Icon key | `network` |
+| Icon key | `/icons/developer/subnet-calculator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `curl-to-fetch-converter` → `src/tools/developer/curl-to-fetch-converter.tsx` |
 | Definition | `src/tools/developer/curl-to-fetch-converter.definition.ts` |
-| Icon key | `terminal` |
+| Icon key | `/icons/developer/curl-to-fetch-converter.svg` |
 
 ## Capabilities
 

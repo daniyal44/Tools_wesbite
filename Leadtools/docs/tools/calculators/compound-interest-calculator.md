@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `compound-interest-calculator` → `src/tools/calculators/compound-interest-calculator.tsx` |
 | Definition | `src/tools/calculators/compound-interest-calculator.definition.ts` |
-| Icon key | `trending-up` |
+| Icon key | `/icons/calculators/compound-interest-calculator.svg` |
 
 ## Capabilities
 

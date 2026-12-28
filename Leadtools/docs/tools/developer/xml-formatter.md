@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `xml-formatter` → `src/tools/developer/xml-formatter.tsx` |
 | Definition | `src/tools/developer/xml-formatter.definition.ts` |
-| Icon key | `code` |
+| Icon key | `/icons/developer/xml-formatter.svg` |
 
 ## Capabilities
 

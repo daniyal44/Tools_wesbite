@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `percentage-calculator` → `src/tools/calculators/percentage-calculator.tsx` |
 | Definition | `src/tools/calculators/percentage-calculator.definition.ts` |
-| Icon key | `percent` |
+| Icon key | `/icons/calculators/percentage-calculator.svg` |
 
 ## Capabilities
 

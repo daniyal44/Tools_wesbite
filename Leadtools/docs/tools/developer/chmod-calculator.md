@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `chmod-calculator` → `src/tools/developer/chmod-calculator.tsx` |
 | Definition | `src/tools/developer/chmod-calculator.definition.ts` |
-| Icon key | `terminal` |
+| Icon key | `/icons/developer/chmod-calculator.svg` |
 
 ## Capabilities
 

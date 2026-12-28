@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-email-generator` → `src/tools/marketing/bulk-email-generator.tsx` |
 | Definition | `src/tools/marketing/bulk-email-generator.definition.ts` |
-| Icon key | `mail` |
+| Icon key | `/icons/marketing/bulk-email-generator.svg` |
 
 ## Capabilities
 

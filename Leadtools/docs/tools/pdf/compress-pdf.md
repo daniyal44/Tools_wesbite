@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `pdf/compress-pdf` → `src/tools/pdf/pdf/compress-pdf.tsx` |
 | Definition | `src/tools/pdf/compress-pdf.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/pdf/compress-pdf.svg` |
 
 ## Capabilities
 

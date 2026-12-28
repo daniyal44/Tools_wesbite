@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `indexability-checker` → `src/tools/website_auditing/indexability-checker.tsx` |
 | Definition | `src/tools/website_auditing/indexability-checker.definition.ts` |
-| Icon key | `Search` |
+| Icon key | `/icons/website_auditing/indexability-checker.svg` |
 
 ## Capabilities
 

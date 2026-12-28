@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `generators/random-name-picker` → `src/tools/generators/generators/random-name-picker.tsx` |
 | Definition | `src/tools/generators/random-name-picker.definition.ts` |
-| Icon key | `dices` |
+| Icon key | `/icons/generators/random-name-picker.svg` |
 
 ## Capabilities
 

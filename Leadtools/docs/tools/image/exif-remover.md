@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `exif-remover` → `src/tools/image/exif-remover.tsx` |
 | Definition | `src/tools/image/exif-remover.definition.ts` |
-| Icon key | `shield-alert` |
+| Icon key | `/icons/image/exif-remover.svg` |
 
 ## Capabilities
 

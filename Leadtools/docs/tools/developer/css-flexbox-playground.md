@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `css-flexbox-playground` → `src/tools/developer/css-flexbox-playground.tsx` |
 | Definition | `src/tools/developer/css-flexbox-playground.definition.ts` |
-| Icon key | `columns` |
+| Icon key | `/icons/developer/css-flexbox-playground.svg` |
 
 ## Capabilities
 

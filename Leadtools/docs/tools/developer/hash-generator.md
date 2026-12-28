@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `developer/hash-generator` → `src/tools/developer/developer/hash-generator.tsx` |
 | Definition | `src/tools/developer/hash-generator.definition.ts` |
-| Icon key | `Lock` |
+| Icon key | `/icons/developer/hash-generator.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Quickly compute cryptographic hashes for your text strings using standard algori
 ## Target keywords
 
 `hash generator` · `md5` · `sha256` · `sha512` · `checksum`
+
+## FAQ
+
+**Which hash algorithms are available?**
+
+The generator supports MD5, SHA-1, SHA-256, SHA-384 and SHA-512 hashes depending on your browser Web Crypto support.
+
+**Is hashing done locally?**
+
+Yes. Hashing runs inside your browser tab; your input is not sent to an application server.
 
 ## Related tools
 

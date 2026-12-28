@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `hashtag-generator` → `src/tools/seo/hashtag-generator.tsx` |
 | Definition | `src/tools/seo/hashtag-generator.definition.ts` |
-| Icon key | `hash` |
+| Icon key | `/icons/seo/hashtag-generator.svg` |
 
 ## Capabilities
 

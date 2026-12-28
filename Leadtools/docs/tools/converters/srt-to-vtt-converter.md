@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `srt-to-vtt-converter` → `src/tools/converters/srt-to-vtt-converter.tsx` |
 | Definition | `src/tools/converters/srt-to-vtt-converter.definition.ts` |
-| Icon key | `subtitles` |
+| Icon key | `/icons/converters/srt-to-vtt-converter.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `assignment-writing-helper` → `src/tools/education/assignment-writing-helper.tsx` |
 | Definition | `src/tools/education/assignment-writing-helper.definition.ts` |
-| Icon key | `book-open` |
+| Icon key | `/icons/education/assignment-writing-helper.svg` |
 
 ## Capabilities
 

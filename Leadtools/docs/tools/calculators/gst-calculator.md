@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `calculators/gst-calculator` → `src/tools/calculators/calculators/gst-calculator.tsx` |
 | Definition | `src/tools/calculators/gst-calculator.definition.ts` |
-| Icon key | `receipt` |
+| Icon key | `/icons/calculators/gst-calculator.svg` |
 
 ## Capabilities
 

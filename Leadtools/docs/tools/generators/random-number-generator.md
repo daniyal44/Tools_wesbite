@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `random-number-generator` → `src/tools/generators/random-number-generator.tsx` |
 | Definition | `src/tools/generators/random-number-generator.definition.ts` |
-| Icon key | `dices` |
+| Icon key | `/icons/generators/random-number-generator.svg` |
 
 ## Capabilities
 

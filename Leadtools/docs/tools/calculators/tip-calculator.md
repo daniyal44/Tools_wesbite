@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `tip-calculator` → `src/tools/calculators/tip-calculator.tsx` |
 | Definition | `src/tools/calculators/tip-calculator.definition.ts` |
-| Icon key | `utensils` |
+| Icon key | `/icons/calculators/tip-calculator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `price-estimator` → `src/tools/business/price-estimator.tsx` |
 | Definition | `src/tools/business/price-estimator.definition.ts` |
-| Icon key | `dollar-sign` |
+| Icon key | `/icons/business/price-estimator.svg` |
 
 ## Capabilities
 

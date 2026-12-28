@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `avif-to-jpg` → `src/tools/image/avif-to-jpg.tsx` |
 | Definition | `src/tools/image/avif-to-jpg.definition.ts` |
-| Icon key | `image` |
+| Icon key | `/icons/image/avif-to-jpg.svg` |
 
 ## Capabilities
 

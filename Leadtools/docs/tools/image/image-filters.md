@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `image-filters` → `src/tools/image/image-filters.tsx` |
 | Definition | `src/tools/image/image-filters.definition.ts` |
-| Icon key | `sliders` |
+| Icon key | `/icons/image/image-filters.svg` |
 
 ## Capabilities
 

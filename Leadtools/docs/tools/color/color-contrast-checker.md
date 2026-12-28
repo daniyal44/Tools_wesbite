@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `color-contrast-checker` → `src/tools/color/color-contrast-checker.tsx` |
 | Definition | `src/tools/color/color-contrast-checker.definition.ts` |
-| Icon key | `eye` |
+| Icon key | `/icons/color/color-contrast-checker.svg` |
 
 ## Capabilities
 

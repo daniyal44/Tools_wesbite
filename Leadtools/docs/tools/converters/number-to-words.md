@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `number-to-words` → `src/tools/converters/number-to-words.tsx` |
 | Definition | `src/tools/converters/number-to-words.definition.ts` |
-| Icon key | `type` |
+| Icon key | `/icons/converters/number-to-words.svg` |
 
 ## Capabilities
 

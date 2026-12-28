@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `whitespace-cleaner` → `src/tools/text/whitespace-cleaner.tsx` |
 | Definition | `src/tools/text/whitespace-cleaner.definition.ts` |
-| Icon key | `eraser` |
+| Icon key | `/icons/text/whitespace-cleaner.svg` |
 
 ## Capabilities
 

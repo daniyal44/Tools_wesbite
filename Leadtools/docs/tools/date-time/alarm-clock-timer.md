@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `alarm-clock-timer` → `src/tools/date-time/alarm-clock-timer.tsx` |
 | Definition | `src/tools/date-time/alarm-clock-timer.definition.ts` |
-| Icon key | `clock` |
+| Icon key | `/icons/date-time/alarm-clock-timer.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-bio-generator` → `src/tools/ai/ai-bio-generator.tsx` |
 | Definition | `src/tools/ai/ai-bio-generator.definition.ts` |
-| Icon key | `user` |
+| Icon key | `/icons/ai/ai-bio-generator.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `lorem-ipsum-generator` → `src/tools/text/lorem-ipsum-generator.tsx` |
 | Definition | `src/tools/text/lorem-ipsum-generator.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/text/lorem-ipsum-generator.svg` |
 
 ## Capabilities
 

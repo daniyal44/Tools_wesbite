@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `cut-video` → `src/tools/video/cut-video.tsx` |
 | Definition | `src/tools/video/cut-video.definition.ts` |
-| Icon key | `scissors` |
+| Icon key | `/icons/video/cut-video.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bmi-calculator` → `src/tools/calculators/bmi-calculator.tsx` |
 | Definition | `src/tools/calculators/bmi-calculator.definition.ts` |
-| Icon key | `activity` |
+| Icon key | `/icons/calculators/bmi-calculator.svg` |
 
 ## Capabilities
 

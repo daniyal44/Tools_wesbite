@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `html-entity-encoder` → `src/tools/developer/html-entity-encoder.tsx` |
 | Definition | `src/tools/developer/html-entity-encoder.definition.ts` |
-| Icon key | `code` |
+| Icon key | `/icons/developer/html-entity-encoder.svg` |
 
 ## Capabilities
 

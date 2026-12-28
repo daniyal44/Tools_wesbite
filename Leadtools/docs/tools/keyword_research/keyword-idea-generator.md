@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `keyword-idea-generator` → `src/tools/keyword_research/keyword-idea-generator.tsx` |
 | Definition | `src/tools/keyword_research/keyword-idea-generator.definition.ts` |
-| Icon key | `Tag` |
+| Icon key | `/icons/keyword_research/keyword-idea-generator.svg` |
 
 ## Capabilities
 

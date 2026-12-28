@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `roi-calculator` → `src/tools/calculators/roi-calculator.tsx` |
 | Definition | `src/tools/calculators/roi-calculator.definition.ts` |
-| Icon key | `trending-up` |
+| Icon key | `/icons/calculators/roi-calculator.svg` |
 
 ## Capabilities
 
@@ -34,6 +34,10 @@ Easily calculate your Return on Investment (ROI). Input your initial investment 
 **What is ROI?**
 
 Return on Investment (ROI) is a performance measure used to evaluate the efficiency of an investment.
+
+**How is ROI calculated?**
+
+ROI equals (gain minus cost) divided by cost, multiplied by 100. Use the same currency for both values.
 
 ## Related tools
 

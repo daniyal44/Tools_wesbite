@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-article-writer` → `src/tools/ai/ai-article-writer.tsx` |
 | Definition | `src/tools/ai/ai-article-writer.definition.ts` |
-| Icon key | `pen-tool` |
+| Icon key | `/icons/ai/ai-article-writer.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-presentation-generator` → `src/tools/ai/ai-presentation-generator.tsx` |
 | Definition | `src/tools/ai/ai-presentation-generator.definition.ts` |
-| Icon key | `presentation` |
+| Icon key | `/icons/ai/ai-presentation-generator.svg` |
 
 ## Capabilities
 

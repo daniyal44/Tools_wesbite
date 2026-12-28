@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-faq-schema-generator` → `src/tools/ai/ai-faq-schema-generator.tsx` |
 | Definition | `src/tools/ai/ai-faq-schema-generator.definition.ts` |
-| Icon key | `help-circle` |
+| Icon key | `/icons/ai/ai-faq-schema-generator.svg` |
 
 ## Capabilities
 

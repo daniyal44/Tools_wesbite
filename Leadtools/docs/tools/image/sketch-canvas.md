@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `sketch-canvas` → `src/tools/image/sketch-canvas.tsx` |
 | Definition | `src/tools/image/sketch-canvas.definition.ts` |
-| Icon key | `pen-tool` |
+| Icon key | `/icons/image/sketch-canvas.svg` |
 
 ## Capabilities
 

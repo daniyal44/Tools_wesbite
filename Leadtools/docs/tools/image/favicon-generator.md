@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `favicon-generator` → `src/tools/image/favicon-generator.tsx` |
 | Definition | `src/tools/image/favicon-generator.definition.ts` |
-| Icon key | `globe` |
+| Icon key | `/icons/image/favicon-generator.svg` |
 
 ## Capabilities
 

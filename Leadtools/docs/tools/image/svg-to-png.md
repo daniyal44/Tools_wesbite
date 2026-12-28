@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `svg-to-png` → `src/tools/image/svg-to-png.tsx` |
 | Definition | `src/tools/image/svg-to-png.definition.ts` |
-| Icon key | `file-image` |
+| Icon key | `/icons/image/svg-to-png.svg` |
 
 ## Capabilities
 

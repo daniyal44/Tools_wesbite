@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `ai-search-readiness-checklist` → `src/tools/geo_tools/ai-search-readiness-checklist.tsx` |
 | Definition | `src/tools/geo_tools/ai-search-readiness-checklist.definition.ts` |
-| Icon key | `CheckSquare` |
+| Icon key | `/icons/geo_tools/ai-search-readiness-checklist.svg` |
 
 ## Capabilities
 

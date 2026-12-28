@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `src/tools/color/color-converter` → `src/tools/color/src/tools/color/color-converter.tsx` |
 | Definition | `src/tools/color/color-converter.definition.ts` |
-| Icon key | `palette` |
+| Icon key | `/icons/color/color-converter.svg` |
 
 ## Capabilities
 

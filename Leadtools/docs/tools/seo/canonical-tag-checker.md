@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `seo/canonical-tag-checker` → `src/tools/seo/seo/canonical-tag-checker.tsx` |
 | Definition | `src/tools/seo/canonical-tag-checker.definition.ts` |
-| Icon key | `scan-search` |
+| Icon key | `/icons/seo/canonical-tag-checker.svg` |
 
 ## Capabilities
 

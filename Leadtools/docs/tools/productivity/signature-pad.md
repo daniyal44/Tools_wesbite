@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `signature-pad` → `src/tools/productivity/signature-pad.tsx` |
 | Definition | `src/tools/productivity/signature-pad.definition.ts` |
-| Icon key | `pen-tool` |
+| Icon key | `/icons/productivity/signature-pad.svg` |
 
 ## Capabilities
 

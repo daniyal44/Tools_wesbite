@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `css-gradient-generator` → `src/tools/developer/css-gradient-generator.tsx` |
 | Definition | `src/tools/developer/css-gradient-generator.definition.ts` |
-| Icon key | `palette` |
+| Icon key | `/icons/developer/css-gradient-generator.svg` |
 
 ## Capabilities
 

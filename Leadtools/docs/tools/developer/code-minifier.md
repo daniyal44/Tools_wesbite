@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `code-minifier` → `src/tools/developer/code-minifier.tsx` |
 | Definition | `src/tools/developer/code-minifier.definition.ts` |
-| Icon key | `file-text` |
+| Icon key | `/icons/developer/code-minifier.svg` |
 
 ## Capabilities
 

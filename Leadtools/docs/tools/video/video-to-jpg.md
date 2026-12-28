@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `video-to-jpg` → `src/tools/video/video-to-jpg.tsx` |
 | Definition | `src/tools/video/video-to-jpg.definition.ts` |
-| Icon key | `film` |
+| Icon key | `/icons/video/video-to-jpg.svg` |
 
 ## Capabilities
 

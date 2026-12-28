@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `barcode-generator` → `src/tools/generators/barcode-generator.tsx` |
 | Definition | `src/tools/generators/barcode-generator.definition.ts` |
-| Icon key | `barcode` |
+| Icon key | `/icons/generators/barcode-generator.svg` |
 
 ## Capabilities
 

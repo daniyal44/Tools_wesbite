@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `lottie-to-gif` → `src/tools/image/lottie-to-gif.tsx` |
 | Definition | `src/tools/image/lottie-to-gif.definition.ts` |
-| Icon key | `sparkles` |
+| Icon key | `/icons/image/lottie-to-gif.svg` |
 
 ## Capabilities
 

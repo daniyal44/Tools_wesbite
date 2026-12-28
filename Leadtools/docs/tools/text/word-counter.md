@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `text/word-counter` → `src/tools/text/text/word-counter.tsx` |
 | Definition | `src/tools/text/word-counter.definition.ts` |
-| Icon key | `FileText` |
+| Icon key | `/icons/text/word-counter.svg` |
 
 ## Capabilities
 
@@ -28,6 +28,16 @@ Real-time word, character, sentence, and paragraph counting with reading and spe
 ## Target keywords
 
 `word count` · `character count` · `reading time`
+
+## FAQ
+
+**What does the word counter measure?**
+
+It counts words, characters, sentences and paragraphs, and estimates reading and speaking time in real time.
+
+**Does my text leave my browser?**
+
+No. Counting runs locally as you type.
 
 ## Related tools
 

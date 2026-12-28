@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `youtube-tag-generator` → `src/tools/marketing/youtube-tag-generator.tsx` |
 | Definition | `src/tools/marketing/youtube-tag-generator.definition.ts` |
-| Icon key | `youtube` |
+| Icon key | `/icons/marketing/youtube-tag-generator.svg` |
 
 ## Capabilities
 

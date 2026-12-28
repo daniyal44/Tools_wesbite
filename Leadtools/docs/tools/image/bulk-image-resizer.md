@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `bulk-image-resizer` → `src/tools/image/bulk-image-resizer.tsx` |
 | Definition | `src/tools/image/bulk-image-resizer.definition.ts` |
-| Icon key | `ruler` |
+| Icon key | `/icons/image/bulk-image-resizer.svg` |
 
 ## Capabilities
 

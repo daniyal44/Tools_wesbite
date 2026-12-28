@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `average-calculator` → `src/tools/calculators/average-calculator.tsx` |
 | Definition | `src/tools/calculators/average-calculator.definition.ts` |
-| Icon key | `calculator` |
+| Icon key | `/icons/calculators/average-calculator.svg` |
 
 ## Capabilities
 

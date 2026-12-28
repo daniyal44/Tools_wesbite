@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `unit-converter` → `src/tools/converters/unit-converter.tsx` |
 | Definition | `src/tools/converters/unit-converter.definition.ts` |
-| Icon key | `arrow-right-left` |
+| Icon key | `/icons/converters/unit-converter.svg` |
 
 ## Capabilities
 

@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `translation/language-detector` → `src/tools/translation/translation/language-detector.tsx` |
 | Definition | `src/tools/translation/language-detector.definition.ts` |
-| Icon key | `languages` |
+| Icon key | `/icons/translation/language-detector.svg` |
 
 ## Capabilities
 

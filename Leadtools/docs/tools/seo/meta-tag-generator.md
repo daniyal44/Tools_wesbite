@@ -12,7 +12,7 @@
 | Version | 1.0.0 |
 | Component | `meta-tag-generator` → `src/tools/seo/meta-tag-generator.tsx` |
 | Definition | `src/tools/seo/meta-tag-generator.definition.ts` |
-| Icon key | `Tags` |
+| Icon key | `/icons/seo/meta-tag-generator.svg` |
 
 ## Capabilities
 
@@ -24,6 +24,16 @@
 ## Target keywords
 
 `meta tags` · `seo generator` · `html head` · `open graph generator` · `twitter cards`
+
+## FAQ
+
+**Which meta tags are generated?**
+
+Title, description, keywords, robots, viewport, Open Graph and Twitter Card tags are included so you can paste them into your HTML head.
+
+**Does the meta tag generator work without an account?**
+
+Yes. The generator runs in your browser and lets you copy or download the HTML.
 
 ## Related tools
 
