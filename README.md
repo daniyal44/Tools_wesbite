@@ -100,7 +100,7 @@ The graph below is generated from the tool definitions in `Leadtools/src/tools` 
 
 <!-- BEGIN_DYNAMIC_CODEBASE_GRAPH -->
 ```mermaid
-%% Dynamic Codebase Graph — Generated on 2026-12-28 (353 tools across 100 categories)
+%% Dynamic Codebase Graph — Generated on 2026-12-28 (361 tools across 100 categories)
 flowchart TB
     subgraph ClientLayer["Client-Side Browser Execution (Zero-Upload Privacy Sandbox)"]
         UserBrowser["🌐 User Web Browser"]
@@ -125,13 +125,13 @@ flowchart TB
         DefinitionRegistry["*.definition.ts (Metadata, SEO, FAQ, Inputs)"]
     end
 
-    subgraph ToolCategories["Active Tool Suites (353 In-Browser Tools)"]
+    subgraph ToolCategories["Active Tool Suites (361 In-Browser Tools)"]
         CAT_Image["🖼️ Image Suite (39 tools)"]
-        CAT_Dev["💻 Developer Suite (30 tools)"]
-        CAT_Calc["🧮 Calculator Suite (22 tools)"]
+        CAT_Dev["💻 Developer Suite (33 tools)"]
+        CAT_Calc["🧮 Calculator Suite (25 tools)"]
         CAT_Text["📝 Text & Markdown Suite (22 tools)"]
         CAT_Video["🎥 Video & GIF Suite (17 tools)"]
-        CAT_AI["🤖 AI Utility Suite (17 tools)"]
+        CAT_AI["🤖 AI Utility Suite (19 tools)"]
         CAT_Convert["🔄 Converters Suite (11 tools)"]
         CAT_SEO["📈 SEO & Web Suite (14 tools)"]
         CAT_PDF["📄 PDF Document Suite (11 tools)"]
@@ -173,7 +173,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 <!-- BEGIN_COMMIT_ACTIVITY_GRAPH -->
 ![Real-time commit activity](docs/commit-activity-graph.svg)
 
-1 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
+0 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
 <!-- END_COMMIT_ACTIVITY_GRAPH -->
 
 ## Tool categories
@@ -182,10 +182,10 @@ Built from the real git history of this repository. The graph is redrawn on ever
 | Category | Tool Count | Sample Tools | Directory |
 |:---|:---:|:---|:---|
 | **IMAGE** | 39 | `ascii-art-generator`, `aspect-ratio-calculator`, `avif-to-jpg`... | [`Leadtools/src/tools/image`](Leadtools/src/tools/image) |
-| **DEVELOPER** | 30 | `base64`, `chmod-calculator`, `code-minifier`... | [`Leadtools/src/tools/developer`](Leadtools/src/tools/developer) |
-| **CALCULATORS** | 22 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
+| **DEVELOPER** | 33 | `base64`, `chmod-calculator`, `code-minifier`... | [`Leadtools/src/tools/developer`](Leadtools/src/tools/developer) |
+| **CALCULATORS** | 25 | `age-calculator`, `average-calculator`, `bmi-calculator`... | [`Leadtools/src/tools/calculators`](Leadtools/src/tools/calculators) |
 | **TEXT** | 22 | `bionic-reading-converter`, `bulk-find-replace`, `bulk-text-case-converter`... | [`Leadtools/src/tools/text`](Leadtools/src/tools/text) |
-| **AI** | 17 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`Leadtools/src/tools/ai`](Leadtools/src/tools/ai) |
+| **AI** | 19 | `ai-article-writer`, `ai-bio-generator`, `ai-business-name-generator`... | [`Leadtools/src/tools/ai`](Leadtools/src/tools/ai) |
 | **VIDEO** | 17 | `crop-video`, `cut-video`, `gif-to-mp4`... | [`Leadtools/src/tools/video`](Leadtools/src/tools/video) |
 | **SEO** | 14 | `canonical-tag-checker`, `hashtag-generator`, `heading-structure-analyzer`... | [`Leadtools/src/tools/seo`](Leadtools/src/tools/seo) |
 | **CONVERTERS** | 11 | `binary-text-converter`, `braille-translator`, `currency-converter`... | [`Leadtools/src/tools/converters`](Leadtools/src/tools/converters) |
@@ -281,7 +281,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 | **WALLET_TOOLS** | 1 | `wallet-tools-starter`... | [`Leadtools/src/tools/wallet_tools`](Leadtools/src/tools/wallet_tools) |
 | **WATCHING_TOOLS** | 1 | `watching-tools-starter`... | [`Leadtools/src/tools/watching_tools`](Leadtools/src/tools/watching_tools) |
 | **YOUTUBE_TOOLS** | 1 | `youtube-tools-starter`... | [`Leadtools/src/tools/youtube_tools`](Leadtools/src/tools/youtube_tools) |
-| **TOTAL** | **353** | *Fully client-side & in-browser* | 100 Active Suites |
+| **TOTAL** | **361** | *Fully client-side & in-browser* | 100 Active Suites |
 
 <!-- END_CATEGORY_TABLE -->
 
