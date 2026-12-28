@@ -161,9 +161,13 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     loading: LoadingFallback,
   }),
   'tile-calculator': dynamic(() => import('@/tools/calculators/tile-calculator'), {
-    ssr: false,
-    loading: LoadingFallback,
-  }),
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'water-tank-calculator': dynamic(() => import('@/tools/calculators/water-tank-calculator'), {
+      ssr: false,
+      loading: LoadingFallback,
+    }),
 
   // Converters
   'data-size-converter': dynamic(() => import('@/tools/converters/data-size-converter'), {
@@ -1230,13 +1234,17 @@ export const toolComponentMap: Record<string, React.ComponentType<object>> = {
     loading: LoadingFallback,
   }),
   'one-rep-max-calculator': dynamic(() => import('@/tools/physical_fitness/one-rep-max-calculator'), {
-    ssr: false,
-    loading: LoadingFallback,
-  }),
-  'heart-rate-zones-calculator': dynamic(() => import('@/tools/physical_fitness/heart-rate-zones-calculator'), {
-    ssr: false,
-    loading: LoadingFallback,
-  }),
+      ssr: false,
+      loading: LoadingFallback,
+    }),
+    'bmr-calculator': dynamic(() => import('@/tools/physical_fitness/bmr-calculator'), {
+        ssr: false,
+        loading: LoadingFallback,
+      }),
+      'heart-rate-zones-calculator': dynamic(() => import('@/tools/physical_fitness/heart-rate-zones-calculator'), {
+        ssr: false,
+        loading: LoadingFallback,
+      }),
   'running-pace-calculator': dynamic(() => import('@/tools/physical_fitness/running-pace-calculator'), {
     ssr: false,
     loading: LoadingFallback,

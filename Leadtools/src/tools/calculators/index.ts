@@ -17,6 +17,7 @@ import { discountCalculatorDefinition } from './discount-calculator.definition';
 import { tipCalculatorDefinition } from './tip-calculator.definition';
 import { bmiCalculatorDefinition } from './bmi-calculator.definition';
 import { fuelTankCalculatorDefinition } from './fuel-tank-calculator.definition';
+import { waterTankCalculatorDefinition } from './water-tank-calculator.definition';
 import { paintCalculatorDefinition } from './paint-calculator.definition';
 import { tileCalculatorDefinition } from './tile-calculator.definition';
 import { stepsToDistanceDefinition } from './steps-to-distance.definition';
@@ -55,9 +56,10 @@ export const calculatorTools = [
   sipCalculatorDefinition,
   pregnancyDueDateCalculatorDefinition,
   fuelTankCalculatorDefinition,
-  paintCalculatorDefinition,
-  tileCalculatorDefinition,
-];
+    paintCalculatorDefinition,
+    tileCalculatorDefinition,
+    waterTankCalculatorDefinition,
+  ];
 
 registerTools(calculatorTools);
 
@@ -89,6 +91,7 @@ export {
   pregnancyDueDateCalculatorDefinition,
   fuelTankCalculatorDefinition,
   paintCalculatorDefinition,
-  tileCalculatorDefinition,
-};
+    tileCalculatorDefinition,
+    waterTankCalculatorDefinition,
+  };
 

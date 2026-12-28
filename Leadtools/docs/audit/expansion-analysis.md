@@ -4,11 +4,11 @@ Date: 2026-12-28
 
 ## 1. Verified snapshot
 
-- Registered tools / component-map entries: 361 (catalog check, 0 errors).
+- Registered tools / component-map entries: 363 (catalog check, 0 errors).
 - Categories with tools: 100.
-- Tool docs generated: 361, duplicate slugs: 0.
-- Icon validation: 361 definitions, 361 unique icon hashes, 0 errors.
-- Tests: 64 passing (including prompt and developer-generator suites).
+- Tool docs generated: 363, duplicate slugs: 0.
+- Icon validation: 363 definitions, 363 unique icon hashes, 0 errors.
+- Tests: 70 passing (including prompt, developer-generator, BMR and water-tank suites).
 - Production build: passes; new AI pages generate HTML.
 - Live Netlify site: previous deployment; not updated in this workspace without authorization.
 - Remaining catalog warning: `ai_powered_utilities/index.ts` registers inline without importing a definition file.
@@ -97,4 +97,23 @@ Added three developer tools with pure logic and tests:
 
 Added definitions, components, unique icons, registration in `src/tools/developer/index.ts`, component-map entries and docs. Tests: `code-quality.test.mts` (5) and `developers-generators.test.mts` (6).
 
-Verified: docs 361/0 duplicates; catalog 361/361, 0 errors, 1 pre-existing warning; icons 361 unique, 0 errors; `npm test` 64/64; typecheck clean; eslint clean; build exit 0; all three developer HTML routes generated. Fixed two issues found by verification: the new definitions were missing from the `developerTools` registration array (so prerender omitted them), and a non-existent `CheckScan` lucide import. README counts updated to 361.
+Verified: docs 361/0 duplicates; catalog 361/361, 0 errors, 1 pre-existing warning; icons 361 unique, 0 errors; `npm test` 64/64; typecheck clean; eslint clean; build exit 0; all three HTML routes generated. Fixed two issues found by verification: the new definitions were missing from the `developerTools` array (so prerender omitted them), and a non-existent `CheckScan` lucide import. README counts updated to 361.
+
+## 13. Batch 12 (contribution docs/CI, BMR, water tank)
+
+Added contribution infrastructure at the repository root (the GitHub workflow root):
+
+- `CONTRIBUTING.md` — setup, duplicate checks, tool checklist, commit trailers, tests/docs, security/privacy, PR process, AI-assistance disclosure.
+- `.github/ISSUE_TEMPLATE/{bug_report,feature_request}.md` and `config.yml`.
+- `.github/pull_request_template.md`.
+- Root `README.md` — updated to 363 tools and a contributing section linking `CONTRIBUTING.md`.
+- CI now runs from the repo root with `defaults.run.working-directory: Leadtools`, Node 24, and adds icon/docs checks alongside catalog/SEO/banned/tests/build/sitemap. Fixed a placement bug: workflows were inside `Leadtools/.github`, where GitHub does not read them; they moved to the root `.github/workflows`.
+
+Added:
+
+- `src/lib/fitness/bmr.ts` — Mifflin-St Jeor BMR/TDEE with activity multipliers and validation.
+- `src/lib/calculators/water-tank.ts` — rectangular/cylindrical volume in m3, litres, US/imperial gallons.
+- `bmr-calculator` and `water-tank-calculator` definitions, components, icons, category registrations, component-map entries, and generated docs.
+- `tests/fitness-water-tank.test.mts` (7 tests).
+
+Verified: docs 363/0 duplicates; catalog 363/363, 0 errors, 1 pre-existing warning; icons 363 unique, 0 errors; `npm run check` exit 0 with 70/70 tests and 0 errors (128 pre-existing ESLint warnings); build exit 0; both new HTML routes generated; workflow/config YAML parses.

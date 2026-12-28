@@ -238,3 +238,17 @@ Verified: docs 361 with 0 duplicate slugs; `check:catalog` 361/361, 0 errors, 1 
 Issues fixed during verification: the new definitions were missing from the `developerTools` array (so prerender omitted them), and `CheckScan` is not a lucide-react export (replaced with `ClipboardCheck`).
 
 Findings/remaining: live site still previous deployment; `ai_powered_utilities` warning remains; full requested list, blogs/articles, backlinks/rankings/deploy not done. No commit/push.
+
+## 18. Batch 12 status (contribution docs/CI, BMR, water tank)
+
+Added:
+
+- Root `CONTRIBUTING.md`, issue/PR templates and issue config.
+- Root `.github/workflows/ci.yml` and `automatic-updates.yml` with `working-directory: Leadtools`, Node 24, icon/docs checks, catalog/SEO/banned/tests/build/sitemap.
+- Root `README.md` updated to 363 tools and a contributing section; `Leadtools/README.md` link updated.
+- Moved GitHub metadata from `Leadtools/.github` to the repo root (GitHub does not read workflows under a subfolder).
+- `src/lib/fitness/bmr.ts`, `src/lib/calculators/water-tank.ts`, their tools/components/icons/registration/docs, and `tests/fitness-water-tank.test.mts` (7 tests).
+
+Verified: docs 363/0 duplicates; catalog 363/363, 0 errors, 1 pre-existing warning; icons 363 unique, 0 errors; `npm run check` exit 0, 70/70 tests, 0 errors (128 pre-existing ESLint warnings); build exit 0; both new HTML routes generated; CI/config YAML parses.
+
+Findings/remaining: live site/deploy not performed; full requested list/blogs/backlinks/rankings not done; 128 pre-existing lint warnings remain. No commit/push yet.

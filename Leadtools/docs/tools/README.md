@@ -1,6 +1,6 @@
 # Tool Reference Index
 
-Auto-generated catalog of **361** tools. One file per tool lives in
+Auto-generated catalog of **363** tools. One file per tool lives in
 `docs/tools/<category>/<slug>.md`. Regenerate with `node scripts/generate-tool-docs.mjs`.
 
 ## advanced_tools (1)
@@ -85,7 +85,7 @@ Auto-generated catalog of **361** tools. One file per tool lives in
 - [Profit and Loss (P&L) & Break-Even Calculator](business/profit-loss-calculator.md) — Calculate net profit margin, operating profit, and break-even sales unit volume for businesses.
 - [Free Resume & CV Builder (Print to PDF & Word DOC)](business/resume-cv-builder.md) — Build professional ATS-friendly resumes and CVs with instant Letter/A4 live preview and PDF/DOC export.
 
-## calculators (25)
+## calculators (26)
 
 - [Age & Birthday Countdown Calculator](calculators/age-calculator.md) — Calculate exact age in years, months, days, hours, and minutes, plus next birthday countdown.
 - [Average Calculator](calculators/average-calculator.md) — Calculate mean, median, mode, range, variance, and standard deviation from a list of numbers.
@@ -112,6 +112,7 @@ Auto-generated catalog of **361** tools. One file per tool lives in
 - [TDEE & Calorie Burn Calculator](calculators/tdee-calculator.md) — Calculate Total Daily Energy Expenditure (TDEE), BMR, and cutting/bulking calories.
 - [Tile Quantity Calculator](calculators/tile-calculator.md) — Calculate how many tiles you need for a floor or wall, including wastage and rounding up.
 - [Tip & Bill Split Calculator](calculators/tip-calculator.md) — Calculate restaurant tips and easily split bills evenly among friends.
+- [Water Tank Calculator](calculators/water-tank-calculator.md) — Calculate rectangular and cylindrical water tank volume in cubic metres, litres and gallons.
 
 ## campfire_tools (1)
 
@@ -462,8 +463,9 @@ Auto-generated catalog of **361** tools. One file per tool lives in
 - [Protect PDF with Password](pdf/protect-pdf.md) — Encrypt and password-protect confidential PDF files directly in your browser.
 - [Text to PDF Converter](pdf/text-to-pdf.md) — Turn plain text or notes into a clean, downloadable PDF with page size and font options.
 
-## physical_fitness (4)
+## physical_fitness (5)
 
+- [BMR Calculator](physical_fitness/bmr-calculator.md) — Estimate basal metabolic rate and daily calorie needs with the Mifflin-St Jeor equation.
 - [Body Fat Calculator (US Navy Method)](physical_fitness/body-fat-navy-calculator.md) — Estimate body fat percentage from tape measurements using the US Navy formula.
 - [Heart Rate Zones Calculator](physical_fitness/heart-rate-zones-calculator.md) — Calculate training heart-rate zones from age and resting heart rate.
 - [One Rep Max (1RM) Calculator](physical_fitness/one-rep-max-calculator.md) — Estimate your one-rep maximum from weight lifted and reps performed.

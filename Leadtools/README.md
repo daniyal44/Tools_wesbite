@@ -11,8 +11,8 @@ This repo contains both. All in-browser tools run 100% client-side. No user inpu
 
 ## Current state
 
-- **Registered tools:** 361
-- **Component-map entries:** 361
+- **Registered tools:** 363
+- **Component-map entries:** 363
 - **Active categories with tools:** 100
 - **Category definitions (incl. reserved slots):** 70 (63 + 7 new — if you add more, update both files)
 - **AI directory listings:** 305 across 23 categories
@@ -25,7 +25,11 @@ This repo contains both. All in-browser tools run 100% client-side. No user inpu
 - **Typecheck:** run `npm run typecheck` to verify current state
 - **Lint:** run `npm run lint` to verify current state
 - **Build:** run `npm run build` to verify current state
-- **Tests:** `tests/language.test.mts`, `tests/new-tools.test.mts` (run with `node --test <file>`)
+- **Tests:** `npm test` runs all unit suites; `npm run check` includes catalog, icons, docs coverage, SEO, banned strings, typecheck, lint, and tests.
+
+## Contributing
+
+See [../CONTRIBUTING.md](../CONTRIBUTING.md). CI runs typecheck, lint, catalog/icon/docs coverage, SEO/banned-string checks, unit tests, production build, and sitemap validation. Keep changes focused, tested, documented, and free of secrets or copied competitor assets.
 
 ## Expansion plan
 

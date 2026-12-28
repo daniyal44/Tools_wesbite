@@ -23,7 +23,7 @@ actually goes.
 
 | Area | Count | Notes |
 |---|---|---|
-| Interactive tools | 353 | Each has a working interface; verified by `npm run check:catalog` |
+| Interactive tools | 363 | Each has a working interface; verified by `npm run check:catalog` |
 | Categories with tools | 100 | Empty reserved categories are not public |
 | AI directory listings | 305 | Descriptions, pricing model, limitations, vendor link |
 | AI directory categories | 23 | |
@@ -431,15 +431,11 @@ Listing a URL in a sitemap does not guarantee indexing.
 
 ## Contributing
 
-1. Add `<name>.definition.ts` and `<name>.tsx` under the right
-   `src/tools/<category>/`.
-2. Register the definition in that category's `index.ts`.
-3. Add the slug to `src/lib/tools/component-map.tsx`.
-4. Run `npm run check` and `npm run build`.
+See [CONTRIBUTING.md](./CONTRIBUTING.md). CI runs typecheck, lint, catalog/icon/docs coverage, SEO/banned-string checks, unit tests, production build, and sitemap validation.
 
-Every released tool must perform the operation it advertises. Do not add
-definitions without a working component. Full guide:
-[`.md files/TOOL_DEVELOPMENT_GUIDE.md`](./.md%20files/TOOL_DEVELOPMENT_GUIDE.md).
+Current local state: 363 registered tools, 363 component-map entries, 70 passing tests. The app lives in `Leadtools/`; root scripts delegate to it.
+
+Keep changes focused, tested, documented, and free of secrets or copied competitor assets. Every released tool must perform the operation it advertises. Do not add definitions without a working component.
 
 ## License
 

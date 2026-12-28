@@ -11,7 +11,7 @@
     "start": "next start",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/language.test.mts tests/accounting.test.mts tests/conversion.test.mts tests/fuel-tank.test.mts tests/paint.test.mts tests/tile.test.mts tests/prompt-quality.test.mts tests/prompt-injection.test.mts tests/code-quality.test.mts tests/developers-generators.test.mts",
+    "test": "node --test tests/language.test.mts tests/accounting.test.mts tests/conversion.test.mts tests/fuel-tank.test.mts tests/paint.test.mts tests/tile.test.mts tests/prompt-quality.test.mts tests/prompt-injection.test.mts tests/code-quality.test.mts tests/developers-generators.test.mts tests/fitness-water-tank.test.mts",
     "check:catalog": "node scripts/validate-catalog.mjs",
     "check:icons": "node scripts/validate-icons.mjs",
     "check:seo": "node scripts/audit-seo.mjs",
