@@ -1,6 +1,6 @@
-# Paint Tools Starter
+# Paint Tools
 
-> A starter utility for paint tools.
+> Practical helpers for paint planning, coverage estimates, color notes, and organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for paint tools. More tools will be added to this category soon.
+Paint tools can support paint planning, coverage estimates, color notes, and simple project organization. This guide covers practical use cases, safety and surface notes, and how to verify quantities before buying paint.
 
 ## Target keywords
 
-`paint tools` · `paint-tools`
+`paint tools` · `paint planning` · `coverage estimate` · `color notes` · `painting`
 
 ## FAQ
 
-**What is this tool?**
+**How accurate are paint coverage estimates?**
 
-A starter utility for this category.
+They are estimates; coverage varies by surface, porosity, application, and paint type.
 
-**Is it free to use?**
+**Do I need primer?**
 
-Yes, it runs in your browser with no account required.
+It depends on the surface, paint, and manufacturer guidance; check the product data or ask a retailer.
+
+**Can I mix paint brands or colors?**
+
+Follow manufacturer guidance; compatibility and color results can vary.
+
+**What safety equipment do I need?**
+
+Follow the product and local guidance for ventilation, respirators, or other protection as appropriate.
 
 ## Related tools
 

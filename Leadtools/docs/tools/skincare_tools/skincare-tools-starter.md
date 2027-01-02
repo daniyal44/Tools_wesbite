@@ -1,6 +1,6 @@
-# Skincare Tools Starter
+# Skincare Tools
 
-> A starter utility for skincare tools.
+> Practical helpers for skincare routines, product organization, and simple planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for skincare tools. More tools will be added to this category soon.
+Skincare tools can support routine planning, product organization, and simple self-care tracking. This guide covers practical use, patch-testing and safety notes, and why professional dermatological advice matters for skin concerns.
 
 ## Target keywords
 
-`skincare tools` · `skincare-tools`
+`skincare tools` · `skincare routine` · `product organization` · `self care` · `skin health`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools recommend skincare products or treatments?**
 
-A starter utility for this category.
+They may support planning or organization; they are not a substitute for dermatological or medical advice.
 
-**Is it free to use?**
+**How do I test a new product?**
 
-Yes, it runs in your browser with no account required.
+Follow the product guidance and patch-test in a small area; stop if irritation occurs and seek advice if needed.
+
+**What if I have a skin condition?**
+
+Consult a qualified professional; do not self-diagnose or rely on a tool.
+
+**How do I keep skincare records private?**
+
+Limit access, use secure storage, and share only what is necessary.
 
 ## Related tools
 

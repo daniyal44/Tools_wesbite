@@ -1,6 +1,6 @@
-# Cartoon Tools Starter
+# Cartoon Tools
 
-> A starter utility for cartoon tools.
+> Creative helpers for cartoon ideas, character notes, and storyboard planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for cartoon tools. More tools will be added to this category soon.
+Cartoon tools can support ideation, character notes, storyboard planning, and simple project organization. This guide covers practical creative workflows, file organization, and how to keep concepts clear as a project grows.
 
 ## Target keywords
 
-`cartoon tools` · `cartoon-tools`
+`cartoon tools` · `storyboard` · `character design` · `creative planning` · `illustration`
 
 ## FAQ
 
-**What is this tool?**
+**Do these tools create artwork?**
 
-A starter utility for this category.
+Some may assist with ideas or generation; check the specific tool and its licensing/usage terms.
 
-**Is it free to use?**
+**How do I organize a cartoon project?**
 
-Yes, it runs in your browser with no account required.
+Use folders for ideas, references, sketches, final art, and exports, and keep version names consistent.
+
+**Can I use references from other works?**
+
+Respect copyright and licensing; use authorized references or create original work.
+
+**How do I avoid losing drafts?**
+
+Save versions regularly, back up files, and keep a changelog of major changes.
 
 ## Related tools
 

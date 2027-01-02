@@ -1,6 +1,6 @@
-# Beauty Parlor Tools Starter
+# Beauty Parlor Tools
 
-> A starter utility for beauty parlor tools.
+> Organizers and calculators for beauty parlor appointments and services.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for beauty parlor tools. More tools will be added to this category soon.
+Beauty parlor tools can help with appointment planning, service lists, timing, and simple business or personal organization. This guide covers common workflows, customer-friendly communication, and how to avoid double-booking or scheduling conflicts.
 
 ## Target keywords
 
-`beauty parlor tools` · `beauty-parlor-tools`
+`beauty parlor` · `salon tools` · `appointment scheduling` · `service pricing` · `spa organization`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools book appointments automatically?**
 
-A starter utility for this category.
+Some tools may offer scheduling or reminders; check the specific tool features and limits.
 
-**Is it free to use?**
+**How do I avoid double bookings?**
 
-Yes, it runs in your browser with no account required.
+Use a single reliable schedule, confirm time slots, and leave buffers for setup or cleanup.
+
+**What information should I keep private?**
+
+Customer contact details, preferences, payment information, and any health or personal notes should be handled securely and only as needed.
+
+**How do I price a service simply?**
+
+Use a clear pricing rule, include any add-ons, and communicate totals and fees before the service.
 
 ## Related tools
 

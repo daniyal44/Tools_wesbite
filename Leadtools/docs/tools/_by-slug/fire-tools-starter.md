@@ -1,6 +1,6 @@
-# Fire Tools Starter
+# Fire Tools
 
-> A starter utility for fire tools.
+> Practical helpers for fire safety planning, checks, and simple organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for fire tools. More tools will be added to this category soon.
+Fire tools can support safety planning, checklists, and simple organization for home or outdoor fire contexts. This guide covers practical prep, local-rule awareness, and why professional emergency guidance must always come first.
 
 ## Target keywords
 
-`fire tools` · `fire-tools`
+`fire tools` · `fire safety` · `fire checklist` · `emergency planning` · `campfire safety`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools decide whether a fire is safe?**
 
-A starter utility for this category.
+No. Follow official guidance, local rules, and your own judgment; call emergency services for a real emergency.
 
-**Is it free to use?**
+**What should I include in a fire-safety checklist?**
 
-Yes, it runs in your browser with no account required.
+Exits, extinguishers or water/sand as appropriate, smoke alarms, clear exits, and emergency contacts, depending on the setting.
+
+**Can I use these tools for a home fire?**
+
+Use them for planning and checks only; follow fire-service and building guidance, and evacuate in an emergency.
+
+**What if a fire starts?**
+
+Raise the alarm, call emergency services, and follow safe evacuation advice; do not put yourself at risk.
 
 ## Related tools
 

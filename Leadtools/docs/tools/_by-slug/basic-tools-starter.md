@@ -1,6 +1,6 @@
-# Basic Tools Starter
+# Basic Tools
 
-> A starter utility for basic tools.
+> Essential everyday utilities for text, calculations, and common quick tasks.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for basic tools. More tools will be added to this category soon.
+Basic tools cover everyday tasks people do repeatedly: counting text, doing simple calculations, converting values, and handling small quick jobs. This guide explains the category, common use cases, a practical workflow, and the checks that help you get reliable results.
 
 ## Target keywords
 
-`basic tools` · `basic-tools`
+`basic tools` · `text tools` · `calculation tools` · `conversion tools` · `everyday utilities`
 
 ## FAQ
 
-**What is this tool?**
+**Are basic tools free to use?**
 
-A starter utility for this category.
+Most tools in this category are designed to be free and browser-based; check the individual tool for any limits.
 
-**Is it free to use?**
+**Do I need to install anything?**
 
-Yes, it runs in your browser with no account required.
+Most browser tools run in the browser; use the official page and avoid random downloads.
+
+**Can I use them on my phone?**
+
+Many work on mobile browsers, but the best experience depends on the tool and the task.
+
+**What if the result looks wrong?**
+
+Check the input, try a smaller example, and compare with a manual result before trusting the output.
 
 ## Related tools
 

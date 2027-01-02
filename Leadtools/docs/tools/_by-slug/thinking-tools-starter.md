@@ -1,6 +1,6 @@
-# Thinking Tools Starter
+# Thinking Tools
 
-> A starter utility for thinking tools.
+> Practical helpers for thinking structures, planning, note organization, and decision support.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for thinking tools. More tools will be added to this category soon.
+Thinking tools can support structured thinking, planning, note organization, and simple decision support. This guide covers practical use cases, clarity and bias notes, and how to use structured prompts as support rather than a substitute for judgment.
 
 ## Target keywords
 
-`thinking tools` · `thinking-tools`
+`thinking tools` · `planning` · `decision support` · `structured thinking` · `note organization`
 
 ## FAQ
 
-**What is this tool?**
+**Can thinking tools make decisions for me?**
 
-A starter utility for this category.
+They can organize options and criteria; the decision should reflect your judgment and context.
 
-**Is it free to use?**
+**How do I choose a framework?**
 
-Yes, it runs in your browser with no account required.
+Match the framework to the problem, the number of options, and the level of detail needed.
+
+**Are these tools objective?**
+
+No; prompts, inputs, and models can reflect assumptions and biases; review the output critically.
+
+**What if the output is wrong?**
+
+Check the inputs and logic, ask for alternatives, and verify important facts.
 
 ## Related tools
 

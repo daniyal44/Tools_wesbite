@@ -1,6 +1,6 @@
-# Weather Tools Starter
+# Weather Tools
 
-> A starter utility for weather tools.
+> Practical helpers for weather planning, checks, and simple outdoor/travel organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for weather tools. More tools will be added to this category soon.
+Weather tools can support weather planning, checks, and simple outdoor or travel organization. This guide covers practical use, the limits of forecasts, and why official meteorological and safety guidance should guide important decisions.
 
 ## Target keywords
 
-`weather tools` · `weather-tools`
+`weather tools` · `weather planning` · `forecast checks` · `travel planning` · `outdoor activities`
 
 ## FAQ
 
-**What is this tool?**
+**Are weather forecasts always accurate?**
 
-A starter utility for this category.
+No. Forecasts have uncertainty and can change; use official updates and warnings.
 
-**Is it free to use?**
+**Can these tools replace a weather service?**
 
-Yes, it runs in your browser with no account required.
+No. Use official meteorological/warning sources for safety-critical decisions.
+
+**What should I do for severe weather?**
+
+Follow official guidance and local emergency instructions; stay safe and avoid unnecessary travel.
+
+**How do I plan for changing conditions?**
+
+Set a go/no-go checklist, have a backup, and check the forecast again close to departure.
 
 ## Related tools
 

@@ -1,6 +1,6 @@
-# Media Tools Starter
+# Media Tools
 
-> A starter utility for media tools.
+> Practical helpers for media planning, metadata, conversions, and content organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for media tools. More tools will be added to this category soon.
+Media tools can support file planning, metadata, conversions, and organization for audio, video, images, or other media. This guide covers common workflows, format and quality considerations, and how to check outputs before use.
 
 ## Target keywords
 
-`media tools` · `media-tools`
+`media tools` · `media conversion` · `metadata` · `file organization` · `content planning`
 
 ## FAQ
 
-**What is this tool?**
+**Will conversions change quality?**
 
-A starter utility for this category.
+It can depend on the format, settings, and source; check the output and keep the original.
 
-**Is it free to use?**
+**Which format should I use?**
 
-Yes, it runs in your browser with no account required.
+It depends on the target platform, device, and use case; follow requirements or test both options.
+
+**Do I need rights for media I use?**
+
+Yes; use licensed or owned content and follow any attribution or platform rules.
+
+**Can these tools process large files?**
+
+Limits vary by tool and device; check the tool limits and use a suitable method for large files.
 
 ## Related tools
 

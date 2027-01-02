@@ -1,6 +1,6 @@
-# Candy Tools Starter
+# Candy Tools
 
-> A starter utility for candy tools.
+> Playful helpers for candy labels, recipes, inventory, and treat planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for candy tools. More tools will be added to this category soon.
+Candy tools can support recipe planning, label or inventory tasks, and simple calculations for sweet-making or event treats. This guide covers practical workflows, allergen and safety awareness, and how to keep results consistent.
 
 ## Target keywords
 
-`candy tools` · `candy-tools`
+`candy tools` · `candy recipes` · `label maker` · `ingredient inventory` · `food planning`
 
 ## FAQ
 
-**What is this tool?**
+**Are these tools food-safety approved?**
 
-A starter utility for this category.
+No. Tools can help with planning or calculations, but follow official food-safety and allergen guidance.
 
-**Is it free to use?**
+**Can I use them for a business or sale?**
 
-Yes, it runs in your browser with no account required.
+Check local food-business rules, licensing, labeling, and safety requirements first.
+
+**How do I scale a recipe?**
+
+Use a consistent multiplier, check key ingredients and equipment, and test with a small batch if possible.
+
+**What should I include on a label?**
+
+Follow local labeling rules; at minimum, include clear ingredient/allergen information and any required dates or producer details.
 
 ## Related tools
 

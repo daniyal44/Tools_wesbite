@@ -1,6 +1,6 @@
-# Ninja Tools Starter
+# Ninja Tools
 
-> A starter utility for ninja tools.
+> Playful helpers for ninja-themed planning, training notes, and creative tasks.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for ninja tools. More tools will be added to this category soon.
+Ninja tools are a playful category for themed planning, training notes, and creative organization. This guide covers practical use cases, safety and realism notes, and how to keep the theme useful rather than distracting.
 
 ## Target keywords
 
-`ninja tools` · `ninja-tools`
+`ninja tools` · `themed planning` · `creative notes` · `training schedule` · `fun tools`
 
 ## FAQ
 
-**What is this tool?**
+**Are ninja tools for real martial arts training?**
 
-A starter utility for this category.
+No. They are themed helpers; use qualified instructors and safety guidance for actual training.
 
-**Is it free to use?**
+**Can I use them for a game or story?**
 
-Yes, it runs in your browser with no account required.
+Yes, they can support creative planning and organization.
+
+**How do I keep a themed project useful?**
+
+Define clear goals, tasks, and deadlines; use the theme as a label, not a replacement for planning.
+
+**What should I avoid?**
+
+Avoid content that encourages harm, trespassing, or unlawful activity.
 
 ## Related tools
 

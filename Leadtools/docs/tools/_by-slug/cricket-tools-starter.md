@@ -1,6 +1,6 @@
-# Cricket Tools Starter
+# Cricket Tools
 
-> A starter utility for cricket tools.
+> Practical helpers for cricket scores, stats, schedules, and match planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for cricket tools. More tools will be added to this category soon.
+Cricket tools can support score tracking, stat calculations, schedule planning, and simple match organization. This guide covers common use cases, data accuracy, and how to keep cricket records consistent.
 
 ## Target keywords
 
-`cricket tools` · `cricket-tools`
+`cricket tools` · `cricket scores` · `cricket stats` · `match schedule` · `fantasy cricket`
 
 ## FAQ
 
-**What is this tool?**
+**Are the stats official?**
 
-A starter utility for this category.
+Only if the tool or data source is official; many tools use user-entered or third-party data.
 
-**Is it free to use?**
+**Can I use these tools for a fantasy league?**
 
-Yes, it runs in your browser with no account required.
+Yes, but verify the scoring rules and data source with the league rules.
+
+**How do I fix a wrong score?**
+
+Correct the input, recompute the result, and keep a note of the change if it matters.
+
+**Do I need internet access?**
+
+Some tools work offline or cache data; others need a connection. Check the specific tool.
 
 ## Related tools
 

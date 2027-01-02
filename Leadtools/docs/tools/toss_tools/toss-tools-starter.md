@@ -1,6 +1,6 @@
-# Toss Tools Starter
+# Toss Tools
 
-> A starter utility for toss tools.
+> Practical helpers for toss/random-selection planning, simple probability notes, and game organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for toss tools. More tools will be added to this category soon.
+Toss tools can support random selection, simple probability notes, and organizing toss-style games or choices. This guide covers practical use, fairness and randomness notes, and how to use results appropriately for games or decisions.
 
 ## Target keywords
 
-`toss tools` · `toss-tools`
+`toss tools` · `random selection` · `random picker` · `probability` · `game organization`
 
 ## FAQ
 
-**What is this tool?**
+**Are toss results truly random?**
 
-A starter utility for this category.
+It depends on the method/tool; physical randomness and software randomness can differ. Use appropriate methods for the purpose.
 
-**Is it free to use?**
+**Can I use these tools for important decisions?**
 
-Yes, it runs in your browser with no account required.
+Use them only for low-stakes or clearly defined choices; high-stakes decisions need review and a fair process.
+
+**How do I make a selection fair?**
+
+Define all options, use a transparent method, and record the result; follow any competition rules.
+
+**What if the tool is unavailable?**
+
+Use a fair alternative method (for example, a drawn lots process) and confirm it with participants.
 
 ## Related tools
 

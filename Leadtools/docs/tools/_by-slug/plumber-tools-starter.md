@@ -1,6 +1,6 @@
-# Plumber Tools Starter
+# Plumber Tools
 
-> A starter utility for plumber tools.
+> Practical helpers for plumbing planning, measurements, checklists, and maintenance organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for plumber tools. More tools will be added to this category soon.
+Plumber tools can support planning, measurements, checklists, and simple maintenance organization for plumbing tasks. This guide covers practical use cases, safety notes, and why qualified plumbers should handle complex or hazardous work.
 
 ## Target keywords
 
-`plumber tools` · `plumber-tools`
+`plumber tools` · `plumbing planning` · `plumbing maintenance` · `measurements` · `DIY plumbing`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools fix a plumbing problem?**
 
-A starter utility for this category.
+No. They support planning or simple organization; use a licensed plumber for repairs or hazardous work.
 
-**Is it free to use?**
+**What measurements do I need?**
 
-Yes, it runs in your browser with no account required.
+Follow the specific project or plumber guidance; use the correct units and measure consistently.
+
+**What should I do in a leak or emergency?**
+
+Shut off water if safe, contain the damage, and contact a professional/emergency service as appropriate.
+
+**Do I need permits?**
+
+Check local rules and building requirements; some work requires permits or licensed professionals.
 
 ## Related tools
 

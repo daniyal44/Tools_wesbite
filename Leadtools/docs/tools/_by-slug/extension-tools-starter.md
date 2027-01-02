@@ -1,6 +1,6 @@
-# Extension Tools Starter
+# Extension Tools
 
-> A starter utility for extension tools.
+> Helpers for browser extension workflows, settings checks, and organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for extension tools. More tools will be added to this category soon.
+Extension tools can support planning, organization, and checks around browser extensions and related workflows. This guide covers safe extension habits, permission awareness, and how to keep extension-related tasks organized.
 
 ## Target keywords
 
-`extension tools` · `extension-tools`
+`extension tools` · `browser extensions` · `extension permissions` · `productivity extensions` · `extension cleanup`
 
 ## FAQ
 
-**What is this tool?**
+**Are browser extensions safe?**
 
-A starter utility for this category.
+They can be, but trust the source, review permissions, and remove extensions you do not need.
 
-**Is it free to use?**
+**Can an extension see my data?**
 
-Yes, it runs in your browser with no account required.
+Depending on its permissions and design, an extension may access page or browser data; review what it requests.
+
+**How do I know if an extension is needed?**
+
+Use it for a specific repeated task, and remove it if it does not add clear value.
+
+**What should I do after a browser update?**
+
+Check that critical extensions still work, update them, and remove anything incompatible or suspicious.
 
 ## Related tools
 

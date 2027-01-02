@@ -1,6 +1,6 @@
-# International Tools Starter
+# International Tools
 
-> A starter utility for international tools.
+> Helpers for international units, formats, time zones, and cross-border tasks.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for international tools. More tools will be added to this category soon.
+International tools can support unit conversions, date/time and timezone planning, formats, and other cross-border everyday tasks. This guide covers practical use cases, locale and timezone awareness, and how to verify important details.
 
 ## Target keywords
 
-`international tools` · `international-tools`
+`international tools` · `unit conversion` · `time zones` · `locale formats` · `cross-border`
 
 ## FAQ
 
-**What is this tool?**
+**Are exchange rates or conversions guaranteed?**
 
-A starter utility for this category.
+No. Rates and fees change; use a trusted source and confirm before a transaction.
 
-**Is it free to use?**
+**How do I handle daylight saving?**
 
-Yes, it runs in your browser with no account required.
+Check the specific location and date; rules and transition times can differ.
+
+**Can I use these tools for legal or official documents?**
+
+Follow official requirements and professional advice; tools are not a substitute for legal or official checks.
+
+**What if the format looks wrong?**
+
+Check the selected locale, units, and date format, and compare with a known example.
 
 ## Related tools
 

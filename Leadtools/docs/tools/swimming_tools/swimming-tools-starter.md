@@ -1,6 +1,6 @@
-# Swimming Tools Starter
+# Swimming Tools
 
-> A starter utility for swimming tools.
+> Practical helpers for swimming planning, session notes, simple calculations, and pool tasks.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for swimming tools. More tools will be added to this category soon.
+Swimming tools can support swimming planning, session notes, simple calculations, and pool-related organization. This guide covers practical use cases, water-safety notes, and why qualified coaches or lifeguards matter for training and safety.
 
 ## Target keywords
 
-`swimming tools` · `swimming-tools`
+`swimming tools` · `swim planning` · `pool sessions` · `swim notes` · `water safety`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools improve swimming technique?**
 
-A starter utility for this category.
+No. They may support planning/notes; use a qualified coach for technique and training advice.
 
-**Is it free to use?**
+**What should I check before swimming?**
 
-Yes, it runs in your browser with no account required.
+Follow pool/lifeguard rules, check water/weather conditions, and use appropriate safety equipment.
+
+**How do I track a swim session?**
+
+Use consistent measures (lengths, time, effort) and note conditions for context.
+
+**What if I feel unwell in the water?**
+
+Exit the water safely, get help, and seek medical attention if needed.
 
 ## Related tools
 

@@ -5,7 +5,7 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## advanced_tools (1)
 
-- [Advanced Tools Starter](advanced_tools/advanced-tools-starter.md) — A starter utility for advanced tools.
+- [Advanced Tools](advanced_tools/advanced-tools-starter.md) — Advanced tools for complex workflows and power-user workflows.
 
 ## aeo_tools (3)
 
@@ -37,11 +37,11 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## ai_latest_tools (1)
 
-- [AI Latest Tools Starter](ai_latest_tools/ai-latest-tools-starter.md) — A starter utility for ai latest tools.
+- [AI Latest Tools](ai_latest_tools/ai-latest-tools-starter.md) — Latest AI-assisted utilities for writing, analysis, and productivity.
 
 ## anime_tools (1)
 
-- [Anime Tools Starter](anime_tools/anime-tools-starter.md) — A starter utility for anime tools.
+- [Anime Tools](anime_tools/anime-tools-starter.md) — Utility tools for anime fans, creators, and collectors.
 
 ## audio (8)
 
@@ -56,27 +56,27 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## bag_tools (1)
 
-- [Bag Tools Starter](bag_tools/bag-tools-starter.md) — A starter utility for bag tools.
+- [Bag Tools](bag_tools/bag-tools-starter.md) — Practical helpers for bag packing, travel planning, and gear checks.
 
 ## basic_tools (1)
 
-- [Basic Tools Starter](basic_tools/basic-tools-starter.md) — A starter utility for basic tools.
+- [Basic Tools](basic_tools/basic-tools-starter.md) — Essential everyday utilities for text, calculations, and common quick tasks.
 
 ## beach_tools (1)
 
-- [Beach Tools Starter](beach_tools/beach-tools-starter.md) — A starter utility for beach tools.
+- [Beach Tools](beach_tools/beach-tools-starter.md) — Helpers for beach trips, shore planning, and simple outdoor calculations.
 
 ## beauty_parlor_tools (1)
 
-- [Beauty Parlor Tools Starter](beauty_parlor_tools/beauty-parlor-tools-starter.md) — A starter utility for beauty parlor tools.
+- [Beauty Parlor Tools](beauty_parlor_tools/beauty-parlor-tools-starter.md) — Organizers and calculators for beauty parlor appointments and services.
 
 ## beginner_tools (1)
 
-- [Beginner Tools Starter](beginner_tools/beginner-tools-starter.md) — A starter utility for beginner tools.
+- [Beginner Tools](beginner_tools/beginner-tools-starter.md) — Simple, friendly tools for beginners starting with online utilities.
 
 ## body_tools (1)
 
-- [Body Tools Starter](body_tools/body-tools-starter.md) — A starter utility for body tools.
+- [Body Tools](body_tools/body-tools-starter.md) — Practical calculators and organizers for body measurements and everyday planning.
 
 ## business (4)
 
@@ -116,15 +116,15 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## campfire_tools (1)
 
-- [Campfire Tools Starter](campfire_tools/campfire-tools-starter.md) — A starter utility for campfire tools.
+- [Campfire Tools](campfire_tools/campfire-tools-starter.md) — Practical helpers for campfire planning, outdoor gatherings, and trip checks.
 
 ## candy_tools (1)
 
-- [Candy Tools Starter](candy_tools/candy-tools-starter.md) — A starter utility for candy tools.
+- [Candy Tools](candy_tools/candy-tools-starter.md) — Playful helpers for candy labels, recipes, inventory, and treat planning.
 
 ## cartoon_tools (1)
 
-- [Cartoon Tools Starter](cartoon_tools/cartoon-tools-starter.md) — A starter utility for cartoon tools.
+- [Cartoon Tools](cartoon_tools/cartoon-tools-starter.md) — Creative helpers for cartoon ideas, character notes, and storyboard planning.
 
 ## chemical (4)
 
@@ -142,11 +142,11 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## clothing_tools (1)
 
-- [Clothing Tools Starter](clothing_tools/clothing-tools-starter.md) — A starter utility for clothing tools.
+- [Clothing Tools](clothing_tools/clothing-tools-starter.md) — Practical helpers for clothing sizes, outfits, wardrobe organization, and measurements.
 
 ## coin_tools (1)
 
-- [Coin Tools Starter](coin_tools/coin-tools-starter.md) — A starter utility for coin tools.
+- [Coin Tools](coin_tools/coin-tools-starter.md) — Helpers for coin counting, collection tracking, and simple money planning.
 
 ## color (5)
 
@@ -172,12 +172,12 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## countdown_tools (1)
 
-- [Countdown Tools Starter](countdown_tools/countdown-tools-starter.md) — A starter utility for countdown tools.
+- [Countdown Tools](countdown_tools/countdown-tools-starter.md) — Simple countdown and timing helpers for events, deadlines, and focus sessions.
 
 ## cricket_tools (2)
 
 - [Cricket Run Rate Calculator](cricket_tools/cricket-run-rate-calculator.md) — Calculate the current run rate in cricket from runs scored and overs completed.
-- [Cricket Tools Starter](cricket_tools/cricket-tools-starter.md) — A starter utility for cricket tools.
+- [Cricket Tools](cricket_tools/cricket-tools-starter.md) — Practical helpers for cricket scores, stats, schedules, and match planning.
 
 ## date-time (6)
 
@@ -239,36 +239,36 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## emoji_tools (1)
 
-- [Emoji Tools Starter](emoji_tools/emoji-tools-starter.md) — A starter utility for emoji tools.
+- [Emoji Tools](emoji_tools/emoji-tools-starter.md) — Helpers for emoji usage, symbols, copy-paste sets, and simple text tasks.
 
 ## extension_tools (1)
 
-- [Extension Tools Starter](extension_tools/extension-tools-starter.md) — A starter utility for extension tools.
+- [Extension Tools](extension_tools/extension-tools-starter.md) — Helpers for browser extension workflows, settings checks, and organization.
 
 ## eyes_tools (1)
 
-- [Eyes Tools Starter](eyes_tools/eyes-tools-starter.md) — A starter utility for eyes tools.
+- [Eyes Tools](eyes_tools/eyes-tools-starter.md) — Practical helpers for eye-care reminders, vision planning, and healthy screen habits.
 
 ## facebook_tools (1)
 
-- [Facebook Tools Starter](facebook_tools/facebook-tools-starter.md) — A starter utility for facebook tools.
+- [Facebook Tools](facebook_tools/facebook-tools-starter.md) — Practical helpers for Facebook content planning, scheduling notes, and social organization.
 
 ## finding_anything_tools (1)
 
-- [Finding Anything Tools Starter](finding_anything_tools/finding-anything-tools-starter.md) — A starter utility for finding anything tools.
+- [Finding Anything Tools](finding_anything_tools/finding-anything-tools-starter.md) — Practical helpers for search planning, information organization, and finding files or facts.
 
 ## fire_tools (1)
 
-- [Fire Tools Starter](fire_tools/fire-tools-starter.md) — A starter utility for fire tools.
+- [Fire Tools](fire_tools/fire-tools-starter.md) — Practical helpers for fire safety planning, checks, and simple organization.
 
 ## football_tools (2)
 
 - [Football Goal Difference Calculator](football_tools/football-goal-difference-calculator.md) — Calculate the goal difference for a football team from goals for and goals against.
-- [Football Tools Starter](football_tools/football-tools-starter.md) — A starter utility for football tools.
+- [Football Tools](football_tools/football-tools-starter.md) — Practical helpers for football scores, stats, schedules, and match planning.
 
 ## gaming_tools (1)
 
-- [Gaming Tools Starter](gaming_tools/gaming-tools-starter.md) — A starter utility for gaming tools.
+- [Gaming Tools](gaming_tools/gaming-tools-starter.md) — Practical helpers for gaming schedules, loadout notes, stats, and session planning.
 
 ## generators (7)
 
@@ -288,19 +288,19 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## glasses_tools (1)
 
-- [Glasses Tools Starter](glasses_tools/glasses-tools-starter.md) — A starter utility for glasses tools.
+- [Glasses Tools](glasses_tools/glasses-tools-starter.md) — Practical helpers for eyewear fitting notes, lens/frame calculations, and organization.
 
 ## handfree_tools (1)
 
-- [Handfree Tools Starter](handfree_tools/handfree-tools-starter.md) — A starter utility for handfree tools.
+- [Handfree Tools](handfree_tools/handfree-tools-starter.md) — Practical helpers for hands-free workflows, reminders, and simple organization.
 
 ## hanging_tools (1)
 
-- [Hanging Tools Starter](hanging_tools/hanging-tools-starter.md) — A starter utility for hanging tools.
+- [Hanging Tools](hanging_tools/hanging-tools-starter.md) — Practical helpers for hanging plans, measurements, layout checks, and installation organization.
 
 ## hotpot_tools (1)
 
-- [Hotpot Tools Starter](hotpot_tools/hotpot-tools-starter.md) — A starter utility for hotpot tools.
+- [Hotpot Tools](hotpot_tools/hotpot-tools-starter.md) — Playful helpers for hotpot planning, ingredient lists, timing, and group-meal organization.
 
 ## image (39)
 
@@ -346,24 +346,24 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## instagram_tools (1)
 
-- [Instagram Tools Starter](instagram_tools/instagram-tools-starter.md) — A starter utility for instagram tools.
+- [Instagram Tools](instagram_tools/instagram-tools-starter.md) — Practical helpers for Instagram content planning, captions, and simple social workflows.
 
 ## intermediate_tools (1)
 
-- [Intermediate Tools Starter](intermediate_tools/intermediate-tools-starter.md) — A starter utility for intermediate tools.
+- [Intermediate Tools](intermediate_tools/intermediate-tools-starter.md) — Tools with more depth than basic utilities, for users who want more control.
 
 ## international_tools (1)
 
-- [International Tools Starter](international_tools/international-tools-starter.md) — A starter utility for international tools.
+- [International Tools](international_tools/international-tools-starter.md) — Helpers for international units, formats, time zones, and cross-border tasks.
 
 ## internet_tools (1)
 
-- [Internet Tools Starter](internet_tools/internet-tools-starter.md) — A starter utility for internet tools.
+- [Internet Tools](internet_tools/internet-tools-starter.md) — Practical helpers for internet checks, links, network planning, and online organization.
 
 ## keys_tools (2)
 
 - [Encryption Key Length Calculator](keys_tools/encryption-key-length-calculator.md) — Convert encryption key length between bits, bytes and hex characters.
-- [Keys Tools Starter](keys_tools/keys-tools-starter.md) — A starter utility for keys tools.
+- [Keys Tools](keys_tools/keys-tools-starter.md) — Practical helpers for key organization, key notes, lock-related planning, and records.
 
 ## keyword_research (2)
 
@@ -372,11 +372,11 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## light_tools (1)
 
-- [Light Tools Starter](light_tools/light-tools-starter.md) — A starter utility for light tools.
+- [Light Tools](light_tools/light-tools-starter.md) — Practical helpers for lighting plans, measurements, schedules, and simple organization.
 
 ## map_tools (1)
 
-- [Map Tools Starter](map_tools/map-tools-starter.md) — A starter utility for map tools.
+- [Map Tools](map_tools/map-tools-starter.md) — Practical helpers for map planning, routes, locations, and simple organization.
 
 ## marketing (4)
 
@@ -387,11 +387,11 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## master_tools (1)
 
-- [Master Tools Starter](master_tools/master-tools-starter.md) — A starter utility for master tools.
+- [Master Tools](master_tools/master-tools-starter.md) — Advanced all-purpose tools for experienced users who need broad capabilities.
 
 ## match_making_tools (1)
 
-- [Match Making Tools Starter](match_making_tools/match-making-tools-starter.md) — A starter utility for match making tools.
+- [Match Making Tools](match_making_tools/match-making-tools-starter.md) — Practical helpers for matching preferences, compatibility checks, and group activities.
 
 ## mathematics (4)
 
@@ -402,52 +402,52 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## media_tools (1)
 
-- [Media Tools Starter](media_tools/media-tools-starter.md) — A starter utility for media tools.
+- [Media Tools](media_tools/media-tools-starter.md) — Practical helpers for media planning, metadata, conversions, and content organization.
 
 ## mobile_accessory_tools (1)
 
-- [Mobile Accessory Tools Starter](mobile_accessory_tools/mobile-accessory-tools-starter.md) — A starter utility for mobile accessory tools.
+- [Mobile Accessory Tools](mobile_accessory_tools/mobile-accessory-tools-starter.md) — Practical helpers for mobile accessory planning, compatibility checks, and organization.
 
 ## mobile_tools (1)
 
-- [Mobile Tools Starter](mobile_tools/mobile-tools-starter.md) — A starter utility for mobile tools.
+- [Mobile Tools](mobile_tools/mobile-tools-starter.md) — Practical helpers for mobile planning, device organization, and simple mobile tasks.
 
 ## motor_tools (1)
 
-- [Motor Tools Starter](motor_tools/motor-tools-starter.md) — A starter utility for motor tools.
+- [Motor Tools](motor_tools/motor-tools-starter.md) — Practical helpers for motorcycle/vehicle planning, simple calculations, and maintenance organization.
 
 ## mouse_tools (2)
 
 - [Mouse DPI Calculator](mouse_tools/mouse-dpi-calculator.md) — Calculate effective DPI (eDPI) and cm/360 from mouse DPI and in-game sensitivity.
-- [Mouse Tools Starter](mouse_tools/mouse-tools-starter.md) — A starter utility for mouse tools.
+- [Mouse Tools](mouse_tools/mouse-tools-starter.md) — Practical helpers for mouse/pointer settings, shortcuts, and simple computer-use organization.
 
 ## music_tools (2)
 
-- [Music Tools Starter](music_tools/music-tools-starter.md) — A starter utility for music tools.
+- [Music Tools](music_tools/music-tools-starter.md) — Practical helpers for music planning, metadata, calculations, and media organization.
 - [Playlist Duration Calculator](music_tools/playlist-duration-calculator.md) — Calculate the total duration of a playlist from a list of track times.
 
 ## name_suggest_tools (1)
 
-- [Name Suggest Tools Starter](name_suggest_tools/name-suggest-tools-starter.md) — A starter utility for name suggest tools.
+- [Name Suggest Tools](name_suggest_tools/name-suggest-tools-starter.md) — Practical helpers for name brainstorming, filtering criteria, and organizing ideas.
 
 ## ninja_tools (1)
 
-- [Ninja Tools Starter](ninja_tools/ninja-tools-starter.md) — A starter utility for ninja tools.
+- [Ninja Tools](ninja_tools/ninja-tools-starter.md) — Playful helpers for ninja-themed planning, training notes, and creative tasks.
 
 ## notes_tools (2)
 
-- [Notes Tools Starter](notes_tools/notes-tools-starter.md) — A starter utility for notes tools.
+- [Notes Tools](notes_tools/notes-tools-starter.md) — Practical helpers for note organization, templates, checklists, and simple workflows.
 - [Online Notepad](notes_tools/online-notepad.md) — A simple browser-based notepad for writing and saving notes locally.
 
 ## paint_tools (2)
 
-- [Paint Tools Starter](paint_tools/paint-tools-starter.md) — A starter utility for paint tools.
+- [Paint Tools](paint_tools/paint-tools-starter.md) — Practical helpers for paint planning, coverage estimates, color notes, and organization.
 - [Wall Paint Calculator](paint_tools/wall-paint-calculator.md) — Estimate how much paint is needed for a wall, accounting for doors, windows and coats.
 
 ## payment_tools (2)
 
 - [Payment Processing Fee Calculator](payment_tools/payment-processing-fee-calculator.md) — Calculate processing fees and net amount for a payment transaction.
-- [Payment Tools Starter](payment_tools/payment-tools-starter.md) — A starter utility for payment tools.
+- [Payment Tools](payment_tools/payment-tools-starter.md) — Practical helpers for payment planning, simple calculations, records, and budget organization.
 
 ## pdf (11)
 
@@ -480,11 +480,11 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## pinterest_tools (1)
 
-- [Pinterest Tools Starter](pinterest_tools/pinterest-tools-starter.md) — A starter utility for pinterest tools.
+- [Pinterest Tools](pinterest_tools/pinterest-tools-starter.md) — Practical helpers for Pinterest content planning, board organization, and social workflows.
 
 ## plumber_tools (1)
 
-- [Plumber Tools Starter](plumber_tools/plumber-tools-starter.md) — A starter utility for plumber tools.
+- [Plumber Tools](plumber_tools/plumber-tools-starter.md) — Practical helpers for plumbing planning, measurements, checklists, and maintenance organization.
 
 ## productivity (8)
 
@@ -499,7 +499,7 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## professional_tools (1)
 
-- [Professional Tools Starter](professional_tools/professional-tools-starter.md) — A starter utility for professional tools.
+- [Professional Tools](professional_tools/professional-tools-starter.md) — Advanced-oriented tools for professional workflows and structured tasks.
 
 ## real_estate (4)
 
@@ -510,19 +510,19 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## reddit_tools (1)
 
-- [Reddit Tools Starter](reddit_tools/reddit-tools-starter.md) — A starter utility for reddit tools.
+- [Reddit Tools](reddit_tools/reddit-tools-starter.md) — Practical helpers for Reddit content planning, research organization, and community workflows.
 
 ## reels_tools (1)
 
-- [Reels Tools Starter](reels_tools/reels-tools-starter.md) — A starter utility for reels tools.
+- [Reels Tools](reels_tools/reels-tools-starter.md) — Practical helpers for Reels content planning, captions, and short-form video organization.
 
 ## screen_recording_tools (1)
 
-- [Screen Recording Tools Starter](screen_recording_tools/screen-recording-tools-starter.md) — A starter utility for screen recording tools.
+- [Screen Recording Tools](screen_recording_tools/screen-recording-tools-starter.md) — Practical helpers for screen recording planning, checks, and media organization.
 
 ## seat_tools (1)
 
-- [Seat Tools Starter](seat_tools/seat-tools-starter.md) — A starter utility for seat tools.
+- [Seat Tools](seat_tools/seat-tools-starter.md) — Practical helpers for seat/venue planning, arrangement checks, and event organization.
 
 ## security (2)
 
@@ -548,28 +548,28 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## skincare_tools (1)
 
-- [Skincare Tools Starter](skincare_tools/skincare-tools-starter.md) — A starter utility for skincare tools.
+- [Skincare Tools](skincare_tools/skincare-tools-starter.md) — Practical helpers for skincare routines, product organization, and simple planning.
 
 ## smoking_tools (1)
 
-- [Smoking Tools Starter](smoking_tools/smoking-tools-starter.md) — A starter utility for smoking tools.
+- [Smoking Tools](smoking_tools/smoking-tools-starter.md) — Practical helpers for smoking-cessation planning, reminders, and habit tracking.
 
 ## sports_tools (1)
 
-- [Sports Tools Starter](sports_tools/sports-tools-starter.md) — A starter utility for sports tools.
+- [Sports Tools](sports_tools/sports-tools-starter.md) — Practical helpers for sports planning, simple stats, schedules, and training organization.
 
 ## sticker_tools (1)
 
-- [Sticker Tools Starter](sticker_tools/sticker-tools-starter.md) — A starter utility for sticker tools.
+- [Sticker Tools](sticker_tools/sticker-tools-starter.md) — Practical helpers for sticker planning, design notes, inventory, and creative organization.
 
 ## swimming_tools (2)
 
 - [Swimming Pace Calculator](swimming_tools/swimming-pace-calculator.md) — Calculate swimming pace per 100 meters/yards from total distance and time.
-- [Swimming Tools Starter](swimming_tools/swimming-tools-starter.md) — A starter utility for swimming tools.
+- [Swimming Tools](swimming_tools/swimming-tools-starter.md) — Practical helpers for swimming planning, session notes, simple calculations, and pool tasks.
 
 ## system_tools (1)
 
-- [System Tools Starter](system_tools/system-tools-starter.md) — A starter utility for system tools.
+- [System Tools](system_tools/system-tools-starter.md) — Practical helpers for system planning, checks, organization, and simple computer workflows.
 
 ## text (22)
 
@@ -598,15 +598,15 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## thinking_tools (1)
 
-- [Thinking Tools Starter](thinking_tools/thinking-tools-starter.md) — A starter utility for thinking tools.
+- [Thinking Tools](thinking_tools/thinking-tools-starter.md) — Practical helpers for thinking structures, planning, note organization, and decision support.
 
 ## toss_tools (1)
 
-- [Toss Tools Starter](toss_tools/toss-tools-starter.md) — A starter utility for toss tools.
+- [Toss Tools](toss_tools/toss-tools-starter.md) — Practical helpers for toss/random-selection planning, simple probability notes, and game organization.
 
 ## tower_tools (1)
 
-- [Tower Tools Starter](tower_tools/tower-tools-starter.md) — A starter utility for tower tools.
+- [Tower Tools](tower_tools/tower-tools-starter.md) — Practical helpers for tower planning, stacking/layout notes, and simple organization.
 
 ## translation (4)
 
@@ -617,7 +617,7 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## vending_machine_tools (1)
 
-- [Vending Machine Tools Starter](vending_machine_tools/vending-machine-tools-starter.md) — A starter utility for vending machine tools.
+- [Vending Machine Tools](vending_machine_tools/vending-machine-tools-starter.md) — Practical helpers for vending machine planning, inventory notes, and simple stock organization.
 
 ## video (17)
 
@@ -641,20 +641,20 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## view_tools (1)
 
-- [View Tools Starter](view_tools/view-tools-starter.md) — A starter utility for view tools.
+- [View Tools](view_tools/view-tools-starter.md) — Practical helpers for view/presentation planning, content organization, and simple display tasks.
 
 ## wallet_tools (1)
 
-- [Wallet Tools Starter](wallet_tools/wallet-tools-starter.md) — A starter utility for wallet tools.
+- [Wallet Tools](wallet_tools/wallet-tools-starter.md) — Practical helpers for wallet organization, card/record notes, and simple planning.
 
 ## watching_tools (1)
 
-- [Watching Tools Starter](watching_tools/watching-tools-starter.md) — A starter utility for watching tools.
+- [Watching Tools](watching_tools/watching-tools-starter.md) — Practical helpers for watch planning, lists, schedules, and simple media organization.
 
 ## weather_tools (2)
 
 - [Temperature Converter](weather_tools/temperature-converter.md) — Convert between Celsius, Fahrenheit and Kelvin instantly.
-- [Weather Tools Starter](weather_tools/weather-tools-starter.md) — A starter utility for weather tools.
+- [Weather Tools](weather_tools/weather-tools-starter.md) — Practical helpers for weather planning, checks, and simple outdoor/travel organization.
 
 ## website_auditing (3)
 
@@ -664,4 +664,4 @@ Auto-generated catalog of **363** tools. One file per tool lives in
 
 ## youtube_tools (1)
 
-- [YouTube Tools Starter](youtube_tools/youtube-tools-starter.md) — A starter utility for youtube tools.
+- [YouTube Tools](youtube_tools/youtube-tools-starter.md) — Practical helpers for YouTube content planning, research organization, and video workflows.

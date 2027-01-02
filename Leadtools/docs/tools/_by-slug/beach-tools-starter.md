@@ -1,6 +1,6 @@
-# Beach Tools Starter
+# Beach Tools
 
-> A starter utility for beach tools.
+> Helpers for beach trips, shore planning, and simple outdoor calculations.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for beach tools. More tools will be added to this category soon.
+Beach tools can help with trip planning, gear checks, timing, and simple measurements for a day at the coast. This guide covers practical planning, safety reminders, and how to use the tools without overcomplicating a simple outing.
 
 ## Target keywords
 
-`beach tools` · `beach-tools`
+`beach tools` · `beach trip` · `packing list` · `sun safety` · `coastal planning`
 
 ## FAQ
 
-**What is this tool?**
+**Do beach tools replace checking weather or tides?**
 
-A starter utility for this category.
+No. Use official local information and warnings for conditions and safety.
 
-**Is it free to use?**
+**What should I bring for a day at the beach?**
 
-Yes, it runs in your browser with no account required.
+Water, sun protection, shade, snacks if needed, and a way to get home, depending on the location and rules.
+
+**Can I use these tools on a phone?**
+
+Many browser-based helpers work on mobile, but check the layout and any file or input requirements.
+
+**How do I keep a group supply list simple?**
+
+Use a shared checklist with clear owners and quantities, and review it before departure.
 
 ## Related tools
 

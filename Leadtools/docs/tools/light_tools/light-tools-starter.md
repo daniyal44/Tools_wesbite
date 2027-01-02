@@ -1,6 +1,6 @@
-# Light Tools Starter
+# Light Tools
 
-> A starter utility for light tools.
+> Practical helpers for lighting plans, measurements, schedules, and simple organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for light tools. More tools will be added to this category soon.
+Light tools can support lighting plans, measurements, schedules, and simple organization for home or event lighting. This guide covers practical use cases, safety notes, and how to keep a lighting plan clear and practical.
 
 ## Target keywords
 
-`light tools` · `light-tools`
+`light tools` · `lighting plan` · `lighting design` · `event lighting` · `electrical safety`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools install lighting?**
 
-A starter utility for this category.
+No. They support planning and calculations; electrical installation should follow codes and use a qualified electrician.
 
-**Is it free to use?**
+**What should I check before buying lights?**
 
-Yes, it runs in your browser with no account required.
+Check compatibility, ratings, size, color temperature, and the installation requirements.
+
+**Are LED lights always better?**
+
+They can be efficient, but choose based on the use case, quality, compatibility, and safety guidance.
+
+**How do I plan for an event?**
+
+Consider lighting needs, power, setup time, controls, and a backup plan.
 
 ## Related tools
 

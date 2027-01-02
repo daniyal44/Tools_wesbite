@@ -1,6 +1,6 @@
-# Bag Tools Starter
+# Bag Tools
 
-> A starter utility for bag tools.
+> Practical helpers for bag packing, travel planning, and gear checks.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for bag tools. More tools will be added to this category soon.
+Bag tools help you plan what to pack, organize items, and prepare for trips or daily use. This guide covers common packing tasks, checklists, and ways to keep your bag practical and easy to use.
 
 ## Target keywords
 
-`bag tools` · `bag-tools`
+`bag tools` · `packing list` · `travel gear` · `bag organization` · `travel checklist`
 
 ## FAQ
 
-**What is this tool?**
+**Do bag tools work for travel and daily use?**
 
-A starter utility for this category.
+They can support both, but the checklist and limits should match the trip or bag.
 
-**Is it free to use?**
+**How do I handle liquids and batteries?**
 
-Yes, it runs in your browser with no account required.
+Follow the rules for your airline, school, or venue, and keep liquids and batteries in the recommended pouches or compartments.
+
+**How can I make packing faster?**
+
+Use a repeatable checklist, pack by category, and keep a small always-pack set ready.
+
+**What should I leave behind?**
+
+Leave items you will not use, duplicates, and anything that adds weight without a clear purpose.
 
 ## Related tools
 

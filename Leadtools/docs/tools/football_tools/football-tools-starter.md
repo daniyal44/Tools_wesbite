@@ -1,6 +1,6 @@
-# Football Tools Starter
+# Football Tools
 
-> A starter utility for football tools.
+> Practical helpers for football scores, stats, schedules, and match planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for football tools. More tools will be added to this category soon.
+Football tools can support score tracking, stat calculations, schedule planning, and simple match organization. This guide covers common use cases, data accuracy, and how to keep football records consistent for casual or league use.
 
 ## Target keywords
 
-`football tools` · `football-tools`
+`football tools` · `football scores` · `football stats` · `match schedule` · `fantasy football`
 
 ## FAQ
 
-**What is this tool?**
+**Are football stats official?**
 
-A starter utility for this category.
+Only if they come from an official or trusted source; many tools use user-entered or third-party data.
 
-**Is it free to use?**
+**Can I use these tools for a fantasy league?**
 
-Yes, it runs in your browser with no account required.
+Yes, but check the league scoring rules and data source.
+
+**How do I correct a stat?**
+
+Fix the input, recompute, and note the correction if it affects a record or ranking.
+
+**Do I need internet access?**
+
+Some tools work offline or cache data; others require a connection. Check the specific tool.
 
 ## Related tools
 

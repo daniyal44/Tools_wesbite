@@ -1,6 +1,6 @@
-# View Tools Starter
+# View Tools
 
-> A starter utility for view tools.
+> Practical helpers for view/presentation planning, content organization, and simple display tasks.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for view tools. More tools will be added to this category soon.
+View tools can support view or presentation planning, content organization, and simple display tasks. This guide covers practical use cases, accessibility and audience notes, and how to check important details before presenting or publishing.
 
 ## Target keywords
 
-`view tools` · `view-tools`
+`view tools` · `presentation planning` · `content organization` · `display` · `accessibility`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools create a presentation or view?**
 
-A starter utility for this category.
+Some may support creation/planning; check the tool features and exports for your needs.
 
-**Is it free to use?**
+**How do I make a view accessible?**
 
-Yes, it runs in your browser with no account required.
+Use clear structure, sufficient contrast/size, captions/alt text where relevant, and test with the audience/accessibility guidance.
+
+**What should I check before presenting?**
+
+Check the content, links, media, device/screen, and any required permissions or disclosures.
+
+**How do I handle changes?**
+
+Keep versions, update one place where possible, and recheck after changes.
 
 ## Related tools
 

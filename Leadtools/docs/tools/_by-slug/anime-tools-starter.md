@@ -1,6 +1,6 @@
-# Anime Tools Starter
+# Anime Tools
 
-> A starter utility for anime tools.
+> Utility tools for anime fans, creators, and collectors.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for anime tools. More tools will be added to this category soon.
+Anime tools can support fan projects, character or episode organization, creative writing, and community workflows. This guide covers practical use cases, safe sharing, and how to get clean, useful results.
 
 ## Target keywords
 
-`anime tools` · `anime-tools`
+`anime tools` · `fan projects` · `anime community` · `character notes` · `creative writing`
 
 ## FAQ
 
-**What is this tool?**
+**Are anime tools free?**
 
-A starter utility for this category.
+Many are free or have free tiers; some are paid or subscription-based. Check the specific tool before use.
 
-**Is it free to use?**
+**Can I use these tools for commercial projects?**
 
-Yes, it runs in your browser with no account required.
+Check the tool license and the rights of any characters, images, or music involved.
+
+**Do I need an account?**
+
+Some tools require an account or sign-in; others work without one.
+
+**How do I keep fan content safe?**
+
+Follow platform rules, respect copyright, and avoid sharing private or unauthorized material.
 
 ## Related tools
 

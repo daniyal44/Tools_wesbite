@@ -1,6 +1,6 @@
-# Campfire Tools Starter
+# Campfire Tools
 
-> A starter utility for campfire tools.
+> Practical helpers for campfire planning, outdoor gatherings, and trip checks.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for campfire tools. More tools will be added to this category soon.
+Campfire tools support planning for outdoor gatherings, fire-pit use, and simple trip or supply calculations. This guide covers safe planning, checks, and how to use the tools as part of a broader safety and local-rules routine.
 
 ## Target keywords
 
-`campfire tools` · `campfire-tools`
+`campfire tools` · `campfire planning` · `outdoor gathering` · `fire safety` · `camping supplies`
 
 ## FAQ
 
-**What is this tool?**
+**Can I camp or light a fire anywhere?**
 
-A starter utility for this category.
+No. Follow local rules, permits, and fire bans; some areas prohibit fires entirely.
 
-**Is it free to use?**
+**What should I bring for safety?**
 
-Yes, it runs in your browser with no account required.
+Water or an extinguishing method, first-aid supplies, and a way to call for help, depending on the location.
+
+**How do I plan for a group?**
+
+Use a simple supply and seating list, assign clear roles, and share the plan with attendees.
+
+**What if conditions change?**
+
+Have a stop plan, follow official guidance, and be willing to cancel or move the event.
 
 ## Related tools
 

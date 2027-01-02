@@ -1,6 +1,6 @@
-# Vending Machine Tools Starter
+# Vending Machine Tools
 
-> A starter utility for vending machine tools.
+> Practical helpers for vending machine planning, inventory notes, and simple stock organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for vending machine tools. More tools will be added to this category soon.
+Vending-machine tools can support planning, inventory notes, and simple stock/pricing organization. This guide covers practical use cases, operational and safety notes, and why machine manufacturers, suppliers, and local rules matter for real vending operations.
 
 ## Target keywords
 
-`vending machine tools` · `vending-machine-tools`
+`vending machine tools` · `vending machine` · `inventory` · `stock` · `pricing`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools operate a vending machine?**
 
-A starter utility for this category.
+No. They support planning/notes; use the machine, payment, and supplier systems for actual operations.
 
-**Is it free to use?**
+**What should I track for inventory?**
 
-Yes, it runs in your browser with no account required.
+Products, quantities, restock dates, expiry where relevant, and any machine or sales notes.
+
+**Are pricing and payments regulated?**
+
+Check local rules and the payment/machine provider; requirements vary by location.
+
+**How do I handle a machine issue?**
+
+Follow the manufacturer/service guidance and contact a qualified technician for faults or safety issues.
 
 ## Related tools
 

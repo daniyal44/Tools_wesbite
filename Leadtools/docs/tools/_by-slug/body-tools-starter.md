@@ -1,6 +1,6 @@
-# Body Tools Starter
+# Body Tools
 
-> A starter utility for body tools.
+> Practical calculators and organizers for body measurements and everyday planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for body tools. More tools will be added to this category soon.
+Body tools can support measurements, fitness tracking, and simple health or wellness planning. This guide covers how to use them responsibly, what information to track, and why professional advice matters for medical or personal-health decisions.
 
 ## Target keywords
 
-`body tools` · `body-tools`
+`body tools` · `body measurements` · `fitness tracking` · `health planning` · `wellness`
 
 ## FAQ
 
-**What is this tool?**
+**Are body tools a medical device?**
 
-A starter utility for this category.
+Most are calculators or trackers, not medical devices; they do not diagnose or treat conditions.
 
-**Is it free to use?**
+**How accurate are the results?**
 
-Yes, it runs in your browser with no account required.
+Accuracy depends on the inputs, measurement method, and the formula used; treat results as estimates.
+
+**Can I use these tools for health decisions?**
+
+Use them for tracking and planning, and consult a qualified professional for medical or personal-health decisions.
+
+**How do I track progress safely?**
+
+Use consistent measurements, realistic goals, and professional guidance where needed.
 
 ## Related tools
 

@@ -1,6 +1,6 @@
-# Screen Recording Tools Starter
+# Screen Recording Tools
 
-> A starter utility for screen recording tools.
+> Practical helpers for screen recording planning, checks, and media organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for screen recording tools. More tools will be added to this category soon.
+Screen-recording tools can support planning, checks, and organization for recording sessions. This guide covers practical use cases, privacy and consent notes, and how to prepare and review recordings responsibly.
 
 ## Target keywords
 
-`screen recording tools` · `screen-recording-tools`
+`screen recording` · `screen recorder` · `recording checklist` · `media organization` · `privacy`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools record any screen?**
 
-A starter utility for this category.
+Availability depends on the device, operating system, app, and permissions; some areas or apps may restrict recording.
 
-**Is it free to use?**
+**Do I need consent to record people or audio?**
 
-Yes, it runs in your browser with no account required.
+Follow applicable law and workplace/personal rules; get consent where required.
+
+**How do I reduce file size?**
+
+Adjust resolution, frame rate, audio, and recording area; test the output.
+
+**Where should I store recordings?**
+
+Use a secure location with appropriate access, and delete sensitive recordings when no longer needed.
 
 ## Related tools
 

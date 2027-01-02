@@ -1,6 +1,6 @@
-# Glasses Tools Starter
+# Glasses Tools
 
-> A starter utility for glasses tools.
+> Practical helpers for eyewear fitting notes, lens/frame calculations, and organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for glasses tools. More tools will be added to this category soon.
+Glasses tools can support fitting notes, measurements, simple lens or frame calculations, and organization. This guide covers common use cases, measurement accuracy, and why an optician or eye-care professional should handle prescriptions and fit decisions.
 
 ## Target keywords
 
-`glasses tools` · `glasses-tools`
+`glasses tools` · `eyewear` · `frame measurements` · `lens notes` · `optician`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools prescribe or fit glasses?**
 
-A starter utility for this category.
+No. Prescription and fitting decisions need a qualified eye-care professional or optician.
 
-**Is it free to use?**
+**How accurate are measurements?**
 
-Yes, it runs in your browser with no account required.
+Accuracy depends on the tool, method, and input; measure consistently and verify critical values.
+
+**Can I use these tools for contact lenses?**
+
+Contact lens fitting and prescriptions need a professional; use these tools only for general organization or simple notes if appropriate.
+
+**What should I do if my glasses are uncomfortable?**
+
+Seek professional adjustment or replacement; do not force a poor fit.
 
 ## Related tools
 

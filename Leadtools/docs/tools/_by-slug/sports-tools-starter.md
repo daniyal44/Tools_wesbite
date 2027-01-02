@@ -1,6 +1,6 @@
-# Sports Tools Starter
+# Sports Tools
 
-> A starter utility for sports tools.
+> Practical helpers for sports planning, simple stats, schedules, and training organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for sports tools. More tools will be added to this category soon.
+Sports tools can support planning, simple stats, schedules, and training organization for sports and fitness activities. This guide covers practical use cases, safety notes, and why qualified coaching or medical advice matters for injury or performance decisions.
 
 ## Target keywords
 
-`sports tools` · `sports-tools`
+`sports tools` · `sports planning` · `training organization` · `sports stats` · `fitness`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools diagnose or prevent injuries?**
 
-A starter utility for this category.
+No. They support planning/records; use qualified coaching, medical, or safety advice for injury risk or treatment.
 
-**Is it free to use?**
+**How do I track sports stats accurately?**
 
-Yes, it runs in your browser with no account required.
+Use consistent definitions, a reliable data source, and note the rules/context.
+
+**Are these tools suitable for a team or league?**
+
+They can support planning, but official rules and data sources take precedence.
+
+**What should I do if I get injured?**
+
+Stop activity, seek appropriate medical help, and follow professional guidance.
 
 ## Related tools
 

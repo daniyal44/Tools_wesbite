@@ -1,6 +1,6 @@
-# Tower Tools Starter
+# Tower Tools
 
-> A starter utility for tower tools.
+> Practical helpers for tower planning, stacking/layout notes, and simple organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for tower tools. More tools will be added to this category soon.
+Tower tools can support tower planning, stacking/layout notes, and simple organization for projects or games. This guide covers practical use cases, safety and stability notes, and how to check important details before building or relying on a plan.
 
 ## Target keywords
 
-`tower tools` · `tower-tools`
+`tower tools` · `tower planning` · `stacking` · `layout` · `organization`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools build a physical tower?**
 
-A starter utility for this category.
+No. They support planning/notes; physical building depends on materials, stability, and safety.
 
-**Is it free to use?**
+**How do I avoid an unstable tower?**
 
-Yes, it runs in your browser with no account required.
+Use a broad/stable base, balance the weight, and follow context-specific rules or guidance.
+
+**What if the tower falls?**
+
+Secure the area, check for damage/injury, and follow safety guidance; do not restart unsafely.
+
+**Do I need permits for a physical structure?**
+
+Check local rules for permanent or large structures; small playful builds may have different requirements.
 
 ## Related tools
 

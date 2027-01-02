@@ -1,6 +1,6 @@
-# Motor Tools Starter
+# Motor Tools
 
-> A starter utility for motor tools.
+> Practical helpers for motorcycle/vehicle planning, simple calculations, and maintenance organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for motor tools. More tools will be added to this category soon.
+Motor tools can support planning, simple calculations, and maintenance organization for motorcycles or vehicles. This guide covers practical use cases, safety notes, and why qualified mechanics or manufacturer guidance matter for service and safety.
 
 ## Target keywords
 
-`motor tools` · `motor-tools`
+`motor tools` · `motorcycle tools` · `vehicle maintenance` · `trip planning` · `service records`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools diagnose a vehicle problem?**
 
-A starter utility for this category.
+No. They may support planning or simple calculations; use a qualified mechanic or dealer for diagnosis and repair.
 
-**Is it free to use?**
+**What maintenance should I follow?**
 
-Yes, it runs in your browser with no account required.
+Follow the manufacturer schedule and local requirements; conditions may vary by use and environment.
+
+**Are the calculations accurate for my vehicle?**
+
+They depend on the inputs and assumptions; verify with official specifications or a professional.
+
+**What should I bring to a service visit?**
+
+Relevant records, symptoms, mileage, and any parts or notes that help the technician.
 
 ## Related tools
 

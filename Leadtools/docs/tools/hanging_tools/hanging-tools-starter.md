@@ -1,6 +1,6 @@
-# Hanging Tools Starter
+# Hanging Tools
 
-> A starter utility for hanging tools.
+> Practical helpers for hanging plans, measurements, layout checks, and installation organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for hanging tools. More tools will be added to this category soon.
+Hanging tools can support planning, measurements, layout checks, and simple installation organization. This guide covers common tasks, measuring accuracy, and safety notes for wall or fixture work; use professional help for structural or complex jobs.
 
 ## Target keywords
 
-`hanging tools` · `hanging-tools`
+`hanging tools` · `wall planning` · `measurements` · `layout` · `installation`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools tell me which anchor to use?**
 
-A starter utility for this category.
+No. Anchor choice depends on the wall, load, and product guidance; use manufacturer and professional advice.
 
-**Is it free to use?**
+**How do I avoid damaging a wall?**
 
-Yes, it runs in your browser with no account required.
+Check the surface and rental/building rules, use suitable fixings, and test in an inconspicuous area where appropriate.
+
+**What if the item is very heavy?**
+
+Use professional installation and rated hardware; do not rely on a simple calculator for structural safety.
+
+**Do I need permission to drill?**
+
+Check your lease, building rules, or local requirements before making holes.
 
 ## Related tools
 

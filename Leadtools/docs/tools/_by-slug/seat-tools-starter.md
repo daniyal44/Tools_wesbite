@@ -1,6 +1,6 @@
-# Seat Tools Starter
+# Seat Tools
 
-> A starter utility for seat tools.
+> Practical helpers for seat/venue planning, arrangement checks, and event organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for seat tools. More tools will be added to this category soon.
+Seat tools can support seat or venue planning, arrangement checks, and simple event organization. This guide covers practical use cases, safety and accessibility notes, and how to verify important details with the venue or organizer.
 
 ## Target keywords
 
-`seat tools` · `seat-tools`
+`seat tools` · `venue planning` · `seating chart` · `event organization` · `accessibility`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools guarantee venue compliance?**
 
-A starter utility for this category.
+No. Confirm capacity, safety, accessibility, and rental rules with the venue or authority.
 
-**Is it free to use?**
+**How do I handle last-minute changes?**
 
-Yes, it runs in your browser with no account required.
+Use a single updated list/chart and communicate changes to the relevant people quickly.
+
+**What if the guest count changes?**
+
+Recheck supplies, seating, and any venue thresholds; keep a buffer where appropriate.
+
+**Are accessibility needs included?**
+
+Plan for them with the venue and guests; follow legal/venue accessibility guidance.
 
 ## Related tools
 

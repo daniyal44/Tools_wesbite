@@ -1,6 +1,6 @@
-# Gaming Tools Starter
+# Gaming Tools
 
-> A starter utility for gaming tools.
+> Practical helpers for gaming schedules, loadout notes, stats, and session planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for gaming tools. More tools will be added to this category soon.
+Gaming tools can support scheduling, build or loadout notes, stat tracking, and simple session planning. This guide covers practical workflows, platform-rule awareness, and how to keep gaming records useful without overcomplicating them.
 
 ## Target keywords
 
-`gaming tools` · `gaming-tools`
+`gaming tools` · `gaming schedule` · `loadout notes` · `game stats` · `session planning`
 
 ## FAQ
 
-**What is this tool?**
+**Are game stats accurate?**
 
-A starter utility for this category.
+They depend on the game, data source, and patch; verify in-game or official sources when it matters.
 
-**Is it free to use?**
+**Can these tools help with builds?**
 
-Yes, it runs in your browser with no account required.
+They can organize notes or calculations, but the best build depends on the game, patch, and playstyle.
+
+**Do I need an account or API?**
+
+Some tools integrate with accounts or APIs; others work offline. Check the specific tool and its privacy policy.
+
+**How do I avoid losing notes?**
+
+Use consistent naming, back up important files, and keep a simple changelog.
 
 ## Related tools
 

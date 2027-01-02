@@ -1,6 +1,6 @@
-# Hotpot Tools Starter
+# Hotpot Tools
 
-> A starter utility for hotpot tools.
+> Playful helpers for hotpot planning, ingredient lists, timing, and group-meal organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for hotpot tools. More tools will be added to this category soon.
+Hotpot tools can support planning a hotpot or shared meal: ingredient lists, timing, portions, and simple organization. This guide covers practical workflows, food-safety awareness, and how to keep a group event smooth.
 
 ## Target keywords
 
-`hotpot tools` · `hotpot-tools`
+`hotpot tools` · `hotpot planning` · `shared meal` · `ingredient list` · `food safety`
 
 ## FAQ
 
-**What is this tool?**
+**Do these tools provide recipes or nutrition advice?**
 
-A starter utility for this category.
+They may support planning or calculations; follow reliable recipes and official food-safety guidance.
 
-**Is it free to use?**
+**How many people can a hotpot serve?**
 
-Yes, it runs in your browser with no account required.
+It depends on the pot, equipment, and portion size; calculate from your recipe and test where possible.
+
+**How do I handle allergies?**
+
+Collect dietary needs in advance, read labels, avoid cross-contamination, and label dishes clearly.
+
+**What if guests have different diets?**
+
+Plan separate options where needed and communicate clearly; do not assume one dish suits everyone.
 
 ## Related tools
 

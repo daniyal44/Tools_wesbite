@@ -1,6 +1,6 @@
-# Countdown Tools Starter
+# Countdown Tools
 
-> A starter utility for countdown tools.
+> Simple countdown and timing helpers for events, deadlines, and focus sessions.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for countdown tools. More tools will be added to this category soon.
+Countdown tools help with event timers, deadlines, study or work sessions, and simple reminders. This guide covers how to set a countdown, use it reliably, and combine it with a clear plan so the timer supports your goal.
 
 ## Target keywords
 
-`countdown tools` · `countdown-tools`
+`countdown tools` · `timer` · `deadline` · `focus timer` · `event countdown`
 
 ## FAQ
 
-**What is this tool?**
+**Do countdown tools work offline?**
 
-A starter utility for this category.
+Some browser timers may work offline once loaded, but behavior depends on the tool and browser; test it if you need reliability.
 
-**Is it free to use?**
+**How do I avoid missing an alert?**
 
-Yes, it runs in your browser with no account required.
+Use a second reminder or calendar event and test the alert before the important moment.
+
+**Can I use a countdown for a study timer?**
+
+Yes, combine it with a simple plan and breaks; adjust the length to your attention and task.
+
+**What happens if the tab is closed?**
+
+The timer may stop or continue depending on the tool; use a dedicated app or device for critical countdowns.
 
 ## Related tools
 

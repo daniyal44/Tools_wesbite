@@ -1,6 +1,6 @@
-# Music Tools Starter
+# Music Tools
 
-> A starter utility for music tools.
+> Practical helpers for music planning, metadata, calculations, and media organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for music tools. More tools will be added to this category soon.
+Music tools can support music planning, metadata, simple calculations, and media organization. This guide covers common use cases, rights and platform considerations, and how to check outputs before using or sharing them.
 
 ## Target keywords
 
-`music tools` · `music-tools`
+`music tools` · `music planning` · `playlist` · `metadata` · `music organization`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools convert or edit music?**
 
-A starter utility for this category.
+Some may; check the tool features, limits, and quality before relying on the output.
 
-**Is it free to use?**
+**Do I need rights to use a song?**
 
-Yes, it runs in your browser with no account required.
+Generally yes for public, commercial, or many platform uses; follow licensing and platform rules.
+
+**How do I organize a music library?**
+
+Use consistent folders, tags, and file names, and back up important files.
+
+**What should I check before publishing music?**
+
+Check rights, credits, platform requirements, and any licensing or attribution rules.
 
 ## Related tools
 

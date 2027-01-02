@@ -1,6 +1,6 @@
-# Smoking Tools Starter
+# Smoking Tools
 
-> A starter utility for smoking tools.
+> Practical helpers for smoking-cessation planning, reminders, and habit tracking.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for smoking tools. More tools will be added to this category soon.
+Smoking tools can support cessation planning, reminders, and simple habit tracking. This guide covers practical use, safety and health notes, and why professional support and medical advice matter for quitting smoking.
 
 ## Target keywords
 
-`smoking tools` · `smoking-tools`
+`smoking tools` · `smoking cessation` · `quit plan` · `habit tracking` · `health support`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools help me quit smoking?**
 
-A starter utility for this category.
+They can support planning and tracking, but they are not a substitute for evidence-based cessation treatment or healthcare advice.
 
-**Is it free to use?**
+**What if I relapse?**
 
-Yes, it runs in your browser with no account required.
+It is common; review triggers, adjust the plan, and seek support; do not give up on help.
+
+**Are nicotine replacement or medication options safe?**
+
+Use them according to healthcare guidance and check with a professional, especially with other conditions or medications.
+
+**Where can I get support?**
+
+Use local health services, quitlines, or healthcare professionals; follow local guidance.
 
 ## Related tools
 

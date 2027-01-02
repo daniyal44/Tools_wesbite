@@ -1,6 +1,6 @@
-# Eyes Tools Starter
+# Eyes Tools
 
-> A starter utility for eyes tools.
+> Practical helpers for eye-care reminders, vision planning, and healthy screen habits.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for eyes tools. More tools will be added to this category soon.
+Eyes tools can support reminders, simple planning, and awareness of visual comfort and screen habits. This guide covers practical routines, limits of self-assessment, and when to seek professional eye care.
 
 ## Target keywords
 
-`eyes tools` · `eyes-tools`
+`eye care` · `eye health` · `screen breaks` · `vision reminders` · `eye care tips`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools test my vision?**
 
-A starter utility for this category.
+No. They are not a substitute for a vision test or professional diagnosis.
 
-**Is it free to use?**
+**How often should I get an eye exam?**
 
-Yes, it runs in your browser with no account required.
+Follow your eye-care professional advice and local guidance, especially if you have symptoms or risk factors.
+
+**What are warning signs to act on?**
+
+Sudden vision loss, severe pain, flashes, new floaters, or other serious changes need prompt professional attention.
+
+**How can I reduce screen strain?**
+
+Take breaks, adjust lighting/text size, blink regularly, and keep your screen at a comfortable distance.
 
 ## Related tools
 

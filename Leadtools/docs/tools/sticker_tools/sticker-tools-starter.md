@@ -1,6 +1,6 @@
-# Sticker Tools Starter
+# Sticker Tools
 
-> A starter utility for sticker tools.
+> Practical helpers for sticker planning, design notes, inventory, and creative organization.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for sticker tools. More tools will be added to this category soon.
+Sticker tools can support sticker planning, design notes, inventory, and simple creative organization. This guide covers practical use cases, design and print notes, and how to keep a sticker project organized from idea to finished use.
 
 ## Target keywords
 
-`sticker tools` · `sticker-tools`
+`sticker tools` · `sticker design` · `sticker planning` · `inventory` · `creative organization`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools design or print stickers?**
 
-A starter utility for this category.
+Some may support design or planning; printing depends on your equipment/supplier. Check the specific tool and provider.
 
-**Is it free to use?**
+**How do I choose sticker materials?**
 
-Yes, it runs in your browser with no account required.
+Consider durability, use case, weather, and print/method guidance; test where possible.
+
+**Do I need rights for references or characters?**
+
+Yes, use licensed/owned or original content and respect copyright.
+
+**How do I keep a sticker project organized?**
+
+Use folders, version names, and a simple production checklist.
 
 ## Related tools
 

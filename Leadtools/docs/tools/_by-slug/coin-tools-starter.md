@@ -1,6 +1,6 @@
-# Coin Tools Starter
+# Coin Tools
 
-> A starter utility for coin tools.
+> Helpers for coin counting, collection tracking, and simple money planning.
 
 | Field | Value |
 | --- | --- |
@@ -23,21 +23,29 @@
 
 ## What it does
 
-A starter utility for coin tools. More tools will be added to this category soon.
+Coin tools can support counting, collecting organization, valuation notes, and simple money planning. This guide covers practical workflows, accurate records, and why market value and authenticity can require specialist input.
 
 ## Target keywords
 
-`coin tools` · `coin-tools`
+`coin tools` · `coin counting` · `coin collection` · `valuation notes` · `numismatics`
 
 ## FAQ
 
-**What is this tool?**
+**Can these tools tell me a coin value?**
 
-A starter utility for this category.
+They may support calculations or notes, but market value and authenticity often need specialist appraisal or grading.
 
-**Is it free to use?**
+**How should I store coins?**
 
-Yes, it runs in your browser with no account required.
+Follow guidance for the coin type and use appropriate protection; avoid scratching or cleaning coins unnecessarily.
+
+**How do I organize a large collection?**
+
+Use consistent categories, labels, and records, and sort in small batches.
+
+**What if a coin looks unusual?**
+
+Stop, avoid cleaning or forceful handling, and seek expert advice before cleaning or selling.
 
 ## Related tools
 
