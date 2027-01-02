@@ -455,10 +455,10 @@ Netlify builds from `main` using `netlify.toml`:
 - Node version: 22
 - Next.js plugin: `@netlify/plugin-nextjs`
 
-CI (`.github/workflows/ci.yml`) runs typecheck, lint, catalogue check,
-banned-string scan, unit tests, production build and sitemap validation on
-every push and pull request to `main`. A weekly workflow
-(`automatic-updates.yml`) repeats the checks and validates the live sitemap.
+Per-push CI (`.github/workflows/ci.yml`) has been removed; the weekly
+workflow (`automatic-updates.yml`) still runs typecheck, lint, catalogue
+check, banned-string scan, unit tests, production build and sitemap
+validation.
 
 After a deploy, run `npm run verify:deploy` and
 `npm run verify:sitemap -- --base https://leadtools.netlify.app --check-status`.
