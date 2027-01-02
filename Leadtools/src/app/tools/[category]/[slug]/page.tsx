@@ -4,6 +4,7 @@ import '@/tools';
 import { getAllTools, getToolBySlug } from '@/lib/tools/registry';
 import { ToolPage } from '@/components/tools/tool-page';
 import { ToolRenderer } from '@/components/tools/tool-renderer';
+import { StarterToolGuide } from '@/components/tools/starter-tool-guide';
 import { clampDescription, clampTitle } from '@/lib/seo/meta';
 import { buildToolKeywords } from '@/lib/seo/tool-keywords';
 import { SITE_NAME, SITE_LOGO, absoluteUrl, withBrand } from '@/lib/site';
@@ -127,8 +128,12 @@ export default async function ToolDetailRoute({ params }: PageProps) {
   }
 
   return (
-    <ToolPage tool={tool}>
-      <ToolRenderer slug={tool.slug} id={tool.id} />
-    </ToolPage>
-  );
+      <ToolPage tool={tool}>
+        {tool.slug.endsWith('-starter') ? (
+          <StarterToolGuide tool={tool} />
+        ) : (
+          <ToolRenderer slug={tool.slug} id={tool.id} />
+        )}
+      </ToolPage>
+    );
 }
