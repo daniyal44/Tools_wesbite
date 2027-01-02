@@ -19,6 +19,26 @@ actually goes.
 - **Contact:** m.daniyalkhan490@gmail.com
 - **Documentation:** [`.md files/`](./.md%20files/README.md)
 
+## Contents
+
+- [What is in the repository](#what-is-in-the-repository)
+- [Why LEADTOOLS](#why-leadtools)
+- [Pages and features](#pages-and-features)
+- [Latest content update](#latest-content-update-2-january-2027)
+- [Recent release](#recent-release-2026-12-15)
+- [Live codebase graph](#live-codebase-graph)
+- [Real-time commit activity](#real-time-commit-activity)
+- [Tool categories](#tool-categories)
+- [How processing works](#how-processing-works)
+- [Technology](#technology)
+- [Project structure](#project-structure)
+- [Getting started](#getting-started)
+- [Deployment](#deployment)
+- [SEO and discovery](#seo-and-discovery)
+- [Documentation](#documentation)
+- [Contributing](#contributing)
+- [License](#license)
+
 ## What is in the repository
 
 | Area | Count | Notes |
@@ -31,6 +51,24 @@ actually goes.
 
 Counts come from the registry and the AI database, and the catalogue check fails
 if a tool has no component.
+
+## Why LEADTOOLS
+
+- **363 tool entries across 100 categories** — image, video, PDF, developer,
+  text, AI, SEO, calculators and more, all reachable from one catalog and
+  search.
+- **Honest processing modes** — every tool page states whether input stays in
+  the browser, goes to a server, or calls an external/AI provider. The site
+  does not blanket-claim "zero bytes leave the device".
+- **No account or upload queue** — most tools run locally in the tab; the rest
+  say exactly when data leaves the browser.
+- **AI products, not just AI buttons** — a 305-listing directory with pricing
+  model, limitations and vendor links, separate from the 363 utilities.
+- **10 interface languages** — including RTL for Urdu and Arabic, so the UI is
+  usable beyond English.
+- **Open and auditable** — Apache-2.0, strict TypeScript, and CI checks for
+  catalogue integrity, icons, SEO metadata, banned strings, tests, build and
+  sitemap.
 
 ## Pages and features
 
@@ -74,9 +112,20 @@ Other features:
 
 The expansion plan for adding new tools, real per-tool icons, blog/sub-blog/article/sub-article
 content, and SEO/AEO/GEO work is documented in
-[`Leadtools/.md files/MASTER_PROMPT_EXPANSION.md`](./Leadtools/.md%20files/MASTER_PROMPT_EXPANSION.md).
+[`.md files/MASTER_PROMPT_EXPANSION.md`](./.md%20files/MASTER_PROMPT_EXPANSION.md).
 It includes the audited current state, icon-wiring fixes, duplicate policy, phased waves, and an
 honest scoring rubric.
+
+## Latest content update (2 January 2027)
+
+- All **70 starter category tools** now have real names, descriptions, FAQs,
+  and keywords instead of the generic "Starter" labels.
+- Each has a **tool guide**, a **FAQ sub-page**, a **blog article**, and a
+  **quick-tips sub-article**, with cross-links and last-updated dates.
+- The old "coming soon" placeholder on those tool pages is replaced by a guide
+  overview; the full guide and FAQ sub-pages render the complete content.
+- Production build: **1184 static pages**; all 70 tool pages and 140 guide/FAQ
+  sub-pages were verified, with no remaining "coming soon" text on those routes.
 
 ## Recent release (2026-12-15)
 
@@ -173,7 +222,7 @@ Built from the real git history of this repository. The graph is redrawn on ever
 <!-- BEGIN_COMMIT_ACTIVITY_GRAPH -->
 ![Real-time commit activity](docs/commit-activity-graph.svg)
 
-1 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
+187 commits in the last 30 days. The chart is redrawn from the repository git history on every push.
 <!-- END_COMMIT_ACTIVITY_GRAPH -->
 
 ## Tool categories
@@ -429,11 +478,24 @@ After a deploy, run `npm run verify:deploy` and
 
 Listing a URL in a sitemap does not guarantee indexing.
 
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [`.md files/README.md`](./.md%20files/README.md) | Project notes and operating documentation |
+| [`.md files/ARCHITECTURE.md`](./.md%20files/ARCHITECTURE.md) | Architecture, data flow, and module map |
+| [`.md files/CHANGELOG.md`](./.md%20files/CHANGELOG.md) | Release history and recent changes |
+| [`.md files/FINAL_QA_REPORT.md`](./.md%20files/FINAL_QA_REPORT.md) | Verification results and known caveats |
+| [`.md files/MASTER_PROMPT_EXPANSION.md`](./.md%20files/MASTER_PROMPT_EXPANSION.md) | Expansion plan, rubric, and phased waves |
+| [`.md files/DOMAIN_MIGRATION.md`](./.md%20files/DOMAIN_MIGRATION.md) | Domain and migration notes |
+| [`.md files/INTERNATIONAL_SEO.md`](./.md%20files/INTERNATIONAL_SEO.md) | International SEO and localization decisions |
+| [`CONTRIBUTING.md`](./CONTRIBUTING.md) | Contribution guide and quality gates |
+
 ## Contributing
 
 See [CONTRIBUTING.md](./CONTRIBUTING.md). CI runs typecheck, lint, catalog/icon/docs coverage, SEO/banned-string checks, unit tests, production build, and sitemap validation.
 
-Current local state: 363 registered tools, 363 component-map entries, 70 passing tests. The app lives in `Leadtools/`; root scripts delegate to it.
+Current build: 363 registered tools, 363 component-map entries, 70 passing tests, and 1184 prerendered static pages. The 70 starter category tools each have a guide, FAQ sub-page, blog article, and quick-tips sub-article. The app lives in `Leadtools/`; root scripts delegate to it.
 
 Keep changes focused, tested, documented, and free of secrets or copied competitor assets. Every released tool must perform the operation it advertises. Do not add definitions without a working component.
 
